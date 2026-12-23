@@ -45,7 +45,7 @@ jobs:
         run: |
           git config user.name "NEWSPACE Bot"
           git config user.email "bot@newspace.app"
-          git add index.html data/news.json
+          git add -A data
           git commit -m "Telegram bot: $(TZ=Asia/Kolkata date +'%d %b %Y %H:%M IST')"
           for attempt in 1 2 3; do
             git pull --rebase && git push && exit 0

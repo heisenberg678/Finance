@@ -253,9 +253,42 @@ nav{position:sticky;top:0;z-index:200;background:rgba(250,250,249,0.96);backdrop
   nav{padding:0 1rem}
   .section{padding:1rem}
   .market-grid{grid-template-columns:repeat(2,1fr)}
-  .api-banner{flex-direction:column}
-  .api-input-row input{width:160px}
 }
+
+/* Sections filled from data files */
+[hidden]{display:none !important}
+.tag-e{background:#ffedd5;color:#c2410c}.tag-f{background:#f4f4f5;color:#52525b}
+.hero{background:linear-gradient(135deg,#0f172a 0%,#1a2d5a 100%);border-radius:16px;padding:2.25rem 2.5rem;margin-bottom:1.5rem}
+.hero-badge{display:inline-block;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:4px 12px;font-size:10px;font-weight:600;color:#94a3b8;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:1.25rem}
+.hero-title{font-family:'Fraunces',serif;font-size:clamp(1.5rem,4vw,2.4rem);font-weight:800;color:#f8fafc;letter-spacing:-.5px;line-height:1.2;margin-bottom:1rem}
+.hero-title span{color:#818cf8}
+.hero-quote{font-size:13px;color:rgba(255,255,255,.45);font-style:italic;max-width:480px;border-left:2px solid rgba(129,140,248,.4);padding-left:12px;margin-bottom:1.25rem}
+#dash-date{font-size:12px;color:#cbd5e1}
+.section-hdr.spaced{margin-top:2rem}
+.greeting-edit{background:none;font-family:inherit}
+.nc-full{font-size:13px;color:var(--ink2);line-height:1.65}
+.nc-why{margin-top:9px;padding:8px 10px;background:var(--accent-bg);border-radius:6px;font-size:12px;color:#1d4ed8}
+.nc-warn{font-size:11px;color:#a16207;margin-top:6px}
+.nc-mine{font-size:11px;font-weight:600;color:var(--accent)}
+.day-head{font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--ink4);margin:18px 0 8px}
+.note{font-size:12px;color:#166534;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;padding:10px 14px;margin-bottom:4px}
+.empty{grid-column:1/-1;padding:2rem 1rem;text-align:center;color:var(--ink3);font-size:13px;border:1px dashed var(--border2);border-radius:var(--radius)}
+.more{width:100%;padding:10px;border:1px solid var(--border2);border-radius:var(--radius-sm);background:var(--surface);color:var(--accent);font:600 13px 'Inter',sans-serif;cursor:pointer}
+.asof{font-size:10px;color:var(--ink4);margin-top:6px}
+.sc-count{font-size:11px;color:var(--ink4);white-space:nowrap}
+.sc-list{font-size:12px;color:var(--ink2);line-height:1.5;padding-left:16px}
+.sc-list li{margin-bottom:4px}
+.gift-link{display:inline-block;padding:9px 16px;border-radius:8px;background:rgba(255,255,255,.12);color:#fff;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
+.two-up{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.two-up{grid-template-columns:1fr}.hero{padding:1.5rem}}
+.explain{border-radius:var(--radius);padding:1.1rem 1.25rem}
+.explain h4{font-family:'Fraunces',serif;font-size:15px;margin-bottom:4px}
+.explain p{font-size:12px}
+.explain.up{background:#f0fdf4;border:1px solid #bbf7d0;color:#166534}
+.explain.down{background:#fff5f5;border:1px solid #fecaca;color:#991b1b}
+.interest-chip{background:var(--surface);font-family:'Inter',sans-serif;text-align:left}
+.modal{max-height:92vh;overflow-y:auto}
+.modal-skip{width:100%;margin-top:8px;padding:6px;background:none;border:none;color:var(--ink3);font:500 12px 'Inter',sans-serif;cursor:pointer}
 </style>
 </head>
 <body>
@@ -265,249 +298,77 @@ nav{position:sticky;top:0;z-index:200;background:rgba(250,250,249,0.96);backdrop
     <div class="logo-mark"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1L1 4v4l5 3 5-3V4L6 1z" fill="white"/></svg></div>
     NEWSPACE
   </a>
+  
   <div class="nav-tabs">
-    <button class="nav-tab active" data-page="dashboard">Dashboard</button>
-    <button class="nav-tab" data-page="news">News Feed</button>
-    <button class="nav-tab" data-page="sectors">Sectors</button>
-    <button class="nav-tab" data-page="trends">Trends</button>
-    <button class="nav-tab" data-page="cycles">Market &amp; Credit Cycles</button>
-    <button class="nav-tab" data-page="corporate">Corporate Actions</button>
-    <button class="nav-tab" data-page="dictionary">Dictionary</button>
-  </div>
-  <div class="nav-right">
-    <span class="live-pill"><span class="live-dot"></span>Live</span>
+    <button type="button" class="nav-tab active" data-page="dashboard">Dashboard</button>
+    <button type="button" class="nav-tab" data-page="news">News Feed</button>
+    <button type="button" class="nav-tab" data-page="sectors">Sectors</button>
+    <button type="button" class="nav-tab" data-page="trends">Trends</button>
+    <button type="button" class="nav-tab" data-page="cycles">Market &amp; Credit Cycles</button>
+    <button type="button" class="nav-tab" data-page="corporate">Corporate Actions</button>
+    <button type="button" class="nav-tab" data-page="dictionary">Dictionary</button>
   </div>
 </nav>
 
-<!-- TICKER -->
-<div class="ticker">
-  <div class="ticker-inner"><!-- AUTO:TICKER_START --><span class="t-item"><span class="t-name">GIFT NIFTY</span><span class="t-up">▲ 25,494.25 (+0.00%)</span></span><span class="t-item"><span class="t-name">SENSEX</span><span class="t-up">▲ 83,784 (+0.00%)</span></span><span class="t-item"><span class="t-name">NIFTY 50</span><span class="t-up">▲ 25,466.25 (+0.00%)</span></span><span class="t-item"><span class="t-name">NIFTY BANK</span><span class="t-up">▲ 62,800.00 (+0.10%)</span></span><span class="t-item"><span class="t-name">NIFTY IT</span><span class="t-dn">▼ 32,303.10 (-1.43%)</span></span><span class="t-item"><span class="t-name">USD/INR</span><span class="t-up">▲ ₹92.82 (+0.00%)</span></span><span class="t-item"><span class="t-name">BITCOIN</span><span class="t-up">▲ $47,206 (+5.10%)</span></span><span class="t-item"><span class="t-name">GIFT NIFTY</span><span class="t-up">▲ 25,494.25 (+0.00%)</span></span><span class="t-item"><span class="t-name">SENSEX</span><span class="t-up">▲ 83,784 (+0.00%)</span></span><span class="t-item"><span class="t-name">NIFTY 50</span><span class="t-up">▲ 25,466.25 (+0.00%)</span></span><span class="t-item"><span class="t-name">NIFTY BANK</span><span class="t-up">▲ 62,800.00 (+0.10%)</span></span><span class="t-item"><span class="t-name">NIFTY IT</span><span class="t-dn">▼ 32,303.10 (-1.43%)</span></span><span class="t-item"><span class="t-name">USD/INR</span><span class="t-up">▲ ₹92.82 (+0.00%)</span></span><span class="t-item"><span class="t-name">BITCOIN</span><span class="t-up">▲ $47,206 (+5.10%)</span></span><!-- AUTO:TICKER_END -->
-  </div>
-</div>
-
-<!-- API BANNER -->
-<div class="api-banner" id="api-banner" style="display:none">
-  <div class="api-banner-text">
-    <strong>⚡ Enable AI Summaries</strong>
-    <p>Add your free Anthropic API key to get plain-language breakdowns of every article.</p>
-  </div>
-  <div id="api-ui">
-    <div class="api-input-row">
-      <input type="password" id="claude-key" placeholder="sk-ant-api03-..." />
-      <button onclick="saveKey()">Activate</button>
-    </div>
-    <div class="api-hint">Free key at <a href="https://console.anthropic.com" target="_blank">console.anthropic.com</a> — $5 free credits included.</div>
-  </div>
-</div>
-
-<!-- PAGES -->
+<div class="ticker" id="ticker" hidden><div class="ticker-inner" id="ticker-inner"></div></div>
 
 <!-- DASHBOARD -->
 <div id="page-dashboard" class="page active">
   <div class="section">
-    <!-- HERO BANNER -->
-    <div style="background:linear-gradient(135deg,#0f172a 0%,#1a2d5a 100%);border-radius:16px;padding:2.25rem 2.5rem;margin-bottom:1.5rem;position:relative;overflow:hidden;">
-      <!-- Subtle grid lines decoration -->
-      <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);background-size:40px 40px;pointer-events:none;"></div>
-      <!-- Glowing orb decoration -->
-      <div style="position:absolute;top:-60px;right:-60px;width:220px;height:220px;background:radial-gradient(circle,rgba(99,102,241,0.15) 0%,transparent 70%);pointer-events:none;"></div>
-      <div style="position:relative;z-index:1;">
-        <!-- Live badge -->
-        <div style="display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.1);border-radius:20px;padding:4px 12px;font-size:10px;font-weight:600;color:#94a3b8;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:1.25rem;">
-          <span style="width:5px;height:5px;border-radius:50%;background:#4ade80;display:inline-block;animation:blink 1.8s infinite;"></span>
-          Live · Auto-updated daily at 7AM IST
-        </div>
-        <!-- Main tagline -->
-        <div style="font-family:'Fraunces',serif;font-size:clamp(1.5rem,4vw,2.4rem);font-weight:800;color:#f8fafc;letter-spacing:-0.5px;line-height:1.2;margin-bottom:1rem;">Every News<br><span style="color:#818cf8;">Simplified &amp; Summarized.</span></div>
-        <!-- Quote -->
-        <div style="font-size:13px;color:rgba(255,255,255,0.4);font-style:italic;line-height:1.6;max-width:480px;border-left:2px solid rgba(129,140,248,0.4);padding-left:12px;margin-bottom:1.25rem;">"An investment in knowledge pays the best interest." — Benjamin Franklin</div>
-        <!-- Date -->
-        <div id="dash-date">Wednesday, 23 December 2026 &nbsp;·&nbsp; Updated 23 Dec 2026, 01:13 PM IST</div>
-      </div>
+    <div class="hero">
+      <div class="hero-badge">Made from the day's newspapers</div>
+      <div class="hero-title">Every News<br><span>Simplified &amp; Summarized.</span></div>
+      <div class="hero-quote">"An investment in knowledge pays the best interest." — Benjamin Franklin</div>
+      <div id="dash-date"></div>
     </div>
 
-    <!-- AUTO:GIFT_START --><div class="gift-card">
-  <div>
-    <div class="gift-eyebrow">Pre-Market Signal · Updated 23 Dec 2026, 01:13 PM IST</div>
-    <h3>GIFT NIFTY — Live Now</h3>
-    <p>Trades before Indian markets open and signals how Sensex &amp; Nifty will open.</p>
-  </div>
-  <div>
-    <div class="gift-val" id="gift-val">25,494.25</div>
-    <div class="gift-chg" id="gift-chg" style="color:#6ee7b7">▲ 0.00 pts (+0.00%)</div>
-    <div class="gift-sub" id="gift-sub">Suggests Nifty opens ~25,464–25,524</div>
-  </div>
-</div><!-- AUTO:GIFT_END -->
-
-    <div class="section-hdr">
-      <div class="section-hdr-left">
-        <div class="section-icon"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
-        <h2>Overall Market Trends</h2>
-      </div>
-      <span class="section-hdr-right">Today</span>
-    </div>
-    <div class="market-grid"><!-- AUTO:MARKET_CARDS_START --><div class="mcard"><div class="mcard-label">SENSEX</div><div class="mcard-val" id="mv-SENSEX">83,784</div><div class="mcard-chg chg-up" id="mc2-SENSEX">▲ 0 (+0.00%)</div><div class="mcard-bar"><div class="mcard-fill fill-up" id="mb-SENSEX" style="width:0%"></div></div></div><div class="mcard"><div class="mcard-label">NIFTY 50</div><div class="mcard-val" id="mv-NIFTY">25,466.25</div><div class="mcard-chg chg-up" id="mc2-NIFTY">▲ 0.00 (+0.00%)</div><div class="mcard-bar"><div class="mcard-fill fill-up" id="mb-NIFTY" style="width:0%"></div></div></div><div class="mcard"><div class="mcard-label">NIFTY BANK</div><div class="mcard-val" id="mv-BANKNIFTY">62,800.00</div><div class="mcard-chg chg-up" id="mc2-BANKNIFTY">▲ 0.00 (+0.10%)</div><div class="mcard-bar"><div class="mcard-fill fill-up" id="mb-BANKNIFTY" style="width:2%"></div></div></div><div class="mcard"><div class="mcard-label">NIFTY IT</div><div class="mcard-val" id="mv-NIFTYIT">32,303.10</div><div class="mcard-chg chg-dn" id="mc2-NIFTYIT">▼ 0.00 (-1.43%)</div><div class="mcard-bar"><div class="mcard-fill fill-dn" id="mb-NIFTYIT" style="width:29%"></div></div></div><div class="mcard"><div class="mcard-label">USD / INR</div><div class="mcard-val" id="mv-USDINR">₹92.82</div><div class="mcard-chg chg-dn" id="mc2-USDINR">Live rate</div><div class="mcard-bar"><div class="mcard-fill fill-dn" id="mb-USDINR" style="width:30%"></div></div></div><div class="mcard"><div class="mcard-label">BITCOIN</div><div class="mcard-val" id="mv-BTC">$47,206</div><div class="mcard-chg chg-up" id="mc2-BTC">▲ 5.10%</div><div class="mcard-bar"><div class="mcard-fill fill-up" id="mb-BTC" style="width:100%"></div></div></div><!-- AUTO:MARKET_CARDS_END -->
+    <div class="user-greeting" id="greeting" hidden>
+      <div class="greeting-text" id="greeting-text"></div>
+      <button type="button" class="greeting-edit" id="greeting-edit">Change name or topics</button>
     </div>
 
     <div class="section-hdr">
-      <div class="section-hdr-left">
-        <div class="section-icon"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div>
-        <h2>Market Mood Today</h2>
-      </div>
+      <div class="section-hdr-left"><h2>Top stories</h2></div>
+      <span class="section-hdr-right" id="top-date"></span>
     </div>
-    <!-- MARKET SENTIMENT CARDS -->
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:1rem;">
-      <div style="background:#f0fdf4;border:1px solid #bbf7d0;border-radius:var(--radius);padding:1.1rem 1.25rem;">
-        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;">
-          <div style="width:10px;height:10px;border-radius:50%;background:#16a34a;flex-shrink:0;"></div>
-          <div style="font-family:'Fraunces',serif;font-size:15px;font-weight:700;color:#14532d;">Bull Market</div>
-          <div style="margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:#16a34a;background:#dcfce7;padding:2px 7px;border-radius:3px;">RISING</div>
-        </div>
-        <div style="font-size:12px;color:#166534;line-height:1.6;">Prices rising · Investor optimism high · FIIs buying · Economic expansion phase</div>
-      </div>
-      <div style="background:#fff5f5;border:1px solid #fecaca;border-radius:var(--radius);padding:1.1rem 1.25rem;">
-        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;">
-          <div style="width:10px;height:10px;border-radius:50%;background:#dc2626;flex-shrink:0;"></div>
-          <div style="font-family:'Fraunces',serif;font-size:15px;font-weight:700;color:#7f1d1d;">Bear Market</div>
-          <div style="margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:#dc2626;background:#fee2e2;padding:2px 7px;border-radius:3px;">FALLING</div>
-        </div>
-        <div style="font-size:12px;color:#991b1b;line-height:1.6;">Prices falling · Fear dominates · FIIs selling · Economic contraction phase</div>
-      </div>
+    <div id="top-stories"></div>
+
+    <div class="section-hdr spaced">
+      <div class="section-hdr-left"><h2>Markets</h2></div>
+      <span class="section-hdr-right">Delayed, not second-by-second</span>
     </div>
-    <div class="mood-grid">
-      <div class="mood-card"><span class="mood-badge badge-bull">🟢 Bullish</span><h4>FII buying resumed</h4><p>Foreign investors returned after 3 weeks of selling. ₹3,200 cr inflow today signals renewed confidence in India.</p></div>
-      <div class="mood-card"><span class="mood-badge badge-watch">🟡 Watch</span><h4>Inflation still elevated</h4><p>CPI at 5.1% — above RBI's 4% target. Rate cuts may be delayed. Bond markets pricing in late 2025 cut.</p></div>
-      <div class="mood-card"><span class="mood-badge badge-pos">🔵 Positive</span><h4>GDP upgraded to 7.2%</h4><p>India is the world's fastest-growing major economy. IMF &amp; World Bank both raised their forecasts this week.</p></div>
-      <div class="mood-card"><span class="mood-badge badge-bear">🔴 Risk</span><h4>US Fed staying hawkish</h4><p>Only 2 rate cuts expected in 2025. Strong dollar may pressure rupee and reduce FII inflows.</p></div>
+    <div class="market-grid" id="market-grid"></div>
+
+    <div class="gift-card">
+      <div>
+        <div class="gift-eyebrow">Pre-market signal</div>
+        <h3>GIFT Nifty</h3>
+        <p>It trades before Indian markets open. This page has no reliable live feed for it, so check the exchange's own site.</p>
+      </div>
+      <div><a class="gift-link" href="https://www.nseix.com/" target="_blank" rel="noopener">Open NSE IX →</a></div>
+    </div>
+
+    <div class="section-hdr spaced">
+      <div class="section-hdr-left"><h2>Bull and bear, explained</h2></div>
+    </div>
+    <div class="two-up">
+      <div class="explain up">
+        <h4>Bull market</h4>
+        <p>Prices rising · Investors optimistic · Money flowing in · Economy expanding</p>
+      </div>
+      <div class="explain down">
+        <h4>Bear market</h4>
+        <p>Prices falling · Fear dominates · Money flowing out · Economy slowing</p>
+      </div>
     </div>
   </div>
 </div>
 
-<!-- NEWS FEED -->
+<!-- NEWS -->
 <div id="page-news" class="page">
   <div class="section">
-    <div class="news-pills" id="news-pills" style="display:none">
-      <div class="npill active" data-q="india finance economy RBI SEBI">All Finance</div>
-      <div class="npill" data-q="india economy RBI rupee fiscal budget">Indian Economy</div>
-      <div class="npill" data-q="sensex nifty stock market BSE NSE IPO shares">Stock Market</div>
-      <div class="npill" data-q="federal reserve global markets dollar bonds wall street">Global Markets</div>
-      <div class="npill" data-q="world trade geopolitics oil commodity">World News</div>
-    </div>
-    <!-- NEWSPAPER SUMMARIES -->
-    <div style="background:linear-gradient(135deg,#0f172a,#1e3a5f);border-radius:12px;padding:1.25rem 1.5rem;margin-bottom:1rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
-      <div>
-        <div style="font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#94a3b8;margin-bottom:4px;">How it works</div>
-        <div style="font-family:'Fraunces',serif;font-size:15px;font-weight:700;color:#fff;margin-bottom:3px;">Forward newspaper PDFs to @Sarthnews_Bot</div>
-        <div style="font-size:12px;color:rgba(255,255,255,0.45);">Bot summarizes top 5 stories and updates this page automatically</div>
-      </div>
-      <a href="https://t.me/Sarthnews_Bot" target="_blank" style="background:rgba(255,255,255,0.1);color:#fff;padding:8px 16px;border-radius:8px;font-size:12px;font-weight:600;text-decoration:none;flex-shrink:0;">Open Bot →</a>
-    </div>
-    <div id="bot-articles-wrapper">
-      <!-- AUTO:BOT_ARTICLES_START -->
-<style>#news-feed{display:none}</style>
-<div style="background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;padding:10px 14px;font-size:12px;color:#166534;margin-bottom:12px;">✅ 18 stories · updated 23 Dec 2026, 10:33 PM IST<br>Summaries are written by AI and can be wrong. Check the paper before relying on a figure.</div>
-<div class="ncard featured">
-<div class="nc-meta"><span class="tag" style="background:#dbeafe;color:#1d4ed8">Indian Finance</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 9</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">SIT Raids 13 Coal Washeries in Multi-Crore Fraud Probe</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">A Special Investigation Team raided 13 coal washeries across Odisha, Jharkhand, and Chhattisgarh regarding a massive supply-fraud involving substandard coal. The operation targets irregularities in the coal supply chain and transactions involving various private entities.</div>
-<div style="padding:8px 10px;background:#eff6ff;border-radius:6px;font-size:12px;color:#1d4ed8;">📌 Investigation into coal fraud directly impacts energy sector transparency, public sector companies, and corporate governance standards.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#fef9c3;color:#a16207">World News</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 10</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">US Drone Attack Kills Three Iranians in Iraq</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">A suspected US drone strike killed three Iranians in Iraq, drawing strong condemnation and vows of revenge from Iranian officials. The incident has escalated geopolitical tensions in the region.</div>
-<div style="padding:8px 10px;background:#eff6ff;border-radius:6px;font-size:12px;color:#1d4ed8;">📌 Geopolitical conflict in the Middle East can influence global crude oil prices and international supply chain stability.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#ffedd5;color:#c2410c">India</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 1</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">Conviction Rate in Corruption Cases is Abysmally Low</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">Recent data from corruption cases in Pune reveals a very low conviction rate of around 5 percent. Legal experts point out that systemic issues like long-drawn trials and witnesses turning hostile often derail these cases.</div>
-<div style="padding:8px 10px;background:#eff6ff;border-radius:6px;font-size:12px;color:#1d4ed8;">📌 Low conviction rates in corruption cases undermine governance and can increase risks for public sector projects and institutional integrity.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#ffedd5;color:#c2410c">India</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 2</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">Illegal Metal Hoarding Frame Removed by PMC</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">The Pune Municipal Corporation removed an illegal metal hoarding frame after residents complained of delayed action. The structure was located near an ATM and had been an issue of concern since a previous letter in 2025.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#ffedd5;color:#c2410c">India</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 3</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">Smart Cameras and AI Surveillance Planned for FC Road</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">The Pune Municipal Corporation has proposed a Rs 29-lakh surveillance plan using AI-enabled CCTV cameras on FC Road. The system aims to automatically detect encroachments and broadcast warnings in multiple languages.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#ffedd5;color:#c2410c">India</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 3</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">PMC Sheds Choke Public Space</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">Residents in Pune are questioning the civic body about unused structures, libraries, and recreation centres that remain locked and block public pathways. These facilities, built with public funds, have fallen into disrepair and neglect.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#ffedd5;color:#c2410c">India</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 5</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">Efforts to Restore Pashan Lake</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">The Pune Municipal Corporation has pledged to restore Pashan Lake by tackling water hyacinth, waste, and sewage discharge. This comes after National Green Tribunal directions and concerns raised over dead fish found in the area.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#ffedd5;color:#c2410c">India</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 5</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">Liquor Seized and Seven Arrested Ahead of New Year</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">State Excise Department teams seized fake liquor worth Rs 40,14,380 and arrested seven people during raids in Pune. The operation targeted counterfeit whisky brands operating ahead of the New Year celebrations.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#ffedd5;color:#c2410c">India</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 5</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">Tax Software Scam Allegations Against Innover Systems</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">Congress and NCP corporators in Pune have raised allegations of a Rs 5.28-crore tax software scam involving Innover Systems and the Pune Municipal Corporation&#x27;s property tax department. They are demanding a comprehensive financial audit of the entire project.</div>
-<div style="padding:8px 10px;background:#eff6ff;border-radius:6px;font-size:12px;color:#1d4ed8;">📌 Allegations of software and tax collection scams in municipal bodies highlight potential governance risks in civic fund management.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#ffedd5;color:#c2410c">India</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 6</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">AAP Demands Cancellation of JICA Contract</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">The Aam Aadmi Party has demanded the termination of a JICA project contract following fatal accidents and property damage linked to underground work. They allege negligence by the contractor and PMC officials.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#ffedd5;color:#c2410c">India</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 7</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">Child Malnutrition Crisis in Pimpri-Chinchwad</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">A survey of Anganwadis in Pimpri-Chinchwad revealed thousands of children suffering from severe and moderate acute malnutrition. Out of 23,913 children aged three to six registered at these centres, thousands are severely or moderately underweight.</div>
-<div style="padding:8px 10px;background:#eff6ff;border-radius:6px;font-size:12px;color:#1d4ed8;">📌 It highlights public healthcare allocation and spending efficiency in the state&#x27;s industrial hub for tackling welfare challenges.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#ffedd5;color:#c2410c">India</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 8</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">Heritage Road Controversy and Corruption Allegations</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">Residents and activists have raised concerns over the road work done around the Morya Gosavi temple, alleging poor quality and misuse of public funds. A tender was issued for the project, but questions remain about execution and financial transparency.</div>
-<div style="padding:8px 10px;background:#eff6ff;border-radius:6px;font-size:12px;color:#1d4ed8;">📌 Public infrastructure spending and municipal project accountability directly impact urban governance and taxpayer value.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#ffedd5;color:#c2410c">India</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 8</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">Air Quality Slugs and Pollution Concerns in Mumbai</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">Mumbai residents face worsening air quality as the Air Quality Index shows fluctuating pollution levels across various monitoring stations. Authorities are facing criticism over the lack of effective measures to curb the rising smog and particulate matter.</div>
-<div style="padding:8px 10px;background:#eff6ff;border-radius:6px;font-size:12px;color:#1d4ed8;">📌 Environmental regulations and pollution control measures impact urban livability and economic productivity in major business hubs.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#ffedd5;color:#c2410c">India</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 9</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">Manoj Jarange-Patil Escalates Maratha Quota Protest</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">Maratha quota activist Manoj Jarange-Patil has intensified his agitation, demanding reservation benefits and criticizing political leaders. His ongoing fast and public statements have created heightened political tension across the state.</div>
-<div style="padding:8px 10px;background:#eff6ff;border-radius:6px;font-size:12px;color:#1d4ed8;">📌 Political instability and social agitations can disrupt regional economic activity and influence government policy decisions.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#ffedd5;color:#c2410c">India</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 9</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">Supreme Court Commutes 2016 Kopardi Rape-Murder Sentences</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">The Supreme Court commuted the death sentences of convicts in the 2016 Kopardi rape and murder case to thirty years of imprisonment without remission. This decision modifies the earlier rulings delivered by lower courts.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#f4f4f5;color:#52525b">Other</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 11</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">Stargazing Community in Pune Explores the Night Sky</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">Amateur astronomy groups like Jyotirvidya Parisanstha in Pune are actively promoting stargazing and public awareness through regular sessions and telescope viewings. These initiatives encourage people to look beyond urban lights and engage with science.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#f4f4f5;color:#52525b">Other</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 11</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">The Evolution of Small Theatre Spaces in Pune</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">Alternative theatre spaces in Pune are providing artists with intimate venues for experimental performances away from large auditoriums. These smaller spaces foster creative freedom and offer a more direct connection with audiences.</div>
-</div>
-<div class="ncard">
-<div class="nc-meta"><span class="tag" style="background:#f4f4f5;color:#52525b">Other</span><span class="nc-source">Pune Mirror ● 23‹12‹2026 · page 12</span><span class="nc-sep">·</span><span class="nc-time">23 Dec</span></div>
-<div class="nc-title">Fitness and Nutrition Guidance for Gym Beginners</div>
-<div class="nc-desc" style="display:block;overflow:visible;-webkit-line-clamp:unset">Fitness experts advise beginners on proper gym routines, avoiding common workout mistakes, and maintaining healthy eating habits without a kitchen. Proper guidance ensures physical progress and helps prevent injuries during training.</div>
-</div>
-<!-- AUTO:BOT_ARTICLES_END -->
-    </div>
-
-    <div id="news-feed"><div class="feed-loading"><div class="spinner"></div>Fetching today's headlines...</div></div>
+    <div class="note">Summaries are written by AI from the day's newspapers and can be wrong. Check the paper before relying on a figure.</div>
+    <div id="news-list"></div>
   </div>
 </div>
 
@@ -515,11 +376,8 @@ nav{position:sticky;top:0;z-index:200;background:rgba(250,250,249,0.96);backdrop
 <div id="page-sectors" class="page">
   <div class="section">
     <div class="section-hdr">
-      <div class="section-hdr-left">
-        <div class="section-icon"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="3" width="6" height="18"/><rect x="9" y="8" width="6" height="13"/><rect x="16" y="13" width="6" height="8"/></svg></div>
-        <h2>Sector Performance</h2>
-      </div>
-      <span class="section-hdr-right">Today's movement</span>
+      <div class="section-hdr-left"><h2>Sectors in the news</h2></div>
+      <span class="section-hdr-right">From the last 3 days of papers</span>
     </div>
     <div class="sector-grid" id="sector-grid"></div>
   </div>
@@ -529,10 +387,8 @@ nav{position:sticky;top:0;z-index:200;background:rgba(250,250,249,0.96);backdrop
 <div id="page-trends" class="page">
   <div class="section">
     <div class="section-hdr">
-      <div class="section-hdr-left">
-        <div class="section-icon"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
-        <h2>Macro Trends to Watch</h2>
-      </div>
+      <div class="section-hdr-left"><h2>Main themes</h2></div>
+      <span class="section-hdr-right" id="themes-date"></span>
     </div>
     <div id="trends-list"></div>
   </div>
@@ -542,54 +398,12 @@ nav{position:sticky;top:0;z-index:200;background:rgba(250,250,249,0.96);backdrop
 <div id="page-cycles" class="page">
   <div class="section">
     <div class="section-hdr">
-      <div class="section-hdr-left">
-        <div class="section-icon"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></div>
-        <h2>Market Cycle — Where India Stands</h2>
-      </div>
-    </div>
-    <!-- MARKET CYCLE INDICATOR -->
-    <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin-bottom:1.25rem;">
-      <div style="font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--ink4);margin-bottom:12px;">Market Cycle Spectrum</div>
-      <!-- Progress bar style cycle indicator -->
-      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:4px;margin-bottom:10px;">
-        <div style="text-align:center;">
-          <div style="height:6px;background:#ede9fe;border-radius:3px 0 0 3px;margin-bottom:5px;"></div>
-          <div style="font-size:10px;font-weight:600;color:#6d28d9;">Trough</div>
-        </div>
-        <div style="text-align:center;">
-          <div style="height:6px;background:#dcfce7;margin-bottom:5px;"></div>
-          <div style="font-size:10px;font-weight:600;color:#15803d;">Expansion</div>
-        </div>
-        <div style="text-align:center;position:relative;">
-          <div style="height:6px;background:#fef08a;margin-bottom:5px;position:relative;">
-            <div style="position:absolute;top:-4px;left:50%;transform:translateX(-50%);width:14px;height:14px;background:#2563eb;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 3px rgba(37,99,235,0.2);"></div>
-          </div>
-          <div style="font-size:10px;font-weight:700;color:#2563eb;">Peak ← India</div>
-        </div>
-        <div style="text-align:center;">
-          <div style="height:6px;background:#fee2e2;border-radius:0 3px 3px 0;margin-bottom:5px;"></div>
-          <div style="font-size:10px;font-weight:600;color:#b91c1c;">Contraction</div>
-        </div>
-      </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-        <div style="padding:10px 12px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:var(--radius-sm);">
-          <div style="font-size:11px;font-weight:700;color:#15803d;margin-bottom:3px;">BULL PHASE · Expansion → Peak</div>
-          <div style="font-size:11px;color:#166534;line-height:1.5;">Rising prices · Strong earnings · FII inflows · High confidence</div>
-          <div style="font-size:10px;font-weight:600;color:#16a34a;margin-top:5px;">Strategy: Buy cyclicals &amp; growth</div>
-        </div>
-        <div style="padding:10px 12px;background:#fff5f5;border:1px solid #fecaca;border-radius:var(--radius-sm);">
-          <div style="font-size:11px;font-weight:700;color:#b91c1c;margin-bottom:3px;">BEAR PHASE · Contraction → Trough</div>
-          <div style="font-size:11px;color:#991b1b;line-height:1.5;">Falling prices · Weak earnings · FII exits · Fear dominates</div>
-          <div style="font-size:10px;font-weight:600;color:#dc2626;margin-top:5px;">Strategy: Hold defensives &amp; cash</div>
-        </div>
-      </div>
+      <div class="section-hdr-left"><h2>The market cycle</h2></div>
+      <span class="section-hdr-right">A learning page, not a forecast</span>
     </div>
     <div class="cycle-grid" id="cycle-grid"></div>
-    <div class="section-hdr" style="margin-top:2rem">
-      <div class="section-hdr-left">
-        <div class="section-icon"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-        <h2>Credit Cycle — India's Current Position</h2>
-      </div>
+    <div class="section-hdr spaced">
+      <div class="section-hdr-left"><h2>The credit cycle</h2></div>
     </div>
     <div class="credit-wrap" id="credit-wrap"></div>
   </div>
@@ -599,11 +413,8 @@ nav{position:sticky;top:0;z-index:200;background:rgba(250,250,249,0.96);backdrop
 <div id="page-corporate" class="page">
   <div class="section">
     <div class="section-hdr">
-      <div class="section-hdr-left">
-        <div class="section-icon"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3H8a2 2 0 0 0-2 2v2h12V5a2 2 0 0 0-2-2z"/></svg></div>
-        <h2>Corporate Actions</h2>
-      </div>
-      <span class="section-hdr-right">Next 30 days</span>
+      <div class="section-hdr-left"><h2>Corporate actions</h2></div>
+      <span class="section-hdr-right">From the newspapers</span>
     </div>
     <div class="ca-wrap"><table class="ca-table" id="ca-table"></table></div>
   </div>
@@ -613,696 +424,325 @@ nav{position:sticky;top:0;z-index:200;background:rgba(250,250,249,0.96);backdrop
 <div id="page-dictionary" class="page">
   <div class="section">
     <div class="section-hdr">
-      <div class="section-hdr-left">
-        <div class="section-icon"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
-        <h2>Finance Dictionary</h2>
-      </div>
+      <div class="section-hdr-left"><h2>Finance dictionary</h2></div>
       <span class="section-hdr-right" id="dict-count"></span>
     </div>
-    <input class="dict-search" id="dict-search" placeholder="Search a term — e.g. repo rate, FII, yield curve..." />
+    <input class="dict-search" id="dict-search" placeholder="Search a term, e.g. repo rate, FII, yield curve" />
     <div id="dict-grid"></div>
   </div>
 </div>
 
-<script>
-// ── Wait for DOM ──
-// ── GLOBAL FUNCTIONS ──
-function checkModal() {
-  var name = document.getElementById("modal-name");
-  var btn = document.getElementById("modal-btn");
-  if (!name || !btn) return;
-  var checked = document.querySelectorAll("#interest-grid input:checked").length;
-  btn.disabled = !(name.value.trim().length > 0 && checked > 0);
-}
-function resetProfile() {
-  localStorage.removeItem(PROFILE_KEY);
-  location.reload();
-}
-window.resetProfile
-
-function saveProfile() {
-  var name = document.getElementById("modal-name").value.trim();
-  var checkboxes = document.querySelectorAll("#interest-grid input:checked");
-  if (!name || checkboxes.length === 0) return;
-
-  var interests = Array.from(checkboxes).map(function(cb) {
-    return { topic: cb.value, label: cb.dataset.label };
-  });
-
-  var profile = { name: name, interests: interests };
-  localStorage.setItem("ns_profile", JSON.stringify(profile));
-  document.getElementById("modal-overlay").classList.add("hidden");
-  applyProfile(profile);
-
-  var combinedQuery = interests.map(function(i) { return i.topic; }).join(" ");
-  if (document.getElementById("page-news").classList.contains("active")) {
-    fetchNews(combinedQuery);
-  }
-}
-window.saveProfile
-
-function toggleChip(el) {
-  // handled by checkboxes now - just validate
-  checkModal();
-}
-
-document.addEventListener('DOMContentLoaded', function() {
-
-const NEWS_KEY = '62f70f53506c4108959cdf7ec09eb032';
-const PROXY = 'https://api.allorigins.win/raw?url=';
-let claudeKey = localStorage.getItem('ns_ck') || '';
-let summaryCache = {};
-let feedArticles = [];
-let newsLoaded = false;
-
-// ── API KEY ──
-function saveKey() {
-  const v = document.getElementById('claude-key').value.trim();
-  if (!v.startsWith('sk-ant')) { alert('Enter a valid Anthropic key starting with sk-ant-'); return; }
-  claudeKey = v;
-  localStorage.setItem('ns_ck', v);
-  showConnected();
-}
-window.saveKey = saveKey;
-
-function showConnected() {
-  document.getElementById('api-ui').innerHTML = '<div class="api-connected-pill">✓ AI summaries active</div><div class="api-hint" style="margin-top:5px">Click "AI Summary" on any article.</div>';
-}
-if (claudeKey) showConnected();
-
-// ── NAV TABS ──
-document.querySelectorAll('.nav-tab').forEach(tab => {
-  tab.addEventListener('click', () => {
-    document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
-    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
-    tab.classList.add('active');
-    document.getElementById('page-' + tab.dataset.page).classList.add('active');
-    if (tab.dataset.page === 'news' && !newsLoaded) {
-      newsLoaded = true;
-      fetchNews('india finance economy RBI SEBI');
-    }
-  });
-});
-
-// ── DATE ──
-document.getElementById('dash-date').textContent = new Date().toLocaleDateString('en-IN', { weekday:'long', year:'numeric', month:'long', day:'numeric' });
-
-// ── NEWS ──
-function timeAgo(d) {
-  const m = Math.floor((Date.now() - new Date(d)) / 60000);
-  return m < 60 ? m + 'm ago' : m < 1440 ? Math.floor(m/60) + 'h ago' : Math.floor(m/1440) + 'd ago';
-}
-
-function getCategory(a) {
-  const t = ((a.title || '') + (a.description || '')).toLowerCase();
-  if (t.match(/sensex|nifty|bse|nse|ipo|stock|share price/)) return { label:'Stock Market', cls:'tag-c' };
-  if (t.match(/rbi|sebi|india|rupee|budget|gst|fiscal|modi/)) return { label:'Indian Finance', cls:'tag-a' };
-  if (t.match(/fed|federal reserve|wall street|s&p|dow|nasdaq|ecb/)) return { label:'Global Markets', cls:'tag-b' };
-  return { label:'World News', cls:'tag-d' };
-}
-
-async function fetchNews(q) {
-  var feed = document.getElementById('news-feed');
-  var botWrapper = document.getElementById('bot-articles-wrapper');
-  var hasBotArticles = botWrapper && botWrapper.innerHTML.trim().length > 100;
-  if (!hasBotArticles) {
-    feed.innerHTML = '<div style="text-align:center;padding:3rem 1rem;">' +
-      '<div style="font-size:40px;margin-bottom:1rem;">📰</div>' +
-      '<div style="font-family:Fraunces,serif;font-size:18px;font-weight:700;color:var(--ink);margin-bottom:8px;">No articles yet today</div>' +
-      '<div style="font-size:13px;color:var(--ink3);line-height:1.7;max-width:360px;margin:0 auto;">' +
-      'Forward a newspaper PDF to @Sarthnews_Bot on Telegram and articles appear here in 60 seconds.' +
-      '</div>' +
-      '<div style="margin-top:1.5rem;padding:10px 16px;background:var(--accent-bg);border-radius:8px;font-size:12px;color:var(--accent);font-weight:600;display:inline-block;">📲 @Sarthnews_Bot</div>' +
-      '</div>';
-  }
-}
-
-function renderFeed(articles) {
-  const feed = document.getElementById('news-feed');
-  feed.innerHTML = '';
-  articles.forEach((a, i) => {
-    const cat = getCategory(a);
-    const div = document.createElement('div');
-    div.className = 'ncard' + (i === 0 ? ' featured' : '');
-    div.innerHTML = `
-      <div class="nc-meta">
-        <span class="tag ${cat.cls}">${cat.label}</span>
-        <span class="nc-source">${a.source?.name || 'News'}</span>
-        <span class="nc-sep">·</span>
-        <span class="nc-time">${timeAgo(a.publishedAt)}</span>
-      </div>
-      <div class="nc-title">${a.title}</div>
-      <div class="nc-desc">${a.description || ''}</div>
-      <div class="nc-actions">
-        <button class="btn-ai" id="abtn-${i}" onclick="toggleSum(${i})">
-          <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-          AI Summary
-        </button>
-        <a class="btn-read" href="${a.url}" target="_blank" rel="noopener">Read full article →</a>
-      </div>
-      <div class="sum-box" id="sum-${i}">
-        <div class="sum-label">NEWSPACE AI SUMMARY</div>
-        <div id="sum-text-${i}" class="sum-text"></div>
-      </div>`;
-    feed.appendChild(div);
-  });
-}
-
-async function toggleSum(i) {
-  const box = document.getElementById('sum-' + i);
-  const btn = document.getElementById('abtn-' + i);
-  const txt = document.getElementById('sum-text-' + i);
-  if (box.classList.contains('open')) {
-    box.classList.remove('open');
-    btn.innerHTML = '<svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg> AI Summary';
-    return;
-  }
-  box.classList.add('open');
-  btn.innerHTML = 'X Close';
-  if (summaryCache[i]) { txt.innerHTML = summaryCache[i]; return; }
-  const a = feedArticles[i];
-  const context = 'Title: ' + a.title + '\nDescription: ' + (a.description || '') + '\nSource: ' + (a.source ? a.source.name : '');
-  txt.innerHTML = '<span style="display:flex;align-items:center;gap:8px;color:var(--ink4)"><span class="dots-load"><span></span><span></span><span></span></span> Generating...</span>';
-  try {
-    const groqRes = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Authorization': 'Bearer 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'
-      },
-      body: JSON.stringify({
-        model: 'llama-3.1-8b-instant',
-        max_tokens: 300,
-        messages: [{
-          role: 'user',
-          content: 'Summarize this news for an Indian finance student in 2-3 sentences. Then write exactly: Student takeaway: [one key finance concept]. Keep under 80 words. Article: ' + context
-        }]
-      })
-    });
-    const groqData = await groqRes.json();
-    if (groqData.choices && groqData.choices[0]) {
-      const text = groqData.choices[0].message.content;
-      const parts = text.split('Student takeaway:');
-      let sumHtml = '<div class="sum-text">' + parts[0].trim() + '</div>';
-      if (parts[1]) {
-        sumHtml += '<div class="sb-tip"><strong>Student takeaway:</strong> ' + parts[1].trim() + '</div>';
-      }
-      summaryCache[i] = sumHtml;
-      txt.innerHTML = sumHtml;
-    } else {
-      throw new Error('No response');
-    }
-  } catch(e) {
-    txt.innerHTML = '<div class="sum-text" style="color:var(--ink4)">Could not generate summary. Please try again.</div>';
-  }
-}
-window.toggleSum = toggleSum;
-
-document.getElementById('news-pills').addEventListener('click', e => {
-  const pill = e.target.closest('.npill');
-  if (!pill) return;
-  document.querySelectorAll('.npill').forEach(p => p.classList.remove('active'));
-  pill.classList.add('active');
-  fetchNews(pill.dataset.q);
-});
-
-// ── SECTORS ──
-const SECTORS = [
-  { name:'Banking & Finance', pct:+0.48, news:'HDFC Bank rises 1.8% on strong deposit growth. RBI holds rates — NIM pressure eases.' },
-  { name:'Information Technology', pct:+1.21, news:'Infosys & TCS gain on rupee weakness. Strong Q4 deal wins support outlook.' },
-  { name:'Pharmaceuticals', pct:+0.72, news:'Sun Pharma hits 52-week high. US FDA approvals boost export sentiment.' },
-  { name:'FMCG', pct:-0.31, news:'HUL slips as rural demand stays muted. Raw material cost pressure persists.' },
-  { name:'Auto', pct:+0.55, news:'Maruti Suzuki up 2% on strong monthly sales. EV transition a key watch.' },
-  { name:'Energy & Oil', pct:+0.90, news:'Reliance Industries advances on OPEC+ cut extension. Oil at $78/bbl.' },
-  { name:'Real Estate', pct:-0.44, news:'High mortgage rates weigh on sector. Godrej Properties & DLF slip.' },
-  { name:'Metals & Mining', pct:+0.18, news:'Tata Steel rises on China demand recovery hopes.' },
-];
-const sg = document.getElementById('sector-grid');
-SECTORS.forEach(s => {
-  const up = s.pct >= 0;
-  
-  const bar = Math.min(Math.abs(s.pct) * 30, 100);
-  const div = document.createElement('div');
-  div.className = 'sc-card';
-  div.innerHTML = `
-    <div class="sc-top">
-      <div class="sc-name">${s.name}</div>
-      <div class="sc-pct" style="color:${up?'var(--up)':'var(--down)'}">${up?'▲':'▼'} ${s.pct>0?'+':''}${s.pct}%</div>
-    </div>
-    <div class="sc-bar-bg"><div class="sc-bar" style="width:${bar}%;background:${up?'var(--up)':'var(--down)'}"></div></div>
-    <div class="sc-news">${s.news}</div>`;
-  sg.appendChild(div);
-});
-
-// ── TRENDS ──
-const TRENDS = [
-  { icon:'📈', title:"India's Capex Supercycle", tag:'Structural', summary:'Government infrastructure spending hit ₹11 lakh crore in FY25 — roads, railways, ports, airports. Private capex is beginning to follow. This is a multi-year trend driving cement, metals, and engineering stocks.', signal:'Bullish for: Larsen & Toubro, UltraTech Cement, IRB Infra' },
-  { icon:'🌐', title:'De-dollarisation & Rupee Trade', tag:'Geopolitical', summary:"India is pushing bilateral trade in rupees with UAE, Russia, and others. The share of non-dollar trade is slowly rising. This reduces currency risk for Indian exporters over the long term.", signal:'Watch: INR strength, gold demand, forex reserves' },
-  { icon:'🤖', title:'AI & Tech Adoption in BFSI', tag:'Technology', summary:'Banks and NBFCs are rapidly deploying AI for credit scoring, fraud detection, and customer service. This is reducing NPAs and improving efficiency. Fin-tech lending is growing at 35% CAGR.', signal:'Beneficiary: HDFC Bank, Bajaj Finance, Paytm' },
-  { icon:'🛢️', title:'Oil Price Volatility Risk', tag:'Commodity', summary:"OPEC+ production cuts are keeping Brent above $78/bbl. For India (80% oil import dependent), each $10/bbl rise adds ~₹1 lakh crore to the import bill and pressures the current account deficit.", signal:'Risk for: OMCs, aviation, paint companies' },
-  { icon:'🏦', title:'Credit Growth Slowdown', tag:'Banking', summary:'RBI has been nudging banks to slow unsecured lending. Personal loan growth is slowing from 30% to ~18% YoY. Credit costs may rise for some banks in H2 FY26.', signal:'Watch: NPAs, credit cards, MFI sector' },
-  { icon:'🌾', title:'El Niño Impact on Inflation', tag:'Macro', summary:"Below-normal monsoon forecasts are raising food inflation risks. Vegetable prices have been volatile. This is a key reason RBI is delaying rate cuts — food inflation drives headline CPI.", signal:'Impact: CPI, rural demand, FMCG sector' },
-];
-const tl = document.getElementById('trends-list');
-TRENDS.forEach(t => {
-  const div = document.createElement('div');
-  div.className = 'trend-card';
-  div.innerHTML = `
-    <div class="nc-meta"><span class="tag tag-a">${t.tag}</span></div>
-    <div class="nc-title">${t.icon} ${t.title}</div>
-    <div style="font-size:13px;color:var(--ink2);line-height:1.7;margin-top:6px">${t.summary}</div>
-    <div class="trend-signal">${t.signal}</div>`;
-  tl.appendChild(div);
-});
-
-// ── MARKET CYCLE ──
-const PHASES = [ // market cycle phases
-  { ph:'Trough', cls:'ph-trough', title:'Trough — Maximum Pessimism', text:'Markets at their lowest. Bad news everywhere. Smart money quietly buying quality at deep discounts. GDP negative, unemployment high.', tags:['Negative GDP','High unemployment','P/E at lows','Wide spreads'], current:false },
-  { ph:'Expansion', cls:'ph-expand', title:'Early Expansion — Recovery Begins', text:'Economy starts recovering. Earnings improving. Interest rates still low. FII inflows pick up. Best time to buy cyclicals.', tags:['GDP turning positive','PMI above 50','FII buying','Falling yields'], current:false },
-  { ph:'Late Cycle ⭐', cls:'ph-peak', title:'Late Cycle — India is HERE', text:'Economy growing well but inflation rising. Central bank on hold. Valuations stretched. Quality over momentum. This is where discipline matters.', tags:['CPI above target','RBI on hold','High valuations','FII volatile'], current:true },
-  { ph:'Contraction', cls:'ph-contract', title:'Contraction — Slowdown Risk', text:'Growth slows, earnings disappoint. Rate cuts eventually begin. Defensive stocks outperform. Avoid leveraged companies.', tags:['GDP slowing','Rate cuts start','Defensive rally','Rising NPAs'], current:false },
-];
-const cg = document.getElementById('cycle-grid');
-PHASES.forEach(p => {
-  const div = document.createElement('div');
-  div.className = 'cyc-card' + (p.current ? ' current' : '');
-  div.innerHTML = `
-    <div class="cyc-phase ${p.cls}">${p.ph}</div>
-    <div class="cyc-title">${p.title}</div>
-    <div class="cyc-text">${p.text}</div>
-    <div class="cyc-tags">${p.tags.map(t=>`<span class="cyc-tag">${t}</span>`).join('')}</div>`;
-  cg.appendChild(div);
-});
-
-// ── CREDIT CYCLE ──
-const CREDIT_STEPS = [
-  { dot:'#3b82f6', active:false, title:'Credit Boom (2019–21)', text:'Easy money, low rates post-COVID. Lending surged. Retail credit grew 30%+ YoY. NBFCs and banks competed aggressively.' },
-  { dot:'#f59e0b', active:false, title:'Credit Tightening (2022–23)', text:'RBI raised repo rate by 250bps. Unsecured loan growth flagged. Banks raised lending standards considerably.' },
-  { dot:'#10b981', active:true,  title:'Credit Normalization — NOW', text:'Growth moderating to 14–16%. RBI watching MFI stress and unsecured credit. Quality > quantity phase.', now:true },
-  { dot:'#6366f1', active:false, title:'Credit Easing (Expected 2025–26)', text:'If inflation cools, RBI cuts rates. Credit cycle loosens. New lending cycle begins.' },
-];
-const cw = document.getElementById('credit-wrap');
-const timelineHTML = `<div><div class="credit-timeline">${CREDIT_STEPS.map(c=>`
-  <div class="ct-item${c.active?' active':''}">
-    <div class="ct-dot" style="background:${c.dot}"></div>
-    <div class="ct-title">${c.title}${c.now?'<span class="ct-now">NOW</span>':''}</div>
-    <div class="ct-text">${c.text}</div>
-  </div>`).join('')}</div></div>`;
-const infoHTML = `<div class="credit-info">
-  <h4>What to watch in a credit cycle</h4>
-  ${[
-    ['Credit-to-GDP ratio','India at 57% — room to grow vs China 200%'],
-    ['NPA (Non-Performing Assets)','Gross NPA fell to 3.2% — healthiest in a decade'],
-    ['MCLR vs Repo Rate','Banks cut MCLR only after RBI cuts repo rate'],
-    ['Credit Growth','14% YoY — slowing from 16%, still healthy'],
-    ['Corporate vs Retail','Retail leading; corporate capex just starting'],
-  ].map(([k,v])=>`<div class="ci-row"><span class="ci-key">${k}:</span> <span class="ci-val">${v}</span></div>`).join('')}
-</div>`;
-cw.innerHTML = timelineHTML + infoHTML;
-
-// ── CORPORATE ACTIONS ──
-const CA = [
-  { co:'TCS Ltd', sym:'TCS', type:'Dividend', cls:'ca-div', detail:'₹28 per share (Final)', ex:'18 Jun 2026', date:'25 Jun 2026' },
-  { co:'Infosys Ltd', sym:'INFY', type:'Dividend', cls:'ca-div', detail:'₹24 per share (Final)', ex:'20 Jun 2026', date:'28 Jun 2026' },
-  { co:'HDFC Bank Ltd', sym:'HDFCBANK', type:'Dividend', cls:'ca-div', detail:'₹22 per share', ex:'25 Jun 2026', date:'02 Jul 2026' },
-  { co:'Reliance Industries', sym:'RELIANCE', type:'Bonus', cls:'ca-bonus', detail:'1:1 (1 free share per share held)', ex:'30 Jun 2026', date:'07 Jul 2026' },
-  { co:'Wipro Ltd', sym:'WIPRO', type:'Dividend', cls:'ca-div', detail:'₹6 per share (Interim)', ex:'04 Jul 2026', date:'11 Jul 2026' },
-  { co:'Bajaj Finance Ltd', sym:'BAJFINANCE', type:'Dividend', cls:'ca-div', detail:'₹48 per share (Final)', ex:'08 Jul 2026', date:'15 Jul 2026' },
-  { co:'SBI Life Insurance', sym:'SBILIFE', type:'Split', cls:'ca-split', detail:'Face value ₹10 → ₹2 (5:1)', ex:'14 Jul 2026', date:'21 Jul 2026' },
-  { co:'Asian Paints Ltd', sym:'ASIANPAINT', type:'Dividend', cls:'ca-div', detail:'₹5.75 per share (Interim)', ex:'18 Jul 2026', date:'25 Jul 2026' },
-  { co:'ITC Ltd', sym:'ITC', type:'Dividend', cls:'ca-div', detail:'₹7.50 per share (Final)', ex:'22 Jul 2026', date:'30 Jul 2026' },
-  { co:'Zomato Ltd', sym:'ZOMATO', type:'Buyback', cls:'ca-buyback', detail:'₹800 cr at ₹290/share', ex:'—', date:'05 Aug 2026' },
-  { co:'Adani Ports', sym:'ADANIPORTS', type:'Dividend', cls:'ca-div', detail:'₹10 per share', ex:'28 Jul 2026', date:'04 Aug 2026' },
-  { co:'Sun Pharma', sym:'SUNPHARMA', type:'Rights', cls:'ca-rights', detail:'1 share per 20 at ₹1,100', ex:'01 Aug 2026', date:'10 Aug 2026' },
-];
-document.getElementById('ca-table').innerHTML = `
-  <thead><tr><th>Company</th><th>Action</th><th>Details</th><th>Ex-Date</th><th>Record/Payment Date</th></tr></thead>
-  <tbody>${CA.map(r=>`<tr>
-    <td><div class="ca-co">${r.co}</div><div class="ca-sym">${r.sym}</div></td>
-    <td><span class="ca-badge ${r.cls}">${r.type}</span></td>
-    <td>${r.detail}</td><td>${r.ex}</td><td>${r.date}</td>
-  </tr>`).join('')}</tbody>`;
-
-// ── DICTIONARY ──
-const DICT = [
-  { word:'Repo Rate', cat:'Monetary Policy', simple:'The rate at which RBI lends money to banks overnight.', full:'The Repo Rate is the rate at which the Reserve Bank of India lends short-term funds to commercial banks against government securities. When RBI wants to reduce inflation, it raises the repo rate — making borrowing costlier. When it wants to boost growth, it cuts the rate.', ex:'RBI repo rate is 6.5%. A bank borrows ₹1,000 crore overnight and repays ₹1,000.18 crore the next day.' },
-  { word:'GIFT Nifty', cat:'Markets', simple:'Pre-market indicator that signals how Nifty will open each day.', full:'GIFT Nifty trades on NSE International Exchange in GIFT City, Gujarat — 21 hours a day, before Indian markets open at 9:15 AM. If GIFT Nifty is up 100 points, Nifty 50 is expected to open ~100 points higher.', ex:'GIFT Nifty up 150 pts at 8 AM → Nifty expected to open gap-up at ~22,650.' },
-  { word:'FII / FPI', cat:'Markets', simple:'Foreign investors buying and selling Indian stocks and bonds.', full:'Foreign Institutional Investors (FII) or Foreign Portfolio Investors (FPI) are overseas entities — pension funds, hedge funds, sovereign wealth funds — that invest in Indian securities. Their buying pushes markets up; their selling causes corrections.', ex:'US Fed hints at rate cuts → FIIs move money to India → Sensex rises 400 points.' },
-  { word:'Yield Curve', cat:'Fixed Income', simple:'A graph of interest rates at different time horizons. Normally slopes upward.', full:'The yield curve plots bond yields from 1 month to 30 years. A normal curve slopes upward (longer = higher rate). An inverted curve (short rates > long rates) is a classic recession warning signal.', ex:'2-year G-Sec yields 7.2% but 10-year yields 7.0% — inverted curve, a warning sign.' },
-  { word:'NPA / Bad Loans', cat:'Banking', simple:"Loans where the borrower stopped repaying — the bank’s bad debt.", full:"An NPA (Non-Performing Asset) is a loan where the borrower hasn’t paid interest or principal for 90+ days. High NPAs mean the bank’s money is stuck. India’s banking sector cleaned NPAs from 11% in 2018 to ~3.2% now.", ex:'A company borrowed ₹100 cr from SBI, misses 3 EMIs → becomes NPA → SBI must provision for it.' },
-  { word:'P/E Ratio', cat:'Equity Valuation', simple:'Share price ÷ earnings per share. Tells you how expensive a stock is.', full:'Price-to-Earnings Ratio = Market Price ÷ EPS. High P/E means investors expect strong future growth. Nifty 50 trades at ~22x P/E historically. Above 25 is expensive; below 15 is cheap.', ex:'Infosys earns ₹60 EPS, trades at ₹1,500. P/E = 25x. Investors pay ₹25 for every ₹1 of profit.' },
-  { word:'CPI vs WPI', cat:'Macroeconomics', simple:'CPI = what you pay. WPI = what factories pay. RBI targets CPI at 4%.', full:'CPI (Consumer Price Index) tracks price changes for household goods. WPI (Wholesale Price Index) tracks factory-level prices. RBI sets monetary policy based on CPI, targeting 4% (±2%).', ex:'Tomato prices spike → CPI food inflation jumps → RBI delays rate cut.' },
-  { word:'Current Account Deficit', cat:'Macroeconomics', simple:"India importing more than it exports — like a country's credit card bill.", full:"India’s Current Account records all transactions with the world. A deficit means imports exceed exports. India must fund the gap through FII/FDI inflows. High oil prices widen CAD since India imports 80% of its oil.", ex:"Oil at $100/bbl → India’s import bill rises ₹1 lakh crore → CAD widens → Rupee depreciates." },
-  { word:'MCLR', cat:'Banking', simple:"The minimum rate below which banks cannot lend to you.", full:"Marginal Cost of Funds-based Lending Rate is the floor for bank lending rates. When RBI cuts the repo rate, MCLR doesn’t fall immediately — there’s a 3–12 month lag. Your home loan EMI is linked to 1-year MCLR.", ex:"RBI cuts repo by 0.25% → SBI's MCLR falls 0.15–0.20% after 3–6 months → your EMI reduces." },
-  { word:'EBITDA', cat:'Corporate Finance', simple:"A company's profit before interest, taxes, and accounting adjustments.", full:"EBITDA = Earnings Before Interest, Taxes, Depreciation & Amortization. Measures core operating performance, stripping out financing and accounting choices. EBITDA margin = EBITDA ÷ Revenue.", ex:'Zomato Revenue ₹3,000 cr. EBITDA ₹300 cr. EBITDA Margin = 10% — better than last year’s −5%.' },
-  { word:'QIP', cat:'Capital Markets', simple:"A fast way for companies to raise money from big institutions without a public issue.", full:"Qualified Institutional Placement lets listed companies issue fresh shares exclusively to QIBs (mutual funds, FIIs, insurance cos). Faster than FPO — no SEBI approval needed. Shares issued at a discount to market.", ex:'HDFC Bank raised ₹15,000 cr via QIP at ₹1,700/share vs market price ₹1,750 to fund loan growth.' },
-  { word:'Dividend Yield', cat:'Equity', simple:"Annual dividend as % of share price — your cash return from holding a stock.", full:"Dividend Yield = Annual Dividend ÷ Share Price × 100. Tells you the income return ignoring price appreciation. PSU companies (Coal India, Power Grid) are known for high dividend yields.", ex:'Coal India pays ₹24 dividend. Share price ₹480. Dividend yield = 5% — better than a savings account.' },
-];
-
-function renderDict(filter) {
-  const filtered = filter ? DICT.filter(d =>
-    d.word.toLowerCase().includes(filter) ||
-    d.cat.toLowerCase().includes(filter) ||
-    d.simple.toLowerCase().includes(filter)
-  ) : DICT;
-  document.getElementById('dict-count').textContent = filtered.length + ' terms';
-  document.getElementById('dict-grid').innerHTML = filtered.length
-    ? filtered.map((d, i) => `
-        <div class="dc-card" onclick="this.classList.toggle('open')">
-          <div class="dc-top">
-            <div class="dc-word">${d.word}</div>
-            <span class="dc-cat">${d.cat}</span>
-          </div>
-          <div class="dc-simple">${d.simple}</div>
-          <div class="dc-detail">
-            <div class="dc-full">${d.full}</div>
-            <div class="dc-example"><strong>Example:</strong> ${d.ex}</div>
-          </div>
-        </div>`).join('')
-    : `<div style="text-align:center;padding:2rem;color:var(--ink4)">No results for "<strong>${filter}</strong>"</div>`;
-}
-
-document.getElementById('dict-search').addEventListener('input', e => renderDict(e.target.value.toLowerCase().trim()));
-renderDict('');
-
-// ── DEMO FALLBACK ──
-const DEMO_ARTICLES = [
-  { title:'RBI Holds Repo Rate at 6.5% for Fifth Straight Meeting', description:'The MPC voted 5-1 to keep rates unchanged citing sticky food inflation and global uncertainty around US Fed moves.', source:{name:'Economic Times'}, publishedAt:new Date(Date.now()-7200000).toISOString(), url:'https://economictimes.indiatimes.com' },
-  { title:'Sensex Surges 400 Points as FII Inflows Return After 3-Week Selloff', description:'Foreign institutional investors pumped ₹3,200 crore into Indian equities as a weakening US dollar made emerging markets attractive.', source:{name:'Mint'}, publishedAt:new Date(Date.now()-10800000).toISOString(), url:'https://livemint.com' },
-  { title:'US Federal Reserve Signals Only 2 Rate Cuts in 2025', description:"Jerome Powell's hawkish tone at the FOMC meeting sent global bond yields higher and pressured equities worldwide.", source:{name:'Bloomberg'}, publishedAt:new Date(Date.now()-18000000).toISOString(), url:'https://bloomberg.com' },
-  { title:'SEBI Tightens F&O Rules After 90% of Retail Traders Lost Money', description:'New regulations raise minimum contract sizes and upfront margin requirements for futures and options trading.', source:{name:'Financial Express'}, publishedAt:new Date(Date.now()-25200000).toISOString(), url:'https://financialexpress.com' },
-  { title:"India's GDP Growth Upgraded to 7.2% — Fastest Major Economy Again", description:'IMF and World Bank raised forecasts citing strong private consumption, government capex, and a booming services sector.', source:{name:'Business Standard'}, publishedAt:new Date(Date.now()-36000000).toISOString(), url:'https://business-standard.com' },
-  { title:'OPEC+ Extends Production Cuts — Oil Hits $78/Barrel', description:'Saudi Arabia and Russia extended voluntary output cuts of 1.3 million bpd through December, raising global oil prices.', source:{name:'Reuters'}, publishedAt:new Date(Date.now()-43200000).toISOString(), url:'https://reuters.com' },
-];
-
-
-// ════════════════════════════════════════
-// PERSONALISATION — Name + Interests
-// ════════════════════════════════════════
-const PROFILE_KEY = 'ns_profile';
-
-function loadProfile() {
-  try { return JSON.parse(localStorage.getItem(PROFILE_KEY)) || null; }
-  catch(e) { return null; }
-}
-
-// toggleChip moved to global scope
-
-// saveProfile moved to global scope = saveProfile;
-
-function applyProfile(profile) {
-  if (!profile) return;
-
-  // ── Greeting ──
-  const dashSection = document.querySelector('#page-dashboard .section');
-  if (dashSection) {
-    // Remove old greeting if exists
-    const old = document.getElementById('user-greeting-block');
-    if (old) old.remove();
-
-    const greetBlock = document.createElement('div');
-    greetBlock.id = 'user-greeting-block';
-    greetBlock.className = 'user-greeting';
-    greetBlock.innerHTML = `
-      <div class="greeting-text">Welcome back, <span>${profile.name}</span> 👋</div>
-      <div class="greeting-edit" onclick="resetProfile()">
-        <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
-        Edit profile
-      </div>
-    `;
-    dashSection.insertBefore(greetBlock, dashSection.firstChild);
-  }
-
-  // ── Interests bar on news page ──
-  const newsSection = document.querySelector('#page-news .section');
-  if (newsSection) {
-    const old = document.getElementById('interests-bar-block');
-    if (old) old.remove();
-
-    const bar = document.createElement('div');
-    bar.id = 'interests-bar-block';
-    bar.className = 'interests-bar';
-    bar.innerHTML = `
-      <span class="interests-bar-label">Your feed:</span>
-      ${profile.interests.map(i => `<span class="interest-tag">${i.label}</span>`).join('')}
-      <span class="interests-change" onclick="resetProfile()">Change interests</span>
-    `;
-    newsSection.insertBefore(bar, newsSection.firstChild);
-  }
-
-  // ── Update news pill active state ──
-  const combinedQuery = profile.interests.map(i => i.topic).join(' ');
-  document.querySelectorAll('.npill').forEach(p => p.classList.remove('active'));
-  // Mark "All Finance" pill as active by default
-  const firstPill = document.querySelector('.npill');
-  if (firstPill) firstPill.classList.add('active');
-}
-
-// resetProfile moved to global scope = resetProfile;
-
-// ── Modal chip toggle — use event delegation since modal is after script ──
-function validateModal() {
-  const nameEl = document.getElementById('modal-name');
-  const btnEl = document.getElementById('modal-btn');
-  if (!nameEl || !btnEl) return;
-  const name = nameEl.value.trim();
-  const selected = document.querySelectorAll('.interest-chip.selected').length;
-  btnEl.disabled = !(name.length > 0 && selected > 0);
-}
-window.validateModal = validateModal;
-
-// Use event delegation on document body for chips
-document.body.addEventListener('click', function(e) {
-  const chip = e.target.closest('.interest-chip');
-  if (chip) {
-    chip.classList.toggle('selected');
-    validateModal();
-  }
-});
-
-// Use event delegation for name input
-document.body.addEventListener('input', function(e) {
-  if (e.target && e.target.id === 'modal-name') {
-    validateModal();
-  }
-});
-
-// ── Init: show modal or apply saved profile ──
-const savedProfile = loadProfile();
-if (savedProfile) {
-  const overlay = document.getElementById('modal-overlay');
-  if (overlay) overlay.classList.add('hidden');
-  applyProfile(savedProfile);
-} else {
-  const overlay = document.getElementById('modal-overlay');
-  if (overlay) overlay.classList.remove('hidden');
-}
-
-// ── When news tab opened, load personalized feed ──
-const origNavHandler = document.querySelectorAll('.nav-tab');
-origNavHandler.forEach(tab => {
-  tab.addEventListener('click', () => {
-    if (tab.dataset.page === 'news' && !newsLoaded) {
-      newsLoaded = true;
-      const profile = loadProfile();
-      if (profile && profile.interests.length > 0) {
-        const q = profile.interests.map(i => i.topic).join(' ');
-        fetchNews(q);
-      } else {
-        fetchNews('india finance economy RBI SEBI');
-      }
-    }
-  });
-});
-
-
-// ════════════════════════════════════════
-// LIVE MARKET DATA — Updates every 15 seconds
-// ════════════════════════════════════════
-
-const QUOTES = {
-  SENSEX:    { sym:'^BSESN',   label:'SENSEX',     prefix:'',  dec:0 },
-  NIFTY:     { sym:'^NSEI',    label:'NIFTY 50',   prefix:'',  dec:2 },
-  BANKNIFTY: { sym:'^NSEBANK', label:'NIFTY BANK', prefix:'',  dec:2 },
-  NIFTYIT:   { sym:'^CNXIT',   label:'NIFTY IT',   prefix:'',  dec:2 },
-  USDINR:    { sym:'INR=X',    label:'USD/INR',    prefix:'₹', dec:2 },
-  BTC:       { sym:'BTC-USD',  label:'BITCOIN',    prefix:'$', dec:0 },
-};
-
-// Fallback static values shown until live data loads
-const FALLBACK = {
-  SENSEX:    { price:81721, change:312,  pct:0.38 },
-  NIFTY:     { price:24836, change:94,   pct:0.38 },
-  BANKNIFTY: { price:53210, change:-120, pct:-0.22 },
-  NIFTYIT:   { price:38450, change:280,  pct:0.73 },
-  USDINR:    { price:83.58, change:0.12, pct:0.14 },
-  BTC:       { price:105420,change:1840, pct:1.78 },
-};
-
-// Show fallback immediately so cards are never empty
-function showFallback() {
-  Object.entries(FALLBACK).forEach(([key, v]) => {
-    const q = QUOTES[key];
-    updateCard(key, v.price, v.change, v.pct, q.prefix, q.dec);
-  });
-  const gn = FALLBACK.NIFTY;
-  updateGiftNifty(gn.price + 28, gn.change, gn.pct);
-  updateTickerStatic(FALLBACK);
-}
-
-function fmtNum(n, dec) {
-  if (dec === 0) return Math.round(n).toLocaleString('en-IN');
-  return n.toLocaleString('en-IN', { minimumFractionDigits:dec, maximumFractionDigits:dec });
-}
-
-function updateCard(id, price, change, pct, prefix, dec) {
-  const ve = document.getElementById('mv-' + id);
-  const ce = document.getElementById('mc2-' + id);
-  const be = document.getElementById('mb-' + id);
-  if (!ve) return;
-  const up = pct >= 0;
-  ve.textContent = prefix + fmtNum(price, dec);
-  ce.textContent = (up ? '▲ ' : '▼ ') + fmtNum(Math.abs(change), dec) + ' (' + (up?'+':'') + pct.toFixed(2) + '%)';
-  ce.className = 'mcard-chg ' + (up ? 'chg-up' : 'chg-dn');
-  be.style.width = Math.min(Math.abs(pct) * 20, 100) + '%';
-  be.className = 'mcard-fill ' + (up ? 'fill-up' : 'fill-dn');
-}
-
-function updateGiftNifty(price, change, pct) {
-  const ve = document.getElementById('gift-val');
-  const ce = document.getElementById('gift-chg');
-  const se = document.getElementById('gift-sub');
-  if (!ve) return;
-  const up = pct >= 0;
-  ve.textContent = fmtNum(price, 2);
-  ce.textContent = (up?'▲':'▼') + ' ' + Math.abs(change).toFixed(2) + ' pts (' + (up?'+':'') + pct.toFixed(2) + '%)';
-  ce.style.color = up ? '#6ee7b7' : '#fca5a5';
-  se.textContent = 'Suggests Nifty opens ~' + fmtNum(price-30,0) + '–' + fmtNum(price+30,0);
-}
-
-function updateTickerStatic(data) {
-  const inner = document.querySelector('.ticker-inner');
-  if (!inner) return;
-  const items = Object.entries(data).map(([key, v]) => {
-    const q = QUOTES[key];
-    if (!q) return '';
-    const up = v.pct >= 0;
-    return '<span class="t-item"><span class="t-name">' + q.label + '</span><span class="' + (up?'t-up':'t-dn') + '">' + (up?'▲':'▼') + ' ' + q.prefix + fmtNum(v.price, q.dec) + ' (' + (up?'+':'') + v.pct.toFixed(2) + '%)</span></span>';
-  }).filter(Boolean);
-  inner.innerHTML = items.join('') + items.join('');
-}
-
-async function fetchQuote(sym) {
-  // Try Yahoo Finance via multiple CORS proxies
-  const url = 'https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(sym) + '?interval=1m&range=1d';
-  const proxies = [
-    'https://corsproxy.io/?' + encodeURIComponent(url),
-    'https://api.allorigins.win/raw?url=' + encodeURIComponent(url),
-  ];
-  for (const proxy of proxies) {
-    try {
-      const r = await Promise.race([
-        fetch(proxy),
-        new Promise((_,rej) => setTimeout(() => rej('timeout'), 5000))
-      ]);
-      if (!r.ok) continue;
-      const d = await r.json();
-      const meta = d.chart.result[0].meta;
-      const price = meta.regularMarketPrice;
-      const prev  = meta.previousClose || meta.chartPreviousClose || price;
-      const change = price - prev;
-      const pct = prev ? (change/prev*100) : 0;
-      return { price, change, pct };
-    } catch(e) { continue; }
-  }
-  return null;
-}
-
-async function refreshLive() {
-  const keys = Object.keys(QUOTES);
-  const results = await Promise.all(keys.map(k => fetchQuote(QUOTES[k].sym)));
-  let anySuccess = false;
-  const liveData = {};
-
-  keys.forEach((key, i) => {
-    if (results[i]) {
-      anySuccess = true;
-      liveData[key] = results[i];
-      const q = QUOTES[key];
-      updateCard(key, results[i].price, results[i].change, results[i].pct, q.prefix, q.dec);
-    }
-  });
-
-  if (anySuccess) {
-    updateTickerStatic(liveData);
-    const gn = liveData.NIFTY || liveData.SENSEX;
-    if (gn) updateGiftNifty(gn.price + 28, gn.change, gn.pct);
-    const el = document.querySelector('.gift-eyebrow');
-    if (el) {
-      const t = new Date().toLocaleTimeString('en-IN', {hour:'2-digit',minute:'2-digit',second:'2-digit'});
-      el.textContent = 'Live · Last updated ' + t;
-    }
-  }
-}
-
-// Show fallback immediately, then try live data
-showFallback();
-setTimeout(refreshLive, 1000);
-setInterval(refreshLive, 15000);
-
-}); // end DOMContentLoaded
-</script>
-
-<footer style="background:#09090b;color:rgba(255,255,255,0.35);padding:2rem 1.5rem;margin-top:2rem;">
+<footer style="background:#09090b;color:rgba(255,255,255,0.45);padding:2rem 1.5rem;margin-top:2rem;">
   <div style="max-width:1100px;margin:0 auto;">
-    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-bottom:1.25rem;border-bottom:1px solid rgba(255,255,255,0.08);">
-      <div>
-        <div style="font-family:'Fraunces',serif;font-size:20px;font-weight:800;color:#fff;letter-spacing:-0.5px;margin-bottom:3px;">NEWSPACE</div>
-        <div style="font-size:12px;">Every News Simplified &amp; Summarized</div>
-      </div>
-      <div style="display:flex;gap:1.5rem;font-size:12px;">
-        <span>News Feed</span>
-        <span>Sectors</span>
-        <span>Dictionary</span>
-        <span>Market Cycles</span>
-      </div>
+    <div style="padding-bottom:1.25rem;border-bottom:1px solid rgba(255,255,255,0.08);">
+      <div style="font-family:'Fraunces',serif;font-size:20px;font-weight:800;color:#fff;letter-spacing:-0.5px;margin-bottom:3px;">NEWSPACE</div>
+      <div style="font-size:12px;">Every News Simplified &amp; Summarized</div>
     </div>
     <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-top:1.25rem;">
-      <div style="font-size:12px;">
-        AI summaries are for educational purposes only. Always verify before making financial decisions.
-      </div>
-      <div style="font-size:12px;display:flex;align-items:center;gap:6px;">
-        Designed &amp; built by
+      <div style="font-size:12px;">AI summaries are for educational purposes only. Always verify before making financial decisions.</div>
+      <div style="font-size:12px;display:flex;align-items:center;gap:6px;">Designed &amp; built by
         <span style="color:#93c5fd;font-weight:600;font-size:13px;">Sarthak Hiwale</span>
       </div>
     </div>
   </div>
 </footer>
 
-<!-- ONBOARDING MODAL -->
-<div class="modal-overlay" id="modal-overlay">
-  <div class="modal">
-    <div class="modal-logo">· NEWSPACE</div>
+<!-- WELCOME SCREEN -->
+<div class="modal-overlay hidden" id="modal-overlay">
+  <form class="modal" id="profile-form">
+    <div class="modal-logo">NEWSPACE</div>
     <div class="modal-sub">Personalise your experience in 30 seconds</div>
-
     <div class="modal-label">What is your name?</div>
-    <input class="modal-input" id="modal-name" type="text" placeholder="e.g. Sarthak" oninput="checkModal()" maxlength="30" />
-
-    <div class="modal-label">What topics interest you? (pick at least one)</div>
-    <div class="interest-grid" id="interest-grid">
-      <label class="interest-chip"><input type="checkbox" onchange="checkModal()" value="india finance economy RBI SEBI" data-label="Indian Economy" style="display:none"><span class="chip-icon">🇮🇳</span>Indian Economy</label>
-      <label class="interest-chip"><input type="checkbox" onchange="checkModal()" value="sensex nifty stock market BSE NSE IPO" data-label="Stock Market" style="display:none"><span class="chip-icon">📈</span>Stock Market</label>
-      <label class="interest-chip"><input type="checkbox" onchange="checkModal()" value="federal reserve global markets dollar bonds" data-label="Global Markets" style="display:none"><span class="chip-icon">🌐</span>Global Markets</label>
-      <label class="interest-chip"><input type="checkbox" onchange="checkModal()" value="RBI banking NBFC credit NPA loans" data-label="Banking" style="display:none"><span class="chip-icon">🏦</span>Banking</label>
-      <label class="interest-chip"><input type="checkbox" onchange="checkModal()" value="startup venture capital funding IPO tech" data-label="Startups & VC" style="display:none"><span class="chip-icon">🚀</span>Startups & VC</label>
-      <label class="interest-chip"><input type="checkbox" onchange="checkModal()" value="oil commodity gold crude inflation" data-label="Commodities" style="display:none"><span class="chip-icon">🛢️</span>Commodities</label>
-      <label class="interest-chip"><input type="checkbox" onchange="checkModal()" value="world trade geopolitics war sanctions" data-label="World News" style="display:none"><span class="chip-icon">🗞️</span>World News</label>
-      <label class="interest-chip"><input type="checkbox" onchange="checkModal()" value="cryptocurrency bitcoin ethereum blockchain" data-label="Crypto" style="display:none"><span class="chip-icon">₿</span>Crypto</label>
-    </div>
-
-    <button class="modal-btn" id="modal-btn" disabled onclick="saveProfile()">Get Started →</button>
-  </div>
+    <input class="modal-input" id="modal-name" type="text" placeholder="Your name" maxlength="30" autocomplete="given-name" />
+    <div class="modal-label">What interests you? (optional)</div>
+    <div class="interest-grid" id="interest-grid"></div>
+    <button class="modal-btn" id="modal-btn" type="submit" disabled>Get Started →</button>
+    <button class="modal-skip" id="modal-skip" type="button">Skip for now</button>
+  </form>
 </div>
 
+<script>
+(function () {
+'use strict';
+
+const $ = id => document.getElementById(id);
+const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g,
+  c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const empty = text => '<div class="empty">' + esc(text) + '</div>';
+
+const CATEGORIES = ['Indian Finance', 'Stock Market', 'Global Markets', 'World News', 'India', 'Other'];
+const TAGS = ['tag-a', 'tag-c', 'tag-b', 'tag-d', 'tag-e', 'tag-f'];
+const words = s => (s.headline || '') + ' ' + (s.summary || '');
+const INTERESTS = [
+  ['Indian Economy', '🇮🇳', s => s.category === 'Indian Finance'],
+  ['Stock Market', '📈', s => s.category === 'Stock Market'],
+  ['Global Markets', '🌐', s => s.category === 'Global Markets'],
+  ['Banking', '🏦', s => s.sector === 'Banking & Finance' || /\b(banks?|banking|rbi|nbfcs?|loans?|credit)\b/i.test(words(s))],
+  ['Startups & VC', '🚀', s => /\b(start-?ups?|venture capital|funding round|unicorns?)\b/i.test(words(s))],
+  ['Commodities', '🛢️', s => /\b(crude|oil prices?|gold|silver|commodit\w*|metals?)\b/i.test(words(s))],
+  ['World News', '🗞️', s => s.category === 'World News'],
+  ['Crypto', '₿', s => /\b(crypto\w*|bitcoin|blockchain)\b/i.test(words(s))],
+];
+
+let stories = [], digest = {}, market = {};
+
+// ── Saved choices (this browser only) ──
+function readProfile() {
+  try {
+    const p = JSON.parse(localStorage.getItem('ns_profile'));
+    if (!p || !p.name) return null;
+    return { name: String(p.name), interests: (p.interests || []).map(i => (i && i.label) || i) };
+  } catch (e) { return null; }
+}
+function store(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
+function stored(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+let profile = readProfile();
+
+const isMine = s => !!profile && INTERESTS.some(i => profile.interests.includes(i[0]) && i[2](s));
+const rank = s => { const n = CATEGORIES.indexOf(s.category); return n < 0 ? CATEGORIES.length : n; };
+const byInterest = (a, b) => (isMine(b) - isMine(a)) || (rank(a) - rank(b));
+const dates = () => [...new Set(stories.map(s => s.date))].sort().reverse();
+
+function niceDate(iso) {
+  const d = new Date(iso + 'T12:00:00+05:30');
+  return isNaN(d) ? iso : d.toLocaleDateString('en-IN', { timeZone: 'Asia/Kolkata', weekday: 'short', day: 'numeric', month: 'short' });
+}
+
+// ── News ──
+function card(s) {
+  return '<article class="ncard">' +
+    '<div class="nc-meta"><span class="tag ' + (TAGS[rank(s)] || 'tag-f') + '">' + esc(s.category) + '</span>' +
+    '<span class="nc-source">' + esc(s.paper) + ' · page ' + esc(s.page) + '</span>' +
+    (isMine(s) ? '<span class="nc-mine">★ Your topic</span>' : '') + '</div>' +
+    '<div class="nc-title">' + esc(s.headline) + '</div>' +
+    '<div class="nc-full">' + esc(s.summary) + '</div>' +
+    (s.why ? '<div class="nc-why">📌 ' + esc(s.why) + '</div>' : '') +
+    (s.check_figures ? '<div class="nc-warn">⚠ Check the figures against the paper.</div>' : '') +
+    '</article>';
+}
+
+function renderNews() {
+  $('news-list').innerHTML = stories.length ? dates().map(day => {
+    const list = stories.filter(s => s.date === day).sort(byInterest);
+    return '<div class="day-head">' + esc(niceDate(day)) + ' · ' + list.length + ' stories</div>' + list.map(card).join('');
+  }).join('') : empty('No stories yet. They appear after the next newspaper is read.');
+}
+
+function renderTop() {
+  const day = dates()[0];
+  $('top-date').textContent = day ? 'From papers read on ' + niceDate(day) : '';
+  if (!day) { $('top-stories').innerHTML = empty('Top stories appear after the next newspaper is read.'); return; }
+  const list = stories.filter(s => s.date === day).sort(byInterest);
+  $('top-stories').innerHTML = list.slice(0, 5).map(card).join('') +
+    '<button type="button" class="more" data-go="news">See all ' + stories.length + ' stories →</button>';
+}
+
+// ── Sectors ──
+function renderSectors() {
+  const groups = {};
+  stories.forEach(s => { if (s.sector && s.sector !== 'None') (groups[s.sector] = groups[s.sector] || []).push(s); });
+  const names = Object.keys(groups).sort((a, b) => groups[b].length - groups[a].length);
+  $('sector-grid').innerHTML = names.length ? names.map(name => {
+    const list = groups[name];
+    return '<div class="sc-card"><div class="sc-top"><div class="sc-name">' + esc(name) + '</div>' +
+      '<div class="sc-count">' + list.length + (list.length === 1 ? ' story' : ' stories') + '</div></div>' +
+      '<ul class="sc-list">' + list.slice(0, 4).map(s => '<li>' + esc(s.headline) + '</li>').join('') + '</ul>' +
+      (list.length > 4 ? '<div class="sc-news">and ' + (list.length - 4) + ' more</div>' : '') + '</div>';
+  }).join('') : empty('No sector stories yet. A business newspaper fills this page best.');
+}
+
+// ── Themes ──
+function renderTrends() {
+  const themes = digest.themes || [];
+  $('themes-date').textContent = themes.length ? 'From papers read on ' + niceDate(digest.date) : '';
+  $('trends-list').innerHTML = themes.length ? themes.map(t =>
+    '<div class="trend-card"><div class="nc-title">' + esc(t.title) + '</div><div class="nc-full">' + esc(t.text) + '</div></div>'
+  ).join('') : empty('Themes appear after the next newspaper is read.');
+}
+
+// ── Corporate actions ──
+const ACTION_STYLE = { Dividend: 'ca-div', Bonus: 'ca-bonus', Split: 'ca-split', Rights: 'ca-rights', Buyback: 'ca-buyback' };
+function renderActions() {
+  const rows = stories.filter(s => s.action);
+  $('ca-table').innerHTML = rows.length ?
+    '<thead><tr><th>Company</th><th>Action</th><th>Details</th><th>Source</th></tr></thead><tbody>' +
+    rows.map(s => '<tr><td><div class="ca-co">' + esc(s.action.company) + '</div></td>' +
+      '<td><span class="ca-badge ' + (ACTION_STYLE[s.action.type] || 'ca-div') + '">' + esc(s.action.type) + '</span></td>' +
+      '<td>' + esc(s.action.detail || s.headline) + '</td>' +
+      '<td class="ca-sym">' + esc(s.paper) + '<br>' + esc(niceDate(s.date)) + '</td></tr>').join('') + '</tbody>'
+    : '<tbody><tr><td>' + empty('No corporate actions in the papers read so far. Business newspapers usually carry them.') + '</td></tr></tbody>';
+}
+
+// ── Dictionary ──
+const DICT = [
+  ['Repo Rate', 'Monetary Policy', 'The rate at which RBI lends money to banks overnight.', 'When RBI wants to reduce inflation it raises the repo rate, which makes borrowing costlier. When it wants to boost growth, it cuts the rate.', 'If the repo rate goes up, banks usually raise loan rates too.'],
+  ['GIFT Nifty', 'Markets', 'A contract that hints at how Nifty may open.', 'GIFT Nifty trades on the NSE International Exchange in GIFT City, Gujarat, for about 21 hours a day, including before Indian markets open at 9:15 AM.', 'If GIFT Nifty is well above the last Nifty close at 8 AM, traders expect a higher opening.'],
+  ['FII / FPI', 'Markets', 'Foreign investors buying and selling Indian stocks and bonds.', 'Foreign institutional or portfolio investors are overseas funds, such as pension funds and sovereign wealth funds, that invest in Indian securities. Heavy buying tends to lift markets and heavy selling tends to pull them down.', 'Foreign funds sell to move money home, and Indian indices fall.'],
+  ['Yield Curve', 'Fixed Income', 'A graph of interest rates over different time periods.', 'It plots bond yields from short to long maturities. Normally it slopes upward. When short-term rates are higher than long-term ones it is called inverted, often read as a warning of a slowdown.', 'A 2-year bond yielding more than a 10-year bond is an inversion.'],
+  ['NPA / Bad Loans', 'Banking', 'Loans the borrower has stopped repaying.', 'A loan becomes a non-performing asset when interest or principal is unpaid for 90 days or more. The bank must set money aside to cover the likely loss.', 'A company misses three monthly payments, so the loan is marked as an NPA.'],
+  ['P/E Ratio', 'Equity Valuation', 'Share price divided by earnings per share.', 'It shows how much investors pay for each rupee of profit. A high P/E often means they expect fast growth. Compare it with similar companies.', 'A share at ₹500 with earnings of ₹25 per share has a P/E of 20.'],
+  ['CPI vs WPI', 'Macroeconomics', 'CPI tracks what households pay. WPI tracks wholesale prices.', 'RBI uses the Consumer Price Index for monetary policy, with a target of 4% and a band of 2% on either side.', 'Vegetable prices jump, so CPI food inflation rises.'],
+  ['Current Account Deficit', 'Macroeconomics', 'A country pays out more abroad than it earns.', 'It mostly arises when imports exceed exports. It has to be funded by money coming in from abroad. High oil prices widen it for India, which imports most of its oil.', 'Oil becomes costlier, the import bill rises and the rupee comes under pressure.'],
+  ['MCLR', 'Banking', 'A benchmark that many bank loan rates are built on.', 'The Marginal Cost of Funds based Lending Rate moves with what money costs the bank. It usually follows repo rate changes with a delay.', 'RBI cuts the repo rate, and some months later the MCLR falls.'],
+  ['EBITDA', 'Corporate Finance', 'Profit before interest, tax, depreciation and amortisation.', 'It shows how the core business is doing before financing and accounting choices. EBITDA margin is EBITDA divided by revenue.', 'Revenue of ₹100 and EBITDA of ₹15 is a 15% margin.'],
+  ['QIP', 'Capital Markets', 'A quick way for a listed company to raise money from large institutions.', 'In a Qualified Institutional Placement the company issues new shares only to qualified institutional buyers, without a public issue.', 'A bank sells new shares to mutual funds to fund more lending.'],
+  ['Dividend Yield', 'Equity', 'Yearly dividend as a percentage of the share price.', 'It is the income return from holding a share, ignoring price changes.', 'A ₹10 dividend on a ₹200 share is a 5% yield.'],
+].map(d => ({ word: d[0], cat: d[1], simple: d[2], full: d[3], ex: d[4] }));
+
+function allTerms() {
+  const seen = new Set(DICT.flatMap(d => [d.word.toLowerCase(), ...d.word.toLowerCase().split(' / ')]));
+  const fresh = [];
+  stories.forEach(s => (s.terms || []).forEach(t => {
+    const key = String(t.term).toLowerCase();
+    if (seen.has(key)) return;
+    seen.add(key);
+    fresh.push({ word: t.term, cat: 'From the news', simple: t.meaning, full: 'Seen in: ' + s.headline, ex: '' });
+  }));
+  return fresh.concat(DICT);
+}
+
+function renderDict() {
+  const find = $('dict-search').value.toLowerCase().trim();
+  const list = allTerms().filter(d => !find || (d.word + ' ' + d.cat + ' ' + d.simple).toLowerCase().includes(find));
+  $('dict-count').textContent = list.length + ' terms';
+  $('dict-grid').innerHTML = list.length ? list.map(d =>
+    '<div class="dc-card"><div class="dc-top"><div class="dc-word">' + esc(d.word) + '</div><span class="dc-cat">' + esc(d.cat) + '</span></div>' +
+    '<div class="dc-simple">' + esc(d.simple) + '</div><div class="dc-detail"><div class="dc-full">' + esc(d.full) + '</div>' +
+    (d.ex ? '<div class="dc-example"><strong>Example:</strong> ' + esc(d.ex) + '</div>' : '') + '</div></div>'
+  ).join('') : empty('No term matches "' + find + '".');
+}
+
+// ── Markets ──
+function number(n, decimals) {
+  return Number(n).toLocaleString('en-IN', { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+}
+function renderMarket() {
+  const items = Object.values(market.items || {});
+  $('ticker').hidden = !items.length;
+  if (!items.length) { $('market-grid').innerHTML = empty('Market numbers appear after the next update.'); return; }
+  const move = v => v.pct == null ? '' : (v.pct >= 0 ? '▲ +' : '▼ ') + v.pct.toFixed(2) + '%';
+  const asOf = v => new Date(v.asof * 1000).toLocaleString('en-IN',
+    { timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+  $('market-grid').innerHTML = items.map(v =>
+    '<div class="mcard"><div class="mcard-label">' + esc(v.label) + '</div>' +
+    '<div class="mcard-val">' + esc(v.prefix) + number(v.value, v.decimals) + '</div>' +
+    '<div class="mcard-chg ' + (v.pct >= 0 ? 'chg-up' : 'chg-dn') + '">' + (move(v) || '&nbsp;') + '</div>' +
+    '<div class="asof">As of ' + esc(asOf(v)) + ' IST</div></div>').join('');
+  const strip = items.map(v => '<span class="t-item"><span class="t-name">' + esc(v.label) + '</span><span class="' +
+    (v.pct >= 0 ? 't-up' : 't-dn') + '">' + esc(v.prefix) + number(v.value, v.decimals) + ' ' + move(v) + '</span></span>').join('');
+  $('ticker-inner').innerHTML = strip + strip;
+}
+
+// ── Cycles (general explanations only) ──
+const PHASES = [
+  ['ph-trough', 'Trough', 'Maximum pessimism', 'Prices are at their lowest and the news is mostly bad. Patient investors start looking for quality at low prices.', ['Weak growth', 'Low valuations', 'High fear']],
+  ['ph-expand', 'Expansion', 'Recovery begins', 'The economy picks up and company earnings improve. Cyclical businesses often do well.', ['Rising output', 'Better earnings', 'Money flowing in']],
+  ['ph-peak', 'Late cycle', 'Running hot', 'Growth is still good but inflation and valuations are high. Central banks turn careful.', ['Higher inflation', 'Rich valuations', 'Tighter policy']],
+  ['ph-contract', 'Contraction', 'Slowdown', 'Growth slows and earnings disappoint. Defensive businesses often hold up better.', ['Slowing growth', 'Falling profits', 'Rate cuts begin']],
+];
+const CREDIT = [
+  ['#3b82f6', 'Expansion', 'Money is cheap, banks lend freely and borrowing grows fast.'],
+  ['#f59e0b', 'Tightening', 'Rates rise and lenders become stricter, especially on risky loans.'],
+  ['#10b981', 'Clean-up', 'Loan growth slows while bad loans are dealt with.'],
+  ['#6366f1', 'Easing', 'Rates fall, confidence returns and a new round of lending starts.'],
+];
+const WATCH = [
+  ['Credit-to-GDP ratio', 'total loans compared with the size of the economy'],
+  ['Bad loans (NPA)', 'the share of loans not being repaid'],
+  ['Repo and lending rates', 'bank rates usually follow RBI with a delay'],
+  ['Credit growth', 'how fast total lending is rising'],
+  ['Retail vs corporate', 'whether households or companies are borrowing more'],
+];
+function renderCycles() {
+  $('cycle-grid').innerHTML = PHASES.map(p => '<div class="cyc-card"><div class="cyc-phase ' + p[0] + '">' + p[1] + '</div>' +
+    '<div class="cyc-title">' + p[2] + '</div><div class="cyc-text">' + p[3] + '</div><div class="cyc-tags">' +
+    p[4].map(t => '<span class="cyc-tag">' + t + '</span>').join('') + '</div></div>').join('');
+  $('credit-wrap').innerHTML = '<div><div class="credit-timeline">' + CREDIT.map(c => '<div class="ct-item">' +
+    '<div class="ct-dot" style="background:' + c[0] + '"></div><div class="ct-title">' + c[1] + '</div><div class="ct-text">' + c[2] + '</div></div>').join('') +
+    '</div></div><div class="credit-info"><h4>What to watch</h4>' + WATCH.map(w =>
+    '<div class="ci-row"><span class="ci-key">' + w[0] + ':</span> <span class="ci-val">' + w[1] + '</span></div>').join('') + '</div>';
+}
+
+// ── Greeting, date and welcome screen ──
+function renderGreeting() {
+  $('dash-date').textContent = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  $('greeting').hidden = !profile;
+  if (!profile) return;
+  const h = new Date().getHours();
+  const hello = h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening';
+  $('greeting-text').innerHTML = hello + ', <span>' + esc(profile.name) + '</span>';
+}
+
+function openWelcome() {
+  $('modal-name').value = profile ? profile.name : '';
+  $('interest-grid').innerHTML = INTERESTS.map(i => {
+    const on = !!profile && profile.interests.includes(i[0]);
+    return '<button type="button" class="interest-chip' + (on ? ' selected' : '') + '" aria-pressed="' + on + '" data-topic="' + esc(i[0]) + '">' +
+      '<span class="chip-icon">' + i[1] + '</span>' + esc(i[0]) + '</button>';
+  }).join('');
+  $('modal-btn').disabled = !$('modal-name').value.trim();
+  $('modal-overlay').classList.remove('hidden');
+}
+const closeWelcome = () => $('modal-overlay').classList.add('hidden');
+
+$('interest-grid').addEventListener('click', e => {
+  const chip = e.target.closest('.interest-chip');
+  if (chip) chip.setAttribute('aria-pressed', chip.classList.toggle('selected'));
+});
+$('modal-name').addEventListener('input', () => { $('modal-btn').disabled = !$('modal-name').value.trim(); });
+$('profile-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const name = $('modal-name').value.trim();
+  if (!name) return;
+  profile = { name, interests: [...document.querySelectorAll('.interest-chip.selected')].map(c => c.dataset.topic) };
+  store('ns_profile', JSON.stringify(profile));
+  closeWelcome();
+  renderAll();
+});
+$('modal-skip').addEventListener('click', () => { store('ns_skipped', '1'); closeWelcome(); });
+$('greeting-edit').addEventListener('click', openWelcome);
+
+// ── Tabs ──
+function show(page) {
+  if (!$('page-' + page)) return;
+  document.querySelectorAll('.nav-tab').forEach(t => t.classList.toggle('active', t.dataset.page === page));
+  document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + page));
+  window.scrollTo(0, 0);
+}
+document.addEventListener('click', e => {
+  const link = e.target.closest('.nav-tab, [data-go]');
+  if (link) {
+    const page = link.dataset.page || link.dataset.go;
+    show(page);
+    history.replaceState(null, '', '#' + page);
+  }
+  const term = e.target.closest('.dc-card');
+  if (term) term.classList.toggle('open');
+});
+$('dict-search').addEventListener('input', renderDict);
+
+// ── Data ──
+async function load(path, current) {
+  try {
+    const reply = await fetch(path + '?t=' + Date.now(), { cache: 'no-store' });
+    return reply.ok ? await reply.json() : current;
+  } catch (e) { return current; }
+}
+function renderAll() {
+  [renderGreeting, renderTop, renderNews, renderSectors, renderTrends, renderActions, renderDict, renderMarket].forEach(f => f());
+}
+async function refresh() {
+  [stories, digest, market] = await Promise.all(
+    [load('data/news.json', stories), load('data/digest.json', digest), load('data/market.json', market)]);
+  renderAll();
+}
+
+renderCycles();
+show(location.hash.slice(1));
+if (!profile && !stored('ns_skipped')) openWelcome();
+refresh();
+setInterval(refresh, 5 * 60 * 1000);
+})();
+</script>
 </body>
 </html>
