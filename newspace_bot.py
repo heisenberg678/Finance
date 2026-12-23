@@ -43,9 +43,12 @@ API_HASH = env("TELEGRAM_API_HASH")  # optional, only for PDFs over 20 MB
 TG = env("TELEGRAM_API_BASE", "https://api.telegram.org").rstrip("/")
 GEMINI = env("GEMINI_API_BASE", "https://generativelanguage.googleapis.com").rstrip("/")
 
-# Tried in this order. If Google retires one or its free allowance runs out, the next is used.
-MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-flash-latest", "gemini-flash-lite-latest"]
+# Tried in this order, quickest first. A model that is retired, used up or too slow gives way to the next.
+MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-flash-lite-latest", "gemini-flash-latest"]
+THINKING = {"gemini-3.8-flash": "low"}  # at its default level it takes much longer to answer
 SECONDS_BETWEEN_REQUESTS = float(env("SECONDS_BETWEEN_REQUESTS", "13"))  # free tier: about 5 a minute
+REQUEST_TIMEOUT = float(env("REQUEST_TIMEOUT", "180"))  # seconds to wait for one answer
+MINUTES_PER_RUN = float(env("MINUTES_PER_RUN", "40"))   # publish by then; GitHub cuts a run off at 60
 
 PAGES_PER_REQUEST = 6
 MAX_REQUEST_BYTES = 14 * 1024 * 1024  # before encoding; a request must stay under 20 MB
@@ -184,7 +187,7 @@ def pace():
     _last_request = time.monotonic()
 
 
-def ask_gemini(pdf_bytes, models):
+def ask_gemini(pdf_bytes, models, can_split, label):
     """Return the list of stories on these pages. `models` shrinks as models run out."""
     body = {
         "contents": [{"parts": [
@@ -199,16 +202,31 @@ def ask_gemini(pdf_bytes, models):
     }
     last_problem = "it is busy or today's free requests are used up"
     for model in list(models):
+        settings = dict(body["generationConfig"])
+        if model in THINKING:
+            settings["thinkingConfig"] = {"thinkingLevel": THINKING[model]}
         for attempt in range(3):
             pace()
+            print(f"  {label}: asking {model}")
+            asked = time.monotonic()
             try:
                 r = requests.post(
                     f"{GEMINI}/v1beta/models/{model}:generateContent",
-                    headers={"x-goog-api-key": GEMINI_KEY}, json=body, timeout=600,
+                    headers={"x-goog-api-key": GEMINI_KEY}, json=dict(body, generationConfig=settings),
+                    timeout=REQUEST_TIMEOUT,
                 )
+            except requests.Timeout:
+                print(f"  {model}: no answer after {REQUEST_TIMEOUT:.0f}s")
+                models.remove(model)
+                models.append(model)  # try the others first from now on
+                if can_split:
+                    raise NeedSmaller  # fewer pages get a quicker answer
+                last_problem = "Gemini did not answer in time"
+                break
             except requests.RequestException as error:
                 print(f"  {model}: connection problem ({type(error).__name__})")
                 continue
+            print(f"  {model}: replied {r.status_code} after {time.monotonic() - asked:.0f}s")
             if r.status_code == 200:
                 candidate = (r.json().get("candidates") or [{}])[0]
                 if candidate.get("finishReason") in ("MAX_TOKENS", "RECITATION", "SAFETY"):
@@ -298,7 +316,7 @@ def tidy(raw, first, last):
     }
 
 
-def summarise(path, models):
+def summarise(path, models, deadline, progress):
     try:
         doc = pymupdf.open(path)
     except Exception:
@@ -309,7 +327,17 @@ def summarise(path, models):
     total = doc.page_count
     queue = [(s, min(s + PAGES_PER_REQUEST, total) - 1) for s in range(0, total, PAGES_PER_REQUEST)]
     stories, unread = [], []
+
+    def pages_left(groups):
+        return [n + 1 for a, b in groups for n in range(a, b + 1)]
+
+    progress(f"{total} pages. Reading now.")
     while queue:
+        if time.monotonic() > deadline:
+            if not stories:
+                raise TryLater("this run ran out of time")
+            unread += pages_left(queue)
+            break
         first, last = queue.pop(0)
         try:
             data = pages_as_pdf(doc, first, last)
@@ -317,7 +345,7 @@ def summarise(path, models):
                 if first != last:
                     raise NeedSmaller
                 data = page_as_picture_pdf(doc, first)
-            found = ask_gemini(data, models)
+            found = ask_gemini(data, models, first != last, f"pages {first + 1}-{last + 1}")
         except NeedSmaller:
             if first == last:
                 unread.append(first + 1)
@@ -325,12 +353,18 @@ def summarise(path, models):
                 middle = (first + last) // 2
                 queue[:0] = [(first, middle), (middle + 1, last)]
             continue
+        except TryLater:
+            if not stories:
+                raise
+            unread += pages_left([(first, last)] + queue)  # keep what has been read
+            break
         page_text = "".join(doc[i].get_text() for i in range(first, last + 1))
         kept = [s for s in (tidy(item, first, last) for item in found) if s]
         for story in kept:
             story["check_figures"] = has_unmatched_figure(story, page_text, last - first + 1)
         stories += kept
         print(f"  pages {first + 1}-{last + 1}: {len(kept)} stories")
+        progress(f"pages {first + 1}-{last + 1} read, {len(kept)} stories ({len(stories)} so far).")
     doc.close()
     return stories, unread, total
 
@@ -424,6 +458,7 @@ def run():
 
     state = {"confirm": None, "notes": [], "changed": False}
     new, cleared, models = [], False, list(MODELS)
+    deadline = time.monotonic() + MINUTES_PER_RUN * 60
     today = datetime.now(IST).strftime("%Y-%m-%d")
 
     for update in updates:
@@ -453,7 +488,8 @@ def run():
                     path = os.path.join(folder, "paper.pdf")
                     try:
                         download(document, message["message_id"], path)
-                        stories, unread, pages = summarise(path, models)
+                        stories, unread, pages = summarise(
+                            path, models, deadline, lambda text: say(chat, f"{name}: {text}"))
                     except TryLater as problem:
                         say(chat, f"{name} is still waiting. Gemini couldn't do it just now: {problem}. "
                                   "Run the workflow again later (within 24 hours of sending it).")
