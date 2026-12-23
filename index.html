@@ -558,7 +558,8 @@ function renderTop() {
   if (!days.length) { $('top-date').textContent = ''; $('top-stories').innerHTML = empty('Top stories appear after the next update.'); return; }
   let list = stories.filter(s => s.date === days[0]);
   if (list.length < 8 && days[1]) list = list.concat(stories.filter(s => s.date === days[1]));
-  $('top-date').textContent = 'Latest news, ' + niceDate(days[0]);
+  const newest = Math.max(0, ...list.map(s => s.time || 0));
+  $('top-date').textContent = newest ? 'Newest story ' + clock(newest) + ', ' + niceDate(days[0]) : 'Latest news, ' + niceDate(days[0]);
   $('top-stories').innerHTML = list.sort(byInterest).slice(0, 5).map(card).join('') +
     '<button type="button" class="more" data-go="news">See all ' + stories.length + ' stories →</button>';
 }

@@ -47,10 +47,11 @@ DOMAINS = {"RBI": "rbi.org.in", "SEBI": "sebi.gov.in",
            "BusinessLine": "thehindubusinessline.com"}
 
 AGENT = "NEWSPACE feed reader (+https://github.com/heisenberg678/Finance)"
-MAX_NEW_PER_RUN = 80
+MAX_NEW_PER_RUN = 40      # one AI request a run keeps within the free daily allowance
 BATCH = 40
 KEEP_DAYS = 3
-MAX_STORIES = 450
+MAX_STORIES = 600
+THEMES_EVERY = 3 * 3600   # seconds between rewrites of the day's themes
 
 PROMPT = """Below are numbered news items from Indian publishers' and regulators' news feeds, for a finance student in India.
 Each has a headline and sometimes a short description.
@@ -264,6 +265,11 @@ def load(path, empty):
         return empty
 
 
+def themes_due(now):
+    digest = load(bot.DIGEST, {})
+    return digest.get("date") != now.strftime("%Y-%m-%d") or now.timestamp() - digest.get("time", 0) >= THEMES_EVERY
+
+
 def main():
     check = "--check" in sys.argv
     if not check and not bot.GEMINI_KEY:
@@ -309,7 +315,7 @@ def main():
     changed = stories != old
     if changed:
         bot.write_json(bot.FEEDS, stories)
-    if new or changed:
+    if new and themes_due(now):
         try:
             bot.refresh_themes(models)
         except (bot.TryLater, bot.NeedSmaller, bot.BadSetup) as problem:

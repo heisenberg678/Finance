@@ -487,7 +487,7 @@ def themes_for(items, models):
                        "writing the themes")
     themes = [{"title": str(t["title"]).strip()[:100], "text": str(t["text"]).strip()[:600]}
               for t in found if isinstance(t, dict) and t.get("title") and t.get("text")][:5]
-    return {"date": day, "themes": themes}
+    return {"date": day, "time": int(time.time()), "themes": themes}
 
 
 def all_stories(items):

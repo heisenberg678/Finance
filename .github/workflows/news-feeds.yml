@@ -8,11 +8,13 @@ on:
         type: boolean
         default: false
   schedule:
-    # About 6:07, 9:07, 12:07, 15:07, 18:07 and 21:07 IST. GitHub often starts these late.
-    - cron: '37 0,3,6,9,12,15 * * *'
+    # Asks for every half hour. GitHub often starts timed runs hours late, so an outside
+    # timer can also press "Run workflow" for exact timing.
+    - cron: '7,37 * * * *'
 
 permissions:
   contents: write
+  actions: write            # to ask the Telegram bot to look for new PDFs
 
 # Shared with the Telegram bot, so the two never write the same files at once.
 concurrency:
@@ -43,8 +45,12 @@ jobs:
         id: feeds
         run: python scripts/feeds.py ${{ inputs.check_only && '--check' || '' }}
 
+      - name: Get the market numbers
+        if: ${{ !inputs.check_only }}
+        run: python scripts/update_data.py
+
       - name: Put the stories on the website
-        if: steps.feeds.outputs.changed == 'true'
+        if: ${{ !inputs.check_only }}
         run: |
           git config user.name "NEWSPACE Bot"
           git config user.email "bot@newspace.app"
@@ -56,3 +62,10 @@ jobs:
             sleep 10
           done
           exit 1
+
+      - name: Look for new newspaper PDFs too
+        if: ${{ !inputs.check_only }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run telegram-bot.yml --ref main
