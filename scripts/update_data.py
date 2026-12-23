@@ -23,7 +23,6 @@ ITEMS = [
     ("CRUDE", "BRENT CRUDE", "BZ=F", "$", 2),   # dollars per barrel
     ("BTC", "BITCOIN", "BTC-USD", "$", 0),
 ]
-NSE_NAMES = {"NIFTY 50": "NIFTY", "NIFTY BANK": "BANKNIFTY", "NIFTY IT": "NIFTYIT"}
 
 
 def get(url):
@@ -53,20 +52,6 @@ def from_yahoo(symbol):
     if not before:
         return entry(value, asof, "Yahoo Finance")
     return entry(value, asof, "Yahoo Finance", value - before, (value - before) / before * 100)
-
-
-def from_nse(wanted):
-    data = get("https://www.nseindia.com/api/allIndices") or {}
-    try:
-        asof = datetime.strptime(data["timestamp"], "%d-%b-%Y %H:%M").replace(tzinfo=IST).timestamp()
-    except (KeyError, ValueError):
-        return {}
-    found = {}
-    for row in data.get("data", []):
-        key = NSE_NAMES.get(row.get("index") or row.get("indexSymbol"))
-        if key in wanted and row.get("last"):
-            found[key] = entry(row["last"], asof, "NSE", row.get("variation"), row.get("percentChange"))
-    return found
 
 
 def from_coingecko():
@@ -103,9 +88,6 @@ def main():
             found[key] = result
         time.sleep(1)
 
-    missing = {key for key in NSE_NAMES.values() if key not in found}
-    if missing:
-        found.update(from_nse(missing))
     for key, fallback in (("BTC", from_coingecko), ("USDINR", from_er_api)):
         if key not in found:
             result = fallback()

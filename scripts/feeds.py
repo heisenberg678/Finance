@@ -24,6 +24,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import newspace_bot as bot  # noqa: E402  (shares the Gemini code and the category lists)
 
 SEEN = bot.REPO / "data" / "feeds_seen.json"
+GIFT_FILE = bot.REPO / "data" / "gift.json"
+GIFT = re.compile(r"\bgift[\s-]*nifty\b", re.I)
+MARKET = re.compile(r"\b(nifty|sensex)\b", re.I)
 
 # name shown on the site, feed address, official body?
 # PIB, Business Standard and Indian Express refuse automated readers, so they are not listed.
@@ -205,6 +208,20 @@ def pick(entries, seen, old_titles, now):
     return chosen
 
 
+def gift_headline(entries, now):
+    """The newest headline naming GIFT Nifty, or else a Nifty/Sensex story that discusses it."""
+    fresh = [e for e in entries
+             if e["when"] and timedelta(hours=-2) <= now - e["when"] <= timedelta(hours=24)]
+    for matches in (lambda e: GIFT.search(e["title"]),
+                    lambda e: MARKET.search(e["title"]) and GIFT.search(e["about"])):
+        found = [e for e in fresh if matches(e)]
+        if found:
+            e = max(found, key=lambda e: e["when"])
+            return {"headline": e["title"], "paper": e["paper"], "url": e["url"],
+                    "time": int(e["when"].timestamp())}
+    return None
+
+
 def collect(check=False):
     entries = []
     for name, url, official in SOURCES:
@@ -281,6 +298,11 @@ def main():
         sys.exit("None of the feeds answered.")
 
     now = datetime.now(bot.IST)
+    # Needs no AI, so it is saved even on a run where the AI allowance is used up.
+    gift = gift_headline(entries, now)
+    if gift and gift["time"] > load(GIFT_FILE, {}).get("time", 0):
+        bot.write_json(GIFT_FILE, gift)
+        print("GIFT Nifty headline:", gift["headline"][:90])
     old = load(bot.FEEDS, [])
     seen = load(SEEN, {})
     chosen = pick(entries, seen, [s["headline"] for s in old], now)

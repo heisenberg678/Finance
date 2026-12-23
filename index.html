@@ -91,6 +91,12 @@ a.mcard{color:inherit;text-decoration:none}
 .mcard-link .mcard-val{grid-column:2/-1;color:var(--accent-text)}
 .mcard-link:hover .mcard-val{text-decoration:underline}
 .chg-up{color:var(--up)}.chg-dn{color:var(--down)}
+.gift-news{display:block;margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--surface2);color:inherit;text-decoration:none;overflow-wrap:anywhere}
+.gift-news[hidden]{display:none}
+.gift-news b{display:block;font-size:11px;font-weight:700;color:var(--accent-text)}
+.gift-news span{display:block;font-size:13px;font-weight:600;line-height:1.45}
+.gift-news small{display:block;font-size:10.5px;color:var(--ink3)}
+.gift-news:hover span{text-decoration:underline}
 .user-greeting{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .greeting-text{font-family:'Bricolage Grotesque','Plus Jakarta Sans',sans-serif;font-size:clamp(1.15rem,2.5vw,1.5rem);font-weight:700}
 .greeting-text span{color:var(--accent-text)}
@@ -361,6 +367,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
       <div class="market-card">
         <div class="market-head"><h2>Markets</h2><span>Delayed, not second-by-second</span></div>
         <div class="market-grid" id="market-grid"></div>
+        <a class="gift-news" id="gift-news" target="_blank" rel="noopener noreferrer" hidden></a>
       </div>
     </div>
 
@@ -533,7 +540,7 @@ const INTERESTS = [
   ['Crypto', '₿', s => /\b(crypto\w*|bitcoin|blockchain)\b/i.test(words(s))],
 ];
 
-let stories = [], papers = [], feeds = [], digest = {}, market = {};
+let stories = [], papers = [], feeds = [], digest = {}, market = {}, gift = {};
 let chosen = 'All', limit = 30;
 
 // ── Saved choices (this browser only) ──
@@ -692,6 +699,18 @@ function renderDict() {
 // ── Markets ──
 function number(n, decimals) {
   return Number(n).toLocaleString('en-IN', { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+}
+// The newest GIFT Nifty headline from the news feeds. Hidden after 12 hours, so an old signal never looks current.
+function renderGiftNews() {
+  const box = $('gift-news'), url = link(gift);
+  const show = !!(url && gift.headline && gift.time && Date.now() / 1000 - gift.time < 12 * 3600);
+  box.hidden = !show;
+  if (!show) { box.removeAttribute('href'); box.innerHTML = ''; return; }
+  box.href = gift.url;
+  const when = new Date(gift.time * 1000).toLocaleString('en-IN',
+    { timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+  box.innerHTML = '<b>GIFT NIFTY IN THE NEWS</b><span>' + esc(gift.headline) + '</span>' +
+    '<small>' + esc(gift.paper) + ' · ' + esc(when) + ' IST ↗</small>';
 }
 function renderMarket() {
   const items = Object.values(market.items || {});
@@ -857,13 +876,14 @@ async function load(path, current) {
   } catch (e) { return current; }
 }
 function renderAll() {
-  [renderGreeting, renderTop, renderNews, renderSectors, renderTrends, renderActions, renderDict, renderMarket].forEach(f => f());
+  [renderGreeting, renderTop, renderNews, renderSectors, renderTrends, renderActions, renderDict, renderMarket, renderGiftNews].forEach(f => f());
 }
 let loadedAt = 0;
 async function refresh() {
   loadedAt = Date.now();
-  [papers, feeds, digest, market] = await Promise.all(
-    [load('data/news.json', papers), load('data/feeds.json', feeds), load('data/digest.json', digest), load('data/market.json', market)]);
+  [papers, feeds, digest, market, gift] = await Promise.all(
+    [load('data/news.json', papers), load('data/feeds.json', feeds), load('data/digest.json', digest), load('data/market.json', market),
+     load('data/gift.json', gift)]);
   // newest day first, so lists built from this stay in date order
   stories = papers.concat(feeds).sort((a, b) => String(b.date).localeCompare(String(a.date)) || ((b.time || 0) - (a.time || 0)));
   renderAll();
