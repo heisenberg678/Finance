@@ -6,8 +6,20 @@
   "category": "Indian Finance",
   "page": 9,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Coal washery",
+    "meaning": "A facility where coal is cleaned of impurities like dirt and rock to improve its quality."
+   },
+   {
+    "term": "Supply chain",
+    "meaning": "The network of all the individuals, organizations, resources, activities, and technology involved in the creation and sale of a product."
+   }
+  ]
  },
  {
   "headline": "US Drone Attack Kills Three Iranians in Iraq",
@@ -16,8 +28,11 @@
   "category": "World News",
   "page": 10,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "None",
+  "action": null,
+  "terms": []
  },
  {
   "headline": "Conviction Rate in Corruption Cases is Abysmally Low",
@@ -26,8 +41,16 @@
   "category": "India",
   "page": 1,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Conviction rate",
+    "meaning": "The percentage of court cases that result in a guilty verdict out of the total number of cases prosecuted."
+   }
+  ]
  },
  {
   "headline": "Illegal Metal Hoarding Frame Removed by PMC",
@@ -36,8 +59,11 @@
   "category": "India",
   "page": 2,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "None",
+  "action": null,
+  "terms": []
  },
  {
   "headline": "Smart Cameras and AI Surveillance Planned for FC Road",
@@ -46,8 +72,11 @@
   "category": "India",
   "page": 3,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "None",
+  "action": null,
+  "terms": []
  },
  {
   "headline": "PMC Sheds Choke Public Space",
@@ -56,8 +85,11 @@
   "category": "India",
   "page": 3,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "None",
+  "action": null,
+  "terms": []
  },
  {
   "headline": "Efforts to Restore Pashan Lake",
@@ -66,8 +98,11 @@
   "category": "India",
   "page": 5,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "None",
+  "action": null,
+  "terms": []
  },
  {
   "headline": "Liquor Seized and Seven Arrested Ahead of New Year",
@@ -76,8 +111,11 @@
   "category": "India",
   "page": 5,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": []
  },
  {
   "headline": "Tax Software Scam Allegations Against Innover Systems",
@@ -86,8 +124,16 @@
   "category": "India",
   "page": 5,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Financial audit",
+    "meaning": "An independent examination of the financial statements and records of a company or project to ensure accuracy and compliance."
+   }
+  ]
  },
  {
   "headline": "AAP Demands Cancellation of JICA Contract",
@@ -96,8 +142,11 @@
   "category": "India",
   "page": 6,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": []
  },
  {
   "headline": "Child Malnutrition Crisis in Pimpri-Chinchwad",
@@ -106,8 +155,11 @@
   "category": "India",
   "page": 7,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "None",
+  "action": null,
+  "terms": []
  },
  {
   "headline": "Heritage Road Controversy and Corruption Allegations",
@@ -116,8 +168,16 @@
   "category": "India",
   "page": 8,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tender",
+    "meaning": "An invitation to potential suppliers or contractors to bid on a business project or public work."
+   }
+  ]
  },
  {
   "headline": "Air Quality Slugs and Pollution Concerns in Mumbai",
@@ -126,8 +186,11 @@
   "category": "India",
   "page": 8,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "None",
+  "action": null,
+  "terms": []
  },
  {
   "headline": "Manoj Jarange-Patil Escalates Maratha Quota Protest",
@@ -136,8 +199,11 @@
   "category": "India",
   "page": 9,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "None",
+  "action": null,
+  "terms": []
  },
  {
   "headline": "Supreme Court Commutes 2016 Kopardi Rape-Murder Sentences",
@@ -146,8 +212,11 @@
   "category": "India",
   "page": 9,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "None",
+  "action": null,
+  "terms": []
  },
  {
   "headline": "Stargazing Community in Pune Explores the Night Sky",
@@ -156,8 +225,11 @@
   "category": "Other",
   "page": 11,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "None",
+  "action": null,
+  "terms": []
  },
  {
   "headline": "The Evolution of Small Theatre Spaces in Pune",
@@ -166,8 +238,11 @@
   "category": "Other",
   "page": 11,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "None",
+  "action": null,
+  "terms": []
  },
  {
   "headline": "Fitness and Nutrition Guidance for Gym Beginners",
@@ -176,7 +251,10 @@
   "category": "Other",
   "page": 12,
   "check_figures": false,
-  "paper": "Pune Mirror ● 23‹12‹2026",
-  "date": "2026-12-23"
+  "paper": "Pune Mirror",
+  "date": "2026-12-23",
+  "sector": "None",
+  "action": null,
+  "terms": []
  }
 ]
