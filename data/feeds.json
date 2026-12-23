@@ -1,5 +1,87 @@
 [
  {
+  "headline": "Luxury Needs to Shrink or Die in New China",
+  "summary": "Louis Vuitton opened a large flagship store in Hong Kong featuring experiential concepts to attract reluctant shoppers.",
+  "why": "It illustrates changing retail strategies by global luxury brands in response to shifting consumer behavior in Asia.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/luxuryneeds-to-shrink-or-die-in-new-china-11798050902343.html",
+  "date": "2026-12-24",
+  "time": 1798050901,
+  "weight": 1,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Telangana govt., ElevenLabs ink pact for Voice AI Telugu services",
+  "summary": "The Telangana government and ElevenLabs partnered to provide Voice AI Telugu services for local startups.",
+  "why": "It promotes regional technology development and startup growth in India.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-govt-elevenlabs-ink-pact-for-voice-ai-telugu-services/article71849358.ece",
+  "date": "2026-12-24",
+  "time": 1798050734,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Voice AI",
+    "meaning": "Artificial intelligence technology that can understand and generate human speech."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Upcoming IPO: Shriram Food Industry’s public issue launch date, price band, shares listing and key details",
+  "summary": "Shriram Food Industry plans to use fresh issue proceeds from its upcoming IPO primarily to repay or prepay certain bank borrowings.",
+  "why": "Debt reduction using IPO proceeds can improve a company's balance sheet and financial health.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/ipo/upcoming-ipo-shriram-food-industry-s-public-issue-launch-date-price-band-shares-listing-and-key-details-11798047549635.html",
+  "date": "2026-12-23",
+  "time": 1798050219,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "IPO",
+   "company": "Shriram Food Industry",
+   "detail": ""
+  },
+  "terms": [
+   {
+    "term": "Fresh issue",
+    "meaning": "New shares issued by a company to the public to raise capital."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety",
+  "summary": "The National Human Rights Commission issued notices over a coal mine tragedy, seeking detailed reports within a week.",
+  "why": "Regulatory and human rights inquiries can impact compliance requirements and operational oversight in the mining sector.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/coal-mine-tragedy-nhrc-issues-notices-to-coal-ministry-west-bengal-government-ecl-cmd-dg-mines-safety/article71850259.ece",
+  "date": "2026-12-23",
+  "time": 1798048884,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Silver prices crash 37.6% in 2026: Should investors hold, exit or buy the dip?",
   "summary": "Silver prices have corrected sharply in 2026, leading experts to suggest that existing investors review their allocations.",
   "why": "It guides retail investors on how to manage their precious metal portfolios during a price slump.",
@@ -34,6 +116,23 @@
   "time": 1798047304,
   "weight": 2,
   "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "T.N. to challenge HC order on Christian reservation: Minister",
+  "summary": "The Tamil Nadu government announced plans to challenge a High Court order that declared reports on Christian reservation illegal.",
+  "why": "Legal challenges concerning state reservation policies carry significant socio-political and public policy implications.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-accuses-tvk-govt-of-forfeiting-christians-reservation-rights-dmk-to-appeal-against-madras-hc-verdict/article71848522.ece",
+  "date": "2026-12-23",
+  "time": 1798047269,
+  "weight": 2,
+  "sector": "None",
   "action": null,
   "terms": [],
   "check_figures": false
@@ -1303,6 +1402,32 @@
   "check_figures": false
  },
  {
+  "headline": "Ananya Birla’s Svatantra Microfin and Sillverton Industries end with 2% listing gains",
+  "summary": "Svatantra Microfin and Sillverton Industries recorded about 2% listing gains on their market debut.",
+  "why": "It reflects investor appetite and initial market performance for newly public microfinance institutions.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/svatantra-microfin-lists-at-2-premium-sillverton-industries-sees-tepid-start/article71847761.ece",
+  "date": "2026-12-23",
+  "time": 1798024725,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "IPO",
+   "company": "Svatantra Microfin",
+   "detail": "Listed at ₹112.10 against an IPO issue price of ₹110 on the BSE."
+  },
+  "terms": [
+   {
+    "term": "Listing gains",
+    "meaning": "The positive difference between a company's initial public offering price and its price when it starts trading on the stock exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Stock market holidays 2027 India full list: Check NSE, BSE calendar for trading and non-trading days - Download PDF",
   "summary": "BSE announced that Indian stock markets will close on 10 weekdays in 2027 for holidays, with a short Muhurat trading session planned.",
   "why": "Knowing market holiday calendars helps traders plan positions and manage settlement schedules.",
@@ -1315,6 +1440,23 @@
   "time": 1798024482,
   "weight": 1,
   "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Swaroop Agri Sciences expands into Cambodia",
+  "summary": "Swaroop Agri Sciences expanded its operations into Cambodia following successful field trials.",
+  "why": "International expansion by domestic agricultural firms can open up new revenue streams.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/swaroop-agri-sciences-expands-into-cambodia/article71848508.ece",
+  "date": "2026-12-23",
+  "time": 1798024451,
+  "weight": 2,
+  "sector": "Agriculture",
   "action": null,
   "terms": [],
   "check_figures": false
@@ -1371,6 +1513,183 @@
   "check_figures": false
  },
  {
+  "headline": "Rishikesh-Karnaprayag rail project completes 102 km of main line tunnels",
+  "summary": "The Rishikesh-Karnaprayag rail project has completed 102 kilometers of main line tunnels.",
+  "why": "Infrastructure development projects impact regional connectivity and capital expenditure tracking.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/rishikesh-karnaprayag-rail-project-completes-102-km-of-main-line-tunnels/article71848459.ece",
+  "date": "2026-12-23",
+  "time": 1798023106,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "US Markets Today: AMD stock drops 6%, still up 113% YTD; Should you buy after multibagger return in 2026? Experts advise",
+  "summary": "AMD stock experienced a daily drop while maintaining strong year-to-date gains driven by AI infrastructure demand.",
+  "why": "Global semiconductor performance influences technology sector valuations worldwide.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-amd-stock-drops-6-still-up-113-ytd-should-you-buy-after-multibagger-return-in-2026-experts-advise-11798022107089.html",
+  "date": "2026-12-23",
+  "time": 1798023069,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex today | Stock Market Highlights: Benchmarks close marginally higher as Sensex rises 0.16% and Nifty 50 gains 0.24%",
+  "summary": "Indian benchmark indices closed marginally higher with modest gains in Sensex and Nifty 50.",
+  "why": "Routine market close data helps track short-term asset price movements for investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-23rd-december-2026/article71846269.ece",
+  "date": "2026-12-23",
+  "time": 1798022900,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Nifty may rally to 29,500 by December 2027: Emkay",
+  "summary": "Emkay projected that the Nifty may rally to 29,500 by December 2027, driven primarily by earnings growth.",
+  "why": "Long-term institutional forecasts provide benchmarks for expected corporate earnings and equity market trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/nifty-may-rally-to-29500-by-december-2027-emkay/article71848380.ece",
+  "date": "2026-12-23",
+  "time": 1798022782,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Brokerage",
+    "meaning": "A firm that charges a fee to execute buy and sell orders for securities on behalf of clients."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Adani reclaims richest Indian spot in 2026 Forbes List, Ambani & Savitri Jindal follow: How rankings changed from 2025",
+  "summary": "Gautam Adani reclaimed the top spot on the 2026 Forbes India Rich List, surpassing Mukesh Ambani.",
+  "why": "Wealth rankings reflect the relative performance and market capitalization of prominent Indian business groups.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/gautam-adani-is-richest-indian-spot-in-2026-forbes-list-ambani-savitri-jindal-follow-how-rankings-changed-from-2025-11798019214265.html",
+  "date": "2026-12-23",
+  "time": 1798022683,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Oracle's $300 billion OpenAI deal faces fresh scrutiny as ChatGPT maker struggles with cash burn and revenue growth",
+  "summary": "Oracle's partnership with OpenAI faces investor scrutiny amid cash burn and revenue growth concerns for the AI startup.",
+  "why": "High-value artificial intelligence partnerships heavily impact the market valuation and risk profile of major tech firms.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html",
+  "date": "2026-12-23",
+  "time": 1798022462,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cash burn",
+    "meaning": "The rate at which a company uses up its existing cash reserves before generating positive cash flow from operations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IPO Listing Updates: Svatantra Microfin, Sillverton Industries stock ends with 2% listing gain",
+  "summary": "Svatantra Microfin and Sillverton Industries stocks ended with modest listing gains.",
+  "why": "Updates on stock debuts track immediate post-listing price performance for market participants.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/svatantra-microfin-sillverton-industries-ipo-listing-and-share-live-updates-dec-23/article71844573.ece",
+  "date": "2026-12-23",
+  "time": 1798022358,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "IPO",
+   "company": "Svatantra Microfin",
+   "detail": ""
+  },
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s home textile industry to double capex to ₹7,000 crore amid export optimism",
+  "summary": "India's home textile industry plans to double its capital expenditure amid strong export optimism.",
+  "why": "Increased capital expenditure indicates sector growth and rising manufacturing capacity driven by international demand.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/indias-home-textile-industry-to-double-capex-to-7000-crore-amid-export-optimism/article71848456.ece",
+  "date": "2026-12-23",
+  "time": 1798022358,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Capex",
+    "meaning": "Capital expenditure funds used by a company to acquire, upgrade, and maintain physical assets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Swaroop Agri Sciences sets up Cambodian subsidiary to expand Southeast Asia presence",
+  "summary": "Swaroop Agri Sciences set up a Cambodian subsidiary to build a local distribution network in Southeast Asia.",
+  "why": "Establishing overseas subsidiaries allows domestic agricultural input firms to scale operations internationally.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/swaroop-agri-sciences-sets-up-cambodian-subsidiary-to-expand-southeast-asia-presence/article71848444.ece",
+  "date": "2026-12-23",
+  "time": 1798022117,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Subsidiary",
+    "meaning": "A company controlled by a parent or holding company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Rupee dips as year-end flows, oil worries pinch",
   "summary": "The Indian rupee weakened against the US dollar, touching a three-week low amid year-end dollar demand and high oil prices. State-run banks intervened by selling dollars near specific thresholds to curb depreciation.",
   "why": "A weaker rupee makes imports like crude oil more expensive, which can fuel domestic inflation.",
@@ -1394,6 +1713,83 @@
     "meaning": "A measure of the value of the United States dollar relative to a basket of foreign currencies."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bank of Maharashtra shares: Up 50% in 2026! Stock rises 5% after long-term consolidation; do you own?",
+  "summary": "Bank of Maharashtra shares rose 5% following a long-term consolidation, bringing its year-to-date return to 50%.",
+  "why": "Strong banking sector returns highlight investor interest in public sector lenders amid solid financial growth.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/bank-of-maharashtra-shares-up-50-in-2026-stock-rises-5-after-long-term-consolidation-do-you-own-11798013630760.html",
+  "date": "2026-12-23",
+  "time": 1798021826,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Consolidation",
+    "meaning": "A period when a stock's price trades within a relatively narrow range without a clear upward or downward trend."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Shriram Food Industry to launch ₹150.5-crore IPO on December 28",
+  "summary": "Shriram Food Industry scheduled its initial public offering to raise capital through a fresh issue and promoter share sale.",
+  "why": "New IPO launches provide retail and institutional investors with fresh avenues for equity deployment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/shriram-food-industry-to-launch-1505-crore-ipo-on-december-28/article71848424.ece",
+  "date": "2026-12-23",
+  "time": 1798021596,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "IPO",
+   "company": "Shriram Food Industry",
+   "detail": "IPO size of ₹150.5 crore launching on December 28 with listing scheduled for January 4."
+  },
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Palm oil may test resistance, dip",
+  "summary": "Technical analysis suggests that palm oil prices may test resistance levels and dip.",
+  "why": "Palm oil price trends impact import costs for edible oil refiners and consumer goods companies in India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/palm-oil-may-test-resistance-dip/article64677691.ece",
+  "date": "2026-12-23",
+  "time": 1798020990,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Rashtriya Chemicals & Fertilizers (Rs 65.8): BUY",
+  "summary": "Rashtriya Chemicals & Fertilizers received a stock market buy recommendation at a price of Rs 65.8.",
+  "why": "Analyst recommendations help retail investors evaluate trading opportunities in state-run fertilizer companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/todays-pick/rashtriya-chemicals-ampamp-fertilizers-rs-658-buy/article64604192.ece",
+  "date": "2026-12-23",
+  "time": 1798020919,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -1423,6 +1819,71 @@
   "check_figures": false
  },
  {
+  "headline": "ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history",
+  "summary": "ICICI Bank announced its upcoming board meeting date to review Q3 financial results and nine-month performance.",
+  "why": "Earnings announcements from major private lenders serve as key indicators of economic health and credit growth.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html",
+  "date": "2026-12-23",
+  "time": 1798020371,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Results",
+   "company": "ICICI Bank",
+   "detail": "Q3 results scheduled for January 16, 2027."
+  },
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Mint Explainer: Will gold regain its shine in 2027?",
+  "summary": "A stronger US dollar, elevated bond yields, and profit-booking weighed on gold prices despite investor demand.",
+  "why": "Macroeconomic factors like bond yields and currency strength dictate the pricing dynamics of precious metals.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/gold-price-correction-dollar-us-yields-fed-rates-11798017368402.html",
+  "date": "2026-12-23",
+  "time": 1798020369,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Profit-booking",
+    "meaning": "Selling an asset that has appreciated in price to lock in realized financial gains."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "ITC Hotels shares up 45% from 52-week low; Nomura hikes target price by 17% on valuation comfort",
+  "summary": "Nomura hiked its target price for ITC Hotels following valuation comfort, while the stock traded significantly above its 52-week low.",
+  "why": "Analyst target revisions on recently demerged entities influence institutional positioning and investor sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/itc-hotels-shares-up-45-from-52-week-low-nomura-hikes-target-price-by-17-on-valuation-comfort-expansion-plan-11798019636338.html",
+  "date": "2026-12-23",
+  "time": 1798020060,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Demerged",
+    "meaning": "A corporate action where a company splits off a business unit or subsidiary to create an independent, separate company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "India's exports to FTA partners surge nearly 89% over nine years: Commerce Ministry",
   "summary": "India's exports to free trade agreement partners registered significant growth over a nine-year period according to ministry data. Shipments to these partner countries expanded over the multi-year timeframe.",
   "why": "Trade pact utilization directly affects national export volumes and external trade balances.",
@@ -1440,6 +1901,50 @@
    {
     "term": "Free Trade Agreement",
     "meaning": "A treaty between two or more countries to reduce or eliminate import tariffs and trade barriers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Up 115% in 6 months! Multibagger stock CUPID jumps as promoter Aditya Kumar Halwasiya buys 9,20,000 fresh shares",
+  "summary": "Cupid shares rebounded after promoter Aditya Kumar Halwasiya bought fresh shares to increase his stake.",
+  "why": "Promoter buying signals strong internal confidence in a company's future growth prospects.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/up-115-in-6-months-multibagger-stock-cupid-jumps-as-promoter-aditya-kumar-halwasiya-buys-9-20-000-fresh-shares-11798014575325.html",
+  "date": "2026-12-23",
+  "time": 1798017938,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "Promoter",
+    "meaning": "An individual or group that originates a company and holds a significant ownership stake in it."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Small-cap stock AGI Infra hits 20% lower circuit today, crashes 40% in two days | What's behind the plunge? Explained",
+  "summary": "Small-cap stock AGI Infra hit a 20% lower circuit, extending its two-day losses to 40%.",
+  "why": "Sharp declines in small-cap stocks highlight the higher volatility and liquidity risks present in the segment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-agi-infra-hits-20-lower-circuit-today-crashes-40-in-two-days-whats-behind-the-plunge-explained-11798016164955.html",
+  "date": "2026-12-23",
+  "time": 1798017421,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Lower circuit",
+    "meaning": "The maximum price limit down to which a stock can fall in a single trading session, triggering a halt in trading."
    }
   ],
   "check_figures": false
@@ -1878,6 +2383,116 @@
   "sector": "IT & Technology",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold holds ground ahead of US inflation data",
+  "summary": "Gold prices stabilized in Asian trading as investors awaited US inflation data.",
+  "why": "Global gold prices influence domestic bullion rates and inflation expectations in India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-ground-ahead-of-us-inflation-data/articleshow/136966961.cms",
+  "date": "2026-12-23",
+  "time": 1797991603,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Spot gold",
+    "meaning": "The current market price for immediate delivery of physical gold."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock Market Highlights: Sensex settles 134 pts higher post CAS; Nifty above 25,500; Eternal, HUL rise up to 3%",
+  "summary": "Indian benchmark indices Sensex and Nifty settled higher, with Nifty staying above 25,500.",
+  "why": "Market indices give a snapshot of overall investor sentiment and daily movements in Indian equities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-23-december-2026/liveblog/136966536.cms",
+  "date": "2026-12-23",
+  "time": 1797989714,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "The benchmark stock market index of the Bombay Stock Exchange comprising 30 large, well-established companies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bitcoin bears see more pain even after a 65% plunge from peak",
+  "summary": "Bitcoin faced continued bearish pressure and substantial capital outflows after falling significantly from its previous peak.",
+  "why": "Crypto market corrections reflect shifting risk appetite among global institutional and retail investors.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-could-see-more-pain-even-after-a-65-plunge/articleshow/136966270.cms",
+  "date": "2026-12-23",
+  "time": 1797988312,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Bearish",
+    "meaning": "Market sentiment characterized by the expectation that prices will fall."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Global Market Today: Asian stocks rise as Trump cautious on chip curbs",
+  "summary": "Asian stocks rose as Donald Trump expressed caution regarding congressional chip export restrictions.",
+  "why": "Geopolitical and trade policy statements regarding technology exports can quickly sway Asian equity markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-trump-cautious-on-chip-curbs/articleshow/136966119.cms",
+  "date": "2026-12-23",
+  "time": 1797986847,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Treasury yields",
+    "meaning": "The return an investor receives on holding US government debt securities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Mega deals to drive global M&A surge into 2027, bankers say",
+  "summary": "Global M&A value rose significantly through December, with bankers expecting dealmaking activity to remain strong into 2027.",
+  "why": "Merger and acquisition trends indicate corporate confidence and corporate restructuring activity globally.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/global-ma-boom-set-to-continue-into-2027-as-mega-deals-drive-51-trillion-surge/articleshow/136967083.cms",
+  "date": "2026-12-23",
+  "time": 1797968682,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "M&A",
+    "meaning": "Mergers and acquisitions, referring to the consolidation of companies or their major assets."
+   }
+  ],
   "check_figures": false
  },
  {
