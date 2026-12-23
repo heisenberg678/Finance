@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NEWSPACE — Every News Simplified &amp; Summarized</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <meta name="theme-color" content="#FFFFFF">
 <!-- Turn dark mode on before the page is drawn, so it does not flash white -->
@@ -184,7 +185,7 @@ nav{position:sticky;top:0;z-index:200;display:flex;flex-wrap:wrap;align-items:ce
 .ca-div{background:#D6ECFF}.ca-bonus{background:#CFF3E0}.ca-split{background:#E4E1FF}.ca-rights{background:#FFF0AE}.ca-buyback{background:#FFD9D5}
 
 /* DICTIONARY */
-.dict-search{width:100%;height:46px;padding:0 20px;border:1.5px solid var(--border2);border-radius:999px;font-size:14px;background:var(--surface);color:var(--ink);margin-bottom:14px}
+.dict-search{width:100%;height:46px;padding:0 20px;border:1.5px solid var(--border2);border-radius:999px;font-size:16px;background:var(--surface);color:var(--ink);margin-bottom:14px}
 .dict-search:focus{border-color:var(--accent-text)}
 .dc-card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:16px 20px;margin-bottom:10px;cursor:pointer}
 .dc-card:hover{border-color:var(--border2)}
@@ -213,7 +214,7 @@ footer{margin-top:24px;padding:28px;background:var(--surface);border-top:1px sol
 .modal .logo{display:block;margin-bottom:8px}
 .modal-sub{font-size:13px;color:var(--ink3);margin-bottom:20px}
 .modal-label{font-size:13px;font-weight:700;margin-bottom:8px}
-.modal-input{width:100%;padding:11px 16px;border:1.5px solid var(--border2);border-radius:14px;font-size:14px;background:var(--bg);color:var(--ink);margin-bottom:18px}
+.modal-input{width:100%;padding:11px 16px;border:1.5px solid var(--border2);border-radius:14px;font-size:16px;background:var(--bg);color:var(--ink);margin-bottom:18px}
 .modal-input:focus{border-color:var(--accent-text)}
 .interest-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:20px}
 .interest-chip{display:flex;align-items:center;gap:8px;padding:10px 12px;border:1.5px solid var(--border2);border-radius:14px;background:var(--surface);color:var(--ink2);font-size:13px;font-weight:600;text-align:left;cursor:pointer;user-select:none}
@@ -224,26 +225,95 @@ footer{margin-top:24px;padding:28px;background:var(--surface);border-top:1px sol
 .modal-btn:disabled{opacity:.45;cursor:not-allowed}
 .modal-skip{width:100%;margin-top:8px;padding:6px;background:none;border:0;color:var(--ink3);font-size:12px;font-weight:600;cursor:pointer}
 
-/* SMALLER SCREENS */
+/* BOTTOM MENU (phones only) */
+.bottom-nav,.more-sheet{display:none}
+.ca-date{display:block}
+
+/* TABLETS */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media(max-width:1040px){
   nav{padding:10px 14px}
   .theme-btn{margin-left:auto}
-  .nav-tabs{order:3;flex-basis:100%}
+  .nav-tabs{order:3;flex-basis:100%;justify-content:space-between}
   .nav-tabs>:first-child{margin-left:0}
+  .nav-tab .wide{display:none}
 }
 @media(max-width:900px){
   .story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+/* here the market card drops under the headline, so the prices become tiles */
+@media(max-width:890px){
+  .market-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .mcard{display:flex;flex-wrap:wrap;align-content:flex-start;align-items:baseline;column-gap:8px;padding:10px 12px;border:0;border-radius:14px;background:var(--surface2)}
+  .mcard-label,.asof{flex-basis:100%}
+  .mcard-val{font-size:16px}
+}
 @media(max-width:760px){
   #news-list,.credit-wrap{grid-template-columns:minmax(0,1fr)}
 }
+
+/* PHONES */
+@media(max-width:720px){
+  body{padding-bottom:66px}
+  nav{padding-top:8px;padding-bottom:8px}
+  nav .nav-tabs{display:none}
+  .bottom-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;position:fixed;left:0;right:0;bottom:0;z-index:300;padding:6px;background:var(--surface);border-top:1px solid var(--border)}
+  .bnav-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;border:0;border-radius:14px;background:none;color:var(--ink3);font-size:11px;font-weight:700;cursor:pointer}
+  .bnav-item.active{background:var(--accent-soft);color:var(--accent-text)}
+  .more-sheet:not([hidden]){display:flex;flex-direction:column;gap:4px;position:fixed;right:8px;bottom:74px;z-index:301;min-width:230px;padding:8px;background:var(--surface);border:1px solid var(--border2);border-radius:20px;box-shadow:0 12px 40px rgba(0,0,0,.28)}
+  .more-sheet button{min-height:46px;padding:0 14px;border:0;border-radius:12px;background:none;color:var(--ink);font-size:14px;font-weight:600;text-align:left;cursor:pointer}
+  .more-sheet button.active{background:var(--accent-soft);color:var(--accent-text)}
+  :root[data-theme="dark"] .more-sheet{background:var(--surface2)}
+}
 @media(max-width:620px){
-  .section{padding:16px 14px}
+  .section{padding:14px}
+  .top-row{gap:12px;margin-bottom:18px}
+  .hero{gap:12px;padding:20px;border-radius:22px}
+  .hero-title{font-size:clamp(1.75rem,8.4vw,2.3rem)}
+  .hero-quote{font-size:12px}
+  .market-card{padding:14px;border-radius:22px}
+  .market-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mcard-chg{flex-basis:100%}
+  .user-greeting{margin-bottom:18px}
+  .section-hdr h2{font-size:22px}
   .story-grid,.two-up{grid-template-columns:minmax(0,1fr)}
   .story-grid .featured{grid-column:auto}
-  .hero{padding:24px 22px;border-radius:22px}
-  .market-card{border-radius:22px}
-  .ncard{padding:18px;border-radius:20px}
+  .ncard{padding:16px;border-radius:20px}
+  .gift-card{margin-top:22px;padding:18px}
+  .gift-card>div:last-child{width:100%}
+  .gift-link{display:block;text-align:center}
+  .note{font-size:12px}
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:12px -14px;padding:0 14px}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex-shrink:0}
+  /* corporate actions: one card per company instead of a sideways table */
+  .ca-wrap{overflow:visible;background:none;border:0}
+  .ca-table,.ca-table tbody,.ca-table tr,.ca-table td{display:block}
+  .ca-table thead{display:none}
+  .ca-table tr{margin-bottom:10px;padding:14px 16px;background:var(--surface);border:1px solid var(--border);border-radius:18px}
+  .ca-table td{padding:3px 0;border:0}
+  .ca-table tr:has(.empty){padding:0;background:none;border:0}
+  .ca-co{font-size:15px}
+  .ca-sym{white-space:normal}
+  .ca-date{display:inline}
+  .ca-date::before{content:' · '}
+  .modal-overlay{align-items:flex-end;padding:0}
+  .modal{max-width:none;max-height:92vh;max-height:92dvh;padding:24px 18px 16px;border-radius:26px 26px 0 0}
+}
+
+/* TOUCH SCREENS: bigger tap areas */
+@media(pointer:coarse){
+  .nav-tab,.theme-btn,.chip,.greeting-edit,.modal-skip{min-height:44px}
+  .more,.dict-search{min-height:48px}
+  .nc-link{padding:10px 0 2px}
+  .sc-list li{margin-bottom:12px}
+  .ca-sym a{display:inline-block;padding:6px 0}
+}
+/* a phone held sideways: let the header scroll away */
+@media(max-height:500px) and (orientation:landscape){
+  nav{position:static}
+  .hero{gap:10px;padding:18px 24px}
+  .hero-title{font-size:2rem}
 }
 </style>
 </head>
@@ -257,7 +327,7 @@ footer{margin-top:24px;padding:28px;background:var(--surface);border-top:1px sol
     <button type="button" class="nav-tab" data-page="news">News Feed</button>
     <button type="button" class="nav-tab" data-page="sectors">Sectors</button>
     <button type="button" class="nav-tab" data-page="trends">Trends</button>
-    <button type="button" class="nav-tab" data-page="cycles">Market &amp; Credit Cycles</button>
+    <button type="button" class="nav-tab" data-page="cycles"><span class="wide">Market &amp; Credit </span>Cycles</button>
     <button type="button" class="nav-tab" data-page="corporate">Corporate Actions</button>
     <button type="button" class="nav-tab" data-page="dictionary">Dictionary</button>
   </div>
@@ -404,6 +474,20 @@ footer{margin-top:24px;padding:28px;background:var(--surface);border-top:1px sol
   </div>
 </footer>
 
+<!-- PHONE MENU -->
+<div class="bottom-nav" role="navigation" aria-label="Sections">
+  <button type="button" class="bnav-item active" data-go="dashboard"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Home</span></button>
+  <button type="button" class="bnav-item" data-go="news"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>News</span></button>
+  <button type="button" class="bnav-item" data-go="sectors"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-8M12 20V5M19 20v-11"/></svg><span>Sectors</span></button>
+  <button type="button" class="bnav-item" data-go="trends"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span>Trends</span></button>
+  <button type="button" class="bnav-item" id="more-btn" aria-expanded="false" aria-controls="more-sheet"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3.6"/></svg><span>More</span></button>
+</div>
+<div class="more-sheet" id="more-sheet" hidden>
+  <button type="button" data-go="cycles">Market &amp; Credit Cycles</button>
+  <button type="button" data-go="corporate">Corporate Actions</button>
+  <button type="button" data-go="dictionary">Dictionary</button>
+</div>
+
 <!-- WELCOME SCREEN -->
 <div class="modal-overlay hidden" id="modal-overlay">
   <form class="modal" id="profile-form">
@@ -488,8 +572,10 @@ function renderNews() {
   const tabs = ['All', ...CATEGORIES.filter(c => stories.some(s => s.category === c))];
   if (stories.some(s => s.official)) tabs.push('Official');
   if (!tabs.includes(chosen)) chosen = 'All';
-  $('news-chips').innerHTML = stories.length ? tabs.map(t =>
+  const row = $('news-chips'), scrolled = row.scrollLeft;
+  row.innerHTML = stories.length ? tabs.map(t =>
     '<button type="button" class="chip' + (t === chosen ? ' on' : '') + '" data-chip="' + esc(t) + '">' + esc(t) + '</button>').join('') : '';
+  row.scrollLeft = scrolled;
   const list = stories.filter(s => chosen === 'All' || (chosen === 'Official' ? s.official : s.category === chosen));
   let left = limit, out = '';
   dates().forEach(day => {
@@ -552,7 +638,7 @@ function renderActions() {
     rows.map(s => '<tr><td><div class="ca-co">' + esc(s.action.company) + '</div></td>' +
       '<td><span class="ca-badge ' + (ACTION_STYLE[s.action.type] || 'ca-div') + '">' + esc(s.action.type) + '</span></td>' +
       '<td>' + esc(s.action.detail || s.headline) + '</td>' +
-      '<td class="ca-sym">' + anchor(link(s), esc(s.paper)) + '<br>' + esc(niceDate(s.date)) + '</td></tr>').join('') + '</tbody>'
+      '<td class="ca-sym">' + anchor(link(s), esc(s.paper)) + '<span class="ca-date">' + esc(niceDate(s.date)) + '</span></td></tr>').join('') + '</tbody>'
     : '<tbody><tr><td>' + empty('No corporate actions in the news of the last 3 days.') + '</td></tr></tbody>';
 }
 
@@ -701,13 +787,21 @@ $('theme-btn').addEventListener('click', () => {
 paintThemeButton();
 
 // ── Tabs ──
+function setMore(open) {
+  $('more-sheet').hidden = !open;
+  $('more-btn').setAttribute('aria-expanded', open);
+}
 function show(page) {
   if (!$('page-' + page)) return;
   document.querySelectorAll('.nav-tab').forEach(t => t.classList.toggle('active', t.dataset.page === page));
+  document.querySelectorAll('.bnav-item[data-go], .more-sheet button').forEach(b => b.classList.toggle('active', b.dataset.go === page));
+  $('more-btn').classList.toggle('active', !!document.querySelector('.more-sheet [data-go="' + page + '"]'));
   document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + page));
   window.scrollTo(0, 0);
 }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMore(false); });
 document.addEventListener('click', e => {
+  setMore(!!e.target.closest('#more-btn') && $('more-sheet').hidden);
   const chip = e.target.closest('[data-chip]');
   if (chip) { chosen = chip.dataset.chip; limit = 30; renderNews(); }
   if (e.target.closest('#show-more')) { limit += 30; renderNews(); }
@@ -732,7 +826,9 @@ async function load(path, current) {
 function renderAll() {
   [renderGreeting, renderTop, renderNews, renderSectors, renderTrends, renderActions, renderDict, renderMarket].forEach(f => f());
 }
+let loadedAt = 0;
 async function refresh() {
+  loadedAt = Date.now();
   [papers, feeds, digest, market] = await Promise.all(
     [load('data/news.json', papers), load('data/feeds.json', feeds), load('data/digest.json', digest), load('data/market.json', market)]);
   // newest day first, so lists built from this stay in date order
@@ -744,7 +840,8 @@ renderCycles();
 show(location.hash.slice(1));
 if (!profile && !stored('ns_skipped')) openWelcome();
 refresh();
-setInterval(refresh, 5 * 60 * 1000);
+setInterval(() => { if (!document.hidden) refresh(); }, 5 * 60 * 1000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - loadedAt > 5 * 60 * 1000) refresh(); });
 })();
 </script>
 </body>
