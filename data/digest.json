@@ -1,17 +1,22 @@
 {
  "date": "2026-12-23",
+ "time": 1798047807,
  "themes": [
   {
-   "title": "Indian Markets and Regulatory Updates",
-   "text": "The Indian stock market and financial regulators have introduced several key changes, including SEBI approving the removal of additional disclosure norms for foreign portfolio investors and expanding investment choices for clearing corporations to include gilt funds and PSU bonds. Additionally, new GST bills and upcoming amendments aim to lower compliance costs and business disputes. These regulatory shifts directly impact market liquidity, compliance structures, and investment strategies for Indian finance students to monitor."
+   "title": "Equity Markets and Regulatory Actions",
+   "text": "Foreign portfolio investors poured a record amount into Indian equities in November. Meanwhile, SEBI approved the removal of additional disclosure norms for FPIs and eased SME IPO regulations."
   },
   {
-   "title": "Corporate Funding, Mergers, and Earnings",
-   "text": "Indian tech funding reached 11.9 billion dollars in 2026, driven heavily by data centre and digital lending sectors, while major corporations continued strategic acquisitions and leadership shifts. L&T agreed to take full ownership of two power equipment joint ventures by buying Mitsubishi's remaining stake for 661.5 crore rupees, and TVS appointed a new CEO for Norton Motorcycles. These transactions illustrate ongoing capital deployment and corporate restructuring trends across domestic and global industries."
+   "title": "Corporate Mergers, Acquisitions, and Investments",
+   "text": "Larsen and Toubro will acquire Mitsubishi's remaining 49% stakes in two power equipment joint ventures. Additionally, Abu Dhabi's International Holding Company subsidiary IRH will invest 1.25 billion dollars in Essar Group's energy business."
   },
   {
-   "title": "Macroeconomic Trends, Currency, and Commodity Pressures",
-   "text": "The Indian rupee touched a three-week low against the US dollar amid year-end dollar demand and high oil prices, while Indian government bonds rose and yields fell as crude oil prices eased. Meanwhile, state-run banks intervened by selling dollars near specific thresholds to curb depreciation. These currency movements and commodity price fluctuations highlight the delicate balance of macroeconomic factors affecting India's financial landscape."
+   "title": "Tax Policy and Ease of Doing Business",
+   "text": "Finance Minister Nirmala Sitharaman announced new GST Bills and upcoming legal amendments designed to reduce compliance costs and eliminate certain tax officer powers. These changes are intended to ease doing business and foster taxpayer trust."
+  },
+  {
+   "title": "Currency and Commodity Market Movements",
+   "text": "The Indian rupee weakened against the US dollar amid year-end dollar demand and high oil prices, while state-run banks intervened to curb depreciation. Concurrently, oil prices slipped slightly following comments from Donald Trump."
   }
  ]
 }

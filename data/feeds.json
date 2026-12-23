@@ -1,5 +1,61 @@
 [
  {
+  "headline": "Silver prices crash 37.6% in 2026: Should investors hold, exit or buy the dip?",
+  "summary": "Silver prices have corrected sharply in 2026, leading experts to suggest that existing investors review their allocations.",
+  "why": "It guides retail investors on how to manage their precious metal portfolios during a price slump.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/commodities/silver-prices-crash-37-6-in-2026-should-investors-hold-exit-or-buy-the-dip-11798046263739.html",
+  "date": "2026-12-23",
+  "time": 1798047349,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "correction",
+    "meaning": "A drop of 10 percent or more in the price of an asset from its recent peak."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Who is Anil Soni? NTPC veteran takes charge of Group Company as CEO of Ayana Renewable Power",
+  "summary": "Anil Soni has taken charge as CEO of Ayana Renewable Power, as public-sector energy firms increase clean energy investments.",
+  "why": "Leadership changes in major clean energy firms reflect India's broader corporate push into renewables.",
+  "category": "India",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/who-is-anil-soni-ntpc-veteran-takes-charge-of-group-company-as-ceo-of-ayana-renewable-power-11798042441878.html",
+  "date": "2026-12-23",
+  "time": 1798047304,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Hyundai Motor India's engineering arm gets 408 acres in Telangana, weeks after ₹8,250 crore R&D centre launch",
+  "summary": "Hyundai Motor India's engineering arm received 408 acres in Telangana following an R&D centre launch.",
+  "why": "Large land allotments signal manufacturing expansion and long-term capital expenditure by automakers.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/hyundai-motor-indias-engineering-arm-gets-408-acres-in-telangana-weeks-after-rs-8-250-crore-r-d-centre-launch-11798044128619.html",
+  "date": "2026-12-23",
+  "time": 1798047005,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "GST Bills will reduce compliance costs, further ease of doing business: Sitharaman",
   "summary": "Finance Minister Nirmala Sitharaman stated that new GST Bills will reduce compliance costs and eliminate certain tax officer powers to ease doing business.",
   "why": "Changes to tax laws and compliance thresholds directly reduce operational friction and legal risks for businesses.",
@@ -87,6 +143,84 @@
   "check_figures": false
  },
  {
+  "headline": "Anbumani chairs meeting of OBC MPs urging Centre to implement OBC reservations in private sector, judiciary",
+  "summary": "OBC MPs held a meeting urging the Centre to implement reservations in the private sector and judiciary.",
+  "why": "Pushes for private sector job quotas could significantly impact corporate hiring policies if enacted.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-chairs-meeting-of-obc-mps-urging-centre-to-implement-obc-reservations-in-private-sector-judiciary/article71849924.ece",
+  "date": "2026-12-23",
+  "time": 1798045373,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Bitter times for Chittoorsugarcane growers as fields shrink, mills close down",
+  "summary": "Sugarcane cultivation acreage in Chittoor dropped significantly over fifteen years, leading many growers to shift crops.",
+  "why": "Shrinking crop acreage impacts regional sugar mill operations and rural farmer livelihoods.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/sugarcane-fields-shrink-as-mills-close-farmers-switch-crops-in-chittoor-district/article71848690.ece",
+  "date": "2026-12-23",
+  "time": 1798045331,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "acreage",
+    "meaning": "The total land area planted with a specific crop."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Government eases FDI disclosure norms for investors linked to land-border countries",
+  "summary": "The government eased FDI disclosure norms for qualifying investors linked to land-border countries.",
+  "why": "Relaxing foreign investment rules can simplify cross-border capital flows and encourage international funding.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/government-eases-fdi-disclosure-norms-for-investors-linked-to-land-border-countries/article71850178.ece",
+  "date": "2026-12-23",
+  "time": 1798045289,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "foreign direct investment",
+    "meaning": "An investment made by a company or individual in one country into business interests located in another country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SFI criticises PPP model for government medical colleges",
+  "summary": "A student body criticized the PPP model for government medical colleges and demanded full government funding.",
+  "why": "Public-private partnerships in education shape public infrastructure costs and student access.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/sfi-criticises-ppp-model-for-government-medical-colleges/article71849845.ece",
+  "date": "2026-12-23",
+  "time": 1798044973,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "SEBI chief calls for evidence-led regulation, stronger AI safeguards in financial markets",
   "summary": "The SEBI chief advocated for evidence-led regulation and enhanced artificial intelligence safeguards in financial markets during a speech at the India Finance Conference.",
   "why": "Regulatory priorities signal upcoming compliance changes and technological adaptations for market participants.",
@@ -106,6 +240,40 @@
     "meaning": "Making regulatory policies based on empirical data and research rather than assumptions."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Water storage in major reservoirs across India nearly 22% below normal levels | Data",
+  "summary": "Water storage in major Indian reservoirs is below normal levels, with southern states seeing steeper drops.",
+  "why": "Low reservoir levels threaten agricultural irrigation, crop yields, and hydroelectric power generation.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/data/water-storage-in-major-reservoirs-across-india-nearly-22-below-normal-levels-data/article71846436.ece",
+  "date": "2026-12-23",
+  "time": 1798044800,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Drought casts a long shadow on Karnataka’s energy sector in 2026",
+  "summary": "A failed monsoon caused hydropower generation to decline in Karnataka, prompting increased coal procurement and power outages.",
+  "why": "Drought-induced power shifts increase state fiscal burdens and affect industrial electricity supply.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka//article71845134.ece",
+  "date": "2026-12-23",
+  "time": 1798044698,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -778,6 +946,23 @@
   "check_figures": false
  },
  {
+  "headline": "Broker’s Call: Archean Chemical (Buy)",
+  "summary": "SBI Securities issued a buy call for Archean Chemical.",
+  "why": "Brokerage recommendations influence short-term trading decisions for retail investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/brokers-call-archean-chemical-buy/article71848494.ece",
+  "date": "2026-12-23",
+  "time": 1798032833,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "India bonds climb as oil slide sparks bargain buying",
   "summary": "Indian government bonds rose and yields fell as a decline in crude oil prices encouraged buying and liquidity remained in a deficit.",
   "why": "Lower bond yields reduce borrowing costs for the government and corporate sector while indicating shifts in investor risk appetite.",
@@ -800,6 +985,23 @@
   "check_figures": false
  },
  {
+  "headline": "Broker’s Call: Jubilant Ingrevia (Long)",
+  "summary": "Equirus Securities released a long recommendation for Jubilant Ingrevia.",
+  "why": "Broker reports offer market participants expert perspectives on stock potential.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/brokers-call-jubilant-ingrevia-long/article71848631.ece",
+  "date": "2026-12-23",
+  "time": 1798032357,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "US Market Live Updates: US stocks steady after inflation data reinforces Fed rate hike outlook",
   "summary": "US stock markets remained steady following inflation data that reinforced expectations of future Federal Reserve rate hikes.",
   "why": "Global inflation trends and monetary policy expectations guide international investment flows.",
@@ -812,6 +1014,66 @@
   "time": 1798032109,
   "weight": 2,
   "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Fertilizer stocks increased by more than 27% in FY27, says FM Sitharaman",
+  "summary": "Finance Minister Sitharaman stated that fertilizer stocks rose over 27 percent in FY27 alongside secured urea supplies.",
+  "why": "Fertilizer availability and stock performance are vital indicators for agricultural productivity and rural economic health.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/fertilizer-stocks-increased-by-more-than-27-in-fy27-says-fm-sitharaman/article71849034.ece",
+  "date": "2026-12-23",
+  "time": 1798032102,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Tata AIA launches Global Leaders Fund",
+  "summary": "Tata AIA launched a new fund opportunity called the Global Leaders Fund.",
+  "why": "New fund offers provide investors with additional portfolio diversification avenues.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/tata-aia-launches-global-leaders-fund/article71848651.ece",
+  "date": "2026-12-23",
+  "time": 1798032022,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "IPO",
+   "company": "Tata AIA",
+   "detail": "New Fund Opportunity runs Dec 24–31 at NAV ₹10 effective Dec 31"
+  },
+  "terms": [
+   {
+    "term": "net asset value",
+    "meaning": "The per-share value of a fund's assets minus its liabilities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Allana expands poultry business with new Bihar unit, plans to launch consumer brand",
+  "summary": "Allana is expanding its poultry business with a greenfield plant in Bihar and plans to launch a consumer brand.",
+  "why": "Corporate capital expenditure in eastern India boosts local manufacturing and regional supply chains.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/allana-expands-poultry-business-with-new-bihar-unit-plans-to-launch-consumer-brand/article71848954.ece",
+  "date": "2026-12-23",
+  "time": 1798031991,
+  "weight": 2,
+  "sector": "FMCG & Retail",
   "action": null,
   "terms": [],
   "check_figures": false
@@ -842,6 +1104,75 @@
    {
     "term": "Record Date",
     "meaning": "The cutoff date established by a company to determine which shareholders are eligible to receive a dividend."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock up 25550% in 5 years; Bonus share, interim dividend announced: What shareholders should know",
+  "summary": "Shukra Medtech's board recommended a 1:1 bonus issue and an interim dividend, alongside an increase in authorised share capital.",
+  "why": "Corporate actions like bonus issues and dividends alter share liquidity and reward long-term investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-up-25550-in-5-years-bonus-share-interim-dividend-announced-what-shareholders-should-know-11798027409014.html",
+  "date": "2026-12-23",
+  "time": 1798030102,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": {
+   "type": "Bonus",
+   "company": "Shukra Medtech",
+   "detail": "1:1 bonus issue, interim dividend of ₹0.50 per share, authorised capital increased from ₹49 crore to ₹100 crore"
+  },
+  "terms": [
+   {
+    "term": "bonus issue",
+    "meaning": "Free additional shares given to existing shareholders in proportion to their current holdings."
+   },
+   {
+    "term": "interim dividend",
+    "meaning": "A dividend payout distributed to shareholders before the company's annual financial statements are finalized."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Nifty prediction for tomorrow, December 24: Bulls eye 26,000, but this crucial level could spoil the party; check levels",
+  "summary": "Traders are watching crucial resistance and support levels as Nifty aims for the 26,000 mark following a recovery.",
+  "why": "Index levels dictate intraday trading strategies and options pricing for market participants.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-24-bulls-eye-26000-but-this-crucial-level-could-spoil-the-party-check-levels-11798028682107.html",
+  "date": "2026-12-23",
+  "time": 1798029990,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Groww crosses 5-crore demat account mark, captures 20.48% of India’s total",
+  "summary": "Groww crossed the 5-crore demat account milestone, capturing a significant share of India's total accounts.",
+  "why": "Rising demat account numbers signal expanding retail investor participation in the stock market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/groww-crosses-5-crore-demat-account-mark-captures-2048-of-indias-total/article71848797.ece",
+  "date": "2026-12-23",
+  "time": 1798029730,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "demat account",
+    "meaning": "An account used in India to hold shares and securities in electronic format."
    }
   ],
   "check_figures": false
@@ -896,6 +1227,147 @@
     "meaning": "When a private company sells shares to the public for the first time to raise capital."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Chemical stock under ₹200: Shalimar Paints denies ED raid rumours; multibagger stock soars 227% from 52-week low",
+  "summary": "Shalimar Paints denied rumors of enforcement raids while its subsidiaries secured export and concrete contracts.",
+  "why": "New contract wins support company revenues while clarifying rumors prevents unfounded stock volatility.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/chemical-stock-under-rs-200-shalimar-paints-denies-ed-raid-rumours-multibagger-stock-soars-227-from-52-week-low-11798027132485.html",
+  "date": "2026-12-23",
+  "time": 1798028199,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "ACME Green Hydrogen withdraws ₹52,474-crore Thoothukudi project; surrenders 220 acres to VOC Port Authority",
+  "summary": "ACME Green Hydrogen withdrew a massive project and surrendered land to the VOC Port Authority.",
+  "why": "Cancellation of large capital projects affects regional clean energy targets and infrastructure development.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/acme-green-hydrogen-withdraws-52474-crore-thoothukudi-project-surrenders-220-acres-to-voc-port-authority/article71848372.ece",
+  "date": "2026-12-23",
+  "time": 1798026297,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Ahilyanagar tops Maharashtra’s drought-hit districts; 5 districts account for 31% of affected farmers",
+  "summary": "Ahilyanagar topped Maharashtra's drought-hit districts, with a few districts accounting for a large share of affected farmers.",
+  "why": "Severe agricultural droughts require governmental relief packages that can impact state fiscal deficits.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/ahilyanagar-tops-maharashtras-drought-hit-districts-5-districts-account-for-31-of-affected-farmers/article71847797.ece",
+  "date": "2026-12-23",
+  "time": 1798026047,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "FPIs pour record ₹1.56-lakh crore into Indian equities in November",
+  "summary": "Foreign portfolio investors poured a record amount into Indian equities in November while domestic investors turned net sellers.",
+  "why": "Shifts in FPI capital flows dictate market liquidity, currency strength, and large-cap stock momentum.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/fpis-pour-record-156-lakh-crore-into-indian-equities-in-november/article71848532.ece",
+  "date": "2026-12-23",
+  "time": 1798025405,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "foreign portfolio investors",
+    "meaning": "Investors who buy securities and other financial assets abroad, without taking direct control of the underlying businesses."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock market holidays 2027 India full list: Check NSE, BSE calendar for trading and non-trading days - Download PDF",
+  "summary": "BSE announced that Indian stock markets will close on 10 weekdays in 2027 for holidays, with a short Muhurat trading session planned.",
+  "why": "Knowing market holiday calendars helps traders plan positions and manage settlement schedules.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-holidays-2027-india-full-list-check-nse-bse-calendar-for-trading-and-non-trading-days-download-pdf-11798022426062.html",
+  "date": "2026-12-23",
+  "time": 1798024482,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Instability is new normal, N Chandrasekaran says in letter to Tata employees for NY 2027; flags AI-driven cyber threat",
+  "summary": "Tata chairman N Chandrasekaran warned employees of rising AI-driven cyber threats and ongoing global instability.",
+  "why": "Corporate warnings on cybersecurity highlight critical operational risks for large enterprises.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/instability-is-new-normal-n-chandrasekaran-says-in-letter-to-tata-employees-for-ny-2027-flags-ai-driven-cyber-threat-11798023164852.html",
+  "date": "2026-12-23",
+  "time": 1798024216,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Stocks to buy tomorrow, December 24: SBI Securities picks Groww, SJS Enterprises; check target prices",
+  "summary": "SBI Securities recommended Groww and SJS Enterprises as short-term stock picks.",
+  "why": "Broker stock picks provide actionable trading ideas for retail investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-tomorrow-december-24-sbi-securities-picks-groww-sjs-enterprises-check-target-prices-11798023932573.html",
+  "date": "2026-12-23",
+  "time": 1798024173,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Nifty 50 prediction December 2027: Bull case target 32500; Emkay overweight on financials, consumer discretionary",
+  "summary": "Emkay Global predicted a significant bull-case upside for the Nifty 50 by December 2027, favoring financials and consumer discretionary sectors.",
+  "why": "Brokerage long-term targets offer institutional sentiment clues for equity allocation.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html",
+  "date": "2026-12-23",
+  "time": 1798023579,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -1179,6 +1651,141 @@
   "check_figures": false
  },
  {
+  "headline": "India bonds boxed in; oil spike adds to caution",
+  "summary": "Indian government bonds traded narrowly as rising oil prices and inflation concerns influenced market sentiment.",
+  "why": "Crude oil spikes and bond yields directly affect borrowing costs and central bank interest rate decisions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-boxed-in-oil-spike-adds-to-caution/articleshow/136969738.cms",
+  "date": "2026-12-23",
+  "time": 1798001355,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "liquidity deficit",
+    "meaning": "A situation where the banking system has less cash available than needed to meet statutory or operational requirements."
+   },
+   {
+    "term": "yield",
+    "meaning": "The annual return earned on a bond, expressed as a percentage of its current price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India's trade deals could put $6.6 billion more on the export map: ICRA",
+  "summary": "ICRA estimates that new trade agreements could lift five Indian export sectors by USD 6.6 billion above normal growth by FY2031.",
+  "why": "Trade deals boost sectoral growth, creating investment and employment opportunities in export-oriented industries.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-trade-deals-could-put-6-6-billion-more-on-the-export-map-icra/articleshow/136969634.cms",
+  "date": "2026-12-23",
+  "time": 1798001338,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "duties",
+    "meaning": "Taxes collected on imported goods by customs authorities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Multibagger stocks: Sensex, Nifty down 3% but these 10 stocks rallied up to 430% in 2026. Do you own any?",
+  "summary": "Several listed companies delivered strong gains in 2026 despite benchmark indices falling 3 percent.",
+  "why": "Identifying stocks that buck broader market trends helps investors spot resilient sectors during downturns.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibagger-stocks-sensex-nifty-down-3-but-these-10-stocks-rallied-up-to-430-in-2026-do-you-own-any/slideshow/136969638.cms",
+  "date": "2026-12-23",
+  "time": 1798000118,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "multibagger",
+    "meaning": "A stock that gives returns several times its initial investment cost."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tata Capital eyes dollar debt sale in 2027, bankers say",
+  "summary": "Tata Capital is considering a dollar debt sale in 2027 if funding costs ease.",
+  "why": "Large non-banking financial companies tapping international debt markets influences domestic credit availability and interest rate trends.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/tata-capital-eyes-dollar-debt-sale-in-2027-bankers-say/articleshow/136969208.cms",
+  "date": "2026-12-23",
+  "time": 1797999774,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Fund raise",
+   "company": "Tata Capital",
+   "detail": "$500 million sale planned for 2027; program limit raised to $3 billion"
+  },
+  "terms": [
+   {
+    "term": "hedging",
+    "meaning": "An investment strategy used to minimize the risk of financial loss from adverse price fluctuations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Brainbees Solutions among 8 stocks that closed below VWAP",
+  "summary": "Brainbees Solutions was among eight stocks that closed below their volume-weighted average price.",
+  "why": "Closing below VWAP is viewed by traders as a sign of intraday selling pressure.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/brainbees-solutions-among-8-stocks-that-closed-below-vwap/slideshow/136968634.cms",
+  "date": "2026-12-23",
+  "time": 1797997397,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "volume-weighted average price",
+    "meaning": "The average price a stock has traded at throughout the day, based on both volume and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Voltas among 5 Nifty500 stocks flashing RSI Trending Up signal",
+  "summary": "Voltas flashed a trending up signal on its Relative Strength Index indicator.",
+  "why": "Technical momentum indicators help traders identify potential trend continuations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/voltas-among-5-nifty500-stocks-flashing-rsi-trending-up-signal/slideshow/136968514.cms",
+  "date": "2026-12-23",
+  "time": 1797997037,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Money Market Operations as on December 22, 2026",
   "summary": "The RBI reported money market operations data, showing total volumes, weighted average rates, and liquidity adjustment facility transactions.",
   "why": "Money market statistics show the immediate cost of funds for banks and overall banking system liquidity conditions.",
@@ -1198,6 +1805,79 @@
     "meaning": "A tool used by the central bank to manage short-term liquidity in the banking system."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Negative Breakout: These 7 stocks closed below their 200-DMAs",
+  "summary": "Seven Nifty500 stocks closed below their 200-day moving averages.",
+  "why": "Breaking below the 200-DMA is watched by technical analysts as a potential sign of long-term bearish momentum.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/136967853.cms",
+  "date": "2026-12-23",
+  "time": 1797994618,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "moving average",
+    "meaning": "A calculation used to analyze data points by creating a series of averages of different subsets of the full data set."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Dollar steadies near 21-month high as US inflation test looms",
+  "summary": "The US dollar held near a 21-month peak as markets anticipated inflation figures and Federal Reserve cues.",
+  "why": "A strengthening dollar influences emerging market currency depreciation and foreign capital outflows.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-steadies-near-21-month-high-as-us-inflation-test-looms/articleshow/136967023.cms",
+  "date": "2026-12-23",
+  "time": 1797991775,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Oil prices fall slightly after Trump says no Iran attack plan",
+  "summary": "Oil prices slipped after comments from Donald Trump eased concerns of a direct attack on Iran.",
+  "why": "Geopolitical tensions in the Middle East drive crude price volatility, directly impacting import bills and inflation.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/articleshow/136967003.cms",
+  "date": "2026-12-23",
+  "time": 1797991684,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Nvidia to overhaul compliance, says CEO Jensen Huang",
+  "summary": "Nvidia announced plans to overhaul its compliance and security measures under board oversight to address export-control issues.",
+  "why": "Stricter compliance measures by global tech giants impact global supply chains and regulatory alignment.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-to-overhaul-compliance-says-ceo-jensen-huang/articleshow/136966904.cms",
+  "date": "2026-12-23",
+  "time": 1797991676,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
