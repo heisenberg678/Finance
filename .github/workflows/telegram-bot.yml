@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: newspace-telegram-bot
+  group: newspace-news      # shared with the news feeds job
   cancel-in-progress: false
 
 jobs:

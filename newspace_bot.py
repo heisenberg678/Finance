@@ -27,6 +27,7 @@ import requests
 REPO = Path(__file__).resolve().parent
 STORE = REPO / "data" / "news.json"       # the website reads this
 DIGEST = REPO / "data" / "digest.json"    # ...and this, for the day's themes
+FEEDS = REPO / "data" / "feeds.json"      # news from publishers' feeds (scripts/feeds.py)
 STATE = Path(os.environ.get("RUNNER_TEMP") or tempfile.gettempdir()) / "newspace_state.json"
 
 
@@ -135,7 +136,7 @@ DIGEST_SCHEMA = {
     },
 }
 
-THEMES_PROMPT = """These are news stories from today's Indian newspapers, for a finance student.
+THEMES_PROMPT = """These are today's news stories for a finance student in India.
 Write the 3 to 5 main themes. For each give a short title and 2 or 3 simple sentences on what is
 happening and why it matters. Put themes about money, business and markets first, if there are any.
 Use only facts in the stories. Never add facts or figures.
@@ -480,12 +481,30 @@ def add_details(items, models, deadline):
 
 def themes_for(items, models):
     day = max(s["date"] for s in items)
-    todays = [s for s in items if s["date"] == day][:80]
-    found = ask_gemini([{"text": THEMES_PROMPT + "\n\n" + as_text(todays)}], THEMES_SCHEMA, models, False,
+    todays = [s for s in items if s["date"] == day]
+    todays.sort(key=lambda s: -s.get("weight", 2))  # the most important first
+    found = ask_gemini([{"text": THEMES_PROMPT + "\n\n" + as_text(todays[:80])}], THEMES_SCHEMA, models, False,
                        "writing the themes")
     themes = [{"title": str(t["title"]).strip()[:100], "text": str(t["text"]).strip()[:600]}
               for t in found if isinstance(t, dict) and t.get("title") and t.get("text")][:5]
     return {"date": day, "themes": themes}
+
+
+def all_stories(items):
+    """Newspaper stories plus the ones collected from feeds."""
+    try:
+        return items + json.loads(FEEDS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return items
+
+
+def refresh_themes(models, items=None):
+    """Write the day's themes again from everything on the site."""
+    stories = all_stories(load_store() if items is None else items)
+    if not stories:
+        return False
+    write_json(DIGEST, themes_for(stories, models))
+    return True
 
 
 def themes_date():
@@ -511,10 +530,9 @@ def update_website_files(items, new_stories, cleared, models, deadline):
         # Extras only: if Gemini can't do them now, the stories are still published.
         try:
             add_details(items, models, deadline)
-            stale = new_stories or themes_date() != max(s["date"] for s in items)
+            stale = new_stories or (themes_date() or "") < max(s["date"] for s in items)
             if stale and time.monotonic() <= deadline:
-                write_json(DIGEST, themes_for(items, models))
-                changed = True
+                changed = refresh_themes(models, items) or changed
         except (TryLater, NeedSmaller, BadSetup) as problem:
             print("  extras will be tried next run:", type(problem).__name__, clean(problem)[:150])
         except Exception as error:

@@ -1,0 +1,55 @@
+name: NEWSPACE News Feeds
+
+on:
+  workflow_dispatch:        # gives you the "Run workflow" button
+    inputs:
+      check_only:
+        description: "Only test which feeds answer"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# Shared with the Telegram bot, so the two never write the same files at once.
+concurrency:
+  group: newspace-news
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      PYTHONUNBUFFERED: "1"
+      MINUTES_PER_RUN: "20"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install tools
+        run: pip install --quiet "pymupdf>=1.24.3,<2" "requests>=2.31,<3"
+
+      - name: Collect and explain the news
+        id: feeds
+        run: python scripts/feeds.py ${{ inputs.check_only && '--check' || '' }}
+
+      - name: Put the stories on the website
+        if: steps.feeds.outputs.changed == 'true'
+        run: |
+          git config user.name "NEWSPACE Bot"
+          git config user.email "bot@newspace.app"
+          git add -A data
+          git diff --cached --quiet && exit 0
+          git commit -m "News feeds: $(TZ=Asia/Kolkata date +'%d %b %Y %H:%M IST')"
+          for attempt in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1
