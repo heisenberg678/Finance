@@ -226,7 +226,7 @@ footer{margin-top:24px;padding:28px;background:var(--surface);border-top:1px sol
 .modal-skip{width:100%;margin-top:8px;padding:6px;background:none;border:0;color:var(--ink3);font-size:12px;font-weight:600;cursor:pointer}
 
 /* BOTTOM MENU (phones only) */
-.bottom-nav,.more-sheet{display:none}
+.bottom-nav{display:none}
 .ca-date{display:block}
 
 /* TABLETS */
@@ -247,6 +247,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .mcard{display:flex;flex-wrap:wrap;align-content:flex-start;align-items:baseline;column-gap:8px;padding:10px 12px;border:0;border-radius:14px;background:var(--surface2)}
   .mcard-label,.asof{flex-basis:100%}
   .mcard-val{font-size:16px}
+  .market-grid .mcard:last-child:nth-child(3n+1){grid-column:1/-1}
 }
 @media(max-width:760px){
   #news-list,.credit-wrap{grid-template-columns:minmax(0,1fr)}
@@ -254,16 +255,21 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 
 /* PHONES */
 @media(max-width:720px){
-  body{padding-bottom:66px}
+  body{padding-bottom:72px}
   nav{padding-top:8px;padding-bottom:8px}
   nav .nav-tabs{display:none}
-  .bottom-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;position:fixed;left:0;right:0;bottom:0;z-index:300;padding:6px;background:var(--surface);border-top:1px solid var(--border)}
-  .bnav-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;border:0;border-radius:14px;background:none;color:var(--ink3);font-size:11px;font-weight:700;cursor:pointer}
+  .bottom-nav{display:block;position:fixed;left:0;right:0;bottom:0;z-index:300;padding:11px 0 6px;background:var(--surface);border-top:1px solid var(--border)}
+  .bnav-scroll{position:relative;display:flex;gap:2px;padding:0 6px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+  .bnav-scroll::-webkit-scrollbar{display:none}
+  /* five and a bit fit on a phone, so the half-seen one shows there is more */
+  .bnav-item{flex:1 0 calc((100% - 10px) / 5.4);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;padding:0 2px;border:0;border-radius:14px;background:none;color:var(--ink3);font-size:11px;font-weight:700;cursor:pointer}
   .bnav-item.active{background:var(--accent-soft);color:var(--accent-text)}
-  .more-sheet:not([hidden]){display:flex;flex-direction:column;gap:4px;position:fixed;right:8px;bottom:74px;z-index:301;min-width:230px;padding:8px;background:var(--surface);border:1px solid var(--border2);border-radius:20px;box-shadow:0 12px 40px rgba(0,0,0,.28)}
-  .more-sheet button{min-height:46px;padding:0 14px;border:0;border-radius:12px;background:none;color:var(--ink);font-size:14px;font-weight:600;text-align:left;cursor:pointer}
-  .more-sheet button.active{background:var(--accent-soft);color:var(--accent-text)}
-  :root[data-theme="dark"] .more-sheet{background:var(--surface2)}
+  .bnav-track{position:absolute;top:4px;left:50%;width:44px;height:4px;margin-left:-22px;border-radius:4px;background:var(--border2);overflow:hidden}
+  .bnav-track[hidden]{display:none}
+  .bnav-track span{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--accent-text)}
+}
+@media(min-width:520px) and (max-width:720px){
+  .bnav-item{flex-basis:0}
 }
 @media(max-width:620px){
   .section{padding:14px}
@@ -274,6 +280,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .market-card{padding:14px;border-radius:22px}
   .market-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .mcard-chg{flex-basis:100%;text-align:left}
+  .market-grid .mcard:last-child:nth-child(3n+1){grid-column:auto}
+  .market-grid .mcard:last-child:nth-child(odd){grid-column:1/-1}
   .user-greeting{margin-bottom:18px}
   .section-hdr h2{font-size:22px}
   .story-grid,.two-up{grid-template-columns:minmax(0,1fr)}
@@ -476,16 +484,16 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 
 <!-- PHONE MENU -->
 <div class="bottom-nav" role="navigation" aria-label="Sections">
+  <div class="bnav-track" id="bnav-track" aria-hidden="true" hidden><span id="bnav-thumb"></span></div>
+  <div class="bnav-scroll" id="bnav-scroll">
   <button type="button" class="bnav-item active" data-go="dashboard"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Home</span></button>
   <button type="button" class="bnav-item" data-go="news"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>News</span></button>
   <button type="button" class="bnav-item" data-go="sectors"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-8M12 20V5M19 20v-11"/></svg><span>Sectors</span></button>
   <button type="button" class="bnav-item" data-go="trends"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span>Trends</span></button>
-  <button type="button" class="bnav-item" id="more-btn" aria-expanded="false" aria-controls="more-sheet"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3.6"/></svg><span>More</span></button>
-</div>
-<div class="more-sheet" id="more-sheet" hidden>
-  <button type="button" data-go="cycles">Market &amp; Credit Cycles</button>
-  <button type="button" data-go="corporate">Corporate Actions</button>
-  <button type="button" data-go="dictionary">Dictionary</button>
+  <button type="button" class="bnav-item" data-go="cycles"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-4L4 9"/><path d="M4 4v5h5"/><path d="M4 13a8 8 0 0 0 14 4l2-2"/><path d="M20 20v-5h-5"/></svg><span>Cycles</span></button>
+  <button type="button" class="bnav-item" data-go="corporate"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg><span>Corporate</span></button>
+  <button type="button" class="bnav-item" data-go="dictionary"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19V5a2 2 0 0 1 2-2h12v14H7a2 2 0 0 0-2 2a2 2 0 0 0 2 2h12v-4"/><path d="M9 7h6"/></svg><span>Dictionary</span></button>
+  </div>
 </div>
 
 <!-- WELCOME SCREEN -->
@@ -787,21 +795,41 @@ $('theme-btn').addEventListener('click', () => {
 paintThemeButton();
 
 // ── Tabs ──
-function setMore(open) {
-  $('more-sheet').hidden = !open;
-  $('more-btn').setAttribute('aria-expanded', open);
+// the phone menu slides sideways; the small bar above it shows where you are along it
+const bar = $('bnav-scroll');
+function paintSlider() {
+  const all = bar.scrollWidth, seen = bar.clientWidth;
+  $('bnav-track').hidden = all <= seen + 1;
+  if (all) {
+    $('bnav-thumb').style.width = seen / all * 100 + '%';
+    $('bnav-thumb').style.left = bar.scrollLeft / all * 100 + '%';
+  }
 }
+function revealTab() {
+  const tab = bar.querySelector('.bnav-item.active');
+  if (!tab) return;
+  const peek = 32;   // leave a bit of the next one in sight
+  const from = tab.offsetLeft - peek, to = tab.offsetLeft + tab.offsetWidth + peek - bar.clientWidth;
+  if (bar.scrollLeft > from) bar.scrollLeft = from;
+  else if (bar.scrollLeft < to) bar.scrollLeft = to;
+  paintSlider();
+}
+bar.addEventListener('scroll', paintSlider, { passive: true });
+bar.addEventListener('wheel', e => {   // a mouse wheel slides it too
+  if (Math.abs(e.deltaY) <= Math.abs(e.deltaX) || bar.scrollWidth <= bar.clientWidth) return;
+  bar.scrollLeft += e.deltaY;
+  e.preventDefault();
+}, { passive: false });
+window.addEventListener('resize', revealTab);
 function show(page) {
   if (!$('page-' + page)) return;
   document.querySelectorAll('.nav-tab').forEach(t => t.classList.toggle('active', t.dataset.page === page));
-  document.querySelectorAll('.bnav-item[data-go], .more-sheet button').forEach(b => b.classList.toggle('active', b.dataset.go === page));
-  $('more-btn').classList.toggle('active', !!document.querySelector('.more-sheet [data-go="' + page + '"]'));
+  document.querySelectorAll('.bnav-item').forEach(b => b.classList.toggle('active', b.dataset.go === page));
+  revealTab();
   document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + page));
   window.scrollTo(0, 0);
 }
-document.addEventListener('keydown', e => { if (e.key === 'Escape') setMore(false); });
 document.addEventListener('click', e => {
-  setMore(!!e.target.closest('#more-btn') && $('more-sheet').hidden);
   const chip = e.target.closest('[data-chip]');
   if (chip) { chosen = chip.dataset.chip; limit = 30; renderNews(); }
   if (e.target.closest('#show-more')) { limit += 30; renderNews(); }
@@ -838,6 +866,7 @@ async function refresh() {
 
 renderCycles();
 show(location.hash.slice(1));
+revealTab();
 if (!profile && !stored('ns_skipped')) openWelcome();
 refresh();
 setInterval(() => { if (!document.hidden) refresh(); }, 5 * 60 * 1000);

@@ -20,6 +20,7 @@ ITEMS = [
     ("BANKNIFTY", "NIFTY BANK", "^NSEBANK", "", 2),
     ("NIFTYIT", "NIFTY IT", "^CNXIT", "", 2),
     ("USDINR", "USD / INR", "INR=X", "₹", 2),
+    ("CRUDE", "BRENT CRUDE", "BZ=F", "$", 2),   # dollars per barrel
     ("BTC", "BITCOIN", "BTC-USD", "$", 0),
 ]
 NSE_NAMES = {"NIFTY 50": "NIFTY", "NIFTY BANK": "BANKNIFTY", "NIFTY IT": "NIFTYIT"}
