@@ -273,6 +273,13 @@ nav{position:sticky;top:0;z-index:200;background:rgba(250,250,249,0.96);backdrop
 .day-head{font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--ink4);margin:18px 0 8px}
 .note{font-size:12px;color:#166534;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;padding:10px 14px;margin-bottom:4px}
 .empty{grid-column:1/-1;padding:2rem 1rem;text-align:center;color:var(--ink3);font-size:13px;border:1px dashed var(--border2);border-radius:var(--radius)}
+.nc-title a{color:inherit;text-decoration:none}
+.nc-title a:hover{color:var(--accent)}
+.nc-link{display:inline-block;margin-top:9px;font-size:12px;font-weight:600;color:var(--accent);text-decoration:none}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 2px}
+.chip{padding:6px 12px;border-radius:20px;border:1px solid var(--border2);background:var(--surface);color:var(--ink2);font:500 12px 'Inter',sans-serif;cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.sc-list a{color:inherit;text-decoration:none}
 .more{width:100%;padding:10px;border:1px solid var(--border2);border-radius:var(--radius-sm);background:var(--surface);color:var(--accent);font:600 13px 'Inter',sans-serif;cursor:pointer}
 .asof{font-size:10px;color:var(--ink4);margin-top:6px}
 .sc-count{font-size:11px;color:var(--ink4);white-space:nowrap}
@@ -316,7 +323,7 @@ nav{position:sticky;top:0;z-index:200;background:rgba(250,250,249,0.96);backdrop
 <div id="page-dashboard" class="page active">
   <div class="section">
     <div class="hero">
-      <div class="hero-badge">Made from the day's newspapers</div>
+      <div class="hero-badge">Made from the day's news</div>
       <div class="hero-title">Every News<br><span>Simplified &amp; Summarized.</span></div>
       <div class="hero-quote">"An investment in knowledge pays the best interest." — Benjamin Franklin</div>
       <div id="dash-date"></div>
@@ -367,7 +374,8 @@ nav{position:sticky;top:0;z-index:200;background:rgba(250,250,249,0.96);backdrop
 <!-- NEWS -->
 <div id="page-news" class="page">
   <div class="section">
-    <div class="note">Summaries are written by AI from the day's newspapers and can be wrong. Check the paper before relying on a figure.</div>
+    <div class="note">Short notes are written by AI from news feeds, official releases and newspapers, and can be wrong. Open the full article before relying on a figure.</div>
+    <div class="chips" id="news-chips"></div>
     <div id="news-list"></div>
   </div>
 </div>
@@ -377,7 +385,7 @@ nav{position:sticky;top:0;z-index:200;background:rgba(250,250,249,0.96);backdrop
   <div class="section">
     <div class="section-hdr">
       <div class="section-hdr-left"><h2>Sectors in the news</h2></div>
-      <span class="section-hdr-right">From the last 3 days of papers</span>
+      <span class="section-hdr-right">From the last 3 days of news</span>
     </div>
     <div class="sector-grid" id="sector-grid"></div>
   </div>
@@ -414,7 +422,7 @@ nav{position:sticky;top:0;z-index:200;background:rgba(250,250,249,0.96);backdrop
   <div class="section">
     <div class="section-hdr">
       <div class="section-hdr-left"><h2>Corporate actions</h2></div>
-      <span class="section-hdr-right">From the newspapers</span>
+      <span class="section-hdr-right">From the last 3 days of news</span>
     </div>
     <div class="ca-wrap"><table class="ca-table" id="ca-table"></table></div>
   </div>
@@ -439,7 +447,7 @@ nav{position:sticky;top:0;z-index:200;background:rgba(250,250,249,0.96);backdrop
       <div style="font-size:12px;">Every News Simplified &amp; Summarized</div>
     </div>
     <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-top:1.25rem;">
-      <div style="font-size:12px;">AI summaries are for educational purposes only. Always verify before making financial decisions.</div>
+      <div style="font-size:12px;">AI summaries are for educational purposes only. Always verify before making financial decisions. Headlines belong to their publishers.</div>
       <div style="font-size:12px;display:flex;align-items:center;gap:6px;">Designed &amp; built by
         <span style="color:#93c5fd;font-weight:600;font-size:13px;">Sarthak Hiwale</span>
       </div>
@@ -484,7 +492,8 @@ const INTERESTS = [
   ['Crypto', '₿', s => /\b(crypto\w*|bitcoin|blockchain)\b/i.test(words(s))],
 ];
 
-let stories = [], digest = {}, market = {};
+let stories = [], papers = [], feeds = [], digest = {}, market = {};
+let chosen = 'All', limit = 30;
 
 // ── Saved choices (this browser only) ──
 function readProfile() {
@@ -500,7 +509,10 @@ let profile = readProfile();
 
 const isMine = s => !!profile && INTERESTS.some(i => profile.interests.includes(i[0]) && i[2](s));
 const rank = s => { const n = CATEGORIES.indexOf(s.category); return n < 0 ? CATEGORIES.length : n; };
-const byInterest = (a, b) => (isMine(b) - isMine(a)) || (rank(a) - rank(b));
+const byInterest = (a, b) => (isMine(b) - isMine(a)) || ((b.weight || 2) - (a.weight || 2)) || (rank(a) - rank(b)) || ((b.time || 0) - (a.time || 0));
+const link = s => /^https?:\/\//i.test(s.url || '') ? esc(s.url) : '';
+const anchor = (url, text) => url ? '<a href="' + url + '" target="_blank" rel="noopener noreferrer">' + text + '</a>' : text;
+const clock = t => new Date(t * 1000).toLocaleTimeString('en-IN', { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit' });
 const dates = () => [...new Set(stories.map(s => s.date))].sort().reverse();
 
 function niceDate(iso) {
@@ -510,30 +522,44 @@ function niceDate(iso) {
 
 // ── News ──
 function card(s) {
+  const url = link(s);
   return '<article class="ncard">' +
     '<div class="nc-meta"><span class="tag ' + (TAGS[rank(s)] || 'tag-f') + '">' + esc(s.category) + '</span>' +
-    '<span class="nc-source">' + esc(s.paper) + ' · page ' + esc(s.page) + '</span>' +
+    '<span class="nc-source">' + esc(s.paper) + (s.page ? ' · page ' + esc(s.page) : s.time ? ' · ' + esc(clock(s.time)) : '') + '</span>' +
     (isMine(s) ? '<span class="nc-mine">★ Your topic</span>' : '') + '</div>' +
-    '<div class="nc-title">' + esc(s.headline) + '</div>' +
+    '<div class="nc-title">' + anchor(url, esc(s.headline)) + '</div>' +
     '<div class="nc-full">' + esc(s.summary) + '</div>' +
     (s.why ? '<div class="nc-why">📌 ' + esc(s.why) + '</div>' : '') +
-    (s.check_figures ? '<div class="nc-warn">⚠ Check the figures against the paper.</div>' : '') +
+    (s.check_figures ? '<div class="nc-warn">⚠ Check the figures against the source.</div>' : '') +
+    (url ? '<a class="nc-link" href="' + url + '" target="_blank" rel="noopener noreferrer">Read the full article at ' + esc(s.paper) + ' →</a>' : '') +
     '</article>';
 }
 
 function renderNews() {
-  $('news-list').innerHTML = stories.length ? dates().map(day => {
-    const list = stories.filter(s => s.date === day).sort(byInterest);
-    return '<div class="day-head">' + esc(niceDate(day)) + ' · ' + list.length + ' stories</div>' + list.map(card).join('');
-  }).join('') : empty('No stories yet. They appear after the next newspaper is read.');
+  const tabs = ['All', ...CATEGORIES.filter(c => stories.some(s => s.category === c))];
+  if (stories.some(s => s.official)) tabs.push('Official');
+  if (!tabs.includes(chosen)) chosen = 'All';
+  $('news-chips').innerHTML = stories.length ? tabs.map(t =>
+    '<button type="button" class="chip' + (t === chosen ? ' on' : '') + '" data-chip="' + esc(t) + '">' + esc(t) + '</button>').join('') : '';
+  const list = stories.filter(s => chosen === 'All' || (chosen === 'Official' ? s.official : s.category === chosen));
+  let left = limit, out = '';
+  dates().forEach(day => {
+    const today = list.filter(s => s.date === day).sort(byInterest);
+    if (!today.length || left <= 0) return;
+    out += '<div class="day-head">' + esc(niceDate(day)) + ' · ' + today.length + ' stories</div>' + today.slice(0, left).map(card).join('');
+    left -= today.length;
+  });
+  if (list.length > limit) out += '<button type="button" class="more" id="show-more">Show more (' + (list.length - limit) + ' left)</button>';
+  $('news-list').innerHTML = out || empty('No stories yet. They appear after the next update.');
 }
 
 function renderTop() {
-  const day = dates()[0];
-  $('top-date').textContent = day ? 'From papers read on ' + niceDate(day) : '';
-  if (!day) { $('top-stories').innerHTML = empty('Top stories appear after the next newspaper is read.'); return; }
-  const list = stories.filter(s => s.date === day).sort(byInterest);
-  $('top-stories').innerHTML = list.slice(0, 5).map(card).join('') +
+  const days = dates();
+  if (!days.length) { $('top-date').textContent = ''; $('top-stories').innerHTML = empty('Top stories appear after the next update.'); return; }
+  let list = stories.filter(s => s.date === days[0]);
+  if (list.length < 8 && days[1]) list = list.concat(stories.filter(s => s.date === days[1]));
+  $('top-date').textContent = 'Latest news, ' + niceDate(days[0]);
+  $('top-stories').innerHTML = list.sort(byInterest).slice(0, 5).map(card).join('') +
     '<button type="button" class="more" data-go="news">See all ' + stories.length + ' stories →</button>';
 }
 
@@ -546,31 +572,38 @@ function renderSectors() {
     const list = groups[name];
     return '<div class="sc-card"><div class="sc-top"><div class="sc-name">' + esc(name) + '</div>' +
       '<div class="sc-count">' + list.length + (list.length === 1 ? ' story' : ' stories') + '</div></div>' +
-      '<ul class="sc-list">' + list.slice(0, 4).map(s => '<li>' + esc(s.headline) + '</li>').join('') + '</ul>' +
+      '<ul class="sc-list">' + list.slice(0, 4).map(s => '<li>' + anchor(link(s), esc(s.headline)) + '</li>').join('') + '</ul>' +
       (list.length > 4 ? '<div class="sc-news">and ' + (list.length - 4) + ' more</div>' : '') + '</div>';
-  }).join('') : empty('No sector stories yet. A business newspaper fills this page best.');
+  }).join('') : empty('No sector stories yet. They appear after the next update.');
 }
 
 // ── Themes ──
 function renderTrends() {
   const themes = digest.themes || [];
-  $('themes-date').textContent = themes.length ? 'From papers read on ' + niceDate(digest.date) : '';
+  $('themes-date').textContent = themes.length ? 'News of ' + niceDate(digest.date) : '';
   $('trends-list').innerHTML = themes.length ? themes.map(t =>
     '<div class="trend-card"><div class="nc-title">' + esc(t.title) + '</div><div class="nc-full">' + esc(t.text) + '</div></div>'
-  ).join('') : empty('Themes appear after the next newspaper is read.');
+  ).join('') : empty('Themes appear after the next update.');
 }
 
 // ── Corporate actions ──
 const ACTION_STYLE = { Dividend: 'ca-div', Bonus: 'ca-bonus', Split: 'ca-split', Rights: 'ca-rights', Buyback: 'ca-buyback' };
 function renderActions() {
-  const rows = stories.filter(s => s.action);
+  const seen = new Set();
+  const rows = stories.filter(s => {
+    if (!s.action) return false;
+    const key = (s.action.company + '|' + s.action.type).toLowerCase();
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  }).slice(0, 100);
   $('ca-table').innerHTML = rows.length ?
     '<thead><tr><th>Company</th><th>Action</th><th>Details</th><th>Source</th></tr></thead><tbody>' +
     rows.map(s => '<tr><td><div class="ca-co">' + esc(s.action.company) + '</div></td>' +
       '<td><span class="ca-badge ' + (ACTION_STYLE[s.action.type] || 'ca-div') + '">' + esc(s.action.type) + '</span></td>' +
       '<td>' + esc(s.action.detail || s.headline) + '</td>' +
-      '<td class="ca-sym">' + esc(s.paper) + '<br>' + esc(niceDate(s.date)) + '</td></tr>').join('') + '</tbody>'
-    : '<tbody><tr><td>' + empty('No corporate actions in the papers read so far. Business newspapers usually carry them.') + '</td></tr></tbody>';
+      '<td class="ca-sym">' + anchor(link(s), esc(s.paper)) + '<br>' + esc(niceDate(s.date)) + '</td></tr>').join('') + '</tbody>'
+    : '<tbody><tr><td>' + empty('No corporate actions in the news of the last 3 days.') + '</td></tr></tbody>';
 }
 
 // ── Dictionary ──
@@ -598,7 +631,7 @@ function allTerms() {
     seen.add(key);
     fresh.push({ word: t.term, cat: 'From the news', simple: t.meaning, full: 'Seen in: ' + s.headline, ex: '' });
   }));
-  return fresh.concat(DICT);
+  return fresh.slice(0, 80).concat(DICT);
 }
 
 function renderDict() {
@@ -710,9 +743,12 @@ function show(page) {
   window.scrollTo(0, 0);
 }
 document.addEventListener('click', e => {
-  const link = e.target.closest('.nav-tab, [data-go]');
-  if (link) {
-    const page = link.dataset.page || link.dataset.go;
+  const chip = e.target.closest('[data-chip]');
+  if (chip) { chosen = chip.dataset.chip; limit = 30; renderNews(); }
+  if (e.target.closest('#show-more')) { limit += 30; renderNews(); }
+  const go = e.target.closest('.nav-tab, [data-go]');
+  if (go) {
+    const page = go.dataset.page || go.dataset.go;
     show(page);
     history.replaceState(null, '', '#' + page);
   }
@@ -732,8 +768,10 @@ function renderAll() {
   [renderGreeting, renderTop, renderNews, renderSectors, renderTrends, renderActions, renderDict, renderMarket].forEach(f => f());
 }
 async function refresh() {
-  [stories, digest, market] = await Promise.all(
-    [load('data/news.json', stories), load('data/digest.json', digest), load('data/market.json', market)]);
+  [papers, feeds, digest, market] = await Promise.all(
+    [load('data/news.json', papers), load('data/feeds.json', feeds), load('data/digest.json', digest), load('data/market.json', market)]);
+  // newest day first, so lists built from this stay in date order
+  stories = papers.concat(feeds).sort((a, b) => String(b.date).localeCompare(String(a.date)) || ((b.time || 0) - (a.time || 0)));
   renderAll();
 }
 

@@ -26,10 +26,10 @@ import newspace_bot as bot  # noqa: E402  (shares the Gemini code and the catego
 SEEN = bot.REPO / "data" / "feeds_seen.json"
 
 # name shown on the site, feed address, official body?
+# PIB and Business Standard refuse automated readers, so they are not listed.
 SOURCES = [
     ("RBI", "https://rbi.org.in/pressreleases_rss.xml", True),
     ("SEBI", "https://www.sebi.gov.in/sebirss.xml", True),
-    ("PIB", "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", True),
     ("Economic Times", "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms", False),
     ("Economic Times", "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms", False),
     ("Mint", "https://www.livemint.com/rss/markets", False),
@@ -42,13 +42,11 @@ SOURCES = [
     ("BusinessLine", "https://www.thehindubusinessline.com/economy/feeder/default.rss", False),
     ("Indian Express", "https://indianexpress.com/section/business/feed/", False),
     ("Indian Express", "https://indianexpress.com/section/india/feed/", False),
-    ("Business Standard", "https://www.business-standard.com/rss/markets-106.rss", False),
 ]
 # A story's link must lead back to the source it came from.
-DOMAINS = {"RBI": "rbi.org.in", "SEBI": "sebi.gov.in", "PIB": "pib.gov.in",
+DOMAINS = {"RBI": "rbi.org.in", "SEBI": "sebi.gov.in",
            "Economic Times": "indiatimes.com", "Mint": "livemint.com", "The Hindu": "thehindu.com",
-           "BusinessLine": "thehindubusinessline.com", "Indian Express": "indianexpress.com",
-           "Business Standard": "business-standard.com"}
+           "BusinessLine": "thehindubusinessline.com", "Indian Express": "indianexpress.com"}
 
 AGENT = "NEWSPACE feed reader (+https://github.com/heisenberg678/Finance)"
 MAX_NEW_PER_RUN = 80
