@@ -1,14 +1,22 @@
 {
  "date": "2026-12-24",
- "time": 1798052575,
+ "time": 1798065937,
  "themes": [
   {
-   "title": "Voice AI Partnership in Telangana",
-   "text": "The Telangana government partnered with ElevenLabs to provide Voice AI Telugu services for local startups. This collaboration aims to support regional technological development and innovation."
+   "title": "US Markets and Tech Stocks",
+   "text": "Wall Street indices ended higher led by Nvidia and technology stocks. Trading remained choppy as inflation data spurred caution among investors."
   },
   {
-   "title": "Luxury Retail Strategy in Hong Kong",
-   "text": "Louis Vuitton opened a large flagship store in Hong Kong featuring experiential concepts. This move is designed to attract reluctant shoppers in the shifting luxury market."
+   "title": "US Treasury Yields and Federal Reserve Rates",
+   "text": "US Treasury yields advanced as inflation data kept rate hike expectations intact. Meanwhile, MUFG predicts the two-year US Treasury yield will fall to 3.75 percent by the end of next year due to expected rate cuts."
+  },
+  {
+   "title": "Commodities and Trade",
+   "text": "Copper prices fell due to uncertainty regarding US chip export restrictions and mixed economic data. Arabica coffee prices surged and grain and soybean futures climbed amid dry weather forecasts in Brazil. Additionally, the United States and China agreed to extend their trade truce for six months."
+  },
+  {
+   "title": "Startups and Government Partnerships",
+   "text": "The SEBI chairman highlighted IIM Bangalore as a hub for start-ups and urged researchers to engage with regulatory bodies. The Telangana government and ElevenLabs also partnered to provide Voice AI Telugu services for local startups."
   }
  ]
 }
