@@ -1,22 +1,22 @@
 {
  "date": "2026-12-24",
- "time": 1798081584,
+ "time": 1798132342,
  "themes": [
   {
-   "title": "Indian Stock Market and Economic Trends",
-   "text": "Indian benchmark indices like Sensex and Nifty are projected to open lower before a holiday weekend, influenced by US inflation data and global market cues. Despite this, India has retained its top rank among emerging market peers as the rupee and local equities recovered from earlier losses."
+   "title": "Macroeconomic Pressures and Monetary Policy",
+   "text": "The RBI reported that headline consumer price inflation has remained above its upper tolerance level for a second straight month, with price pressures broadening across states. Persistent inflation data and US economic reports have raised expectations of further interest rate hikes, impacting global and domestic markets."
   },
   {
-   "title": "US Markets and Global Tech Stocks",
-   "text": "US stock indices closed higher, led by gains in major technology and AI-linked stocks such as Nvidia amid a Santa rally. However, persistent US inflation data also reinforced expectations of Federal Reserve rate hikes and caused some trade choppiness."
+   "title": "Indian Financial Markets and Currency Movements",
+   "text": "The Indian rupee recorded its sharpest weekly fall in sixteen weeks, pressured by firm oil prices, corporate outflows, and a stronger dollar. Indian government bonds also posted their first weekly loss in three weeks amid rising oil prices and fiscal concerns, while domestic indices faced a muted start."
   },
   {
-   "title": "Global Commodities and Energy Markets",
-   "text": "Crude oil prices fell after political leaders ruled out immediate military action against Iran, easing supply concerns. Meanwhile, gold prices edged lower due to inflation data, and agricultural commodities like Arabica coffee surged due to weather forecasts in Brazil."
+   "title": "Corporate Developments and Regulatory Actions",
+   "text": "SEBI stated it may oust Sundaram-Clayton's company secretary for allegedly breaching listing rules and proposed extending automated trading restrictions to cover all unpublished price-sensitive information events. Meanwhile, corporate updates include Cyient DLM lowering its revenue growth forecast due to supply chain disruptions and institutional selling by GQG Partners."
   },
   {
-   "title": "Corporate Mergers and International Trade",
-   "text": "Naveen Jindal made a financial bid to acquire a bankrupt steel mill in Romania, while the United States and China agreed to extend their trade truce for another six months. Additionally, several corporate developments and executive changes were announced across various sectors."
+   "title": "Global Markets and Technology Stocks",
+   "text": "Wall Street indices ended higher led by Nvidia and technology stocks, even as choppy trading persisted due to cautious inflation data. Global markets also reacted to an extended six-month trade truce between the United States and China."
   }
  ]
 }
