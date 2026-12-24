@@ -531,7 +531,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
       <button class="modal-skip" id="login-back" type="button">Change email or send a new code</button>
     </form>
     <p class="login-msg" id="login-msg" role="alert" hidden></p>
-    <p class="login-note">We save your email address to manage your login and send your codes. Check your spam folder if a code doesn't arrive.</p>
+    <p class="login-note">We save your email address to manage your login and send your codes, plus your name and interests if you add them. Check your spam folder if a code doesn't arrive.</p>
   </div>
 </div>
 
@@ -539,7 +539,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 <div class="modal-overlay hidden" id="modal-overlay">
   <form class="modal" id="profile-form">
     <div class="logo">newspace<span>.</span></div>
-    <div class="modal-sub">Personalise your experience in 30 seconds</div>
+    <div class="modal-sub">Personalise your experience in 30 seconds. Your name and interests are saved with your account.</div>
     <div class="modal-label">What is your name?</div>
     <input class="modal-input" id="modal-name" type="text" placeholder="Your name" maxlength="30" autocomplete="given-name" />
     <div class="modal-label">What interests you? (optional)</div>
@@ -580,7 +580,7 @@ function readProfile() {
   try {
     const p = JSON.parse(localStorage.getItem('ns_profile'));
     if (!p || !p.name) return null;
-    return { name: String(p.name), interests: (p.interests || []).map(i => (i && i.label) || i) };
+    return { name: String(p.name), interests: (p.interests || []).map(i => (i && i.label) || i), saved: p.saved };
   } catch (e) { return null; }
 }
 function store(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
@@ -831,6 +831,7 @@ $('profile-form').addEventListener('submit', e => {
   store('ns_profile', JSON.stringify(profile));
   closeWelcome();
   renderAll();
+  saveProfile();
 });
 $('modal-skip').addEventListener('click', () => { store('ns_skipped', '1'); closeWelcome(); });
 $('greeting-edit').addEventListener('click', openWelcome);
@@ -857,7 +858,7 @@ function say(text, good) {
   $('login-msg').hidden = !text;
 }
 function saveSession(d) {
-  session = { refresh: d.refresh_token, email: (d.user && d.user.email) || '', expires: Date.now() + (d.expires_in || 3600) * 1000 };
+  session = { refresh: d.refresh_token, access: d.access_token, email: (d.user && d.user.email) || '', expires: Date.now() + (d.expires_in || 3600) * 1000 };
   store('ns_session', JSON.stringify(session));
 }
 function lock() {
@@ -881,13 +882,37 @@ function endSession() {
   lock();
 }
 // a signed-in visitor stays in; only a clear refusal from the service signs them out
-async function renew() {
-  if (!session || Date.now() < session.expires - 60000) return;
+async function renew(force) {
+  if (!session || (!force && Date.now() < session.expires - 60000)) return;
   try {
     const r = await auth('/token?grant_type=refresh_token', { refresh_token: session.refresh });
     if (r.ok && r.data.refresh_token) saveSession(r.data);
     else if (r.status === 400 || r.status === 401 || r.status === 403) endSession();
   } catch (e) { /* offline: try again next visit */ }
+}
+// name and interests are kept with the person's account, so they follow them to other devices
+async function saveProfile() {
+  if (!session || !profile) return;
+  if (!session.access || Date.now() >= session.expires - 60000) await renew(true);
+  if (!session || !session.access || !profile) return;
+  const sent = JSON.stringify([profile.name, profile.interests]);
+  try {
+    const reply = await fetch(AUTH_URL + '/user', {
+      method: 'PUT',
+      headers: { apikey: AUTH_KEY, Authorization: 'Bearer ' + session.access, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ data: { display_name: profile.name, name: profile.name, interests: profile.interests } }) });
+    if (reply.ok && profile) { profile.saved = sent; store('ns_profile', JSON.stringify(profile)); }
+  } catch (e) { /* offline: tried again on the next visit */ }
+}
+// on a new device, bring back what the account already has
+function useSavedProfile(user) {
+  const m = (user && user.user_metadata) || {};
+  if (typeof m.name !== 'string' || !m.name.trim()) return false;
+  const interests = (Array.isArray(m.interests) ? m.interests : []).filter(t => INTERESTS.some(i => i[0] === t));
+  profile = { name: m.name.trim().slice(0, 30), interests };
+  profile.saved = JSON.stringify([profile.name, profile.interests]);
+  store('ns_profile', JSON.stringify(profile));
+  return true;
 }
 async function busy(button, label, work) {
   const before = button.textContent;
@@ -928,7 +953,9 @@ $('code-form').addEventListener('submit', e => {
     }
     saveSession(r.data);
     unlock();
-    if (!profile && !stored('ns_skipped')) openWelcome();
+    if (useSavedProfile(r.data.user)) renderAll();
+    else if (profile) saveProfile();
+    else if (!stored('ns_skipped')) openWelcome();
   });
 });
 $('login-back').addEventListener('click', () => {
@@ -937,6 +964,10 @@ $('login-back').addEventListener('click', () => {
   say('');
 });
 $('logout').addEventListener('click', () => {
+  profile = null;
+  store('ns_profile', '');
+  store('ns_skipped', '');
+  renderAll();
   endSession();
   if (!loginOn) location.reload();
 });
@@ -1031,7 +1062,11 @@ renderCycles();
 show(location.hash.slice(1));
 revealTab();
 if (loginOn) {
-  if (session && session.refresh) { unlock(); renew(); }
+  if (session && session.refresh) {
+    unlock();
+    if (profile && profile.saved !== JSON.stringify([profile.name, profile.interests])) saveProfile();
+    else renew();
+  }
   else lock();
 }
 if ((!loginOn || session) && !profile && !stored('ns_skipped')) openWelcome();
