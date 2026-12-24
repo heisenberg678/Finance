@@ -1,5 +1,181 @@
 [
  {
+  "headline": "Oil Steadies With Little Sign of Harm to Hormuz Flows",
+  "summary": "Crude oil prices remained steady despite ongoing attacks on merchant shipping in the Strait of Hormuz.",
+  "why": "Oil price movements impact inflation and import costs for oil-dependent nations like India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/oil-steadies-with-little-sign-of-harm-to-hormuz-flows-11798142325891.html",
+  "date": "2026-12-25",
+  "time": 1798142325,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+  "summary": "Wall Street indices traded higher while the dollar dipped ahead of an expected chip crackdown by Trump.",
+  "why": "Global market trends and US currency movements affect foreign capital flows into emerging markets like India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/wall-street-higher-dollar-dips-as-trump-to-sign-chip-crackdown-11798141290077.html",
+  "date": "2026-12-25",
+  "time": 1798141289,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Arabica coffee closes down after setting eight-week high",
+  "summary": "Arabica coffee prices closed down after reaching an eight-week high.",
+  "why": "Commodity price fluctuations affect input costs for consumer goods companies and agricultural inflation.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/arabica-coffee-closes-down-after-setting-eight-week-high-11798141226456.html",
+  "date": "2026-12-25",
+  "time": 1798141225,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+  "summary": "The US dollar headed for its best year since 2022 driven by Federal Reserve rate expectations.",
+  "why": "A stronger US dollar typically puts depreciation pressure on emerging market currencies like the Indian rupee.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html",
+  "date": "2026-12-25",
+  "time": 1798138609,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Federal Reserve",
+    "meaning": "The central banking system of the United States that sets monetary policy."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Carlyle-backed Quest Global files for $1.2 billion IPO",
+  "summary": "Carlyle-backed Quest Global filed draft papers for a 1.2 billion dollar initial public offering comprising fresh shares and an offer for sale.",
+  "why": "Large IPOs absorb market liquidity and provide investment opportunities for public market investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
+  "date": "2026-12-25",
+  "time": 1798137867,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "IPO",
+   "company": "Quest Global",
+   "detail": "Up to Rs 10,766 crore or 1.2 billion dollars"
+  },
+  "terms": [
+   {
+    "term": "Initial Public Offering",
+    "meaning": "When a private company sells shares to the public for the first time to raise capital."
+   },
+   {
+    "term": "Offer for Sale",
+    "meaning": "A mechanism where existing shareholders sell their shares to the public in an IPO."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Nvidia chip smuggling to China: Singapore to charge Megaspeed over criminal proceeds",
+  "summary": "Singapore authorities are charging Megaspeed under legislation governing proceeds from serious crimes related to Nvidia chip smuggling.",
+  "why": "Cross-border tech smuggling crackdowns affect global supply chains and regulatory compliance for logistics firms.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/nvidia-chip-smuggling-to-china-singapore-to-charge-megaspeed-over-criminal-proceeds-11798134307359.html",
+  "date": "2026-12-24",
+  "time": 1798135031,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom?",
+  "summary": "India is projected to account for a quarter of global IPO listings in 2026 amid broad-based fundraising growth.",
+  "why": "A booming domestic primary market signals strong domestic liquidity and confidence among entrepreneurs and investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/ipo-listings-in-2026-india-account-for-25-of-global-market-debut-what-is-fuelling-the-country-s-public-issue-boom-11798132431672.html",
+  "date": "2026-12-24",
+  "time": 1798134725,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Shoffr boardroom battle: EV cab startup co-founder moves NCLT, alleges financial lapses— what we know",
+  "summary": "An electric vehicle cab startup co-founder filed a petition before the NCLT alleging financial lapses and minority shareholder oppression.",
+  "why": "Boardroom disputes in startups highlight corporate governance challenges and shareholder rights issues.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/shoffr-boardroom-battle-ev-cab-startup-co-founder-moves-nclt-alleges-financial-lapses-what-we-know-11798131942333.html",
+  "date": "2026-12-24",
+  "time": 1798134306,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "National Company Law Tribunal",
+    "meaning": "A quasi-judicial body in India that handles corporate civil disputes arising under the Companies Act."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Oracle layoffs: What co-CEO Mike Sicilia said about AI, retraining and hiring as reports of 40,000+ job cuts go viral",
+  "summary": "Oracle co-CEO Mike Sicilia addressed layoff reports by stating that the company prioritizes retraining existing staff before job cuts.",
+  "why": "Tech workforce trends and AI-driven restructuring impact global employment patterns and IT sector productivity.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/oracle-layoffs-what-co-ceo-mike-sicilia-said-about-ai-retraining-and-hiring-as-reports-of-40-000-job-cuts-go-viral-11798130241151.html",
+  "date": "2026-12-24",
+  "time": 1798132859,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Technology Development Board approves second cohort of 23 firms",
   "summary": "The Technology Development Board approved a second cohort of companies for funding. It has disbursed funds to numerous companies, predominantly start-ups and some listed entities.",
   "why": "It supports technological innovation and early-stage enterprise growth in the country.",
@@ -336,6 +512,54 @@
   "check_figures": false
  },
  {
+  "headline": "India approves new bilateral investment treaty model, cuts arbitration wait to one year",
+  "summary": "India approved a new bilateral investment treaty framework designed to strengthen protections and shorten dispute arbitration times.",
+  "why": "Better investment treaties can help attract foreign capital and boost economic growth.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/policy/india-approves-new-bilateral-investment-treaty-model-cuts-arbitration-wait-to-one-year/article71853830.ece",
+  "date": "2026-12-24",
+  "time": 1798128841,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Bilateral Investment Treaty",
+    "meaning": "An agreement between two countries establishing terms and conditions for private investments by nationals and companies of one state in another."
+   },
+   {
+    "term": "Foreign Direct Investment",
+    "meaning": "An investment made by a company or individual in one country into business interests located in another country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India-US interim trade agreement will provide greater tariff certainty for exports to the US, some tariff advantage: RBI Study",
+  "summary": "An RBI study noted that an India-US interim trade agreement will provide tariff certainty and advantages for Indian exports.",
+  "why": "Trade agreements can significantly boost export volumes and improve trade balances for the country.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/india-us-interim-trade-agreement-will-provide-greater-tariff-certainty-for-exports-to-the-us-some-tariff-advantage-rbi-study/article71853928.ece",
+  "date": "2026-12-24",
+  "time": 1798128161,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tariff",
+    "meaning": "A tax imposed by a government on imported goods and services from other countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
   "summary": "Xerox shares experienced a sharp surge over six trading sessions. Reports of global corporations asking employees to print critical data due to cyberattack fears, alongside heavy short interest, fueled the rally.",
   "why": "Shifts in investor sentiment regarding information security trends can rapidly alter asset valuations.",
@@ -362,6 +586,67 @@
   "check_figures": false
  },
  {
+  "headline": "Navi Mumbai airport handles 4.7 million passengers in one year",
+  "summary": "The Navi Mumbai airport handled 4.7 million passengers during its first year while expanding its destination network.",
+  "why": "Growth in aviation infrastructure indicates rising travel demand and boosts economic activity in transport and logistics.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/navi-mumbai-airport-handles-47-million-passengers-in-one-year/article71853862.ece",
+  "date": "2026-12-24",
+  "time": 1798126637,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Metal company stocks outperform Nifty on better prospects",
+  "summary": "Metal stocks outperformed the broader Nifty index which faced declines following a long winning streak.",
+  "why": "Sectoral outperformance helps investors rotate capital away from lagging sectors into stronger ones.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/metal-company-stocks-outperform-nifty-on-better-prospects/article71852433.ece",
+  "date": "2026-12-24",
+  "time": 1798126454,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Index",
+    "meaning": "A statistical measure of changes in a representative portfolio of stocks from an exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Air India to overhaul network, shift Europe flights from Delhi to Mumbai",
+  "summary": "Air India announced plans to overhaul its network by making Mumbai its second hub and shifting Europe flights there.",
+  "why": "Airline network expansions impact regional economic activity, tourism, and competitive dynamics in the aviation sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-to-overhaul-network-shift-europe-flights-from-delhi-to-mumbai/article71852659.ece",
+  "date": "2026-12-24",
+  "time": 1798126314,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Hub",
+    "meaning": "A central airport that an airline uses as a transfer point to get passengers to their destinations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Did BYD’s Ti7 copy the Land Rover Defender? Dutch court dismisses JLR lawsuit — what is the case?",
   "summary": "A Dutch court dismissed a lawsuit brought by Jaguar Land Rover regarding BYD's Ti7 model. The judge noted that another court had already blocked BYD from selling the vehicle in the European Union.",
   "why": "Intellectual property disputes impact competitive strategies among global automotive companies.",
@@ -381,6 +666,23 @@
     "meaning": "A claim or dispute brought to a court of law for adjudication."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "New Mangalore Port handles largest ever container vessel",
+  "summary": "New Mangalore Port handled its largest container vessel by capacity since its inception.",
+  "why": "Port capacity milestones reflect improvements in maritime logistics and foreign trade handling capabilities.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/new-mangalore-port-handles-largest-ever-container-vessel/article71852808.ece",
+  "date": "2026-12-24",
+  "time": 1798125705,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -436,6 +738,23 @@
   "check_figures": false
  },
  {
+  "headline": "Centre eyes over ₹35,000 cr forex savings, more than 1 lakh jobs through aircraft manufacturing push",
+  "summary": "The Indian government plans to introduce an incentive scheme for aircraft manufacturing to generate jobs and forex savings.",
+  "why": "Manufacturing incentive schemes aim to boost domestic industrial capabilities and reduce import dependency.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/centre-eyes-over-35000-cr-forex-savings-more-than-1-lakh-jobs-through-aircraft-manufacturing-push/article71853361.ece",
+  "date": "2026-12-24",
+  "time": 1798124183,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Why Donald Trump thanked Air India as airline deploys new 787-9 aircraft on Mumbai-New York route from Jan 9",
   "summary": "US President Donald Trump thanked Air India for purchasing Boeing aircraft following the airline's announcement of new Boeing 787-9 Dreamliner operations on Mumbai-New York flights.",
   "why": "Major commercial aircraft acquisitions affect international trade balances and aviation sector dynamics.",
@@ -453,6 +772,32 @@
    {
     "term": "Aircraft Fleet",
     "meaning": "The aggregate number of aircraft operated by an airline."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "ER&D firm Quest Global files papers for ₹10,766-crore IPO",
+  "summary": "Quest Global filed papers for a major IPO following the relocation of its corporate domicile from Singapore to India.",
+  "why": "Companies relocating their domicile back to India reflect growing confidence in the domestic regulatory and financial ecosystem.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/erd-firm-quest-global-files-papers-for-10766-crore-ipo/article71853593.ece",
+  "date": "2026-12-24",
+  "time": 1798123933,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "IPO",
+   "company": "Quest Global",
+   "detail": "Rs 10,766-crore IPO"
+  },
+  "terms": [
+   {
+    "term": "Domicile",
+    "meaning": "The country where a corporation is legally registered and headquartered."
    }
   ],
   "check_figures": false
@@ -484,6 +829,50 @@
   "check_figures": false
  },
  {
+  "headline": "Mahogany Singapore sells ₹186-crore stake in TVS Supply Chain Solutions through bulk deal",
+  "summary": "Mahogany Singapore sold a multi-crore stake in TVS Supply Chain Solutions through a bulk deal acquired by Pelican Portfolio Services.",
+  "why": "Bulk deals indicate portfolio rebalancing by institutional investors and can create short-term volatility in stock prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/mahogany-singapore-sells-186-crore-stake-in-tvs-supply-chain-solutions-through-bulk-deal/article71853158.ece",
+  "date": "2026-12-24",
+  "time": 1798123756,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Bulk Deal",
+    "meaning": "A trade where a large quantity of shares is bought or sold in a single transaction on the stock exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SEBI proposes wider automated trading curbs to prevent insider trading",
+  "summary": "SEBI proposed expanding automated trading curbs to cover mergers, acquisitions, and fundraisings in order to prevent insider trading.",
+  "why": "Stricter surveillance rules enhance market integrity and protect retail investors from unfair practices.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sebi-proposes-wider-automated-trading-curbs-to-prevent-insider-trading/article71853473.ece",
+  "date": "2026-12-24",
+  "time": 1798122898,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Insider Trading",
+    "meaning": "Trading of a public company's stock by individuals with access to non-public, material information about the company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What’s behind cautious stance?",
   "summary": "Cyient DLM lowered its revenue growth forecast and EBITDA margin guidance for the fiscal year due to raw material shortages and supply chain disruptions. The firm expects a recovery supported by its order backlog.",
   "why": "Downward revisions to earnings guidance can lead to negative share price adjustments and lower market confidence.",
@@ -507,6 +896,67 @@
     "meaning": "The value of orders a company has received but has not yet fulfilled or delivered."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "500% return in 5 years: BEL bags ₹1034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price",
+  "summary": "Bharat Electronics secured orders worth over a thousand crore rupees, prompting a buy rating and target price from brokerages.",
+  "why": "Consistent order inflows provide strong revenue visibility and support long-term stock valuations for defense PSUs.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/500-return-in-5-years-bel-bags-rs-1034-crore-order-in-less-than-2-weeks-buy-navratna-defence-psu-stock-target-price-11798118834522.html",
+  "date": "2026-12-24",
+  "time": 1798121145,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "Order Book",
+    "meaning": "The total value of orders a company has received from customers for goods or services to be delivered in the future."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Richest countries by 2040: These five economies set to lead the global GDP-per-capita rankings",
+  "summary": "A global economic report projected Luxembourg, Ireland, and Switzerland to lead nominal GDP per capita rankings by 2040.",
+  "why": "Long-term economic projections help investors understand structural shifts in global wealth and purchasing power.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/richest-countries-by-2040-these-five-economies-set-to-lead-the-global-gdp-per-capita-rankings-11798119032362.html",
+  "date": "2026-12-24",
+  "time": 1798120998,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Gross Domestic Product",
+    "meaning": "The total monetary value of all finished goods and services produced within a country's borders in a specific time period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US Stock Market Highlights: US stocks end higher on Christmas Eve as trade optimism lifts Wall Street",
+  "summary": "US stocks finished higher on Christmas Eve as trade optimism lifted Wall Street.",
+  "why": "Positive global cues often influence opening sentiments in Asian markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
+  "date": "2026-12-24",
+  "time": 1798119623,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -688,6 +1138,76 @@
   "check_figures": false
  },
  {
+  "headline": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
+  "summary": "Motilal Oswal expects Indian IT firms to report stable Q3 results with mixed demand and currency headwinds affecting margins.",
+  "why": "IT earnings previews help investors gauge sector performance and adjust portfolio weightings in technology stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
+  "date": "2026-12-24",
+  "time": 1798111339,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Margin",
+    "meaning": "The percentage of revenue that a company retains as profit after accounting for expenses."
+   },
+   {
+    "term": "Large-cap",
+    "meaning": "Companies with a very large market capitalization, typically the most established ones on the exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month",
+  "summary": "Tube Investments and three other BSE 200 stocks touched 52-week lows amid a broader decline in the benchmark Sensex.",
+  "why": "Stocks hitting 52-week lows signal intense selling pressure and potential value buying opportunities for investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/tube-investments-of-india-among-4-stocks-hitting-52-week-lows-slipped-up-to-10-in-a-month/slideshow/137012742.cms",
+  "date": "2026-12-24",
+  "time": 1798109506,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "52-week low",
+    "meaning": "The lowest price at which a security has traded during the past year."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "A 10 percentage point tax cut could unlock Rs 60,000 crore in government revenue",
+  "summary": "A report suggested that a 10 percentage point tax cut in regulated sectors could unlock significant government revenue by expanding formal markets.",
+  "why": "Tax policy proposals can influence future government fiscal math and corporate earnings expectations.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/finance/a-10-percentage-point-tax-cut-could-unlock-rs-60000-crore-in-government-revenue/articleshow/137011236.cms",
+  "date": "2026-12-24",
+  "time": 1798107099,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Fiscal",
+    "meaning": "Relating to government revenue, taxes, and public debt."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Government Stock - Full Auction Results",
   "summary": "The Reserve Bank published the full auction results for various government stocks and sovereign green bonds, detailing notified amounts, bids received, cut-off prices, and yields.",
   "why": "Government bond auctions determine benchmark borrowing rates for the entire economy.",
@@ -709,6 +1229,116 @@
    {
     "term": "Sovereign Green Bond",
     "meaning": "A government-issued debt instrument specifically earmarked to raise money for climate and environmental projects."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
+  "summary": "SEBI introduced a major rule reset covering FPI relief, SME IPO overhauls, and tighter market regulations.",
+  "why": "Regulatory changes by SEBI directly impact market compliance, investor protection, and ease of doing business.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
+  "date": "2026-12-24",
+  "time": 1798095843,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Foreign Portfolio Investor",
+    "meaning": "An investor who deposits money in securities and other financial assets abroad without direct control of a business."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Japan bond yields steady as government plans unchanged debt issuance",
+  "summary": "Japanese government bond yields remained stable as authorities announced plans to maintain consistent debt issuance levels.",
+  "why": "Sovereign bond yields in major economies influence global capital flows and borrowing costs worldwide.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms",
+  "date": "2026-12-24",
+  "time": 1798090658,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Yield",
+    "meaning": "The income return on an investment, such as the interest received from holding a bond."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
+  "summary": "The Indian rupee appreciated against the US dollar following a drop in crude oil prices after geopolitical tensions eased.",
+  "why": "Currency fluctuations directly affect import bills, current account deficits, and domestic fuel prices.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms",
+  "date": "2026-12-24",
+  "time": 1798089990,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Depreciation",
+    "meaning": "A decrease in the value of a currency relative to other currencies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India bonds hemmed in by debt supply, oil-led caution",
+  "summary": "Indian government bonds traded in a narrow range ahead of a scheduled debt auction and amid oil-led inflation caution.",
+  "why": "Bond yields and debt supply dynamics determine benchmark borrowing costs for the government and corporate sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
+  "date": "2026-12-24",
+  "time": 1798089517,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Liquidity",
+    "meaning": "The ease with which an asset can be converted into ready cash without affecting its market price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Why is REalloys stock surging? China rare-earth curbs trigger rally",
+  "summary": "REalloys shares surged following trade tensions and rare-earth export restrictions imposed by China.",
+  "why": "Geopolitical curbs on critical minerals create supply chain risks and speculative opportunities in alternative supply companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-is-realloys-stock-surging-china-rare-earth-curbs-trigger-rally/slideshow/137005391.cms",
+  "date": "2026-12-24",
+  "time": 1798089145,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Rare-earth elements",
+    "meaning": "A set of seventeen metallic elements critical for manufacturing high-tech electronics, batteries, and defense equipment."
    }
   ],
   "check_figures": false
@@ -4496,217 +5126,6 @@
    {
     "term": "Ex-parte interim order",
     "meaning": "A temporary legal order issued by a regulator quickly without hearing the other side first in urgent situations."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
-  "summary": "The RBI announced a 14-day variable rate repo auction to manage current banking liquidity conditions.",
-  "why": "Scheduled liquidity injections help stabilize short-term money market rates and meet banking sector cash demands.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239",
-  "date": "2026-12-22",
-  "time": 1797946800,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "State Government Securities - Full Auction Result",
-  "summary": "The RBI published full auction results for state government securities issued by Assam and Bihar.",
-  "why": "State debt auctions determine the borrowing costs for regional governments and offer investment options for institutional funds.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64238",
-  "date": "2026-12-22",
-  "time": 1797939000,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "State Government Securities",
-    "meaning": "Debt instruments issued by state governments to finance their budget deficits and developmental projects."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Result of Yield/Price Based Auction of State Government Securities",
-  "summary": "The Reserve Bank of India published the results of yield and price-based auctions for various state government securities. Multiple states successfully raised funds by re-issuing existing development loans across different tenors.",
-  "why": "State government auctions impact state debt levels and benchmark bond yields in the domestic market.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237",
-  "date": "2026-12-22",
-  "time": 1797934800,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Tenor",
-    "meaning": "The amount of time left until a debt instrument or bond matures."
-   },
-   {
-    "term": "Re-issue",
-    "meaning": "When a government or corporation issues more of an existing debt security rather than creating a new one."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Release Order dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
-  "summary": "SEBI issued a release order regarding a recovery certificate against Rushabh Shroff.",
-  "why": "Recovery certificate closures mark the conclusion of financial penalty recovery proceedings by the regulator.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106444.html",
-  "date": "2026-12-22",
-  "time": 1797877800,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Notice of Completion of Recovery Certificate dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
-  "summary": "SEBI issued a notice regarding the completion of a recovery certificate against Rushabh Shroff.",
-  "why": "Notices of recovery completion confirm the final settlement of regulatory dues.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
-  "date": "2026-12-22",
-  "time": 1797877800,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private Limited in the matter of Presha Metallurgical Limited",
-  "summary": "SEBI issued a compliance release order concerning Shankeshwar Metals regarding the matter of Presha Metallurgical.",
-  "why": "Regulatory compliance updates ensure transparency in resolving corporate disputes and penalties.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-4048-of-2021-drawn-against-shankeshwar-metals-private-limited-in-the-matter-of-presha-metallurgical-limited_106427.html",
-  "date": "2026-12-22",
-  "time": 1797877800,
-  "weight": 1,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
-  "summary": "The market regulator issued a compliance completion order for a recovery certificate against an individual regarding unregistered investment advisory services.",
-  "why": "It demonstrates regulatory enforcement against unauthorized financial advisors.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
-  "date": "2026-12-22",
-  "time": 1797877800,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Recovery Certificate",
-    "meaning": "An official document issued to recover unpaid dues or penalties from a defaulter."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SEBI Order for Compliance – Completion Order for Recovery Certificate No. 4048 of 2021 against Shankeshwar Metals Pvt. Ltd.in the matter of Presha Metallurgical Limited.",
-  "summary": "The regulator issued a compliance completion order for a recovery certificate against a private company regarding a specific corporate entity matter.",
-  "why": "It shows regulatory follow-through on recovery proceedings against defaulting entities.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-4048-of-2021-against-shankeshwar-metals-pvt-ltd-in-the-matter-of-presha-metallurgical-limited-_106423.html",
-  "date": "2026-12-22",
-  "time": 1797877800,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
-  "summary": "The board of the securities market regulator met to deliberate and pass key regulatory decisions.",
-  "why": "Board decisions shape the compliance framework and operational rules for Indian capital markets.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
-  "date": "2026-12-22",
-  "time": 1797877800,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 7752 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
-  "summary": "The regulator issued a release order concerning an ongoing compliance case involving unregistered investment advisory services.",
-  "why": "It tracks the procedural updates in regulatory compliance enforcement actions.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-7752-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106420.html",
-  "date": "2026-12-22",
-  "time": 1797877800,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Adjudication Order in the matter of inspection of SMC Global Securities Limited",
-  "summary": "The market regulator passed an adjudication order following an inspection of a prominent securities brokerage firm.",
-  "why": "Adjudication orders help enforce market conduct rules among registered intermediaries.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-inspection-of-smc-global-securities-limited_106417.html",
-  "date": "2026-12-22",
-  "time": 1797877800,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Adjudication",
-    "meaning": "A legal process by which a judge or regulator reviews evidence to reach a decision on a dispute or violation."
    }
   ],
   "check_figures": false
