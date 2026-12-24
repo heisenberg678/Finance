@@ -242,7 +242,7 @@ footer{margin-top:24px;padding:28px;background:var(--surface);border-top:1px sol
 .login-code{letter-spacing:8px;text-align:center;font-weight:700}
 html.locked{overflow:hidden}
 html.locked body>:not(#login-gate):not(script){visibility:hidden}
-.logout{background:none;border:0;padding:0;color:var(--ink3);font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
+.logout{min-height:44px;min-width:44px;background:none;border:0;padding:0 8px;color:var(--ink3);font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
 
 /* BOTTOM MENU (phones only) */
 .bottom-nav{display:none}
@@ -839,8 +839,8 @@ $('greeting-edit').addEventListener('click', openWelcome);
 // Both values are meant to be public. The secret key must never be put here.
 const AUTH_URL = 'https://pxqlyvcamswetxaqzfbq.supabase.co/auth/v1';
 const AUTH_KEY = 'sb_publishable_GGjZJh_OslkUL7u8Y_on2g_b99GZ2MP';
-// false = only people who open the page with ?login=test see the login screen
-const LOGIN_FOR_EVERYONE = false;
+// true = every visitor has to log in. false = only the ?login=test link shows the login screen
+const LOGIN_FOR_EVERYONE = true;
 const loginOn = LOGIN_FOR_EVERYONE || new URLSearchParams(location.search).get('login') === 'test';
 let session = null;
 try { session = JSON.parse(stored('ns_session')); } catch (e) { session = null; }
