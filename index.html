@@ -234,6 +234,16 @@ footer{margin-top:24px;padding:28px;background:var(--surface);border-top:1px sol
 .modal-btn:disabled{opacity:.45;cursor:not-allowed}
 .modal-skip{width:100%;margin-top:8px;padding:6px;background:none;border:0;color:var(--ink3);font-size:12px;font-weight:600;cursor:pointer}
 
+/* LOGIN */
+.login-gate{z-index:1100;background:var(--bg);backdrop-filter:none}
+.login-note{font-size:12px;color:var(--ink3);margin-top:14px}
+.login-msg{font-size:13px;font-weight:600;color:var(--down);margin:0 0 12px}
+.login-msg.ok{color:var(--up)}
+.login-code{letter-spacing:8px;text-align:center;font-weight:700}
+html.locked{overflow:hidden}
+html.locked body>:not(#login-gate):not(script){visibility:hidden}
+.logout{background:none;border:0;padding:0;color:var(--ink3);font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
+
 /* BOTTOM MENU (phones only) */
 .bottom-nav{display:none}
 .ca-date{display:block}
@@ -485,6 +495,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
     <div class="foot-row">
       <div>AI summaries are for educational purposes only. Always verify before making financial decisions. Headlines belong to their publishers.</div>
       <div>Designed &amp; built by <strong>Sarthak Hiwale</strong></div>
+      <div id="account" hidden><span id="account-email"></span> <button type="button" class="logout" id="logout">Log out</button></div>
     </div>
   </div>
 </footer>
@@ -500,6 +511,27 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   <button type="button" class="bnav-item" data-go="cycles"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-4L4 9"/><path d="M4 4v5h5"/><path d="M4 13a8 8 0 0 0 14 4l2-2"/><path d="M20 20v-5h-5"/></svg><span>Cycles</span></button>
   <button type="button" class="bnav-item" data-go="corporate"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg><span>Corporate</span></button>
   <button type="button" class="bnav-item" data-go="dictionary"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19V5a2 2 0 0 1 2-2h12v14H7a2 2 0 0 0-2 2a2 2 0 0 0 2 2h12v-4"/><path d="M9 7h6"/></svg><span>Dictionary</span></button>
+  </div>
+</div>
+
+<!-- LOGIN -->
+<div class="modal-overlay login-gate hidden" id="login-gate">
+  <div class="modal">
+    <div class="logo">newspace<span>.</span></div>
+    <div class="modal-sub">Every News Simplified and Summarized</div>
+    <form id="email-form">
+      <label class="modal-label" for="login-email">Log in with your email</label>
+      <input class="modal-input" id="login-email" type="email" required autocomplete="email" placeholder="you@example.com" />
+      <button class="modal-btn" id="email-btn" type="submit">Send me a code</button>
+    </form>
+    <form id="code-form" hidden>
+      <label class="modal-label" for="login-code">Enter the code sent to <span id="sent-to"></span></label>
+      <input class="modal-input login-code" id="login-code" type="text" required inputmode="numeric" autocomplete="one-time-code" maxlength="10" />
+      <button class="modal-btn" id="code-btn" type="submit">Log in</button>
+      <button class="modal-skip" id="login-back" type="button">Change email or send a new code</button>
+    </form>
+    <p class="login-msg" id="login-msg" role="alert" hidden></p>
+    <p class="login-note">We use your email only to send the code and to keep you signed in. Check your spam folder if it doesn't arrive.</p>
   </div>
 </div>
 
@@ -803,6 +835,112 @@ $('profile-form').addEventListener('submit', e => {
 $('modal-skip').addEventListener('click', () => { store('ns_skipped', '1'); closeWelcome(); });
 $('greeting-edit').addEventListener('click', openWelcome);
 
+// ── Login with an emailed code ──
+// Both values are meant to be public. The secret key must never be put here.
+const AUTH_URL = 'https://pxqlyvcamswetxaqzfbq.supabase.co/auth/v1';
+const AUTH_KEY = 'sb_publishable_GGjZJh_OslkUL7u8Y_on2g_b99GZ2MP';
+// false = only people who open the page with ?login=test see the login screen
+const LOGIN_FOR_EVERYONE = false;
+const loginOn = LOGIN_FOR_EVERYONE || new URLSearchParams(location.search).get('login') === 'test';
+let session = null;
+try { session = JSON.parse(stored('ns_session')); } catch (e) { session = null; }
+
+async function auth(path, body) {
+  const reply = await fetch(AUTH_URL + path, {
+    method: 'POST', headers: { apikey: AUTH_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  const data = await reply.json().catch(() => ({}));
+  return { ok: reply.ok, status: reply.status, data };
+}
+function say(text, good) {
+  $('login-msg').textContent = text;
+  $('login-msg').classList.toggle('ok', !!good);
+  $('login-msg').hidden = !text;
+}
+function saveSession(d) {
+  session = { refresh: d.refresh_token, email: (d.user && d.user.email) || '', expires: Date.now() + (d.expires_in || 3600) * 1000 };
+  store('ns_session', JSON.stringify(session));
+}
+function lock() {
+  document.documentElement.classList.add('locked');
+  $('login-gate').classList.remove('hidden');
+  $('account').hidden = true;
+}
+function unlock() {
+  document.documentElement.classList.remove('locked');
+  $('login-gate').classList.add('hidden');
+  $('account-email').textContent = session.email;
+  $('account').hidden = false;
+}
+function endSession() {
+  session = null;
+  store('ns_session', '');
+  $('code-form').hidden = true;
+  $('email-form').hidden = false;
+  $('login-code').value = '';
+  say('');
+  lock();
+}
+// a signed-in visitor stays in; only a clear refusal from the service signs them out
+async function renew() {
+  if (!session || Date.now() < session.expires - 60000) return;
+  try {
+    const r = await auth('/token?grant_type=refresh_token', { refresh_token: session.refresh });
+    if (r.ok && r.data.refresh_token) saveSession(r.data);
+    else if (r.status === 400 || r.status === 401 || r.status === 403) endSession();
+  } catch (e) { /* offline: try again next visit */ }
+}
+async function busy(button, label, work) {
+  const before = button.textContent;
+  button.disabled = true; button.textContent = label;
+  try { await work(); }
+  catch (e) { say('Could not reach the login service. Check your internet and try again.'); }
+  button.disabled = false; button.textContent = before;
+}
+$('email-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const email = $('login-email').value.trim();
+  if (!email) return;
+  say('');
+  busy($('email-btn'), 'Sending…', async () => {
+    const r = await auth('/otp', { email, create_user: true });
+    if (!r.ok) {
+      say(r.status === 429 ? 'Too many codes requested. Please wait a while and try again.' : 'The code could not be sent. Please try again later.');
+      return;
+    }
+    $('sent-to').textContent = email;
+    $('email-form').hidden = true;
+    $('code-form').hidden = false;
+    $('login-code').value = '';
+    say('Code sent.', true);
+    $('login-code').focus();
+  });
+});
+$('code-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const token = $('login-code').value.replace(/\D/g, '');
+  if (!token) return;
+  say('');
+  busy($('code-btn'), 'Checking…', async () => {
+    const r = await auth('/verify', { type: 'email', email: $('sent-to').textContent, token });
+    if (!r.ok || !r.data.refresh_token) {
+      say(r.status === 429 ? 'Too many tries. Please wait a while and try again.' : 'That code is wrong or has expired.');
+      return;
+    }
+    saveSession(r.data);
+    unlock();
+    if (!profile && !stored('ns_skipped')) openWelcome();
+  });
+});
+$('login-back').addEventListener('click', () => {
+  $('code-form').hidden = true;
+  $('email-form').hidden = false;
+  say('');
+});
+$('logout').addEventListener('click', () => {
+  endSession();
+  if (!loginOn) location.reload();
+});
+
 // ── Light and dark ──
 const isDark = () => document.documentElement.getAttribute('data-theme') === 'dark';
 function paintThemeButton() {
@@ -892,7 +1030,11 @@ async function refresh() {
 renderCycles();
 show(location.hash.slice(1));
 revealTab();
-if (!profile && !stored('ns_skipped')) openWelcome();
+if (loginOn) {
+  if (session && session.refresh) { unlock(); renew(); }
+  else lock();
+}
+if ((!loginOn || session) && !profile && !stored('ns_skipped')) openWelcome();
 refresh();
 setInterval(() => { if (!document.hidden) refresh(); }, 5 * 60 * 1000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - loadedAt > 5 * 60 * 1000) refresh(); });
