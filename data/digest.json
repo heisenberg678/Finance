@@ -1,22 +1,22 @@
 {
  "date": "2026-12-24",
- "time": 1798065937,
+ "time": 1798081584,
  "themes": [
   {
-   "title": "US Markets and Tech Stocks",
-   "text": "Wall Street indices ended higher led by Nvidia and technology stocks. Trading remained choppy as inflation data spurred caution among investors."
+   "title": "Indian Stock Market and Economic Trends",
+   "text": "Indian benchmark indices like Sensex and Nifty are projected to open lower before a holiday weekend, influenced by US inflation data and global market cues. Despite this, India has retained its top rank among emerging market peers as the rupee and local equities recovered from earlier losses."
   },
   {
-   "title": "US Treasury Yields and Federal Reserve Rates",
-   "text": "US Treasury yields advanced as inflation data kept rate hike expectations intact. Meanwhile, MUFG predicts the two-year US Treasury yield will fall to 3.75 percent by the end of next year due to expected rate cuts."
+   "title": "US Markets and Global Tech Stocks",
+   "text": "US stock indices closed higher, led by gains in major technology and AI-linked stocks such as Nvidia amid a Santa rally. However, persistent US inflation data also reinforced expectations of Federal Reserve rate hikes and caused some trade choppiness."
   },
   {
-   "title": "Commodities and Trade",
-   "text": "Copper prices fell due to uncertainty regarding US chip export restrictions and mixed economic data. Arabica coffee prices surged and grain and soybean futures climbed amid dry weather forecasts in Brazil. Additionally, the United States and China agreed to extend their trade truce for six months."
+   "title": "Global Commodities and Energy Markets",
+   "text": "Crude oil prices fell after political leaders ruled out immediate military action against Iran, easing supply concerns. Meanwhile, gold prices edged lower due to inflation data, and agricultural commodities like Arabica coffee surged due to weather forecasts in Brazil."
   },
   {
-   "title": "Startups and Government Partnerships",
-   "text": "The SEBI chairman highlighted IIM Bangalore as a hub for start-ups and urged researchers to engage with regulatory bodies. The Telangana government and ElevenLabs also partnered to provide Voice AI Telugu services for local startups."
+   "title": "Corporate Mergers and International Trade",
+   "text": "Naveen Jindal made a financial bid to acquire a bankrupt steel mill in Romania, while the United States and China agreed to extend their trade truce for another six months. Additionally, several corporate developments and executive changes were announced across various sectors."
   }
  ]
 }
