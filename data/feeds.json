@@ -1,5 +1,280 @@
 [
  {
+  "headline": "Tata Power deploys first battery-integrated EV charging station on NH48",
+  "summary": "Tata Power has deployed its first battery-integrated electric vehicle charging station on the NH48 highway.",
+  "why": "It highlights infrastructure developments in the growing electric vehicle sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/tata-power-deploys-first-battery-integrated-ev-charging-station-on-nh48/article71855431.ece",
+  "date": "2026-12-25",
+  "time": 1798166120,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "kWh",
+    "meaning": "Kilowatt-hour, a unit of energy equal to one kilowatt of power used for one hour."
+   },
+   {
+    "term": "DC fast charger",
+    "meaning": "A high-power charger that can charge an electric vehicle battery much faster than standard AC chargers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rising cyber threats put these four stocks on the radar",
+  "summary": "Growing cyber threats are increasing demand for cybersecurity solutions and bringing four lesser-known stocks into focus.",
+  "why": "It points to emerging investment opportunities in digital security.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/cybersecurity-stocks-india-best-cybersecurity-stocks-11798115316395.html",
+  "date": "2026-12-25",
+  "time": 1798165820,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cybersecurity",
+    "meaning": "The practice of protecting systems and programs from digital attacks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Eighth pay panel is the next consumption trigger: Icra’s Aditi Nayar",
+  "summary": "An analyst warned that while the eighth pay commission could boost consumption spending, it may strain government finances.",
+  "why": "Government pay hikes directly impact consumer demand and fiscal deficit levels.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/mark-to-market/eighth-pay-panel-is-the-next-consumption-trigger-icra-s-aditi-nayar-11798092727803.html",
+  "date": "2026-12-25",
+  "time": 1798165817,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Pay commission",
+    "meaning": "A body set up by the government to review and recommend changes to the salary structure of public employees."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "CBI books Maharashtra sugar cooperative in alleged ₹17.15-crore loan diversion",
+  "summary": "The CBI booked a Maharashtra sugar cooperative for allegedly diverting ₹17.15 crore of loan funds meant for expanding a power project.",
+  "why": "It highlights governance issues and credit risk in cooperative banking and lending.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/cbi-books-maharashtra-sugar-cooperative-in-alleged-1715-crore-loan-diversion/article71855429.ece",
+  "date": "2026-12-25",
+  "time": 1798165228,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cogeneration",
+    "meaning": "The generation of electricity and useful thermal energy simultaneously from the same fuel source."
+   },
+   {
+    "term": "Loan diversion",
+    "meaning": "Using borrowed funds for purposes other than those specified in the loan agreement."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Trump announces 100% tariff on anthracite coal imports",
+  "summary": "Trump announced a 100% tariff on anthracite coal imports taking effect in January.",
+  "why": "New trade tariffs can disrupt international supply chains and commodity prices.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/trump-announces-100-tariff-on-anthracite-coal-imports/article71855434.ece",
+  "date": "2026-12-25",
+  "time": 1798164134,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tariff",
+    "meaning": "A tax imposed by a government on imported goods and services."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US markets today: Up 92% in a month! Anthropic stock hits 52-week high; why is AI stock skyrocketing? 3 reasons",
+  "summary": "Anthropic stock hit a 52-week high after rallying significantly in US markets.",
+  "why": "It reflects ongoing investor enthusiasm for artificial intelligence stocks in global markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-up-92-in-a-month-anthropic-stock-hits-52-week-high-why-is-ai-stock-skyrocketing-3-reasons-11798161576608.html",
+  "date": "2026-12-25",
+  "time": 1798163695,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "52-week high",
+    "meaning": "The highest price at which a stock has traded during the past year."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bonds suddenly look like good protection against an AI selloff",
+  "summary": "The relationship between artificial intelligence stocks and the 10-year US Treasury yield has flipped to a strong positive correlation.",
+  "why": "Changing correlations between bonds and equities affect risk management and asset allocation.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/bonds-suddenly-look-like-good-protection-against-an-ai-selloff-11798160445943.html",
+  "date": "2026-12-25",
+  "time": 1798160951,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Treasury yield",
+    "meaning": "The return an investor expects to receive on a government debt security."
+   },
+   {
+    "term": "Correlation",
+    "meaning": "A statistical measure that expresses the extent to which two variables fluctuate together."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Trump orders review of offshoring of American jobs through GCCs",
+  "summary": "The US Department of Labour ordered a review of offshoring American jobs through Global Capability Centres.",
+  "why": "Changes in US labor policies could impact the business models of IT service providers and GCCs operating in India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/article71855421.ece",
+  "date": "2026-12-25",
+  "time": 1798160940,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "GCCs",
+    "meaning": "Global Capability Centres, offshore units set up by multinational companies to handle operations and IT services."
+   },
+   {
+    "term": "Offshoring",
+    "meaning": "The practice of basing some of a company's processes or services overseas."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock market holiday: BSE, NSE closed today for Christmas? Here's full official trade holiday calendar",
+  "summary": "The Indian stock market will remain closed for Christmas, marking the final trading holiday of the year.",
+  "why": "Trading holidays halt market activity and alter settlement schedules.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-today-for-christmas-heres-full-official-trade-holiday-calendar-11798159531621.html",
+  "date": "2026-12-25",
+  "time": 1798160702,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Tata Projects CEO exits with hefty cheque; co says in line",
+  "summary": "Tata Projects approved a large pay package for its outgoing CEO despite reporting its biggest loss in five years.",
+  "why": "High executive compensation during periods of financial loss raises questions about corporate governance.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/tata-projects-ceo-exits-with-hefty-cheque-co-says-in-line-11798096744130.html",
+  "date": "2026-12-25",
+  "time": 1798158616,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Executive pay",
+    "meaning": "The total remuneration package given to top corporate officers by a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+  "summary": "Foreign investors are on track to buy the most Japanese stocks in 2026 since 2013.",
+  "why": "Shifts in international capital flows indicate changing global investor preferences.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/japan-stock-foreign-inflows-set-for-13-year-high-in-2026-11798156478754.html",
+  "date": "2026-12-25",
+  "time": 1798156478,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Foreign inflows",
+    "meaning": "Capital investments made by overseas investors into a country's domestic financial markets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Charter Sues LA Lakers to Get Out of Local TV Broadcast Deal",
+  "summary": "Charter Communications sued the Los Angeles Lakers to avoid broadcasting the team's games.",
+  "why": "Media rights disputes can impact revenue models for sports franchises and cable operators.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/charter-sues-la-lakers-to-get-out-of-local-tv-broadcast-deal-11798156051623.html",
+  "date": "2026-12-25",
+  "time": 1798156051,
+  "weight": 1,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Broadcast deal",
+    "meaning": "An agreement granting a media network the rights to air sporting events."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Oil Steadies With Little Sign of Harm to Hormuz Flows",
   "summary": "Crude oil prices remained steady despite ongoing attacks on merchant shipping in the Strait of Hormuz.",
   "why": "Oil price movements impact inflation and import costs for oil-dependent nations like India.",
@@ -873,6 +1148,76 @@
   "check_figures": false
  },
  {
+  "headline": "Lowering tax rates by 10 percentage points in regulated sectors could yield ₹60,000 cr extra revenue: Report",
+  "summary": "A study suggests that lowering tax rates by 10 percentage points in regulated sectors could generate extra government revenue.",
+  "why": "Tax policy changes impact business compliance costs and government fiscal health.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/lowering-tax-rates-by-10-percentage-points-in-regulated-sectors-could-yield-60000-cr-extra-revenue-report/article71852562.ece",
+  "date": "2026-12-24",
+  "time": 1798122593,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Formalisation",
+    "meaning": "The process of bringing informal economic activities into the regulated, tax-paying sector."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Baanganga Gold, Vardaan Biotech secure SEBI's nod to launch IPOs",
+  "summary": "Baanganga Gold and Vardaan Biotech received SEBI's final observations to launch their initial public offerings.",
+  "why": "SEBI clearance allows companies to proceed with public fundraising in the primary market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/baanganga-gold-vardaan-biotech-secure-sebis-nod-to-launch-ipos/article71852595.ece",
+  "date": "2026-12-24",
+  "time": 1798122363,
+  "weight": 2,
+  "sector": "None",
+  "action": {
+   "type": "IPO",
+   "company": "Baanganga Gold",
+   "detail": "Obtained SEBI observations on December 22-23"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "Initial Public Offering, the process by which a private company offers shares to the public for the first time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SEBI proposes wider trading restrictions ahead of mergers, acquisitions, fundraising",
+  "summary": "SEBI proposed a wider framework of pre-trade restrictions for employees ahead of corporate mergers, acquisitions, and fundraising.",
+  "why": "Stricter trading restrictions help curb insider trading around major corporate events.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sebi-proposes-wider-trading-restrictions-ahead-of-mergers-acquisitions-fundraising/article71853024.ece",
+  "date": "2026-12-24",
+  "time": 1798122090,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Market capitalisation",
+    "meaning": "The total dollar market value of a company's outstanding shares of stock."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What’s behind cautious stance?",
   "summary": "Cyient DLM lowered its revenue growth forecast and EBITDA margin guidance for the fiscal year due to raw material shortages and supply chain disruptions. The firm expects a recovery supported by its order backlog.",
   "why": "Downward revisions to earnings guidance can lead to negative share price adjustments and lower market confidence.",
@@ -894,6 +1239,54 @@
    {
     "term": "Order Backlog",
     "meaning": "The value of orders a company has received but has not yet fulfilled or delivered."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Oil PSUs suffer ₹88,153 crore losses on petrol, diesel sales in Apr-Nov: Govt",
+  "summary": "State-run oil retailers suffered significant losses after absorbing high global crude prices without raising petrol and diesel prices.",
+  "why": "Under-recoveries by state-run fuel retailers impact government finances and corporate earnings.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/oil-psus-suffer-88153-crore-losses-on-petrol-diesel-sales-in-apr-nov-govt/article71852587.ece",
+  "date": "2026-12-24",
+  "time": 1798121605,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Crude prices",
+    "meaning": "The market price of unrefined petroleum before it is processed into usable fuels."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SEBI’s FPI disclosure rollback unlikely to undo past forced exits",
+  "summary": "SEBI's rollback of certain foreign portfolio investor disclosure rules is unlikely to reverse past forced exits.",
+  "why": "Regulatory rollbacks affect compliance norms and foreign institutional participation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sebis-fpi-disclosure-rollback-unlikely-to-undo-past-forced-exits/article71852767.ece",
+  "date": "2026-12-24",
+  "time": 1798121155,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "FPI",
+    "meaning": "Foreign Portfolio Investor, an investor who deposits securities in a foreign country."
+   },
+   {
+    "term": "Liquidation",
+    "meaning": "The process of bringing a business to an end and distributing its assets to claimants."
    }
   ],
   "check_figures": false
@@ -943,6 +1336,75 @@
   "check_figures": false
  },
  {
+  "headline": "Fintech stocks end lower as UPI MDR remains deferred",
+  "summary": "Fintech stocks ended lower because the proposed UPI merchant discount rate charges remained deferred.",
+  "why": "Delaying merchant fees impacts potential revenue streams for digital payment companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/fintech-shares-slide-as-upi-mdr-stays-on-hold/article71852225.ece",
+  "date": "2026-12-24",
+  "time": 1798120848,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "MDR",
+    "meaning": "Merchant Discount Rate, a fee charged to a merchant for payment processing services."
+   },
+   {
+    "term": "UPI",
+    "meaning": "Unified Payments Interface, an instant real-time payment system developed in India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Pulse of the Street: Benchmarks extend weekly losses as foreign investors turn sellers",
+  "summary": "Indian benchmark indices extended weekly losses as foreign investors turned net sellers amid pressure from FMCG and IT stocks.",
+  "why": "Continuous selling by foreign institutional investors dampens overall market sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/pulse-of-the-street-benchmarks-extend-weekly-losses-as-foreign-investors-turn-sellers-11798116195176.html",
+  "date": "2026-12-24",
+  "time": 1798120216,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Net sellers",
+    "meaning": "When the total value of securities sold by an investor group exceeds the value of securities bought."
+   },
+   {
+    "term": "Benchmark",
+    "meaning": "A standard against which the performance of a security or market can be measured."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Air India to double international flights from Mumbai, expand destinations to 21",
+  "summary": "Air India announced plans to double its international flights from Mumbai and expand its destinations.",
+  "why": "Fleet expansion and route scaling indicate growth strategies in the aviation sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-to-double-international-flights-from-mumbai-expand-destinations-to-21/article71852542.ece",
+  "date": "2026-12-24",
+  "time": 1798119722,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "US Stock Market Highlights: US stocks end higher on Christmas Eve as trade optimism lifts Wall Street",
   "summary": "US stocks finished higher on Christmas Eve as trade optimism lifted Wall Street.",
   "why": "Positive global cues often influence opening sentiments in Asian markets.",
@@ -957,6 +1419,93 @@
   "sector": "None",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Broker’s Call: Coromandel International (Buy)",
+  "summary": "PL Capital issued a buy call on Coromandel International.",
+  "why": "Brokerage recommendations can influence short-term investor trading decisions.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/brokers-call-coromandel-international-buy/article71852369.ece",
+  "date": "2026-12-24",
+  "time": 1798119584,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "CSB Bank flags cyberattack after suspicious transactions in customer accounts: Are your deposits safe? What to know",
+  "summary": "CSB Bank reported unauthorized transactions in customer accounts following a suspected cyber incident.",
+  "why": "Cybersecurity breaches raise operational risks and customer trust concerns for financial institutions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/csb-bank-flags-cyberattack-after-suspicious-transactions-in-customer-accounts-are-your-deposits-safe-what-to-know-11798118669818.html",
+  "date": "2026-12-24",
+  "time": 1798119475,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cyber incident",
+    "meaning": "An unauthorized attempt to access, disrupt, or damage a computer system or network."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "GMDC share price today: Shares surge 7.5% on massive volume spike, snap 3-week losing streak. What triggered rally?",
+  "summary": "GMDC shares rose 7.5% on a massive volume spike, snapping a three-week losing streak.",
+  "why": "Volume spikes accompanied by price gains often signal renewed buying interest in a stock.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/gmdc-share-price-today-shares-surge-7-5-on-massive-volume-spike-snap-3-week-losing-streak-what-triggered-rally-11798116443717.html",
+  "date": "2026-12-24",
+  "time": 1798118716,
+  "weight": 1,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Volume spike",
+    "meaning": "A sudden, significant increase in the number of shares traded compared to the daily average."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Auction of State Government Securities",
+  "summary": "State governments have offered to sell stock through auctions to raise an aggregate amount of ₹24,800 crore.",
+  "why": "It affects government borrowing costs and debt yields in the financial market.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+  "date": "2026-12-24",
+  "time": 1798118100,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Greenshoe",
+    "meaning": "An option that allows the issuer to sell additional securities beyond the initially planned amount."
+   },
+   {
+    "term": "Tenor",
+    "meaning": "The amount of time left until a financial contract or bond expires."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -1344,6 +1893,36 @@
   "check_figures": false
  },
  {
+  "headline": "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
+  "summary": "Nissan shares surged nearly 15% following reports of potential cooperation with Toyota on engine procurement and hybrid technology.",
+  "why": "Corporate tie-ups in the auto sector can alter competitive dynamics and market valuations.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nissan-shares-surge-15-on-toyota-tie-up-talks-5-things-to-know/slideshow/137003572.cms",
+  "date": "2026-12-24",
+  "time": 1798088463,
+  "weight": 2,
+  "sector": "Auto",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Nissan",
+   "detail": "Surged nearly 15%"
+  },
+  "terms": [
+   {
+    "term": "Hybrid technology",
+    "meaning": "A vehicle system that combines a traditional internal combustion engine with an electric motor."
+   },
+   {
+    "term": "Restructuring",
+    "meaning": "Reorganizing a company's business or financial structure to make it more efficient."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Result of Underwriting Auction conducted on December 24, 2026",
   "summary": "The Reserve Bank announced the underwriting auction results for specific government securities, establishing the cut-off rates for underwriting commissions payable to primary dealers.",
   "why": "Underwriting auctions ensure the successful subscription of government debt issuances.",
@@ -1365,6 +1944,76 @@
    {
     "term": "Primary Dealer",
     "meaning": "Financial institutions authorized to buy and sell government securities directly from the central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
+  "summary": "Emkay released its top stock picks for 2027, citing strong earnings, valuations, and balance sheets across various sectors.",
+  "why": "Brokerage stock picks can guide investor portfolio strategies and market trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
+  "date": "2026-12-24",
+  "time": 1798086546,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Valuations",
+    "meaning": "The process of determining the current worth of an asset or company."
+   },
+   {
+    "term": "Upside potential",
+    "meaning": "An estimate of how much an asset's price could rise from its current level."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
+  "summary": "Bosch and two other stocks closed crossing above their Volume Weighted Average Price.",
+  "why": "Technical indicators help traders identify short-term price momentum.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-3-stocks-closed-crossing-above-vwap-do-you-own-any/slideshow/137002421.cms",
+  "date": "2026-12-24",
+  "time": 1798085180,
+  "weight": 1,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "VWAP",
+    "meaning": "Volume Weighted Average Price, a trading benchmark that gives the average price a stock has traded at throughout the day, based on both volume and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Eternal among 3 stocks flashing White Marubozu pattern",
+  "summary": "Eternal was among three stocks flashing the White Marubozu candlestick pattern.",
+  "why": "Technical patterns are used by market participants to gauge potential continuation of price trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-3-stocks-flashing-white-marubozu-pattern/slideshow/137002442.cms",
+  "date": "2026-12-24",
+  "time": 1798084495,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Candlestick pattern",
+    "meaning": "A visual representation of price movements over a specific time period used in technical analysis."
    }
   ],
   "check_figures": false
@@ -1473,6 +2122,32 @@
    {
     "term": "Dividend yield",
     "meaning": "A financial ratio that shows how much a company pays out in dividends each year relative to its stock price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Nilesh Shah flags need for a wider investment playbook for 2027",
+  "summary": "Nilesh Shah highlighted the need for a wider investment playbook heading into 2027 to navigate changing interest rates and asset allocations.",
+  "why": "Diversified asset allocation strategies help investors manage risks in shifting macroeconomic environments.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/change-your-game-as-pitch-is-changing/articleshow/137001110.cms",
+  "date": "2026-12-24",
+  "time": 1798080379,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "AIF",
+    "meaning": "Alternative Investment Fund, a privately pooled investment vehicle that collects funds from sophisticated investors."
+   },
+   {
+    "term": "REIT",
+    "meaning": "Real Estate Investment Trust, a company that owns and operates income-producing real estate."
    }
   ],
   "check_figures": false
