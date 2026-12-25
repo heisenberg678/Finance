@@ -1,18 +1,26 @@
 {
  "date": "2026-12-25",
- "time": 1798166657,
+ "time": 1798218717,
  "themes": [
   {
-   "title": "Corporate and Market Movements",
-   "text": "Carlyle-backed Quest Global filed draft papers for a 1.2 billion dollar initial public offering. Tata Projects approved a large pay package for its outgoing CEO despite reporting its biggest loss in five years. These developments reflect ongoing capital raising and executive compensation trends in the corporate sector."
+   "title": "Indian Macroeconomic Projections and Market Performance",
+   "text": "Officials predict India will reach a $5 trillion economy by 2027 and become the third-largest global economy by 2028. Meanwhile, the BSE Sensex rose 134 points, recovering from earlier losses with support from falling crude oil prices."
   },
   {
-   "title": "Government Policies and Tariffs",
-   "text": "Trump announced a 100 percent tariff on anthracite coal imports taking effect in January and ordered a review of offshoring American jobs through Global Capability Centres. Additionally, Wall Street indices traded higher while the dollar dipped ahead of an expected chip crackdown. These policy actions directly impact international trade and global market sentiment."
+   "title": "Corporate Fundraising and Debt Markets",
+   "text": "Carlyle-backed Quest Global filed draft papers for a 1.2 billion dollar initial public offering, while SEBI overhauled SME IPO norms to ease fundraising. Additionally, Axis Mutual Fund projects that corporate bond issuances will rise fifteen percent next fiscal year."
   },
   {
-   "title": "Indian Business and Domestic Economy",
-   "text": "Tata Power deployed its first battery-integrated electric vehicle charging station on the NH48 highway. Meanwhile, the CBI booked a Maharashtra sugar cooperative for allegedly diverting loan funds, and an analyst warned that the eighth pay commission could strain government finances while boosting consumption. These stories highlight domestic infrastructure developments, regulatory actions, and fiscal policy debates in India."
+   "title": "Energy Sector and Commodity Pressures",
+   "text": "Oil marketing companies face significant funding needs in fiscal 2027 due to volatile crude prices and capital expenditure. OPEC also projects India's oil demand to grow by 410,000 barrels per day in 2027, driven by diesel needs and infrastructure growth."
+  },
+  {
+   "title": "Startup Investments and Technology Trends",
+   "text": "Unacademy co-founders launched Longshot Capital, a seven hundred crore rupee fund to back AI and deeptech startups. At the same time, Sarvam AI reported widening net losses in fiscal 2026 as GPU and infrastructure expenditures surged."
+  },
+  {
+   "title": "Banking and Credit Markets in India",
+   "text": "SIDBI's Annual Report highlights a massive credit gap of twenty-nine point two lakh crore rupees for MSMEs despite technological growth. Furthermore, Union Bank expects the rupee to trade between 92 and 94 per dollar next month, constrained by a firm dollar and oil demand."
   }
  ]
 }

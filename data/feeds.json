@@ -1,5 +1,722 @@
 [
  {
+  "headline": "After High Court stay on women assistance scheme, Punjab CM Mann says he would pursue legal, constitutional route to restore it",
+  "summary": "The Punjab Chief Minister announced plans to challenge a High Court stay on the women assistance scheme through legal and constitutional channels.",
+  "why": "It affects state welfare spending and fiscal management.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/punjab/after-high-court-stay-on-women-assistance-scheme-punjab-cm-mann-says-he-would-pursue-legal-constitutional-route-to-restore-it/article71856572.ece",
+  "date": "2026-12-25",
+  "time": 1798218447,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "OMCs stare at ₹1.4 lakh crore funding need in FY27 as oil volatility, capex boost debt: CareEdge Ratings",
+  "summary": "Oil marketing companies face significant funding needs in fiscal 2027 due to volatile crude prices, capital expenditure, and logistics costs.",
+  "why": "It pressures the profitability and debt levels of state-run oil refiners.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/indian-oil-marketing-companies-funding-requirement/article71857305.ece",
+  "date": "2026-12-25",
+  "time": 1798218425,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Capital Expenditure",
+    "meaning": "Funds used by a company to acquire, upgrade, and maintain physical assets."
+   }
+  ],
+  "check_figures": true
+ },
+ {
+  "headline": "Markets snap second-day slide amid sharp fall in crude oil prices; Sensex up 134 points",
+  "summary": "The BSE Sensex rose 134 points, recovering from earlier losses, supported by a sharp fall in crude oil prices.",
+  "why": "It reflects the immediate impact of global commodity prices on domestic market sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece",
+  "date": "2026-12-25",
+  "time": 1798218094,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "A free-float market-weighted stock market index of 30 well-established companies on the Bombay Stock Exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre approves 2 lakh houses for Telangana, State seeks another 9.42 lakh",
+  "summary": "The central government approved two lakh houses for Telangana, while the state sought an additional 9.42 lakh houses.",
+  "why": "It influences affordable housing construction and real estate demand.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/centre-approves-2-lakh-houses-for-telangana-state-seeks-another-942-lakh/article71857185.ece",
+  "date": "2026-12-25",
+  "time": 1798217753,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India will become world's 3rd-largest economy by 2028, $5 trillion by 2027: NSA Ajit Doval at Jamia convocation",
+  "summary": "National Security Advisor Ajit Doval predicted that India will reach a $5 trillion economy by 2027 and become the third-largest global economy by 2028.",
+  "why": "It boosts confidence in India's long-term macroeconomic growth potential.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/india-will-become-worlds-3rd-largest-economy-by-2028-5-trillion-by-2027-nsa-ajit-doval-at-jamia-convocation-11798214237600.html",
+  "date": "2026-12-25",
+  "time": 1798215452,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Economy",
+    "meaning": "The system of production, distribution, and consumption of goods and services in a country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Why is UAE's ‘Spy Sheikh’ giving up 49% stake in Trump's proposed crypto bank? Here's what changed",
+  "summary": "The UAE's 'Spy Sheikh' is exiting a proposed cryptocurrency bank venture by giving up a 49% stake in a deal being unwound.",
+  "why": "It signals shifts in high-profile international crypto investments.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/why-is-uae-spy-sheikh-giving-up-49-per-cent-stake-in-trumps-proposed-crypto-bank-heres-what-changed-11798213902914.html",
+  "date": "2026-12-25",
+  "time": 1798214949,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cryptocurrency",
+    "meaning": "A digital currency secured by cryptography, making it nearly impossible to counterfeit."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
+  "summary": "RR Kabel shares dropped nearly 39% over three months amid copper price volatility and dealer destocking, though analysts maintain positive margin guidance.",
+  "why": "It reveals short-term headwinds for manufacturing companies facing raw material price swings.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/rr-kabel-shares-fall-38-in-3-months-is-cable-stock-a-value-buy-now-choice-sees-50-returns-check-target-price-11798214784818.html",
+  "date": "2026-12-25",
+  "time": 1798214942,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Destocking",
+    "meaning": "The process of selling off existing inventory rather than producing or buying new stock."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "New e-commerce rules from January 1, 2027: Online platforms face tighter checks on misleading ads and discounts",
+  "summary": "New e-commerce rules effective January 1, 2027, introduce stricter oversight on misleading advertisements, discounts, and dark patterns.",
+  "why": "It impacts online retail compliance and customer acquisition strategies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/new-e-commerce-rules-from-january-1-2027-online-platforms-face-tighter-checks-on-misleading-ads-and-discounts-11798208867104.html",
+  "date": "2026-12-25",
+  "time": 1798214253,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Dark Patterns",
+    "meaning": "User interfaces meticulously crafted to trick users into doing things they might not otherwise do."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gujarat launches maiden CGD policy, targets LPG-free housing societies",
+  "summary": "Gujarat launched a new city gas distribution policy aimed at eliminating LPG use in housing societies by promoting natural gas.",
+  "why": "It changes energy consumption patterns and benefits gas utility firms.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/policy/gujarat-launches-maiden-cgd-policy-targets-lpg-free-housing-societies/article71856926.ece",
+  "date": "2026-12-25",
+  "time": 1798213881,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "City Gas Distribution",
+    "meaning": "A network that supplies piped natural gas to homes, businesses, and vehicles in a specific area."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
+  "summary": "Several PSUs, including Indian Oil, IRCON, and RVNL, announced upcoming interim dividend record dates for late December and early January.",
+  "why": "It provides cash flow returns for retail and institutional investors holding state-owned enterprises.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html",
+  "date": "2026-12-25",
+  "time": 1798213513,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": {
+   "type": "Dividend",
+   "company": "Indian Oil",
+   "detail": "Record dates on December 30 or 31"
+  },
+  "terms": [
+   {
+    "term": "Interim Dividend",
+    "meaning": "A dividend payment distributed before a company's annual general meeting and financial statements are finalized."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "AAI asks crisis-hit SpiceJet to vacate office space at various airports",
+  "summary": "The Airports Authority of India directed crisis-hit SpiceJet to vacate office spaces at several airports under its control.",
+  "why": "It reflects deepening financial distress and operational setbacks for the airline.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/aai-asks-crisis-hit-spicejet-to-vacate-office-space-at-various-airports/article71857070.ece",
+  "date": "2026-12-25",
+  "time": 1798213417,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Airports Authority of India",
+    "meaning": "A statutory body responsible for creating, upgrading, maintaining and managing civil aviation infrastructure in India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes after Nvidia's reign",
+  "summary": "Investor Michael Burry acquired shares in Broadcom, betting on the chipmaker to benefit as Nvidia's AI dominance evolves.",
+  "why": "It alters tech sector investment strategies regarding AI chip manufacturers.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/big-short-investor-michael-burry-is-buying-broadcom-betting-it-will-thrive-as-nvidias-ai-dominance-fades-11798211420574.html",
+  "date": "2026-12-25",
+  "time": 1798212827,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Semiconductor",
+    "meaning": "A solid substance that has a conductivity between that of an insulator and that most metals, vital for electronics."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Naidu inaugurates Red Balloon Aerospace’s Near-Space projects",
+  "summary": "Andhra Pradesh inaugurated Red Balloon Aerospace’s near-space projects designed to offer services from an altitude of twenty kilometres.",
+  "why": "It expands technological capabilities in high-altitude aerospace services.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/news/science/ap-cm-naidu-inaugurates-red-balloon-aerospaces-near-space-projects/article71856682.ece",
+  "date": "2026-12-25",
+  "time": 1798211888,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Corporate bond issuances may not be met with adequate demand",
+  "summary": "Axis Mutual Fund projects that corporate bond issuances will rise fifteen percent next fiscal year to eleven point five lakh crore rupees.",
+  "why": "It signals changing trends in debt capital markets and corporate funding.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/corporate-bond-issuances-may-not-be-met-with-adequate-demand/article71855872.ece",
+  "date": "2026-12-25",
+  "time": 1798211673,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Corporate Bond",
+    "meaning": "A debt security issued by a company and sold to investors to raise capital."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India's MSMEs face ₹29.2 lakh crore credit gap despite growing digital and technological capabilities: SIDBI",
+  "summary": "SIDBI's Annual Report highlights a massive credit gap of twenty-nine point two lakh crore rupees for MSMEs despite technological growth.",
+  "why": "It points to persistent financing bottlenecks for small business expansion.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/indias-msmes-face-292-lakh-crore-credit-gap-despite-growing-digital-and-technological-capabilities-sidbi/article71856634.ece",
+  "date": "2026-12-25",
+  "time": 1798211387,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "MSME",
+    "meaning": "Micro, Small, and Medium Enterprises, forming the backbone of the domestic manufacturing and service sectors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
+  "summary": "OPEC projects India's oil demand to grow by 410,000 barrels per day in 2027, driven by diesel needs and infrastructure growth.",
+  "why": "It dictates global crude oil demand forecasts and energy import bills for India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece",
+  "date": "2026-12-25",
+  "time": 1798211303,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "OPEC",
+    "meaning": "Organization of the Petroleum Exporting Countries, coordinating petroleum policies among member states."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ionic Wealth sees big opportunity in ₹1–25 crore investor segment",
+  "summary": "Regulatory changes allowing accredited investors lower entry thresholds into PMS and AIFs will help democratize wealth management, says Ionic Wealth.",
+  "why": "It expands the addressable market for asset management companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/ionic-wealth-sees-big-opportunity-in-125-crore-investor-segment/article71856160.ece",
+  "date": "2026-12-25",
+  "time": 1798211078,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Alternative Investment Fund",
+    "meaning": "A privately pooled investment fund that collects funds from sophisticated investors for investing."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SEBI’s SME IPO overhaul to ease fundraising, but liquidity concerns remain",
+  "summary": "SEBI's overhaul of SME IPO norms aims to ease fundraising, even as issue volumes and fundraising totals declined in 2026.",
+  "why": "It shapes regulatory frameworks for small business capital generation.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/sebis-sme-ipo-overhaul-to-ease-fundraising-but-liquidity-concerns-remain/article71856590.ece",
+  "date": "2026-12-25",
+  "time": 1798211030,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Initial Public Offering",
+    "meaning": "The process of offering shares of a private corporation to the public in a new stock issuance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ubiqedge eyes West Asia, Africa to expand operations",
+  "summary": "Mumbai-based Ubiqedge is expanding its groundwater mapping operations to West Asia and Africa following domestic government collaborations.",
+  "why": "It showcases international expansion by Indian environmental technology firms.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/ubiqedge-eyes-west-asia-africa-to-expand-operations/article71856354.ece",
+  "date": "2026-12-25",
+  "time": 1798210928,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list",
+  "summary": "Nine of the nineteen stock market holidays in 2027 fall on weekends, leaving ten additional trading holidays for investors.",
+  "why": "It helps traders plan their market availability and position settlements.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-holidays-in-2027-no-extra-day-off-for-investors-as-9-trading-holidays-fall-on-weekends-check-full-list-11798209590273.html",
+  "date": "2026-12-25",
+  "time": 1798209906,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Trading Holiday",
+    "meaning": "A day when stock exchanges are officially closed for trading activities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sarvam AI FY26 results: Net loss widens to ₹366 crore as GPU and infrastructure spending surges six-fold",
+  "summary": "Sarvam AI reported a net loss widening to 366 crore rupees in fiscal 2026 as GPU and infrastructure expenditures surged.",
+  "why": "It reflects the high infrastructure capital costs associated with artificial intelligence startups.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html",
+  "date": "2026-12-25",
+  "time": 1798209275,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Results",
+   "company": "Sarvam AI",
+   "detail": "Net loss of ₹366 crore for FY26"
+  },
+  "terms": [
+   {
+    "term": "Net Loss",
+    "meaning": "The amount by which expenses exceed revenues over a particular period of time."
+   }
+  ],
+  "check_figures": true
+ },
+ {
+  "headline": "TN clears 17 projects worth ₹97,060 crore; Parandur airport shelved: Inside CM Vijay's big push to create 40k jobs",
+  "summary": "Tamil Nadu cleared 17 investment projects worth nearly ninety-seven thousand crore rupees while shelving the Parandur airport project.",
+  "why": "It boosts regional industrial employment and capital expenditure inflows.",
+  "category": "India",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/tn-cabinet-clears-17-industrial-projects-worth-rs-97-060-cr-aims-to-create-40k-jobs-parandur-airport-expansion-cancell-11798205398086.html",
+  "date": "2026-12-25",
+  "time": 1798209246,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Unacademy co-founders Roman Saini, Sumit Jain launch Longshot Capital; ₹700 cr fund to back AI and deeptech startups",
+  "summary": "Unacademy co-founders launched Longshot Capital, a seven hundred crore rupee fund to back AI and deeptech startups.",
+  "why": "It increases risk capital availability for emerging artificial intelligence ventures.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/unacademy-co-founders-roman-saini-sumit-jain-launch-longshot-capital-rs-700-cr-fund-to-back-ai-and-deeptech-startups-11798203187162.html",
+  "date": "2026-12-25",
+  "time": 1798205750,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Fund raise",
+   "company": "Longshot Capital",
+   "detail": "₹700 cr fund"
+  },
+  "terms": [
+   {
+    "term": "Venture Capital",
+    "meaning": "Financing that investors provide to startup companies and small businesses that are believed to have long-term growth potential."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+  "summary": "The Reserve Bank of India published its weekly statistical supplement detailing central and state government loans and foreign exchange reserves.",
+  "why": "It tracks the health of government borrowing and national reserves.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+  "date": "2026-12-25",
+  "time": 1798198200,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Foreign Exchange Reserves",
+    "meaning": "Foreign currencies and assets held by a central bank to back its notes and pay external debts."
+   },
+   {
+    "term": "Liabilities",
+    "meaning": "Debts and financial obligations that a person or institution owes to others."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
+  "summary": "Despite a four percent drop in the Nifty index, specific stocks like Eternal and Adani Ports emerged as top gainers for the year.",
+  "why": "It highlights resilient equities during a broader market downturn.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
+  "date": "2026-12-25",
+  "time": 1798188198,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Nifty",
+    "meaning": "The benchmark stock market index of the National Stock Exchange of India representing major companies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Budget 2027: 10 expectations for the Indian economy and capital markets",
+  "summary": "Analysts suggest ten expectations for Budget 2027 to unlock capital, improve energy security, and strengthen long-term economic growth.",
+  "why": "It shapes investor expectations and policy direction before fiscal announcements.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms",
+  "date": "2026-12-25",
+  "time": 1798187903,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Union Budget",
+    "meaning": "The annual financial report presented by the government detailing estimated revenues and expenditures."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
+  "summary": "Cybersecurity stocks rallied up to 72% in a month as concerns grew over potential AI-driven security system vulnerabilities.",
+  "why": "It shows increased investor focus on digital defense firms amid technological changes.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
+  "date": "2026-12-25",
+  "time": 1798177967,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cybersecurity",
+    "meaning": "The state or process of protecting and recovering computer systems, networks, and programs from any type of cyberattack."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Maharashtra onion farmers threaten statewide protest, demand Rs 40 per kg minimum price",
+  "summary": "Maharashtra onion farmers threatened statewide protests demanding a minimum price of forty rupees per kilogram and government aid.",
+  "why": "It highlights agrarian distress and agricultural supply chain disruptions.",
+  "category": "India",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/agriculture/maharashtra-onion-farmers-threaten-statewide-protest-demand-rs-40-per-kg-minimum-price/articleshow/137033322.cms",
+  "date": "2026-12-25",
+  "time": 1798177056,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Minimum Price",
+    "meaning": "A price floor set by the government or demanded by producers to ensure fair returns."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India looks to translate trade agreements into export gains, supply-chain competitiveness in 2027: Experts",
+  "summary": "India focused on translating international trade agreements and logistics investments into export gains and supply chain competitiveness.",
+  "why": "It broadens international trade opportunities and supports macroeconomic exports.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-looks-to-translate-trade-agreements-into-export-gains-supply-chain-competitiveness-in-2027-experts/articleshow/137033311.cms",
+  "date": "2026-12-25",
+  "time": 1798176599,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Free Trade Agreement",
+    "meaning": "A pact between two or more nations to reduce or eliminate trade barriers and tariffs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
+  "summary": "An analysis identified companies that suffered the greatest market capitalization declines between November 2025 and November 2026.",
+  "why": "It serves as a cautionary study on equity risk and capital destruction.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms",
+  "date": "2026-12-25",
+  "time": 1798173021,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Market Capitalization",
+    "meaning": "The total dollar market value of a company's outstanding shares of stock."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
+  "summary": "Japan's Nikkei fell 0.3% as semiconductor shares mirrored overnight Wall Street losses, despite positive market breadth.",
+  "why": "It demonstrates global equity market correlations and technology sector contagion.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
+  "date": "2026-12-25",
+  "time": 1798172009,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Index",
+    "meaning": "A statistical measure of changes in a representative portfolio of securities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
+  "summary": "Union Bank expects the rupee to trade between 92 and 94 per dollar next month, constrained by a firm dollar and oil demand.",
+  "why": "It influences import costs, corporate forex hedging, and macroeconomic stability.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
+  "date": "2026-12-25",
+  "time": 1798171875,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Exchange Rate",
+    "meaning": "The value of one currency for the purpose of conversion to another."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "China's yuan weakens as US chip curbs threaten renewed trade tensions",
+  "summary": "China's yuan weakened following proposed US restrictions on AI chips, compounding trade tension pressures.",
+  "why": "It highlights how geopolitical trade restrictions can destabilize emerging currency markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms",
+  "date": "2026-12-25",
+  "time": 1798171707,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Central Bank",
+    "meaning": "A national bank that provides financial and banking services for its country's government and commercial banking system."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Tata Power deploys first battery-integrated EV charging station on NH48",
   "summary": "Tata Power has deployed its first battery-integrated electric vehicle charging station on the NH48 highway.",
   "why": "It highlights infrastructure developments in the growing electric vehicle sector.",
