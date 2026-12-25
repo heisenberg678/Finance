@@ -1,26 +1,18 @@
 {
- "date": "2026-12-25",
- "time": 1798218717,
+ "date": "2026-12-26",
+ "time": 1798236446,
  "themes": [
   {
-   "title": "Indian Macroeconomic Projections and Market Performance",
-   "text": "Officials predict India will reach a $5 trillion economy by 2027 and become the third-largest global economy by 2028. Meanwhile, the BSE Sensex rose 134 points, recovering from earlier losses with support from falling crude oil prices."
+   "title": "Financial Struggles Impact Startups and Education",
+   "text": "An electric cab startup shut down due to financial difficulties and regulatory changes in road tax. Additionally, a regional leader noted a sharp decline in student enrollment in higher education institutions due to financial distress. These events highlight the financial pressures facing businesses and students in different regions."
   },
   {
-   "title": "Corporate Fundraising and Debt Markets",
-   "text": "Carlyle-backed Quest Global filed draft papers for a 1.2 billion dollar initial public offering, while SEBI overhauled SME IPO norms to ease fundraising. Additionally, Axis Mutual Fund projects that corporate bond issuances will rise fifteen percent next fiscal year."
+   "title": "Energy and Infrastructure Developments",
+   "text": "Energy efficiency and power distribution entities are exploring battery-energy storage projects to improve grid network efficiency. Meanwhile, a state transport corporation introduced new air-conditioned sleeper buses to improve long-distance travel comfort. These infrastructure updates aim to improve services in the respective states."
   },
   {
-   "title": "Energy Sector and Commodity Pressures",
-   "text": "Oil marketing companies face significant funding needs in fiscal 2027 due to volatile crude prices and capital expenditure. OPEC also projects India's oil demand to grow by 410,000 barrels per day in 2027, driven by diesel needs and infrastructure growth."
-  },
-  {
-   "title": "Startup Investments and Technology Trends",
-   "text": "Unacademy co-founders launched Longshot Capital, a seven hundred crore rupee fund to back AI and deeptech startups. At the same time, Sarvam AI reported widening net losses in fiscal 2026 as GPU and infrastructure expenditures surged."
-  },
-  {
-   "title": "Banking and Credit Markets in India",
-   "text": "SIDBI's Annual Report highlights a massive credit gap of twenty-nine point two lakh crore rupees for MSMEs despite technological growth. Furthermore, Union Bank expects the rupee to trade between 92 and 94 per dollar next month, constrained by a firm dollar and oil demand."
+   "title": "Regional Industry Concerns and Public Administration",
+   "text": "A former chief minister criticized the central government regarding the impact of geopolitical decisions on the regional horticulture industry. In a separate announcement, state recruitment examination authorities scheduled upcoming exam dates across multiple centers. These developments reflect ongoing administrative and economic concerns in regional governance."
   }
  ]
 }
