@@ -1,18 +1,22 @@
 {
  "date": "2026-12-26",
- "time": 1798275434,
+ "time": 1798299422,
  "themes": [
   {
-   "title": "Corporate Leadership Changes and Financial Pressures",
-   "text": "Several prominent Indian companies announced executive transitions, including Dr. Reddy's CEO Erez Israeli and Devyani International CFO Anupam Kumar stepping down. Meanwhile, Indian oil marketing companies face rising debt risks due to high crude costs, LPG losses, and capital expenditures."
+   "title": "Indian Stock Markets and Corporate Developments",
+   "text": "Dalal Street indices experienced volatility and downward pressure as the Nifty declined toward support levels near 25,000. Meanwhile, specific companies made major news, such as Bharat Forge winning the bid for India's AMCA fighter program and Adani Group outperforming peers in market value."
   },
   {
-   "title": "Stock Market Trends and Foreign Investment",
-   "text": "Foreign portfolio investors sold a net ₹2 trillion in Indian shares through December 24, but invested ₹93,882 crore through primary markets and other routes. Stock market experts predict further downside for the Nifty index after it breached its consolidation range."
+   "title": "Trade Deals and International Agreements",
+   "text": "The India-UK free trade agreement officially took effect, and India pursued interim trade deals with the US to expand export market access. Concurrently, the India-EU Free Trade Agreement advanced tariff cuts and provisions on digital trade, though industry bodies warned exporters about meeting stringent quality and safety standards."
   },
   {
-   "title": "International Trade and Global Market Shifts",
-   "text": "The India-UK free trade agreement officially took effect to broaden cooperation, while an interim trade deal with the US aims to expand export market access. Globally, emerging-market stocks and currencies rallied following an extension of the US-China trade truce."
+   "title": "Sectoral Trends in Energy, Tech, and Infrastructure",
+   "text": "Indian oil marketing companies faced rising debt risks in FY27 due to high crude costs and capital expenditures. In the technology and energy sectors, global venture capital mega rounds hit record levels driven by artificial intelligence, while projects like highway expansion and battery storage advanced in regions like Andhra Pradesh."
+  },
+  {
+   "title": "Agricultural Challenges and Commodity Outlook",
+   "text": "Wheat sowing fell by 7.6% so far, raising production concerns amid El Nino weather pattern risks. Analysts also reviewed agricultural achievements and highlighted the importance of cold chains, support prices, and procurement policies for the upcoming budget."
   }
  ]
 }
