@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:51:07+05:30",
+ "updated": "2026-12-26T14:01:32+05:30",
  "items": {
   "SENSEX": {
    "value": 82141.19,
@@ -62,11 +62,11 @@
    "decimals": 2
   },
   "BTC": {
-   "value": 49156.84,
-   "asof": 1798273264,
+   "value": 49100.26,
+   "asof": 1798273887,
    "source": "Yahoo Finance",
-   "change": -701.043,
-   "pct": -1.4061,
+   "change": -757.623,
+   "pct": -1.5196,
    "label": "BITCOIN",
    "prefix": "$",
    "decimals": 0
