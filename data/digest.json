@@ -1,22 +1,18 @@
 {
- "date": "2026-12-26",
- "time": 1798313995,
+ "date": "2026-12-27",
+ "time": 1798327780,
  "themes": [
   {
-   "title": "Indian Markets and Corporate Earnings",
-   "text": "Indian stock benchmarks faced downward pressure with the Nifty dropping during a truncated trading week. Meanwhile, several companies announced high dividend payouts, corporate leadership changes, and fundraising initiatives across sectors."
+   "title": "Government Websites Down Due to Ransomware",
+   "text": "Several Rajasthan government websites remained non-functional for the third day due to a ransomware threat. System logs were shared with a national cybersecurity agency for analysis and security measures."
   },
   {
-   "title": "Global Trade and Economic Agreements",
-   "text": "The India-UK free trade agreement officially took effect, and an interim India-US trade deal aims to expand export market access while protecting sensitive domestic sectors. Global markets also reacted to an extended US-China trade truce."
+   "title": "Health Cover Scheme Announced",
+   "text": "The Health Minister announced that a health cover scheme named Sanjeevani will benefit millions of people. It will use mobile health vehicles to provide free medical tests and distribute baby kits."
   },
   {
-   "title": "Banking, Finance and Monetary Metrics",
-   "text": "India's foreign exchange reserves declined to $700.87 billion as a drop in gold holdings offset foreign currency asset gains. Additionally, foreign portfolio investors experienced heavy net selling while continuing investments through primary markets."
-  },
-  {
-   "title": "Technology and AI Investments",
-   "text": "Global venture capital mega rounds reached a record $410 billion driven by artificial intelligence investments. Tech firms continue to navigate high demand for cybersecurity services alongside shifting semiconductor and chip stock allocations."
+   "title": "Rare Newspaper Archives to Go Online",
+   "text": "A media academy signed an agreement with a foundation to make rare newspaper archives available online for free. The digital collection is expected to go online by Ugadi."
   }
  ]
 }
