@@ -1,5 +1,126 @@
 [
  {
+  "headline": "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside",
+  "summary": "Investor Michael Burry exited his position in Nvidia and bought shares and options in Broadcom. Meanwhile, several brokerages have expressed positive views on Broadcom due to rising demand for custom AI chips.",
+  "why": "Shifts in holdings by prominent investors influence market sentiment and capital allocation in technology stocks.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-michael-burry-dumps-nvidia-for-broadcom-in-2027-why-jpmorgan-bernstein-and-jefferies-see-upside-11798248141171.html",
+  "date": "2026-12-26",
+  "time": 1798250393,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Options",
+    "meaning": "Financial contracts that give the buyer the right, but not the obligation, to buy or sell an asset at a set price within a specific period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "NRC should not be rushed, says BJP ally in Manipur",
+  "summary": "A BJP ally in Manipur cautioned against rushing the National Register of Citizens process, calling for consensus on the cut-off year.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/nrc-should-not-be-rushed-says-bjp-ally-in-manipur/article71857110.ece",
+  "date": "2026-12-26",
+  "time": 1798248536,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
+  "summary": "US artificial intelligence stocks experienced volatility as investors reassessed valuations, infrastructure spending, and demand sustainability.",
+  "why": "Global technology sector trends heavily influence investor risk appetite and cross-border capital flows.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html",
+  "date": "2026-12-26",
+  "time": 1798246819,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Valuations",
+    "meaning": "The process of determining the current worth of an asset or company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "NH-65 six-laning is a two-decade dream, say Uttam and Komatireddy",
+  "summary": "The Centre approved the expansion of a 226.30-km stretch of National Highway-65 into a six-lane access-controlled highway at a total cost of ₹10,287.08 crore.",
+  "why": "Large highway expansion projects boost infrastructure construction activity and improve logistics efficiency.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
+  "date": "2026-12-26",
+  "time": 1798245644,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "The near 94,000-crore cushion to India's FPI sell-off",
+  "summary": "Foreign portfolio investors sold a net ₹2 trillion in Indian shares through December 24, but invested ₹93,882 crore through primary markets and other routes.",
+  "why": "Primary market inflows cushion the secondary market impact of heavy foreign institutional selling.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html",
+  "date": "2026-12-26",
+  "time": 1798245019,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Foreign Portfolio Investors",
+    "meaning": "Investors who purchase securities and other financial assets abroad, rather than operating businesses directly."
+   },
+   {
+    "term": "Primary market",
+    "meaning": "The financial market where new securities are issued and sold to investors for the first time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Govt policy, push by India's drone makers can't break chokehold of Chinese components",
+  "summary": "Despite domestic manufacturing efforts, Indian drone makers continue to rely heavily on Chinese components for defence procurement.",
+  "why": "Supply chain dependencies in critical sectors impact domestic manufacturing goals and national security.",
+  "category": "India",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/govt-policy-push-by-indias-drone-makers-cant-break-chokehold-of-chinese-components-11798182272503.html",
+  "date": "2026-12-26",
+  "time": 1798244419,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
   "summary": "A regional leader noted a sharp decline in student enrollment in higher education institutions, citing financial distress.",
   "why": "Educational enrollment drops highlight regional economic and social challenges.",
@@ -87,6 +208,66 @@
   "sector": "None",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Tamil Nadu-based food chain Junior Kuppanna raises ₹50 crore",
+  "summary": "Tamil Nadu-based restaurant chain Junior Kuppanna raised ₹50 crore to support its expansion plans.",
+  "why": "Venture funding enables regional food brands to scale operations and expand their geographic footprint.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-based-food-chain-junior-kuppanna-raises-50-crore/article71857137.ece",
+  "date": "2026-12-26",
+  "time": 1798225744,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "Fund raise",
+   "company": "Junior Kuppanna",
+   "detail": "Amount: ₹50 crore"
+  },
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Entrepreneurs, innovators key to India’s transformation, says Vice-President C.P. Radhakrishnan",
+  "summary": "Vice-President C.P. Radhakrishnan stated that entrepreneurs and innovators are key to India’s economic transformation.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/entrepreneurs-innovators-key-to-indias-transformation-says-vice-president-cp-radhakrishnan/article71856819.ece",
+  "date": "2026-12-26",
+  "time": 1798225158,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "VTU and Tata technologies sign MoU to establish skill centre in Kanakapura",
+  "summary": "Visvesvaraya Technological University and Tata Technologies signed a memorandum of understanding to establish a skill centre in Kanakapura.",
+  "why": "Industry-academia partnerships help align technical education with corporate skill requirements.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/vtu-and-tata-technologies-sign-mou-to-establish-skill-centre-in-kanakapura/article71857121.ece",
+  "date": "2026-12-26",
+  "time": 1798225023,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Memorandum of Understanding",
+    "meaning": "A formal agreement between parties indicating a shared intention to take common action."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -1006,6 +1187,66 @@
   "check_figures": false
  },
  {
+  "headline": "Mint Explainer | Inside CBI’s investigation involving a Sebi official",
+  "summary": "The CBI is investigating an alleged conspiracy involving a SEBI official to influence the IPO audit report of C2C Advanced Systems through cash payments and share transfers.",
+  "why": "Allegations involving regulatory officials directly impact market integrity and investor trust.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/mint-explainer-inside-the-c2c-sebi-corruption-case-11798187475192.html",
+  "date": "2026-12-25",
+  "time": 1798196028,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "IPO",
+   "company": "C2C Advanced Systems",
+   "detail": ""
+  },
+  "terms": [
+   {
+    "term": "Initial Public Offering",
+    "meaning": "The process of offering shares of a private corporation to the public in a new stock issuance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Best IT stocks to buy in 2027: TCS, Infosys, HCL Tech, Coforge, others — experts suggest 10 shares for up to 16% returns",
+  "summary": "Market experts have suggested ten IT stocks, including TCS, Infosys, and HCL Tech, expecting traditional technology shares to attract buying interest.",
+  "why": "Sectoral stock recommendations guide retail and institutional asset allocation.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/best-it-stocks-to-buy-in-2027-tcs-infosys-hcl-tech-coforge-others-experts-suggest-10-shares-for-up-to-16-returns-11798190516810.html",
+  "date": "2026-12-25",
+  "time": 1798195788,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "‘IT services industry is not disappearing’: Anand Mahindra on AI, road-reading EVs in 2027 New Year letter",
+  "summary": "Anand Mahindra stated in a New Year letter that artificial intelligence will compel IT services firms to reinvent themselves rather than disappear.",
+  "why": "",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/it-services-industry-is-not-disappearing-anand-mahindra-on-ai-road-reading-evs-in-2027-new-year-letter-11798193203779.html",
+  "date": "2026-12-25",
+  "time": 1798194931,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Indian exporters cautious on US tariff relief for silk, apparel, carpets",
   "summary": "Domestic exporters are adopting a cautious stance regarding potential tariff relief measures from the United States.",
   "why": "Changes in international trade tariffs directly influence export margins and global competitiveness.",
@@ -1028,6 +1269,28 @@
   "check_figures": false
  },
  {
+  "headline": "Flipkart Minutes orders surge 4x, crosses 1,300 dark stores: interim CEO",
+  "summary": "Flipkart's interim CEO reported a fourfold surge in Flipkart Minutes orders alongside an expansion exceeding 1,300 dark stores.",
+  "why": "Growth in quick commerce highlights changing consumer retail habits and intense competition in urban logistics.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/flipkart-minutes-dark-stores-quick-commerce-india-eternal-swiggy-11798190106841.html",
+  "date": "2026-12-25",
+  "time": 1798193206,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Quick commerce",
+    "meaning": "A retail model focused on extremely fast delivery of goods, typically within minutes, using localized warehouses."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Tiruppur exports to US, EU markets may grow 15-20% in three years: TEA President KM Subramanian",
   "summary": "Industry representatives projected growth in textile exports while highlighting ongoing labor availability challenges.",
   "why": "Export growth projections reflect foreign demand trends for domestic manufacturing clusters.",
@@ -1040,6 +1303,71 @@
   "time": 1798193070,
   "weight": 2,
   "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock split: 24% return in 7 days, 4 upper circuits - Smallcap IT stock on fire ahead of record date | Do you own it?",
+  "summary": "Hypersoft Technologies announced a 1:5 stock split with December 30 as the record date, prompting a 24 percent surge in its shares over a week.",
+  "why": "Stock splits increase share liquidity and make individual shares more accessible to retail investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-split-24-return-in-7-days-4-upper-circuits-smallcap-it-stock-on-fire-ahead-of-record-date-do-you-own-it-11798190287153.html",
+  "date": "2026-12-25",
+  "time": 1798192472,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Split",
+   "company": "Hypersoft Technologies",
+   "detail": "Ratio: 1:5; Record date: December 30"
+  },
+  "terms": [
+   {
+    "term": "Stock split",
+    "meaning": "A corporate action where a company increases the number of its outstanding shares by dividing existing ones."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
+  "summary": "The Bank Nifty index fell 1,000 points over the week and slipped below its 20-day moving average, with experts noting key support and resistance levels.",
+  "why": "Bank Nifty index movements dictate short-term sentiment for banking stocks and overall market direction.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/bank-nifty-prediction-index-crashes-1-000-points-this-week-falls-below-20-dma-check-support-resistance-levels-11798191506579.html",
+  "date": "2026-12-25",
+  "time": 1798192323,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Moving Average",
+    "meaning": "An indicator that helps smooth out price action by filtering out the noise from random short-term price fluctuations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Why Micro Center asked Nvidia Vice President Sunny Madra to sign no-export pledge while buying graphic card",
+  "summary": "Micro Center required Nvidia Vice President Sunny Madra to sign a no-export pledge when purchasing a GeForce RTX5090 graphics card.",
+  "why": "",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html",
+  "date": "2026-12-25",
+  "time": 1798190549,
+  "weight": 1,
+  "sector": "IT & Technology",
   "action": null,
   "terms": [],
   "check_figures": false
@@ -1084,6 +1412,28 @@
   "check_figures": false
  },
  {
+  "headline": "Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts",
+  "summary": "Billionbrains Garage Ventures, the parent company of Groww, became India's first investment platform to surpass five crore demat accounts.",
+  "why": "Growth in demat account milestones demonstrates retail participation expansion in domestic capital markets.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/groww-shares-up-22-up-in-3-months-becomes-1st-investment-platform-in-india-to-cross-massive-5-crore-demat-accounts-11798188397956.html",
+  "date": "2026-12-25",
+  "time": 1798188811,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Demat account",
+    "meaning": "An account used in India to hold shares and securities in electronic format."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
   "summary": "Despite a four percent drop in the Nifty index, specific stocks like Eternal and Adani Ports emerged as top gainers for the year.",
   "why": "It highlights resilient equities during a broader market downturn.",
@@ -1103,6 +1453,23 @@
     "meaning": "The benchmark stock market index of the National Stock Exchange of India representing major companies."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Infosys employees remain on bench for months after training, says report; IT giant makes 60 office hours mandatory",
+  "summary": "Infosys has tightened its hybrid-work rules from January 2027, mandating 10 office days per month of at least six hours each.",
+  "why": "Changes in corporate return-to-office mandates affect employee retention, operational costs, and local urban real estate demand.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/infosys-employees-remain-on-bench-for-months-after-training-says-report-it-giant-makes-60-office-hours-mandatory-11798187739484.html",
+  "date": "2026-12-25",
+  "time": 1798188163,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -1154,6 +1521,40 @@
   "check_figures": false
  },
  {
+  "headline": "Today’s Gold Rate in India December 25: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+  "summary": "Retail prices for 22-carat and 24-carat gold increased across major metro cities in India.",
+  "why": "Gold price movements affect consumer demand and act as an inflation hedge indicator.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-25-2026/article71855890.ece",
+  "date": "2026-12-25",
+  "time": 1798186356,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Today’s Gold Rate in India December 25: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+  "summary": "Gold prices for 22-carat and 24-carat variants increased across various non-metro cities in India.",
+  "why": "Retail bullion prices reflect domestic physical demand trends.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-25-2026/article71855891.ece",
+  "date": "2026-12-25",
+  "time": 1798186319,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "HCC bags ₹234-crore contract from IRCON for Sivok-Rangpo railway project",
   "summary": "An engineering and construction company secured a railway infrastructure project contract involving protection and drainage works.",
   "why": "Order wins from railway bodies contribute to revenue growth for infrastructure construction firms.",
@@ -1198,6 +1599,84 @@
   "check_figures": false
  },
  {
+  "headline": "Data centres, nuclear projects drive nearly half of India's capex pipeline, raise concentration risks: UBI",
+  "summary": "Data centres and nuclear projects accounted for 47 percent of India's total capital expenditure pipeline between April and November 2026, raising concentration risks.",
+  "why": "Infrastructure investment concentration indicates future demand drivers for heavy industries and power sectors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/data-centres-nuclear-projects-drive-nearly-half-of-indias-capex-pipeline-raise-concentration-risks-ubi/article71855791.ece",
+  "date": "2026-12-25",
+  "time": 1798182926,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Capital expenditure",
+    "meaning": "Funds used by a company or government to acquire, upgrade, and maintain physical assets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SEBI recruitment 2027: Regulator invites applications for 184 Officer Grade A posts",
+  "summary": "The Securities and Exchange Board of India invited applications for 184 Officer Grade A posts across seven streams.",
+  "why": "Regulatory staffing updates reflect administrative capacity building in financial markets.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sebi-recruitment-2027-regulator-invites-applications-for-184-officer-grade-a-posts/article71855795.ece",
+  "date": "2026-12-25",
+  "time": 1798182174,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "All flights at Srinagar airport cancelled due to fresh snowfall",
+  "summary": "Fresh snowfall at the Srinagar International Airport led to the cancellation of all flights and the issuance of a SNOWTAM.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/all-flights-at-srinagar-airport-cancelled-due-to-fresh-snowfall/article71855741.ece",
+  "date": "2026-12-25",
+  "time": 1798180701,
+  "weight": 1,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India-US trade deal: IIFT chief seeks 10% tariff parity for labour-intensive sectors",
+  "summary": "The IIFT chief urged policymakers to seek 10 percent tariff parity for labour-intensive sectors in the India-US trade deal to protect domestic exporters.",
+  "why": "Trade agreement terms dictate export competitiveness and profitability for domestic industries.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/india-us-trade-deal-iift-chief-seeks-10-tariff-parity-for-labour-intensive-sectors/article71855735.ece",
+  "date": "2026-12-25",
+  "time": 1798180382,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tariff",
+    "meaning": "A tax imposed by a government on imported goods and services from other countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
   "summary": "Cybersecurity stocks rallied up to 72% in a month as concerns grew over potential AI-driven security system vulnerabilities.",
   "why": "It shows increased investor focus on digital defense firms amid technological changes.",
@@ -1217,6 +1696,45 @@
     "meaning": "The state or process of protecting and recovering computer systems, networks, and programs from any type of cyberattack."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "GSTAT allows ITC to Bharti Airtel for goods and services used at cell sites",
+  "summary": "The Patna bench of the GSTAT ruled that Bharti Airtel is eligible for input tax credit on goods and services used at cell sites for FY 2017-18.",
+  "why": "Tax credit rulings for telecom infrastructure reduce operational costs and tax liabilities for operators.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/gstat-allows-itc-to-bharti-airtel-for-goods-and-services-used-at-cell-sites/article71855683.ece",
+  "date": "2026-12-25",
+  "time": 1798177408,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Input tax credit",
+    "meaning": "A mechanism that allows businesses to reduce the tax they pay on their output by claiming credit for tax paid on inputs."
+   }
+  ],
+  "check_figures": true
+ },
+ {
+  "headline": "India needs ₹2.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target",
+  "summary": "A report stated that India needs an annual investment of ₹2.5 lakh crore in renewables from 2027 to achieve its 500-GW target.",
+  "why": "Massive renewable energy targets create sustained financing and capital expenditure opportunities across sectors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/india-needs-25-lakh-cr-annual-investment-in-renewables-from-2027-to-meet-500-gw-target/article71855699.ece",
+  "date": "2026-12-25",
+  "time": 1798177324,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -1261,6 +1779,84 @@
     "meaning": "A pact between two or more nations to reduce or eliminate trade barriers and tariffs."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+  "summary": "The Indian retail sector expects 10 percent growth in 2027, driven by demand from smaller cities, digital platforms, and quick commerce.",
+  "why": "Retail sector growth projections indicate consumer discretionary spending health and employment trends.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/retail-sector-eyes-10-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion/article71855630.ece",
+  "date": "2026-12-25",
+  "time": 1798176280,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Global investors return to Indian financial stocks, favour banks over NBFCs: Nuvama",
+  "summary": "Global investors are returning to Indian financial stocks, showing a preference for banks over non-banking financial companies due to improving margins and asset quality.",
+  "why": "Shifts in foreign institutional preference towards banking stocks drive large-cap index performance.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/global-investors-return-to-indian-financial-stocks-favour-banks-over-nbfcs-nuvama/article71855619.ece",
+  "date": "2026-12-25",
+  "time": 1798176019,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Asset quality",
+    "meaning": "A metric used to measure the health of a bank's loan portfolio based on the level of non-performing assets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Shanghai-Rotterdam shipping costs surge 39% in a month; further increases likely",
+  "summary": "Shipping costs between Shanghai and Rotterdam increased by 39 percent in a month due to strong demand, port congestion, and geopolitical uncertainty.",
+  "why": "Surging shipping costs impact international trade margins and contribute to imported inflationary pressures.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/shanghai-rotterdam-shipping-costs-surge-39-in-a-month-further-increases-likely/article71855610.ece",
+  "date": "2026-12-25",
+  "time": 1798175643,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Freight rates",
+    "meaning": "The price charged by a carrier for transporting cargo from one point to another."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s trade agreements open new export opportunities; focus shifts to implementation in 2027",
+  "summary": "India's trade agreements have created new export opportunities, with policy focus shifting towards implementation and utilization of zero-duty benefits in 2027.",
+  "why": "Effective trade agreement implementation expands export volumes and boosts domestic manufacturing revenues.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/indias-trade-agreements-open-new-export-opportunities-focus-shifts-to-implementation-in-2027/article71855618.ece",
+  "date": "2026-12-25",
+  "time": 1798175201,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -3035,6 +3631,32 @@
   "check_figures": false
  },
  {
+  "headline": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+  "summary": "The Reserve Bank of India announced an auction of 91-day, 182-day, and 364-day Treasury bills totaling ₹23,000 crore. Eligible entities and retail investors can participate through non-competitive bidding.",
+  "why": "Treasury bill auctions absorb liquidity from the banking system and signal short-term interest rate trends.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+  "date": "2026-12-24",
+  "time": 1798112700,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Treasury Bills",
+    "meaning": "Short-term debt instruments issued by the government to manage its short-term cash flow requirements."
+   },
+   {
+    "term": "Non-competitive bidding",
+    "meaning": "A method where investors bid for a set amount of securities without specifying a price, accepting the yield determined at the auction."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
   "summary": "The Reserve Bank released data on Reserve Money and Money Supply for the fortnight ending December 15, 2026.",
   "why": "It helps analysts track systemic liquidity conditions in the economy.",
@@ -3388,6 +4010,32 @@
    {
     "term": "Candlestick pattern",
     "meaning": "A visual representation of price movements over a specific time period used in technical analysis."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Money Market Operations as on December 23, 2026",
+  "summary": "Data on money market operations showed total overnight segment volume at ₹6,88,862.41 crore with a weighted average rate of 6.03 percent. The RBI conducted various liquidity adjustment facility and repo operations.",
+  "why": "Money market data reveals short-term liquidity conditions and interbank borrowing costs in the economy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
+  "date": "2026-12-24",
+  "time": 1798083000,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Repo",
+    "meaning": "A short-term agreement where banks sell securities to the central bank and agree to repurchase them later at a higher price."
+   },
+   {
+    "term": "Liquidity Adjustment Facility",
+    "meaning": "A tool used by the central bank to manage day-to-day liquidity in the banking system."
    }
   ],
   "check_figures": false

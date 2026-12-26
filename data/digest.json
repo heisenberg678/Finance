@@ -1,18 +1,26 @@
 {
  "date": "2026-12-26",
- "time": 1798236446,
+ "time": 1798251292,
  "themes": [
   {
-   "title": "Financial Struggles Impact Startups and Education",
-   "text": "An electric cab startup shut down due to financial difficulties and regulatory changes in road tax. Additionally, a regional leader noted a sharp decline in student enrollment in higher education institutions due to financial distress. These events highlight the financial pressures facing businesses and students in different regions."
+   "title": "Foreign Portfolio Investments and Primary Markets in India",
+   "text": "Foreign portfolio investors sold a net ₹2 trillion in Indian shares through December 24. However, they invested ₹93,882 crore through primary markets and other routes, providing a cushion against the sell-off."
   },
   {
-   "title": "Energy and Infrastructure Developments",
-   "text": "Energy efficiency and power distribution entities are exploring battery-energy storage projects to improve grid network efficiency. Meanwhile, a state transport corporation introduced new air-conditioned sleeper buses to improve long-distance travel comfort. These infrastructure updates aim to improve services in the respective states."
+   "title": "US AI Chip Stocks and Investor Activity",
+   "text": "Investor Michael Burry exited his position in Nvidia and bought shares and options in Broadcom. Meanwhile, US artificial intelligence stocks experienced volatility as investors reassessed valuations and demand sustainability, and brokerages expressed positive views on Broadcom."
   },
   {
-   "title": "Regional Industry Concerns and Public Administration",
-   "text": "A former chief minister criticized the central government regarding the impact of geopolitical decisions on the regional horticulture industry. In a separate announcement, state recruitment examination authorities scheduled upcoming exam dates across multiple centers. These developments reflect ongoing administrative and economic concerns in regional governance."
+   "title": "Infrastructure Expansion and Corporate Funding",
+   "text": "The Centre approved the expansion of a 226.30-km stretch of National Highway-65 into a six-lane access-controlled highway at a total cost of ₹10,287.08 crore. Additionally, Tamil Nadu-based restaurant chain Junior Kuppanna raised ₹50 crore to support its expansion plans."
+  },
+  {
+   "title": "Domestic Manufacturing and Supply Chain Challenges",
+   "text": "Despite domestic manufacturing efforts, Indian drone makers continue to rely heavily on Chinese components for defence procurement. This highlights ongoing supply chain hurdles in the domestic manufacturing sector."
+  },
+  {
+   "title": "Education and Regional Financial Pressures",
+   "text": "A regional leader noted a sharp decline in student enrollment in higher education institutions in Jammu and Kashmir, citing financial distress. Understanding regional economic challenges is important for assessing local financial health and educational access."
   }
  ]
 }
