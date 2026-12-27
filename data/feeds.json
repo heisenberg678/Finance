@@ -1,5 +1,66 @@
 [
  {
+  "headline": "Israeli shelling damages water pumping station in southern Syria",
+  "summary": "Israeli shelling caused damage to a water pumping station situated in southern Syria.",
+  "why": "Geopolitical conflicts in regions like the Middle East can impact global supply chains and commodity prices.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/israeli-shelling-damages-water-pumping-station-in-southern-syria/article71862734.ece",
+  "date": "2026-12-27",
+  "time": 1798389416,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "7 preferred paddy varieties fetch farmers ₹3,183 crore additional income: Tummala",
+  "summary": "According to a minister, seven specific paddy varieties generated an extra income of thousands of crores for farmers.",
+  "why": "Increases in farm incomes can boost rural demand and consumption in the domestic economy.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/7-preferred-paddy-varieties-fetch-farmers-3183-crore-additional-income-tummala/article71862721.ece",
+  "date": "2026-12-27",
+  "time": 1798389343,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Paddy",
+    "meaning": "Unmilled rice grown in flooded fields."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Karur exports ₹6,000 crore worth home textile products annually: report",
+  "summary": "A report indicates that the town of Karur exports home textile products worth thousands of crores every year.",
+  "why": "High export revenues from textile hubs contribute significantly to India's foreign exchange earnings and manufacturing sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Coimbatore/karur-exports-6000-crore-worth-home-textile-products-annually-report/article71862750.ece",
+  "date": "2026-12-27",
+  "time": 1798388975,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Home textile",
+    "meaning": "Cloth and fabric items used for household purposes like bedsheets and curtains."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Inspire by Duolingo, Hyderabad CEO announces 12-days paid break for 100+ employees, wins internet: ‘Need to apply here’",
   "summary": "A company chief executive officer in Hyderabad gave all staff members a paid twelve-day holiday and provided their December salary early.",
   "why": "It highlights evolving workplace benefits and employee retention strategies in Indian companies.",
