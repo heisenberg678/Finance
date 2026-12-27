@@ -1,5 +1,31 @@
 [
  {
+  "headline": "Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say?",
+  "summary": "Precious metals dropped for the third consecutive week due to a stronger dollar and expectations of more interest rate hikes by the US central bank.",
+  "why": "It shows how global currency strength and monetary policy directly influence commodity prices.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html",
+  "date": "2026-12-27",
+  "time": 1798372103,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Federal Reserve",
+    "meaning": "The central bank of the United States that controls interest rates and monetary policy."
+   },
+   {
+    "term": "technical indicators",
+    "meaning": "Mathematical calculations based on price and volume used to predict future price movements."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Indian Oil dividend record date this week: Maharatna PSU to reward investors - Check amount, timeline and other details",
   "summary": "Indian Oil Corporation announced an interim dividend for shareholders and set the record date for late December.",
   "why": "Dividend announcements directly impact the short-term returns and cash flow of equity investors.",
