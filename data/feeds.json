@@ -1,5 +1,143 @@
 [
  {
+  "headline": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?",
+  "summary": "Wall Street is awaiting the Federal Reserve meeting minutes as markets speculate on a potential interest rate hike.",
+  "why": "US monetary policy changes heavily influence global stock markets and foreign capital flows.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html",
+  "date": "2026-12-27",
+  "time": 1798385177,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Fed minutes",
+    "meaning": "Official written records of the US central bank's policy meetings that reveal their economic outlook and thinking on interest rates."
+   },
+   {
+    "term": "rate hike",
+    "meaning": "An increase in the benchmark interest set by a central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Resume AC suburban train services with lower fares at Arakkonam station, commuters tell Southern Railway",
+  "summary": "Commuters have requested the Southern Railway to restart air-conditioned suburban train services with cheaper tickets.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/resume-ac-suburban-train-services-with-lower-fares-at-arakkonam-station-commuters-tell-southern-railway/article71862000.ece",
+  "date": "2026-12-27",
+  "time": 1798384808,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Groundwork begins on Naravaripalle’s 1MW solar plant",
+  "summary": "Initial site work has started for a one megawatt solar power project at Naravaripalle.",
+  "why": "Renewable energy projects contribute to infrastructure growth and clean energy targets.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/groundwork-begins-on-naravaripalles-1mw-solar-plant/article71862340.ece",
+  "date": "2026-12-27",
+  "time": 1798384741,
+  "weight": 1,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa Darshan",
+  "summary": "A politician has requested funds worth two hundred crore rupees for the development of the Kondagattu temple.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
+  "date": "2026-12-27",
+  "time": 1798384361,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Telangana records 10.7% growth, outpaces national average in 2026",
+  "summary": "Telangana's economy grew faster than the national average, with its per capita income rising to over four lakh rupees.",
+  "why": "State-level economic growth indicators show regional economic health and consumer purchasing power trends.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-records-107-growth-outpaces-national-average-in-2026/article71862308.ece",
+  "date": "2026-12-27",
+  "time": 1798384324,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "per capita income",
+    "meaning": "The average income earned per person in a specified area in a specified year."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Andhra Pradesh plans Stone Policy to boost value addition",
+  "summary": "The Andhra Pradesh government is drafting a new Stone Policy to enhance processing, branding, and exports.",
+  "why": "New state industrial policies can impact regional business activity and export volumes.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-plans-stone-policy-to-boost-value-addition/article71862465.ece",
+  "date": "2026-12-27",
+  "time": 1798384251,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "value addition",
+    "meaning": "The process of increasing the economic value of a product through processing or manufacturing."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "‘Poopoli 2027’ to bloom at Ambalavayal from December 29",
+  "summary": "The annual Poopoli flower festival is scheduled to begin in Ambalavayal featuring exhibitions and agricultural seminars.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/poopoli-2027-to-bloom-at-ambalavayal-from-december-29/article71862430.ece",
+  "date": "2026-12-27",
+  "time": 1798383847,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Iran says it will continue nuclear activities 'stronger than before'",
   "summary": "Iran announced it will continue its nuclear activities despite uncertainty over its uranium stock.",
   "why": "Geopolitical tensions involving Iran can impact global crude oil prices.",
