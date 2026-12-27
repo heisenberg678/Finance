@@ -1,5 +1,101 @@
 [
  {
+  "headline": "Netflix pays nearly $4 billion for next two FIFA World Cups, but why are US lawmakers raising concerns?",
+  "summary": "Netflix has spent nearly four billion dollars to secure the broadcasting rights for upcoming FIFA World Cups in the United States. This move has drawn scrutiny from American lawmakers worried about viewers losing access to free broadcasts.",
+  "why": "It highlights the shifting of major sporting events to paid streaming platforms and regulatory risks.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/netflix-pays-nearly-4-billion-for-next-two-fifa-world-cups-but-why-are-us-lawmakers-raising-concerns-11798392061062.html",
+  "date": "2026-12-27",
+  "time": 1798393338,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "broadcasting rights",
+    "meaning": "Legal permission to air specific television or radio programs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "PM Modi calls on States to tap into opportunities from recent FTAs",
+  "summary": "The Prime Minister urged state governments to make full use of newly signed free trade agreements. He also stressed the importance of a unified approach to address the issue of drug abuse.",
+  "why": "It guides states on boosting exports and economic growth through international trade pacts.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece",
+  "date": "2026-12-27",
+  "time": 1798393337,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "free trade agreements",
+    "meaning": "Treaties between countries that make trade easier by reducing taxes and barriers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ex-Citi banker Pramit Jhaveri onboards Akasa Air as minority investor",
+  "summary": "A former banker has invested in Akasa Air as a minority shareholder. This marks the second funding round in two months, bringing the airline's total raised capital to nine hundred crore rupees.",
+  "why": "It shows capital flowing into the aviation sector to support airline expansion.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/ex-citi-banker-pramit-jhaveri-onboards-akasa-air-as-minority-investor/article71862115.ece",
+  "date": "2026-12-27",
+  "time": 1798392199,
+  "weight": 3,
+  "sector": "Auto",
+  "action": {
+   "type": "Fund raise",
+   "company": "Akasa Air",
+   "detail": "Rs 900 crore raised through compulsorily convertible preference shares"
+  },
+  "terms": [
+   {
+    "term": "minority investor",
+    "meaning": "An investor who owns less than half of a company's shares and does not have control."
+   },
+   {
+    "term": "preference shares",
+    "meaning": "Shares of a company that give the owner priority for receiving dividends over common shareholders."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India's FTA outreach begins January 5: How exporters in Tamil Nadu, UP and Punjab can benefit",
+  "summary": "India is launching a series of workshops across multiple states starting January 5 to educate exporters about free trade agreements. These sessions aim to help domestic businesses increase their international sales.",
+  "why": "It helps local businesses expand globally and can boost the country's export revenue.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/indias-fta-outreach-begins-january-5-how-exporters-in-tamil-nadu-up-and-punjab-can-benefit-11798387078052.html",
+  "date": "2026-12-27",
+  "time": 1798392190,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "exporters",
+    "meaning": "Businesses that sell and send goods and services to other countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Congress seeks withdrawal of L-G nominated members for Ladakh hill councils",
   "summary": "The Congress party wants the Lieutenant Governor of Ladakh to remove his nominated members from the local hill councils. They claim this action undermines the democratic process.",
   "why": "It reflects ongoing regional governance disputes in a sensitive border union territory.",
