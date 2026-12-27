@@ -1,5 +1,173 @@
 [
  {
+  "headline": "Travel operators’ association urges Centre to scrap toll on Electronics City elevated corridor",
+  "summary": "A travel operators association has requested the central government to remove the toll on an elevated corridor and publish audited project accounts.",
+  "why": "It affects transport costs and raises questions about public-private infrastructure project financing and toll transparency.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/travel-operators-association-urges-centre-to-scrap-toll-on-electronics-city-elevated-corridor/article71861993.ece",
+  "date": "2026-12-27",
+  "time": 1798379507,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Toll",
+    "meaning": "A fee charged to use a bridge or road."
+   },
+   {
+    "term": "Audited accounts",
+    "meaning": "Official financial records that have been independently checked for accuracy."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Mumbai man arrested for resuming fraudulent investment scheme while on bail",
+  "summary": "A man was arrested for restarting a fraudulent investment scheme while out on bail by promising unrealistic returns.",
+  "why": "It highlights the ongoing risks of financial fraud and the need for retail investors to stay vigilant against illegal schemes.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/maharashtra/mumbai-man-arrested-for-resuming-fraudulent-investment-scheme-while-on-bail/article71861827.ece",
+  "date": "2026-12-27",
+  "time": 1798379267,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Bail",
+    "meaning": "The temporary release of an accused person awaiting trial."
+   },
+   {
+    "term": "Fraudulent investment scheme",
+    "meaning": "A scam that tricks investors into giving money with false promises of high returns."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Solar prosumers from Keralam seek changes in revised draft Electricity (Rights of Consumers) Amendment Rules, send joint representation to Union Power Ministry",
+  "summary": "Solar prosumers from Kerala have asked the Union Power Ministry to amend draft electricity rules and set a statutory capacity floor.",
+  "why": "Changes in electricity consumer rules impact the economics of rooftop solar adoption and renewable energy generation.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/solar-prosumers-from-keralam-seek-changes-in-revised-draft-electricity-rights-of-consumers-amendment-rules-send-joint-representation-to-union-power-ministry/article71861706.ece",
+  "date": "2026-12-27",
+  "time": 1798379261,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Prosumer",
+    "meaning": "Someone who both produces and consumes energy."
+   },
+   {
+    "term": "Statutory floor",
+    "meaning": "A legally established minimum limit."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "TG govt. positive about Anganwadi wage hike: Seethakka",
+  "summary": "A government official stated that the Telangana government is positive about increasing wages for Anganwadi workers.",
+  "why": "Wage hikes for public sector support workers impact state government expenditures and fiscal deficits.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/tg-govt-positive-about-anganwadi-wage-hike-seethakka/article71861952.ece",
+  "date": "2026-12-27",
+  "time": 1798378914,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?",
+  "summary": "American stock markets recorded gains for the second week in a row as investors await central bank minutes and year-end trading trends.",
+  "why": "Global market trends and US interest rate policies heavily influence investor sentiment and fund flows in Indian markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html",
+  "date": "2026-12-27",
+  "time": 1798378850,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Santa rally",
+    "meaning": "A general rise in stock prices that often happens during the last week of December and the first few days of January."
+   },
+   {
+    "term": "Federal Reserve",
+    "meaning": "The central banking system of the United States."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?",
+  "summary": "Public sector undertakings have adjusted their dividend payouts, prompting a debate among investors regarding high yields versus rising payouts.",
+  "why": "Understanding dividend policies helps equity investors choose income-generating stocks over growth-focused ones.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html",
+  "date": "2026-12-27",
+  "time": 1798378396,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": {
+   "type": "Dividend",
+   "company": "ONGC",
+   "detail": "Raised dividend payouts"
+  },
+  "terms": [
+   {
+    "term": "Dividend yield",
+    "meaning": "A financial ratio that shows how much a company pays out in dividends each year relative to its stock price."
+   },
+   {
+    "term": "PSU",
+    "meaning": "A company owned and operated by the government."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Kazipet rail coach factory gears up for April-May rollout",
+  "summary": "The Kazipet rail coach factory is preparing to roll out its products between April and May.",
+  "why": "New manufacturing facilities boost regional industrial output, employment, and public sector railway capacity.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/kazipet-rail-coach-factory-gears-up-for-april-may-rollout/article71861732.ece",
+  "date": "2026-12-27",
+  "time": 1798378115,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "MP seeks more trains, stoppages, rail infra upgrades for Anantapur",
   "summary": "A local representative met the Railway Minister to request better train connectivity and infrastructure improvements for multiple districts.",
   "why": "Transport infrastructure updates impact regional business costs and commuter movement.",
