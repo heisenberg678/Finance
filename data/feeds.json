@@ -1,5 +1,126 @@
 [
  {
+  "headline": "Iran says it will continue nuclear activities 'stronger than before'",
+  "summary": "Iran announced it will continue its nuclear activities despite uncertainty over its uranium stock.",
+  "why": "Geopolitical tensions involving Iran can impact global crude oil prices.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
+  "date": "2026-12-27",
+  "time": 1798382555,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "enriched uranium",
+    "meaning": "A type of uranium that is processed to be used in nuclear reactors or weapons."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Maldives reverses Christmas ban after U.S. backlash",
+  "summary": "The Maldives reversed its ban on Christmas following backlash from the United States.",
+  "why": "It reflects international diplomatic pressures on domestic policy decisions.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/maldives-reverses-christmas-ban-after-us-backlash/article71862328.ece",
+  "date": "2026-12-27",
+  "time": 1798382273,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "KEONICS to roll out Unified Digital Learning System across Karnataka from Jan. 1",
+  "summary": "KEONICS is launching a Unified Digital Learning System across Karnataka.",
+  "why": "E-governance and public tech rollouts impact regional IT infrastructure spending.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/keonics-to-roll-out-unified-digital-learning-system-across-karnataka-from-jan-1/article71862241.ece",
+  "date": "2026-12-27",
+  "time": 1798382158,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "YES Bank stock in focus on Monday over fundraising plan: Board to meet soon to explore preferential allotment for funds",
+  "summary": "YES Bank's board is meeting to discuss raising funds through a preferential allotment.",
+  "why": "Fundraising can impact the bank's capital adequacy and share price.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html",
+  "date": "2026-12-27",
+  "time": 1798382042,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Fund raise",
+   "company": "YES Bank",
+   "detail": "Board meeting on December 30, 2026 to consider preferential allotment."
+  },
+  "terms": [
+   {
+    "term": "preferential allotment",
+    "meaning": "An issue of shares by a company to a select group of investors at a specific price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "TTD to modernise ayurvedic pharmacy, resume drug production in phases",
+  "summary": "The TTD plans to modernise an ayurvedic pharmacy and gradually resume drug production.",
+  "why": "It revives traditional medicine production and regional manufacturing activity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/ttd-to-modernise-ayurvedic-pharmacy-resume-drug-production-in-phases/article71862036.ece",
+  "date": "2026-12-27",
+  "time": 1798381863,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Lok Sabha to take up tribal rights debate on December 28; BJP issues three-line whip",
+  "summary": "The Lok Sabha will debate tribal rights, and the BJP issued a three-line whip.",
+  "why": "Parliamentary debates on tribal rights can influence public policy and legislation.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-debate-on-tribal-rights/article71862146.ece",
+  "date": "2026-12-27",
+  "time": 1798381735,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "three-line whip",
+    "meaning": "A strict instruction issued by a political party to its members to attend and vote in parliament as the party dictates."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Who was Diwakar Nigam? Newgen Software founder-CMD passes away; the IIT alumnus was NASSCOM founding member",
   "summary": "Diwakar Nigam, the founder and CMD of Newgen Software and a founding member of NASSCOM, has passed away.",
   "why": "The passing of a veteran tech founder can impact investor sentiment and leadership transitions in the firm.",
