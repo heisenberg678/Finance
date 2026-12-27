@@ -1,5 +1,27 @@
 [
  {
+  "headline": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
+  "summary": "Uttar Pradesh sent proposals to the central government for better regulation and tracking of codeine-based cough syrups and NDPS drugs.",
+  "why": "It affects pharmaceutical manufacturing compliance and regulatory oversight in the state.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece",
+  "date": "2026-12-28",
+  "time": 1798405769,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "NDPS drugs",
+    "meaning": "Drugs controlled under the law targeting narcotic drugs and psychotropic substances."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Trump seeks to ban remittances from U.S. to Somalia",
   "summary": "The U.S. president is trying to stop money transfers from America to Somalia.",
   "why": "It affects international financial flows and families who rely on overseas money transfers.",
