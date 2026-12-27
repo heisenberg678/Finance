@@ -1,5 +1,117 @@
 [
  {
+  "headline": "Autorickshaw, taxi fares to go up in Keralam from January 1",
+  "summary": "Public transport fares for autos and taxis in Kerala are increasing starting in the new year.",
+  "why": "Increases in transport fares raise daily commuting costs for residents and can influence local inflation.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/autorickshaw-taxi-fares-to-go-up-in-keralam-from-january-1/article71862547.ece",
+  "date": "2026-12-27",
+  "time": 1798386782,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Not the US, Korea or Taiwan: Bulgaria's SOFIX surges 95% to become the world's best-performing stock index",
+  "summary": "Bulgaria's stock index became the best-performing index globally after a massive surge.",
+  "why": "It highlights shifting global investment trends and unusual outperformance in smaller European stock markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/not-the-us-korea-or-taiwan-bulgarias-sofix-surges-95-to-become-the-worlds-best-performing-stock-index-11798384110484.html",
+  "date": "2026-12-27",
+  "time": 1798386729,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "equity benchmark",
+    "meaning": "A standard index used to measure the performance of a stock market."
+   },
+   {
+    "term": "Euro adoption",
+    "meaning": "The process of a country replacing its national currency with the euro."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
+  "summary": "Israel launched multiple airstrikes in eastern Lebanon amidst escalating regional conflicts.",
+  "why": "Escalating geopolitical tensions in the Middle East can trigger volatility in global crude oil prices and financial markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/article71862594.ece",
+  "date": "2026-12-27",
+  "time": 1798386286,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Budget Expectation 2027: CII seeks faster tax dispute resolution and simpler TDS rates",
+  "summary": "Industry body CII requested simpler tax deduction rules and faster resolution of tax disputes ahead of the upcoming Union Budget.",
+  "why": "Changes in tax dispute resolution and TDS can significantly ease corporate compliance burdens and improve cash flows.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/budget-expectation-2027-cii-seeks-faster-tax-dispute-resolution-and-simpler-tds-rates-11798385238307.html",
+  "date": "2026-12-27",
+  "time": 1798385854,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "TDS",
+    "meaning": "Tax Deducted at Source, where tax is collected directly from the income source by the payer."
+   },
+   {
+    "term": "Union Budget",
+    "meaning": "The annual financial statement presented by the government outlining revenues and expenditures."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "In a first, Karnataka takes TDR exchange online after years of poor uptake",
+  "summary": "Karnataka launched an online platform allowing landowners to buy and sell development rights certificates directly.",
+  "why": "Digitizing property rights trading improves market transparency and liquidity for real estate assets.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/in-a-first-karnataka-takes-tdr-exchange-online-after-years-of-poor-uptake/article71862326.ece",
+  "date": "2026-12-27",
+  "time": 1798385272,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "TDR",
+    "meaning": "Transferable Development Rights, allowing landowners to trade development potential in certain areas."
+   },
+   {
+    "term": "Certificates",
+    "meaning": "Official documents proving ownership or rights to a specific asset."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?",
   "summary": "Wall Street is awaiting the Federal Reserve meeting minutes as markets speculate on a potential interest rate hike.",
   "why": "US monetary policy changes heavily influence global stock markets and foreign capital flows.",
