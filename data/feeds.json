@@ -1,5 +1,49 @@
 [
  {
+  "headline": "Trump seeks to ban remittances from U.S. to Somalia",
+  "summary": "The U.S. president is trying to stop money transfers from America to Somalia.",
+  "why": "It affects international financial flows and families who rely on overseas money transfers.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
+  "date": "2026-12-28",
+  "time": 1798398572,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "remittances",
+    "meaning": "Money that foreign workers send back to people in their home countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "A group of Caribbean nations offers to mediate as tensions between U.S., Cuba escalate",
+  "summary": "Several Caribbean countries offered to help resolve political conflicts between America and Cuba.",
+  "why": "Geopolitical tensions in the region can impact global trade and economic stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate/article71862885.ece",
+  "date": "2026-12-28",
+  "time": 1798398366,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "mediate",
+    "meaning": "To help two arguing sides reach an agreement."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Police officer shot dead in Bangladesh ahead of Hasina’s planned return",
   "summary": "A police officer was killed and several others were injured during an attack by unidentified activists in Bangladesh near the border.",
   "why": "Political instability and violence in neighboring countries can impact cross-border trade and regional economic security.",
@@ -14,6 +58,28 @@
   "sector": "None",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "DPRs being prepared for four elevated corridors in Chennai: Gadkari",
+  "summary": "Detailed project reports are currently being made for four new elevated roads in Chennai.",
+  "why": "Infrastructure development boosts construction activity and improves regional transport efficiency.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/chennai/dprs-being-prepared-for-four-elevated-corridors-in-chennai-gadkari/article71862717.ece",
+  "date": "2026-12-27",
+  "time": 1798394652,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "corridors",
+    "meaning": "Main paths or routes designed for heavy traffic movement."
+   }
+  ],
   "check_figures": false
  },
  {
