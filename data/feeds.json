@@ -1,5 +1,160 @@
 [
  {
+  "headline": "Inspire by Duolingo, Hyderabad CEO announces 12-days paid break for 100+ employees, wins internet: ‘Need to apply here’",
+  "summary": "A company chief executive officer in Hyderabad gave all staff members a paid twelve-day holiday and provided their December salary early.",
+  "why": "It highlights evolving workplace benefits and employee retention strategies in Indian companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/inspire-by-duolingo-hyderabad-ceo-announces-12-days-paid-break-for-100-employees-wins-internet-need-to-apply-here-11798386567412.html",
+  "date": "2026-12-27",
+  "time": 1798388938,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Paid leave",
+    "meaning": "Time away from work during which an employee continues to receive their regular salary."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Yes Bank to consider fundraising amid reports of SMFG plans to up stake",
+  "summary": "The private lender plans to review a capital-raising proposal amidst speculations about another firm increasing its shareholding.",
+  "why": "Capital raising can dilute existing shareholdings or strengthen the bank's balance sheet.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html",
+  "date": "2026-12-27",
+  "time": 1798388783,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Fund raise",
+   "company": "Yes Bank",
+   "detail": ""
+  },
+  "terms": [
+   {
+    "term": "Preferential allotment",
+    "meaning": "The process of issuing shares to a select group of investors at a predetermined price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "JD(S) leader sees over ₹12 crore funds diversion in Health Department in Kalaburagi",
+  "summary": "A local political figure alleged that millions of rupees were diverted from the health department into multiple private bank accounts.",
+  "why": "Allegations of fund diversion highlight public financial mismanagement and governance issues.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/jds-leader-sees-over-12-crore-funds-diversion-in-health-department-in-kalaburagi/article71862551.ece",
+  "date": "2026-12-27",
+  "time": 1798388218,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Cyber crime-related financial losses decline by 11.40% in Karimnagar Commissionerate limits in 2026",
+  "summary": "Financial losses resulting from cyber crimes showed a decrease within a specific commissionerate's jurisdiction.",
+  "why": "Lower cyber crime losses indicate improved digital security or enforcement effectiveness locally.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/cyber-crime-related-financial-losses-decline-by-1140-in-karimnagar-commissionerate-limits-in-2026/article71862639.ece",
+  "date": "2026-12-27",
+  "time": 1798387792,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Eviction drive in Assam's Hajo to clear 2,650 acres of encroachment",
+  "summary": "Authorities in Assam carried out an eviction operation to remove illegal occupants from a designated grazing reserve.",
+  "why": "Land clearance drives affect local real estate availability and state land administration.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/assam/eviction-drive-in-assams-hajo-to-clear-2650-acres-of-encroachment/article71862622.ece",
+  "date": "2026-12-27",
+  "time": 1798387543,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+  "summary": "The Iraqi government changed its military leadership amid heightened security threats and regional tensions with armed groups.",
+  "why": "Geopolitical instability in oil-producing regions can influence global crude prices and market sentiment.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iran-backed-militia/article71862664.ece",
+  "date": "2026-12-27",
+  "time": 1798387293,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know",
+  "summary": "Major Indian software exporters experienced an increase in visa approvals despite a steep drop in new registrations following a major fee hike.",
+  "why": "Changes in visa costs and approvals directly impact the operating margins and staffing models of Indian IT firms in the US.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/why-h-1b-approvals-surged-for-infosys-and-tcs-even-as-registrations-plunged-over-90-all-you-need-to-know-11798383392757.html",
+  "date": "2026-12-27",
+  "time": 1798387227,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "H-1B visa",
+    "meaning": "A document allowing US companies to employ foreign workers in specialized occupations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Demand for four-lane road linking NH 66 Bypass with Infopark in Kochi gathers momentum",
+  "summary": "Local stakeholders are pushing for the development of a connecting road project, with its initial cost estimate expected to change.",
+  "why": "Infrastructure expansions improve regional logistics and commercial real estate potential.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/demand-for-four-lane-road-linking-nh-66-bypass-with-infopark-in-kochi-gathers-momentum/article71862367.ece",
+  "date": "2026-12-27",
+  "time": 1798387130,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Autorickshaw, taxi fares to go up in Keralam from January 1",
   "summary": "Public transport fares for autos and taxis in Kerala are increasing starting in the new year.",
   "why": "Increases in transport fares raise daily commuting costs for residents and can influence local inflation.",
