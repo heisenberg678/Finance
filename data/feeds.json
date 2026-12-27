@@ -1,5 +1,73 @@
 [
  {
+  "headline": "Who is Ranjana Raj? Prime Minister Narendra Modi talks about Patna startup founder in Mann Ki Baat",
+  "summary": "Prime Minister Narendra Modi highlighted an entrepreneur named Ranjana Raj and her startup during his Mann Ki Baat address.",
+  "why": "It showcases the growing startup ecosystem and entrepreneurship in India.",
+  "category": "India",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/who-is-ranjana-raj-prime-minister-narendra-modi-talks-about-patna-startup-founder-in-mann-ki-baat-11798363264359.html",
+  "date": "2026-12-27",
+  "time": 1798363601,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what’s next in 2027?",
+  "summary": "Nifty Pharma stocks registered a significant surge driven by domestic demand and international factors.",
+  "why": "Highlights strong sectoral performance within the Indian stock market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html",
+  "date": "2026-12-27",
+  "time": 1798363514,
+  "weight": 3,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Volatile ride ahead, but rupee set to navigate global turbulence with more resilience in 2027",
+  "summary": "The Indian rupee experienced a recovery in November, gaining more than 4% from its lowest close.",
+  "why": "Currency resilience impacts import costs and macroeconomic stability in India.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/forex/volatile-ride-ahead-but-rupee-set-to-navigate-global-turbulence-with-more-resilience-in-2027/article71861547.ece",
+  "date": "2026-12-27",
+  "time": 1798363242,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
+  "summary": "Brokerages have outlined ten investment strategies for Indian equities in 2027 following market volatility.",
+  "why": "It provides sector allocation guidance for investors navigating the Indian stock market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
+  "date": "2026-12-27",
+  "time": 1798361182,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Stocks to watch tomorrow Monday, 28 December: Why RailTel, Data Patterns, SpiceJet, CIAN Agro, other shares are in focus",
   "summary": "Several companies including RailTel, Data Patterns, and SpiceJet will be in focus when the stock market opens.",
   "why": "Helps investors track specific equities expected to see high trading activity.",
@@ -168,6 +236,45 @@
   "check_figures": false
  },
  {
+  "headline": "2026 has been full of achievements for India: PM Modi in 'Mann Ki Baat'",
+  "summary": "The Prime Minister stated that India's total exports reached $860 billion during the year.",
+  "why": "Export figures are key indicators of a country's global trade performance and economic output.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/pm-modi-mann-ki-baat-december-26-2026/article71861491.ece",
+  "date": "2026-12-27",
+  "time": 1798356334,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Exports",
+    "meaning": "Goods and services produced in one country and sold to buyers in another country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bank of Maharashtra cyber fraud: Couple arrested in Pune; cash, bank cards seized in raids",
+  "summary": "A couple was arrested in connection with a cyber fraud case involving a major bank.",
+  "why": "Highlights cybersecurity risks and financial fraud within the banking sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids/article71861467.ece",
+  "date": "2026-12-27",
+  "time": 1798354933,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "FPIs pull out over ₹1 lakh crore from Indian equities in 2026",
   "summary": "Foreign portfolio investors pulled out substantial amounts from Indian equities over the course of the year.",
   "why": "Massive foreign capital outflows exert downward pressure on domestic stock valuations.",
@@ -258,6 +365,40 @@
   "check_figures": false
  },
  {
+  "headline": "Delhi High Court and the ordinary citizen: Rulings that shaped everyday lives in 2026",
+  "summary": "The Delhi High Court addressed accessibility issues for visually impaired users on a ride-hailing platform.",
+  "why": "Judicial rulings on digital accessibility affect tech platforms operating in India.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Delhi/the-high-court-and-the-ordinary-citizen-rulings-that-shaped-everyday-lives-in-2026/article71859014.ece",
+  "date": "2026-12-27",
+  "time": 1798350839,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: report",
+  "summary": "Several major technology companies received the highest number of H-1B visa approvals.",
+  "why": "Demonstrates the reliance of top IT firms on foreign skilled labor in international markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report/article71861311.ece",
+  "date": "2026-12-27",
+  "time": 1798350517,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Cement makers ramp up capacity as slower growth, fuel costs squeeze margins",
   "summary": "Cement manufacturers are expanding production capacity despite margin pressures caused by rising fuel costs and slower volume growth.",
   "why": "Indicates supply-demand dynamics and profitability trends within the construction and infrastructure sector.",
@@ -277,6 +418,23 @@
     "meaning": "The percentage by which revenue exceeds the costs associated with producing goods."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Pondicherry University to launch five online degrees in January 2027",
+  "summary": "Pondicherry University announced the launch of new online degree programs.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/education/pondicherry-university-to-launch-five-online-degrees-in-january-2027/article71861315.ece",
+  "date": "2026-12-27",
+  "time": 1798348482,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -549,6 +707,62 @@
     "meaning": "National Company Law Tribunal, a quasi-judicial body in India that handles corporate civil disputes."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028",
+  "summary": "Memory stocks face potential growth challenges in 2028 due to rising supply and high expectations.",
+  "why": "Global technology hardware trends influence investor sentiment in tech sectors worldwide.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html",
+  "date": "2026-12-27",
+  "time": 1798340778,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "IT giants Infosys, TCS see over 90% fall in new H-1B registrations after Trump imposed $100,000 fee — what data reveals",
+  "summary": "New H-1B visa registrations for major Indian IT firms dropped significantly after a new fee was imposed.",
+  "why": "It impacts the operational models and visa costs of Indian IT giants in the US market.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/it-giants-infosys-tcs-see-over-90-fall-in-new-h-1b-registrations-after-trump-imposed-100-000-fee-what-data-reveal-11798338518450.html",
+  "date": "2026-12-27",
+  "time": 1798340406,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "H-1B",
+    "meaning": "A visa in the United States that allows employers to temporarily employ foreign workers in specialty occupations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power",
+  "summary": "An analyst identified specific company stocks recommended for short-term purchase.",
+  "why": "Offers actionable stock picks for short-term market participants.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html",
+  "date": "2026-12-27",
+  "time": 1798340001,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
