@@ -1,5 +1,176 @@
 [
  {
+  "headline": "Who was Diwakar Nigam? Newgen Software founder-CMD passes away; the IIT alumnus was NASSCOM founding member",
+  "summary": "Diwakar Nigam, the founder and CMD of Newgen Software and a founding member of NASSCOM, has passed away.",
+  "why": "The passing of a veteran tech founder can impact investor sentiment and leadership transitions in the firm.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/who-was-diwakar-nigam-newgen-software-founder-cmd-passes-away-the-iit-alumnus-was-nasscom-founding-member-11798380395595.html",
+  "date": "2026-12-27",
+  "time": 1798381560,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "CMD",
+    "meaning": "Chairman and Managing Director, the head of a company's board and executive operations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Mercedes-Benz CEO wants business model overhaul as China sales plunge 31%: What’s driving the change?",
+  "summary": "Mercedes-Benz CEO Ola Källenius stated that the company needs a business model overhaul because sales in China dropped by 31 percent.",
+  "why": "Major drops in key international markets for luxury automakers can impact global industry trends.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/mercedesbenz-ceo-wants-business-model-overhaul-as-china-sales-plunge-31-per-cent-what-s-driving-the-change-11798378544657.html",
+  "date": "2026-12-27",
+  "time": 1798381290,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "Export model",
+    "meaning": "The strategy a company uses to sell goods produced in one country to customers in another."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Textile Ministry eyes wider exporter base to achieve $100-billion target, leverage FTAs",
+  "summary": "The Textile Ministry is aiming to expand its exporter base to reach a 100-billion-dollar target by leveraging free trade agreements.",
+  "why": "Export growth initiatives influence foreign exchange earnings and domestic industry expansion.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/textile-ministry-eyes-wider-exporter-base-to-achieve-100-billion-target-leverage-ftas/article71862233.ece",
+  "date": "2026-12-27",
+  "time": 1798381251,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "FTAs",
+    "meaning": "Free Trade Agreements treaties between countries to reduce or eliminate import and export barriers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "New Infosys office attendance rules from January 1, 2027: Employees will now have to spend 6 hours in office – Details",
+  "summary": "Infosys announced new office attendance rules effective January 1, 2027, requiring employees to spend six hours in the office.",
+  "why": "Changes in workplace policies by large IT firms reflect broader industry shifts toward physical office returns.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/new-infosys-office-attendance-rules-from-january-1-2027-employees-will-now-have-to-spend-6-hours-in-office-details-11798376726963.html",
+  "date": "2026-12-27",
+  "time": 1798380327,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Wall St Week Ahead-Investors eye Fed minutes to close out volatile US stocks year",
+  "summary": "Wall Street investors are looking ahead to Federal Reserve minutes as a volatile year for United States stocks comes to a close.",
+  "why": "Central bank policy signals guide global market directions and investor sentiment.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-11798380076788.html",
+  "date": "2026-12-27",
+  "time": 1798380076,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Fed minutes",
+    "meaning": "Detailed records of the US Federal Reserve's policy meetings that provide insight into future interest rate decisions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IndusInd Bank shares jump 17% in 2026, set to end 2-year slump; what's driving recovery and how much upside ahead?",
+  "summary": "IndusInd Bank shares rose 17.5 percent in 2026, recovering from previous declines due to better profitability and asset quality.",
+  "why": "Stock recoveries in major banks signal strengthening financial health and improving investor confidence in the banking sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/indusind-bank-shares-jump-17-in-2026-set-to-end-2-year-slump-whats-driving-recovery-and-how-much-upside-ahead-11798374136677.html",
+  "date": "2026-12-27",
+  "time": 1798380013,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Asset quality",
+    "meaning": "A metric measuring the health of a bank's loan portfolio based on how many loans are being repaid on time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "The role of AI and data analytics in building a smarter and more connected agricultural ecosystem",
+  "summary": "An integrated platform combining traceability and artificial intelligence can help agricultural manufacturers and farmers improve market visibility.",
+  "why": "Technology integration in agriculture can improve supply chain efficiencies and market confidence.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/the-role-of-ai-and-data-analytics-in-building-a-smarter-and-more-connected-agricultural-ecosystem/article71859129.ece",
+  "date": "2026-12-27",
+  "time": 1798379988,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Traceability",
+    "meaning": "The ability to track the origin and journey of a product through all stages of production and distribution."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Keralam forms high-level committee to formulate affordable housing policy",
+  "summary": "Kerala formed a high-level committee to formulate an affordable housing policy addressing ownership, rentals, and financing.",
+  "why": "New state housing policies can impact real estate development and urban infrastructure financing.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/keralam-forms-high-level-committee-to-formulate-affordable-housing-policy/article71861964.ece",
+  "date": "2026-12-27",
+  "time": 1798379929,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Affordable housing",
+    "meaning": "Housing units that are deemed affordable to those with a median household income."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Travel operators’ association urges Centre to scrap toll on Electronics City elevated corridor",
   "summary": "A travel operators association has requested the central government to remove the toll on an elevated corridor and publish audited project accounts.",
   "why": "It affects transport costs and raises questions about public-private infrastructure project financing and toll transparency.",
