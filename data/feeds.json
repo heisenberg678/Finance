@@ -1,5 +1,87 @@
 [
  {
+  "headline": "Indian Oil dividend record date this week: Maharatna PSU to reward investors - Check amount, timeline and other details",
+  "summary": "Indian Oil Corporation announced an interim dividend for shareholders and set the record date for late December.",
+  "why": "Dividend announcements directly impact the short-term returns and cash flow of equity investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-record-date-this-week-maharatna-psu-to-reward-investors-check-amount-timeline-and-other-details-11798366605668.html",
+  "date": "2026-12-27",
+  "time": 1798370825,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": {
+   "type": "Dividend",
+   "company": "Indian Oil Corporation",
+   "detail": "₹3 per share, record date December 30, 2026"
+  },
+  "terms": [
+   {
+    "term": "interim dividend",
+    "meaning": "A dividend payment distributed to shareholders before the company's annual financial results are finalized."
+   },
+   {
+    "term": "record date",
+    "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a declared dividend."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "17,000 jobs at risk? Realme faces backlash from Indian distributors over proposed shift in business model",
+  "summary": "Realme's plan to change its distribution model has caused a dispute with Indian partners, prompting industry warnings over potential job and investment losses.",
+  "why": "Channel conflicts can disrupt supply chains and impact the retail availability and sales of consumer electronics.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/17000-jobs-at-risk-realme-faces-backlash-from-indian-distributors-over-proposed-shift-in-business-model-11798369536880.html",
+  "date": "2026-12-27",
+  "time": 1798370293,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "business model",
+    "meaning": "The plan implemented by a company to generate revenue and make a profit."
+   },
+   {
+    "term": "distributors",
+    "meaning": "Entities that buy products from manufacturers and sell them to retailers or end customers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List",
+  "summary": "Domestic stock market movement will be guided by upcoming macroeconomic data, central bank minutes, foreign fund flows, and commodity prices.",
+  "why": "Key economic data releases and liquidity indicators help investors gauge market direction and sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html",
+  "date": "2026-12-27",
+  "time": 1798369796,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "macroeconomic data",
+    "meaning": "Statistics that describe the performance, structure, and behavior of an entire economy."
+   },
+   {
+    "term": "FII flows",
+    "meaning": "The net movement of money into or out of a country's stock market by foreign institutional investors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "India's exports likely to sustain growth momentum in FY27 on wider market access through trade pacts: Govt",
   "summary": "The government stated that foreign shipments will maintain their upward trend in the upcoming financial year due to new trade treaties and better logistics.",
   "why": "Consistent export growth helps strengthen the domestic economy and supports currency stability.",
