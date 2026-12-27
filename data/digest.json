@@ -1,22 +1,26 @@
 {
  "date": "2026-12-27",
- "time": 1798385522,
+ "time": 1798399320,
  "themes": [
   {
-   "title": "Indian Stock Market and FPI Trends",
-   "text": "Foreign portfolio investors turned cautious and pulled out over one lakh crore rupees from Indian equities in 2026 amid US rate concerns and strong dollar pressures. Domestic stock market movements are expected to be guided by upcoming macroeconomic data, central bank minutes, foreign fund flows, and commodity prices."
+   "title": "Indian Stock Markets and Foreign Portfolio Investment",
+   "text": "Indian equity markets face volatility as foreign portfolio investors turn cautious and withdraw substantial amounts due to US rate concerns. Domestic market movements will be guided by upcoming macroeconomic data, central bank minutes, foreign fund flows, and commodity prices."
   },
   {
-   "title": "Corporate Mergers, Acquisitions, and Fundraisings",
-   "text": "Tata Steel received NCLT approval to merge Neelachal Ispat Nigam Limited into itself, while CRED received regulatory approval to buy a complete stake in Newtap Finance. Additionally, YES Bank's board is meeting to discuss raising funds through a preferential allotment."
+   "title": "Corporate Funding, Mergers, and Banking Developments",
+   "text": "Akasa Air secured significant funding through a minority investment, and CRED received regulatory approval to acquire a 100% stake in Newtap Finance. Meanwhile, various companies like YES Bank, Tata Steel, and Vedanta are in focus due to fundraising, corporate mergers, and upcoming share buybacks."
   },
   {
-   "title": "Sectoral Performance in IT, Pharma, and Banking",
-   "text": "IndusInd Bank shares rose 17.5 percent in 2026, recovering from previous declines due to better profitability and asset quality. Meanwhile, major artificial intelligence platforms are helping the Indian IT sector deal with industry disruptions, and Nifty Pharma stocks registered a significant surge driven by domestic demand and international factors."
+   "title": "Trade Agreements, Exports, and Economic Policies",
+   "text": "The Indian government is launching nationwide outreach workshops to help domestic businesses utilize free trade agreements and boost international sales. Industry bodies have also requested simpler tax deduction rules and faster resolution of tax disputes ahead of the Union Budget."
   },
   {
-   "title": "Global Markets and Precious Metals",
-   "text": "Wall Street investors are awaiting Federal Reserve meeting minutes as markets speculate on a potential interest rate hike and a volatile year for stocks comes to a close. Precious metals dropped for the third consecutive week due to a stronger dollar and expectations of more interest rate hikes by the US central bank."
+   "title": "Technology and IT Sector Updates",
+   "text": "Major Indian software exporters experienced a steep drop in new H-1B visa registrations following fee increases, though overall visa approvals remained notable. Meanwhile, platforms like artificial intelligence and new office attendance rules are reshaping operations across major IT firms."
+  },
+  {
+   "title": "Global Markets and Commodities",
+   "text": "Wall Street awaits Federal Reserve meeting minutes as markets speculate on potential interest rate hikes. Simultaneously, precious metals like gold faced a losing streak due to a stronger dollar and expectations of continued monetary tightening."
   }
  ]
 }
