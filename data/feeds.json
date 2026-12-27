@@ -1,5 +1,61 @@
 [
  {
+  "headline": "India's exports likely to sustain growth momentum in FY27 on wider market access through trade pacts: Govt",
+  "summary": "The government stated that foreign shipments will maintain their upward trend in the upcoming financial year due to new trade treaties and better logistics.",
+  "why": "Consistent export growth helps strengthen the domestic economy and supports currency stability.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-likely-to-sustain-growth-momentum-in-fy27-on-wider-market-access-through-trade-pacts-govt/articleshow/137080238.cms",
+  "date": "2026-12-27",
+  "time": 1798368621,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "exports",
+    "meaning": "Goods and services sold by domestic companies to buyers in foreign countries."
+   },
+   {
+    "term": "trade pacts",
+    "meaning": "Official agreements between countries to reduce taxes and barriers on traded goods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Vedanta Aluminium share buyback record date this week: Check price, premium, size, route, and other details",
+  "summary": "The company has scheduled its share repurchase program record date for later this week, offering a specific price per share.",
+  "why": "Share buybacks reduce the number of publicly traded shares and can signal management confidence in the company's value.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html",
+  "date": "2026-12-27",
+  "time": 1798368501,
+  "weight": 3,
+  "sector": "Metals & Mining",
+  "action": {
+   "type": "Buyback",
+   "company": "Vedanta Aluminium",
+   "detail": "Up to 8 crore shares at ₹425 each totaling up to ₹3,400 crore with a record date of December 29, 2026."
+  },
+  "terms": [
+   {
+    "term": "buyback",
+    "meaning": "A corporate action where a company purchases its own shares back from the market."
+   },
+   {
+    "term": "record date",
+    "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a corporate benefit."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Olectra Greentech shares in focus as company bags ₹800-crore order for 700 electric buses; stock down 19% in 2026",
   "summary": "Olectra Greentech received a large order to build and maintain hundreds of electric buses for a transport corporation.",
   "why": "Large manufacturing orders impact a company's revenue and can influence its stock price.",
