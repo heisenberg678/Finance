@@ -1,18 +1,26 @@
 {
  "date": "2026-12-27",
- "time": 1798327780,
+ "time": 1798339538,
  "themes": [
   {
-   "title": "Government Websites Down Due to Ransomware",
-   "text": "Several Rajasthan government websites remained non-functional for the third day due to a ransomware threat. System logs were shared with a national cybersecurity agency for analysis and security measures."
+   "title": "Cred Acquires NBFC",
+   "text": "Cred's parent company received regulatory approval to buy a complete stake in an NBFC called Newtap Finance. This move expands the platform's footprint in formal financial services as its lending assets grow."
   },
   {
-   "title": "Health Cover Scheme Announced",
+   "title": "Campus Hiring in Tamil Nadu",
+   "text": "Campus recruitment in Tamil Nadu has slowed down with mass hiring declining. Companies are now looking for specific problem-solving skills and technical certifications instead."
+  },
+  {
+   "title": "US Markets and Nvidia",
+   "text": "Nvidia shares dropped significantly over concerns regarding valuations and competition, though analysts remain optimistic about future gains. Wall Street continues to see potential upside despite the stock's recent decline."
+  },
+  {
+   "title": "Tata Trusts Legal Suits",
+   "text": "Tata Trusts requested an amendment to ongoing legal suits involving Tata Sons to include recent developments. The report outlines changes sought in the current legal proceedings."
+  },
+  {
+   "title": "Health Cover Scheme in India",
    "text": "The Health Minister announced that a health cover scheme named Sanjeevani will benefit millions of people. It will use mobile health vehicles to provide free medical tests and distribute baby kits."
-  },
-  {
-   "title": "Rare Newspaper Archives to Go Online",
-   "text": "A media academy signed an agreement with a foundation to make rare newspaper archives available online for free. The digital collection is expected to go online by Ugadi."
   }
  ]
 }

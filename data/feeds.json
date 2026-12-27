@@ -1,5 +1,130 @@
 [
  {
+  "headline": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
+  "summary": "Cred's parent company received regulatory approval to buy a complete stake in an NBFC. This move expands the platform's footprint in formal financial services as its lending assets grow.",
+  "why": "It shows fintech firms expanding deeper into regulated lending markets through acquisitions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html",
+  "date": "2026-12-27",
+  "time": 1798339282,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Cred",
+   "detail": "100% stake acquisition of Newtap Finance with AUM crossing ₹23,000 crore"
+  },
+  "terms": [
+   {
+    "term": "NBFC",
+    "meaning": "Non-Banking Financial Company, a firm that provides financial services like loans without holding a formal banking license."
+   },
+   {
+    "term": "AUM",
+    "meaning": "Assets Under Management, the total market value of investments or loans managed by a financial institution."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Shrinking scope: why hiring has slowed down on Tamil Nadu campuses",
+  "summary": "Campus recruitment in Tamil Nadu has slowed down with mass hiring declining. Companies now look for specific problem-solving skills and technical certifications instead.",
+  "why": "Shifting hiring trends impact the job market and career preparation for young graduates.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/why-hiring-has-slowed-down-on-tamil-nadu-campuses/article71859995.ece",
+  "date": "2026-12-27",
+  "time": 1798336770,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Mass recruitment",
+    "meaning": "The practice of hiring large numbers of entry-level graduates at the same time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish?",
+  "summary": "Nvidia shares dropped significantly over concerns regarding valuations and competition, though analysts remain optimistic about future gains.",
+  "why": "Fluctuations in major tech stocks influence global investor sentiment and tech sector valuations.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-nvidia-stock-has-fallen-27-in-2026-but-wall-street-sees-69-upside-why-are-40-analysts-still-bullish-11798333713768.html",
+  "date": "2026-12-27",
+  "time": 1798336089,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Bullish",
+    "meaning": "Expecting financial prices to rise."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tata Trusts seeks amendment to suits against Tata Sons, says report: Here's what it wants now",
+  "summary": "Tata Trusts requested an amendment to ongoing legal suits involving Tata Sons to include recent developments.",
+  "why": "Legal disputes within major business groups can influence corporate governance and market confidence.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/tata-trusts-seeks-amendment-to-suits-against-tata-sons-says-report-heres-what-it-wants-now-11798334955320.html",
+  "date": "2026-12-27",
+  "time": 1798335474,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Cuban President says will not surrender in face of U.S. aggression: reports",
+  "summary": "The Cuban President stated his country will not surrender to US pressure campaigns seeking leadership change.",
+  "why": "Geopolitical tensions can impact international trade and global economic stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece",
+  "date": "2026-12-27",
+  "time": 1798335364,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+  "summary": "Anti-government protests in Israel turned violent after authorities deployed police officers and closed main highways.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
+  "date": "2026-12-27",
+  "time": 1798328946,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
   "summary": "The Health Minister announced that a health cover scheme named Sanjeevani will benefit millions of people. It will use mobile health vehicles to provide free medical tests and distribute baby kits.",
   "why": "Public healthcare initiatives impact government spending and social welfare.",
@@ -53,6 +178,40 @@
     "meaning": "A memorandum of understanding is a formal agreement between two or more parties outlining a shared plan or goal."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "A year into its tenure, UDF council claims gains in civic services, financial management",
+  "summary": "A municipal council reported lower waste management expenditure, cleared outstanding payments, and submitted revenue projects for central funding.",
+  "why": "Local government fiscal management affects civic infrastructure development.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/a-year-into-its-tenure-udf-council-claims-gains-in-civic-services-financial-management/article71859046.ece",
+  "date": "2026-12-27",
+  "time": 1798314611,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Law extending protection to unauthorised structures in Delhi till December 31, 2030, gets Presidential assent",
+  "summary": "A law extending protection to unauthorized structures in a major city received presidential assent.",
+  "why": "Urban real estate regulations and legal protections impact property markets and urban planning.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/law-extending-protection-to-unauthorised-structures-in-delhi-till-december-31-2030-gets-presidential-assent/article71860229.ece",
+  "date": "2026-12-27",
+  "time": 1798313077,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -180,6 +339,50 @@
    {
     "term": "Multilateralism",
     "meaning": "An alliance of multiple countries working together to pursue common goals."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
+  "summary": "The market regulator noted that trusts attract capital while exploring domestic AI models and security guidelines.",
+  "why": "Regulatory policies on technology and capital trusts shape compliance and market operations.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+  "date": "2026-12-26",
+  "time": 1798308693,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Market watchdog",
+    "meaning": "An agency that oversees and regulates financial markets to protect investors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Data show disparity in Bengaluru’s water quality",
+  "summary": "Water quality data compiled by a water-tech firm highlighted disparities in Total Dissolved Solids across a city.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/data-show-disparity-in-bengalurus-water-quality/article71859174.ece",
+  "date": "2026-12-26",
+  "time": 1798308386,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Total Dissolved Solids",
+    "meaning": "The combined sum of all organic and inorganic substances contained in a liquid."
    }
   ],
   "check_figures": false
@@ -730,6 +933,28 @@
   "check_figures": false
  },
  {
+  "headline": "Chips are rolling out; now India has to build an industry",
+  "summary": "As semiconductor chip production rolls out, India's success will depend on building a commercial industry with global customers and competitive products.",
+  "why": "Growth in domestic hardware manufacturing influences industrial output and high-tech investments.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/chips-are-rolling-out-now-india-has-to-build-an-industry/article71855963.ece",
+  "date": "2026-12-26",
+  "time": 1798300224,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Ecosystem",
+    "meaning": "A network of interconnected businesses and institutions that support an industry."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Mega clean-up drive to rejuvenate Poonoor river on December 27",
   "summary": "A clean-up campaign was scheduled to rejuvenate a local river across multiple wards and local government institutions.",
   "why": "",
@@ -859,6 +1084,28 @@
   "check_figures": false
  },
  {
+  "headline": "High waste cotton price hits open end spinning mills",
+  "summary": "Rising prices of cotton waste have forced many open-end spinning mills to suspend production.",
+  "why": "Input cost inflation directly impacts the profit margins and operational viability of textile manufacturers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Coimbatore/high-waste-cotton-price-hits-open-end-spinning-mills/article71859732.ece",
+  "date": "2026-12-26",
+  "time": 1798298440,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Open-end spinning",
+    "meaning": "A technology used to create yarn without using a spindle."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "How Aadhaar, UPI and digital platforms are helping Indian businesses cut costs and serve customers faster",
   "summary": "A study noted that Aadhaar, UPI, and other digital platforms help Indian businesses lower costs and serve customers faster, though they do not automatically guarantee higher productivity or sustained economic growth.",
   "why": "Digital public infrastructure underpins modern financial transactions and influences business efficiency across India.",
@@ -878,6 +1125,23 @@
     "meaning": "The foundational technology systems and networks that enable digital communication and commerce."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+  "summary": "A drone strike on a school resulted in casualties during ongoing regional conflicts.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
+  "date": "2026-12-26",
+  "time": 1798297920,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -941,6 +1205,40 @@
   "check_figures": false
  },
  {
+  "headline": "Drone strike toll in restive Chad gold region rises to eight: militia",
+  "summary": "A drone strike death toll rose in a gold-rich region as armed groups and authorities contest the area.",
+  "why": "Conflicts over mineral-rich territories can affect global commodity supplies.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/drone-strike-toll-in-restive-chad-gold-region-rises-to-eight-militia/article71859223.ece",
+  "date": "2026-12-26",
+  "time": 1798291657,
+  "weight": 1,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+  "summary": "Supporters blocked a major airport as anti-government protests resumed over efforts to disarm a political group.",
+  "why": "Transport disruptions in capital cities can hinder international commerce and logistics.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
+  "date": "2026-12-26",
+  "time": 1798291194,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "32% rally in one month: JM Financial sees up to 22% upside in specialty chemical stock - Check returns, target price",
   "summary": "JM Financial issued a Buy rating on Archean Chemical with a target price of ₹700, citing expected growth in derivatives, bromine production, and industrial salt.",
   "why": "Brokerage recommendations influence trading volumes and stock price trajectories for mid-cap companies.",
@@ -980,6 +1278,23 @@
   "check_figures": false
  },
  {
+  "headline": "Putin appoints Ukraine occupational government official to lead Arctic region",
+  "summary": "An official from an occupational government was appointed to lead an Arctic region.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/putin-appoints-ukraine-occupational-government-official-to-lead-arctic-region/article71859191.ece",
+  "date": "2026-12-26",
+  "time": 1798290030,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Ashish Dhawan portfolio stock down 21% in 3 months but Motilal Oswal sees 37% returns ahead - Do you own? Target price",
   "summary": "Motilal Oswal reiterated a Buy rating on Northern Arc Capital with a target price of ₹315, despite recent stock price declines.",
   "why": "Institutional brokerage views help shape investor decisions regarding lender stocks.",
@@ -992,6 +1307,23 @@
   "time": 1798289455,
   "weight": 2,
   "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Ethiopia rejects Sudan's accusations of supporting RSF attacks",
+  "summary": "Ethiopia rejected accusations of supporting attacks while pledging to prevent cross-border incursions.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks/article71859110.ece",
+  "date": "2026-12-26",
+  "time": 1798288413,
+  "weight": 1,
+  "sector": "None",
   "action": null,
   "terms": [],
   "check_figures": false
@@ -1053,6 +1385,23 @@
   "check_figures": false
  },
  {
+  "headline": "Iraqi delegation in Iran for talks on tanker attacks, factions: security source",
+  "summary": "An Iraqi delegation visited another country for talks on tanker attacks and regional factions.",
+  "why": "Security developments in oil-producing regions can influence global energy prices.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source/article71858951.ece",
+  "date": "2026-12-26",
+  "time": 1798287360,
+  "weight": 1,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "SpiceJet denies fund diversion, calls Ajay Singh property claims false; what about pending salaries and flights?",
   "summary": "SpiceJet denied fund diversion claims and rejected allegations against promoter Ajay Singh while leaving pending salaries and flight resumption timelines unaddressed.",
   "why": "Unresolved operational and financial hurdles at commercial carriers affect customer trust and stakeholder value.",
@@ -1082,6 +1431,23 @@
   "time": 1798286247,
   "weight": 2,
   "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
+  "summary": "A former political leader called for fresh anti-government protests following previous clashes.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece",
+  "date": "2026-12-26",
+  "time": 1798285946,
+  "weight": 1,
+  "sector": "None",
   "action": null,
   "terms": [],
   "check_figures": false
@@ -1144,6 +1510,23 @@
     "meaning": "The process of offering shares of a private corporation to the public in a new stock issuance."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bangladesh witnesses fresh unrest after Hasina’s party announces December 28 return",
+  "summary": "Unrest broke out with vehicle arson and clashes following the announcement of a political figure's return.",
+  "why": "Political instability in neighboring nations can affect regional trade and security.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/bangladesh-witnesses-fresh-unrest-after-hasinas-party-announces-december-28-return/article71858961.ece",
+  "date": "2026-12-26",
+  "time": 1798284131,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
