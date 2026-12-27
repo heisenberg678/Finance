@@ -1,5 +1,79 @@
 [
  {
+  "headline": "Bangladesh on edge, as Hasina pushes ahead with homecoming plan | LIVE",
+  "summary": "A former leader plans to return to Bangladesh through a specific border crossing despite facing legal consequences there.",
+  "why": "Political instability in a neighboring country can impact bilateral relations and regional security.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-live-updates-december-28-2026/article71863153.ece",
+  "date": "2026-12-28",
+  "time": 1798415297,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "extradition",
+    "meaning": "The official process of sending a person back to the country where they are accused of a crime."
+   },
+   {
+    "term": "frontier",
+    "meaning": "The border between two countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bangladesh on edge amid unrest ahead of Hasina’s planned return",
+  "summary": "Violent protests and clashes erupted across Bangladesh, resulting in casualties among security personnel ahead of a planned political return.",
+  "why": "Civil unrest in a neighboring nation can affect cross-border trade and regional economic stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/bangladesh-on-edge-amid-unrest-ahead-of-hasinas-planned-return/article71863151.ece",
+  "date": "2026-12-28",
+  "time": 1798413619,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "unrest",
+    "meaning": "A state of disturbance and violent protest in public."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bangladesh sends fresh request for Hasina's extradition",
+  "summary": "The Bangladeshi government requested the handover of a political figure who announced plans to cross the border from India.",
+  "why": "Diplomatic tensions between neighbouring countries can influence international relations and trade policies.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/bangladesh-sends-fresh-request-for-hasinas-extradition/article71863146.ece",
+  "date": "2026-12-28",
+  "time": 1798413156,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "extradition",
+    "meaning": "The legal surrender of a fugitive to the jurisdiction of another country."
+   },
+   {
+    "term": "port",
+    "meaning": "A designated point of entry at a border for travelers and goods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
   "summary": "A student movement in Serbia claims their candidate won the presidential election, though final official results are still pending.",
   "why": "Political changes in European nations can influence foreign policy and international economic relations.",
