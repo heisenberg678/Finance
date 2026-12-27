@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  actions: write            # to start the news update
 
 concurrency:
   group: newspace-market-numbers
@@ -41,3 +42,15 @@ jobs:
             sleep 10
           done
           exit 1
+
+      # The outside timer presses this job every 10 minutes, so it also keeps the news on time.
+      - name: Start a news update if the last one is 30 minutes old
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(gh run list --workflow=news-feeds.yml --limit 1 --json createdAt --jq '.[0].createdAt')
+          age=$(( ($(date +%s) - $(date -d "${last:-1970-01-01}" +%s)) / 60 ))
+          echo "Last news update started $age minutes ago"
+          if [ "$age" -ge 28 ]; then gh workflow run news-feeds.yml --ref main; echo "Started a news update"; fi
