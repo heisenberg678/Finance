@@ -1,5 +1,110 @@
 [
  {
+  "headline": "Eternal stock in focus on Monday after hitting ₹500 cr order milestone across Blinkit, Zomato, District on Christmas",
+  "summary": "Eternal shares will be watched on Monday after crossing a major sales milestone on Christmas across its major platforms.",
+  "why": "High festive sales can positively influence investor sentiment and stock performance.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html",
+  "date": "2026-12-27",
+  "time": 1798374106,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "net order value",
+    "meaning": "The total monetary value of all orders placed by customers over a given period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+  "summary": "Russian drone attacks killed ten people in Ukraine and damaged a Red Cross warehouse.",
+  "why": "Ongoing geopolitical conflicts can impact global commodity prices and supply chains.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
+  "date": "2026-12-27",
+  "time": 1798374096,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "WeWork India secures ₹464 crore Amgen contract for Hyderabad workspace: When will deal commence? Check tenure & details",
+  "summary": "WeWork India signed a large workspace management contract with Amgen Technology for a property in Hyderabad.",
+  "why": "Large commercial real estate deals reflect strong demand for managed office spaces.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/wework-india-secures-464-crore-amgen-contract-for-hyderabad-workspace-when-will-deal-commence-check-tenure-deta-11798369543659.html",
+  "date": "2026-12-27",
+  "time": 1798373815,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "tenure",
+    "meaning": "The period of time for which an office or agreement is held."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
+  "summary": "SK Hynix started early production of advanced memory chips to stay ahead in the industry.",
+  "why": "Developments in semiconductor manufacturing influence global technology supply chains and tech stocks.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early-11798373791743.html",
+  "date": "2026-12-27",
+  "time": 1798373791,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "memory chips",
+    "meaning": "Electronic components used in computers and devices to store data."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Single-speciality healthcare acquisitions set to continue in 2027, Tier-II, III cities in focus",
+  "summary": "Experts predict that acquisitions in specialized healthcare will continue to grow in smaller Indian cities.",
+  "why": "Growth in healthcare consolidation indicates expanding investment opportunities in the sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/single-speciality-healthcare-acquisitions-set-to-continue-in-2027-tier-ii-iii-cities-in-focus/article71861821.ece",
+  "date": "2026-12-27",
+  "time": 1798373420,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "oncology",
+    "meaning": "The branch of medicine that researches, diagnoses, and treats cancer."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say?",
   "summary": "Precious metals dropped for the third consecutive week due to a stronger dollar and expectations of more interest rate hikes by the US central bank.",
   "why": "It shows how global currency strength and monetary policy directly influence commodity prices.",
