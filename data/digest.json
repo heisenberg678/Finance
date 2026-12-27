@@ -1,10 +1,22 @@
 {
  "date": "2026-12-28",
- "time": 1798402898,
+ "time": 1798413760,
  "themes": [
   {
-   "title": "Police Officer Killed in Bangladesh",
-   "text": "A police officer was shot dead and several others were injured during an attack by unidentified activists near the border in Bangladesh. The incident occurred ahead of a planned return by Hasina."
+   "title": "Axis Bank Cybersecurity Incident",
+   "text": "Axis Bank reported experiencing a cybersecurity incident, but confirmed that normal operations were not affected. This matters for finance students studying operational risk and banking technology resilience."
+  },
+  {
+   "title": "Japanese Life Insurers Revamp Products",
+   "text": "Life insurance companies in Japan are changing their policies to attract customer savings amid higher interest rates and tax-free investment competition. This highlights how macroeconomic shifts impact financial product offerings and consumer savings."
+  },
+  {
+   "title": "Uttar Pradesh Proposes Drug Regulation",
+   "text": "Uttar Pradesh sent proposals to the central government for better regulation and tracking of codeine-based cough syrups and NDPS drugs. This reflects regulatory developments within the pharmaceutical and healthcare business sectors in India."
+  },
+  {
+   "title": "Proposed Remittance Ban to Somalia",
+   "text": "The U.S. president is trying to stop money transfers from America to Somalia. This directly impacts international cross-border financial flows and remittance markets."
   }
  ]
 }

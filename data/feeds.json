@@ -1,5 +1,27 @@
 [
  {
+  "headline": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
+  "summary": "A student movement in Serbia claims their candidate won the presidential election, though final official results are still pending.",
+  "why": "Political changes in European nations can influence foreign policy and international economic relations.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/serbia-election-result-radomir-saicic-president-december-28-2026/article71863137.ece",
+  "date": "2026-12-28",
+  "time": 1798412579,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "tally",
+    "meaning": "A current count of votes or scores in an election or contest."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
   "summary": "A military strike led by Saudi Arabia in Yemen resulted in multiple fatalities, according to local reports.",
   "why": "Geopolitical conflicts in the Middle East can impact global oil prices and supply stability.",
