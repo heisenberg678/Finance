@@ -353,6 +353,12 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .hero{gap:10px;padding:18px 24px}
   .hero-title{font-size:2rem}
 }
+.alerts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;background:var(--accent-soft);border-radius:16px;padding:14px 18px;margin-bottom:18px}
+.alerts[hidden]{display:none}
+.alerts-text{flex:1 1 220px;color:var(--ink)}
+.alerts-text span{display:block;font-size:13px;color:var(--ink2,var(--ink))}
+.alerts button{min-height:44px;border-radius:999px;padding:0 20px;font:inherit;font-weight:700;cursor:pointer;border:0;background:var(--accent);color:#fff}
+.alerts .alerts-no{background:none;color:var(--ink);text-decoration:underline;padding:0 8px}
 </style>
 </head>
 <body>
@@ -382,6 +388,11 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 <!-- DASHBOARD -->
 <div id="page-dashboard" class="page active">
   <div class="section">
+    <div class="alerts" id="alerts" hidden>
+      <div class="alerts-text"><strong>Get news alerts</strong><span id="alerts-note">Two a day, at 8:30 AM and 4 PM. Delivered by OneSignal.</span></div>
+      <button type="button" id="alerts-on" hidden>Turn on</button>
+      <button type="button" class="alerts-no" id="alerts-no">Not now</button>
+    </div>
     <div class="top-row">
       <div class="hero">
         <div id="dash-date"></div>
@@ -1072,7 +1083,50 @@ async function refresh() {
   renderAll();
 }
 
+// ── News alerts (OneSignal). The App ID is public; the API key lives only in GitHub secrets ──
+const ALERTS_APP = '8116dc75-7394-4bf6-bcaf-74200e416413';
+function alertsNote(text) { $('alerts-note').textContent = text; }
+function setUpAlerts() {
+  if (location.protocol !== 'https:') return;
+  const apple = /iPad|iPhone|iPod/.test(navigator.userAgent);
+  const canPush = 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
+  const hidden = !!stored('ns_alerts_hide');
+  $('alerts-no').addEventListener('click', () => { store('ns_alerts_hide', '1'); $('alerts').hidden = true; });
+  if (!canPush) {
+    // iPhone allows alerts only for a site opened from the Home Screen
+    if (apple && !hidden) { alertsNote('On iPhone: tap Share, then Add to Home Screen, and open NEWSPACE from there.'); $('alerts').hidden = false; }
+    return;
+  }
+  const folder = location.pathname.replace(/[^/]*$/, '');
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  window.OneSignalDeferred.push(async OneSignal => {
+    await OneSignal.init({ appId: ALERTS_APP,
+      serviceWorkerPath: folder.slice(1) + 'push/onesignal/OneSignalSDKWorker.js',
+      serviceWorkerParam: { scope: folder + 'push/onesignal/' } });
+    if (OneSignal.User.PushSubscription.optedIn || hidden) return;
+    $('alerts').hidden = false;
+    $('alerts-on').hidden = false;
+    $('alerts-on').addEventListener('click', async () => {
+      try {
+        await OneSignal.User.PushSubscription.optIn();
+      } catch (e) { /* the note below covers it */ }
+      if (Notification.permission === 'granted') {
+        alertsNote('Alerts are on. See you at 8:30 AM and 4 PM.');
+        $('alerts-on').hidden = true;
+        $('alerts-no').textContent = 'Close';
+      } else if (Notification.permission === 'denied') {
+        alertsNote('Your browser is blocking alerts. Allow notifications for this site in its settings.');
+      }
+    });
+  });
+  const sdk = document.createElement('script');
+  sdk.src = 'https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';
+  sdk.defer = true;
+  document.head.appendChild(sdk);
+}
+
 renderCycles();
+setUpAlerts();
 show(location.hash.slice(1));
 revealTab();
 if (loginOn) {

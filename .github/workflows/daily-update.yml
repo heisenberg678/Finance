@@ -5,6 +5,11 @@ on:
     - cron: '30 1 * * *'           # 7:00 AM IST
     - cron: '12,42 4-10 * * 1-5'   # market hours, about every half hour (GitHub often runs these late)
   workflow_dispatch:
+    inputs:
+      test_alert:
+        description: 'Send a test notification now'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -29,6 +34,13 @@ jobs:
 
       - name: Fetch real market numbers
         run: python scripts/update_data.py
+
+      - name: Send the news alert if one is due (8:30 AM and 4 PM)
+        continue-on-error: ${{ inputs.test_alert != true }}
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+          ALERT_TEST: ${{ inputs.test_alert }}
+        run: python scripts/alerts.py
 
       - name: Save them to the website
         run: |
