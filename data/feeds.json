@@ -1,5 +1,27 @@
 [
  {
+  "headline": "Japan Life Insurers Revamp Products in Battle for Savings",
+  "summary": "Life insurance companies in Japan are changing their policies to attract customer savings amid higher interest rates and tax-free investment competition.",
+  "why": "It shows how changing interest rates shift consumer savings behavior in global insurance markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html",
+  "date": "2026-12-28",
+  "time": 1798406830,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Interest rates",
+    "meaning": "The cost of borrowing money or the return on savings paid by a bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
   "summary": "Uttar Pradesh sent proposals to the central government for better regulation and tracking of codeine-based cough syrups and NDPS drugs.",
   "why": "It affects pharmaceutical manufacturing compliance and regulatory oversight in the state.",
@@ -17,6 +39,45 @@
    {
     "term": "NDPS drugs",
     "meaning": "Drugs controlled under the law targeting narcotic drugs and psychotropic substances."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region",
+  "summary": "A boat sank off the coast of Ecuador due to severe weather conditions, resulting in multiple deaths and missing persons.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/at-least-six-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rains-linked-to-el-nino-lash-region/article71862960.ece",
+  "date": "2026-12-28",
+  "time": 1798399367,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+  "summary": "Axis Bank reported experiencing a cybersecurity incident, but confirmed that normal operations were not affected.",
+  "why": "It is crucial for assessing technology risks and operational stability in major financial institutions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+  "date": "2026-12-28",
+  "time": 1798399103,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cybersecurity",
+    "meaning": "The practice of protecting systems and networks from digital attacks."
    }
   ],
   "check_figures": false
