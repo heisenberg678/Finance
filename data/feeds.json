@@ -1,5 +1,49 @@
 [
  {
+  "headline": "Olectra Greentech shares in focus as company bags ₹800-crore order for 700 electric buses; stock down 19% in 2026",
+  "summary": "Olectra Greentech received a large order to build and maintain hundreds of electric buses for a transport corporation.",
+  "why": "Large manufacturing orders impact a company's revenue and can influence its stock price.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/olectra-greentech-shares-in-focus-as-company-bags-rs-800-crore-order-for-700-electric-buses-stock-down-19-in-2026-11798365428142.html",
+  "date": "2026-12-27",
+  "time": 1798367247,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "subsidiary",
+    "meaning": "A company that is controlled by a larger parent company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India rich in chilli varieties, buy homegrown hot sauces: Modi in Mann Ki Baat",
+  "summary": "The Prime Minister highlighted India's growth in chilli sauce exports and urged citizens to purchase domestic varieties.",
+  "why": "Promoting local goods can boost domestic agricultural industries and export revenues.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/india-rich-in-chilli-varieties-buy-homegrown-hot-sauces-modi-in-mann-ki-baat/article71861671.ece",
+  "date": "2026-12-27",
+  "time": 1798367136,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "exports",
+    "meaning": "Goods and services produced in one country and sold to buyers in another country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
   "summary": "The Tamil Nadu government declared a drought after experiencing a severe shortage of rainfall during the Northeast monsoon season.",
   "why": "It affects agricultural output, farmer incomes, and rural demand in the state.",
