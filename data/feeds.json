@@ -1,5 +1,78 @@
 [
  {
+  "headline": "French team to return in January for another round of Rafale negotiations",
+  "summary": "A French team will visit to negotiate a deal where a small number of fighter jets will be delivered ready to fly and the rest will be built in India.",
+  "why": "Large defense deals impact national spending and international trade relations.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/french-team-to-return-in-january-for-another-round-of-rafale-negotiations/article71861832.ece",
+  "date": "2026-12-27",
+  "time": 1798375997,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Govt trims wheat auction quota for processors amid tepid demand, opens sales to traders via rakes",
+  "summary": "The government reduced the quantity of wheat offered to processors in auctions because of low demand and allowed sales to traders using train rakes.",
+  "why": "Changes in government wheat supply policies affect food prices and agricultural commodity markets.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/govt-trims-wheat-auction-quota-for-processors-amid-tepid-demand-opens-sales-to-traders-via-rakes/article71861848.ece",
+  "date": "2026-12-27",
+  "time": 1798375137,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "offtake",
+    "meaning": "The amount of a product that is bought or consumed."
+   },
+   {
+    "term": "rakes",
+    "meaning": "Trains carrying freight."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "CRED to take 100% control of Newtap Finance after RBI nod — What does it mean for its ₹23,000 crore lending AUM",
+  "summary": "CRED received regulatory approval to buy the entire stake in Newtap Finance, giving it direct control over a regulated lending business.",
+  "why": "This acquisition allows fintech platforms to expand their regulated credit offerings directly.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/cred-to-take-100-control-of-newtap-finance-after-rbi-nod-what-does-it-mean-for-its-23-000-crore-lending-aum-11798372146987.html",
+  "date": "2026-12-27",
+  "time": 1798375112,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Newtap Finance",
+   "detail": ""
+  },
+  "terms": [
+   {
+    "term": "AUM",
+    "meaning": "Assets under management, which is the total market value of investments a financial institution manages."
+   },
+   {
+    "term": "balance sheet",
+    "meaning": "A financial statement showing a company's assets, liabilities, and owners' equity at a specific time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Eternal stock in focus on Monday after hitting ₹500 cr order milestone across Blinkit, Zomato, District on Christmas",
   "summary": "Eternal shares will be watched on Monday after crossing a major sales milestone on Christmas across its major platforms.",
   "why": "High festive sales can positively influence investor sentiment and stock performance.",
