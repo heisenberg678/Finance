@@ -1,5 +1,165 @@
 [
  {
+  "headline": "MP seeks more trains, stoppages, rail infra upgrades for Anantapur",
+  "summary": "A local representative met the Railway Minister to request better train connectivity and infrastructure improvements for multiple districts.",
+  "why": "Transport infrastructure updates impact regional business costs and commuter movement.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/mp-seeks-more-trains-stoppages-rail-infra-upgrades-for-anantapur/article71861749.ece",
+  "date": "2026-12-27",
+  "time": 1798377896,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "SME migrations to mainboard remain subdued in 2026",
+  "summary": "The number of smaller companies upgrading to the main stock exchange board dropped to a multi-year low due to tougher qualification requirements.",
+  "why": "Stricter listing pathways affect how smaller companies raise capital from public markets.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sme-migrations-to-mainboard-remain-subdued-in-2026/article71861846.ece",
+  "date": "2026-12-27",
+  "time": 1798377553,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "mainboard",
+    "meaning": "The primary platform of a stock exchange where large and established companies are listed for public trading."
+   },
+   {
+    "term": "SME",
+    "meaning": "Small and Medium Enterprises that typically operate on a smaller scale than large corporations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Anthropic spooked Indian IT's investors. Now it and OpenAI are part of the fix as AI eats into core business",
+  "summary": "Major artificial intelligence platforms are helping the Indian information technology sector deal with industry disruptions and discover new avenues for growth.",
+  "why": "Technology shifts directly impact the future revenues and business models of top Indian tech exporters.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html",
+  "date": "2026-12-27",
+  "time": 1798377465,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "disruption",
+    "meaning": "A major change in an industry caused by new technologies that alters traditional business models."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Modi’s trade agreements will boost jobs and economic growth, says Bommai",
+  "summary": "A politician stated that recent international trade agreements signed by the Prime Minister will support domestic employment and economic expansion.",
+  "why": "International trade deals can influence domestic industrial growth and employment figures.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/modis-trade-agreements-will-boost-jobs-and-economic-growth-says-bommai/article71859805.ece",
+  "date": "2026-12-27",
+  "time": 1798377439,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Minister rejects YSRCP claims on closure of MSME units in Andhra Pradesh",
+  "summary": "A government minister defended state industrial policies by rejecting opposition claims regarding small business closures.",
+  "why": "The health of small businesses is an important indicator of local manufacturing and employment health.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/minister-rejects-ysrcp-claims-on-closure-of-msme-units-in-andhra-pradesh/article71861743.ece",
+  "date": "2026-12-27",
+  "time": 1798376708,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "MSME",
+    "meaning": "Micro, Small, and Medium Enterprises that form the backbone of the manufacturing and service sectors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Govt eyes commissioning 7.8 GW of thermal power capacity by March 2027",
+  "summary": "The government announced plans to add significant thermal power generation capacity by early next year to satisfy rising electricity demand.",
+  "why": "Power capacity expansions are crucial to support industrial activity and overall economic growth.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/govt-eyes-commissioning-78-gw-of-thermal-power-capacity-by-march-2027/article71861916.ece",
+  "date": "2026-12-27",
+  "time": 1798376361,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "thermal power",
+    "meaning": "Electricity generated by using heat from burning coal, gas, or oil."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Congress works on ‘mantra to oppose everything’, people won’t bring it to power in 30 years: Amit Shah",
+  "summary": "The Home Minister criticized opposition policies and defended international trade visits aimed at safeguarding domestic producers.",
+  "why": "Political statements on trade pacts give insight into government protectionist or globalist stances.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/congress-works-on-mantra-to-oppose-everything-people-wont-bring-it-to-power-in-30-years-amit-shah/article71861806.ece",
+  "date": "2026-12-27",
+  "time": 1798376318,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Lokesh’s OSD wins national recognition for research in financial economics",
+  "summary": "An official working in a leadership office received national recognition for conducting research in financial economics.",
+  "why": "Academic and professional research in financial economics contributes to better policy formulation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/lokeshs-osd-wins-national-recognition-for-research-in-financial-economics/article71861913.ece",
+  "date": "2026-12-27",
+  "time": 1798376263,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "French team to return in January for another round of Rafale negotiations",
   "summary": "A French team will visit to negotiate a deal where a small number of fighter jets will be delivered ready to fly and the rest will be built in India.",
   "why": "Large defense deals impact national spending and international trade relations.",
