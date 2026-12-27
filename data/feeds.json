@@ -1,5 +1,57 @@
 [
  {
+  "headline": "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
+  "summary": "The Tamil Nadu government declared a drought after experiencing a severe shortage of rainfall during the Northeast monsoon season.",
+  "why": "It affects agricultural output, farmer incomes, and rural demand in the state.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece",
+  "date": "2026-12-27",
+  "time": 1798365228,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "drought",
+    "meaning": "A prolonged period with abnormally low rainfall, leading to a shortage of water."
+   },
+   {
+    "term": "monsoon",
+    "meaning": "A seasonal wind pattern that brings heavy rainfall to a region."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Small cap stock to buy: Why HDFC Securities sees up to 30% returns - check share, target price",
+  "summary": "HDFC Securities recommended buying a specific smallcap retail stock, predicting a potential price increase of up to thirty percent.",
+  "why": "It provides stock recommendations that can influence retail investor decisions.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/small-cap-stock-to-buy-why-hdfc-securities-sees-up-to-30-percent-returns-check-share-target-price-11798362417794.html",
+  "date": "2026-12-27",
+  "time": 1798364912,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "smallcap",
+    "meaning": "A company with a relatively small total market capitalization."
+   },
+   {
+    "term": "brokerage",
+    "meaning": "A firm that charges a fee to execute buy and sell orders for investors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Who is Ranjana Raj? Prime Minister Narendra Modi talks about Patna startup founder in Mann Ki Baat",
   "summary": "Prime Minister Narendra Modi highlighted an entrepreneur named Ranjana Raj and her startup during his Mann Ki Baat address.",
   "why": "It showcases the growing startup ecosystem and entrepreneurship in India.",
