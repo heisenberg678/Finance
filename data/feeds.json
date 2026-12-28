@@ -1,5 +1,27 @@
 [
  {
+  "headline": "US Treasury yields rise after weak auctions revive supply worries",
+  "summary": "United States government bond yields increased following weak debt auctions that brought back concerns over bond supply.",
+  "why": "Changes in United States bond yields can influence global financial markets and capital flows.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/us-treasury-yields-rise-after-weak-auctions-revive-supply-worries-11798488358408.html",
+  "date": "2026-12-29",
+  "time": 1798488357,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Treasury yields",
+    "meaning": "The return an investor gets on government debt securities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Worst December Since 1981 Hits Munis as Investors Yank Cash",
   "summary": "The American municipal bond sector faced its worst December performance since 1981 as investors withdrew their funds.",
   "why": "It shows significant investor withdrawal from local government debt instruments in the United States.",
