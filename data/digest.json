@@ -1,18 +1,14 @@
 {
- "date": "2026-12-28",
- "time": 1798474913,
+ "date": "2026-12-29",
+ "time": 1798483905,
  "themes": [
   {
-   "title": "Indian Stock Market Trends and IPO Surge",
-   "text": "India's primary market reached a record high by raising Rs 1.97 lakh crore through IPOs in 2026. The Nifty 50 benchmark index rebounded above 25,300 driven by banking, IT, and realty sectors, while experts noted a large portion of IPO capital is being used to repay debt."
+   "title": "Municipal Bond Sector Struggles",
+   "text": "The American municipal bond sector faced its worst December performance since 1981. This downturn occurred as investors withdrew their funds from the sector."
   },
   {
-   "title": "Banking Cybersecurity and Regulatory Actions",
-   "text": "A cyber-attack on a public bank and security incidents at Bank of India and Axis Bank raised questions regarding banking cybersecurity implementations. Meanwhile, the Reserve Bank of India revoked the permissions of eight non-banking financial companies due to rising loan app fraud."
-  },
-  {
-   "title": "Foreign Investments, Currency, and Global Markets",
-   "text": "The domestic currency recorded its largest drop in six months due to reduced foreign institutional investments and tighter liquidity. Additionally, the Reserve Bank of India introduced a flexible route for foreign investment in corporate debt by removing limits and maturity requirements."
+   "title": "Educational Institution Receives Donation",
+   "text": "An educational institution received a financial contribution from its alumni. The funds were donated by members who graduated in a specific year."
   }
  ]
 }
