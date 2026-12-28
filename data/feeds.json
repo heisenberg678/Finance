@@ -1,5 +1,281 @@
 [
  {
+  "headline": "Dedicated land acquisition unit sanctioned for Vizhinjam Port",
+  "summary": "A dedicated land acquisition unit was approved to speed up the land-buying process for the Vizhinjam Port project.",
+  "why": "Faster land acquisition helps prevent project delays and cost overruns in major infrastructure developments.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/dedicated-land-acquisition-unit-sanctioned-for-vizhinjam-port/article71865159.ece",
+  "date": "2026-12-28",
+  "time": 1798467298,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Debt repayment takes lion’s share of fresh IPO capital in 2026",
+  "summary": "A large portion of capital raised through initial public offerings is being used to repay debt rather than for capital expenditure.",
+  "why": "It shows companies are prioritizing debt reduction over business expansion when raising public money.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/debt-repayment-takes-lions-share-of-fresh-ipo-capital-in-2026/article71865324.ece",
+  "date": "2026-12-28",
+  "time": 1798467019,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "When a private company sells shares to the public for the first time."
+   },
+   {
+    "term": "Capital expenditure",
+    "meaning": "Money spent by a company to acquire or upgrade physical assets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre approves semicon SEZ proposed by Lam Research subsidiary in Karnataka",
+  "summary": "The government approved a semiconductor special economic zone proposed by a subsidiary of Lam Research in Karnataka.",
+  "why": "Large investments in semiconductor manufacturing boost domestic electronics production and export capabilities.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/centre-approves-semicon-sez-proposed-by-lam-research-subsidiary-in-karnataka/article71865451.ece",
+  "date": "2026-12-28",
+  "time": 1798466947,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "SEZ",
+    "meaning": "An area with business and trade laws different from the rest of the country, usually to encourage exports."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Kirloskar family feud deepens as KIL opposes Sanjay Kirloskar’s reappointment",
+  "summary": "KIL has opposed the reappointment of Sanjay Kirloskar, raising concerns over corporate expenditure on personal legal disputes.",
+  "why": "Family disputes in promoter-driven companies can raise corporate governance concerns for public shareholders.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/kirloskar-family-feud-deepens-as-kil-opposes-sanjay-kirloskars-reappointment/article71865436.ece",
+  "date": "2026-12-28",
+  "time": 1798466905,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "18 airports developed under UDAN scheme have no scheduled flights: Government",
+  "summary": "The government revealed that numerous airports built under the UDAN scheme currently lack scheduled commercial flights.",
+  "why": "It highlights inefficiencies and underutilization of public capital allocated for regional connectivity infrastructure.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/18-airports-developed-under-udan-scheme-have-no-scheduled-flights-government/article71865345.ece",
+  "date": "2026-12-28",
+  "time": 1798466807,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "UDAN",
+    "meaning": "A regional airport development and RCS scheme of the Indian government."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Minister urges local youth to develop skills in construction industry",
+  "summary": "A state minister emphasized the importance of skill development in modern construction to meet growing domestic and international demand.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/minister-urges-local-youth-to-develop-skills-in-construction-industry/article71865426.ece",
+  "date": "2026-12-28",
+  "time": 1798466642,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Lufthansa increases Chennai–Frankfurt flights to daily this winter",
+  "summary": "Lufthansa announced it will operate daily flights between Chennai and Frankfurt during the upcoming winter season.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/lufthansa-increases-chennaifrankfurt-flights-to-daily-this-winter/article71865383.ece",
+  "date": "2026-12-28",
+  "time": 1798466617,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "CM Joseph Vijay to lead all-party T.N. delegation to meet PM on Mekedatu dam issue",
+  "summary": "An all-party delegation from Tamil Nadu plans to meet the Prime Minister to oppose a proposed dam project by Karnataka.",
+  "why": "Inter-state water disputes impact agricultural policies, state economies, and regional infrastructure planning.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-joseph-vijay-to-lead-all-party-tn-delegation-to-meet-pm-on-mekedatu-dam-issue/article71865503.ece",
+  "date": "2026-12-28",
+  "time": 1798466346,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Vedanta Group extended its agri and rural livelihood initiatives to over 60,000 farmers in FY26",
+  "summary": "Vedanta Group expanded its agricultural and rural development programs to assist a large number of farmers in improving productivity.",
+  "why": "",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/vedanta-group-extended-its-agri-and-rural-livelihood-initiatives-to-over-60000-farmers-in-fy26/article71865542.ece",
+  "date": "2026-12-28",
+  "time": 1798466066,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "TB wards to be set up in five government hospitals in Tamil Nadu",
+  "summary": "Tamil Nadu is setting up tuberculosis wards in multiple government hospitals using state funds.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tb-wards-to-be-set-up-in-five-government-hospitals-in-tamil-nadu/article71865367.ece",
+  "date": "2026-12-28",
+  "time": 1798465955,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "1,600% rally in 6 years! Multibagger small-cap defence stock to be in focus after securing ₹375-crore order",
+  "summary": "Premier Explosives secured a large defense order from the Ministry of Defence after experiencing significant stock growth over several years.",
+  "why": "Large contract wins significantly boost the order book and revenue visibility for defense manufacturing companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/1600-rally-in-6-years-multibagger-small-cap-defence-stock-to-be-in-focus-after-securing-rs-375-crore-order-11798465002765.html",
+  "date": "2026-12-28",
+  "time": 1798465934,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Multibagger",
+    "meaning": "A stock that gives returns manifold its initial investment."
+   },
+   {
+    "term": "Small-cap",
+    "meaning": "A company with a relatively small market capitalization."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "CM Naidu calls for comprehensive report on crop losses caused by El-Nino and cyclones in Andhra Pradesh",
+  "summary": "Andhra Pradesh has called for a comprehensive report on agricultural losses caused by extreme weather conditions to distribute financial aid.",
+  "why": "Crop damage assessments determine the scale of government fiscal relief required for affected rural populations.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/cm-naidu-calls-for-comprehensive-report-on-crop-losses-caused-by-el-nino-and-cyclones-in-andhra-pradesh/article71865158.ece",
+  "date": "2026-12-28",
+  "time": 1798465814,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Input subsidies",
+    "meaning": "Government financial assistance given to farmers to lower the cost of production inputs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Drought, rising power consumption push Karnataka’s farm subsidy bill to record ₹33,800 crore",
+  "summary": "Drought conditions and rising energy usage caused Karnataka's agricultural power subsidy bill to reach a record high.",
+  "why": "High state-level subsidy burdens can strain public finances and restrict capital expenditure allocations.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/drought-rising-power-consumption-push-karnatakas-farm-subsidy-bill-to-record-33800-crore/article71865007.ece",
+  "date": "2026-12-28",
+  "time": 1798465758,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Subsidy",
+    "meaning": "A sum of money granted by the government to keep prices low for consumers or producers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre committed to resolve railway staff issues: Ramchander Rao",
+  "summary": "A government representative stated that authorities are committed to resolving various issues faced by railway employees.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/centre-committed-to-resolve-railway-staff-issues-ramchander-rao/article71864977.ece",
+  "date": "2026-12-28",
+  "time": 1798465756,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Loan app fraud surges; RBI cancels licences of eight NBFCs: FM informs Parliament",
   "summary": "The Reserve Bank of India revoked the permissions of eight non-banking financial companies due to rising loan app fraud and cyber threats.",
   "why": "It shows increased regulatory action against digital lending fraud to protect consumers.",
@@ -161,6 +437,32 @@
   "check_figures": false
  },
  {
+  "headline": "India bonds hemmed in by oil risks, cash crunch",
+  "summary": "Indian government bond yields remained steady as high crude oil prices and banking liquidity deficits kept cautious investors on edge.",
+  "why": "Tight liquidity and high oil prices directly influence borrowing costs and government bond yields.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms",
+  "date": "2026-12-28",
+  "time": 1798464284,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Liquidity",
+    "meaning": "The availability of liquid assets or cash in the banking system."
+   },
+   {
+    "term": "Basis point",
+    "meaning": "A unit of measure for interest rates equal to one hundredth of a percentage point."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "'Time to bet on local again': Zerodha's Nikhil Kamath on why buyers may ditch Amazon, Flipkart for independent brands",
   "summary": "A well-known brokerage leader believes independent domestic brands might attract more shoppers than major online retailers like Amazon and Flipkart.",
   "why": "Shifts in consumer preferences can significantly impact the market share and valuations of e-commerce giants.",
@@ -241,6 +543,28 @@
   "sector": "Infrastructure & Realty",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "US Stock Market Live Updates: US stock futures slide as Cuba strikes, China chip curbs revive AI trade worries",
+  "summary": "US stock futures declined due to fresh concerns surrounding artificial intelligence trade rules and geopolitical events.",
+  "why": "Global market sentiment heavily influences trading directions in domestic equity markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-trade-nvidia-china-chip-curbs-cuba-strike-december-28-2026/liveblog/137112103.cms",
+  "date": "2026-12-28",
+  "time": 1798463435,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Futures",
+    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
+   }
+  ],
   "check_figures": false
  },
  {
