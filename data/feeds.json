@@ -1,5 +1,210 @@
 [
  {
+  "headline": "Money Market Operations as on December 24, 2026",
+  "summary": "The Reserve Bank of India published daily money market operations data detailing volumes and rates across various segments like call money, repos, and standing deposit facilities.",
+  "why": "It helps traders and analysts track the liquidity conditions and short-term interest rates in the banking system.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257",
+  "date": "2026-12-28",
+  "time": 1798428600,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Repo",
+    "meaning": "An agreement where banks borrow money from the central bank by selling securities with an obligation to buy them back later."
+   },
+   {
+    "term": "Call Money",
+    "meaning": "Very short-term money lent and borrowed between banks for just one day."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Winter Session of Parliament Day 5 LIVE: Lok Sabha expected to discuss on tribal developments",
+  "summary": "The Lok Sabha in the winter session of Parliament is expected to discuss tribal developments following agreement with the opposition.",
+  "why": "Parliamentary discussions can lead to policy updates or welfare spending allocations affecting various sectors.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+  "date": "2026-12-28",
+  "time": 1798428233,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Lok Sabha",
+    "meaning": "The lower house of the Parliament of India consisting of directly elected representatives."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Vedanta Aluminium Metal share buyback: Last day to buy for eligibility today; record date on December 29",
+  "summary": "December 28 is the last day to buy shares of Vedanta Aluminium Metal to be eligible for its share buyback programme, which has a record date of December 29.",
+  "why": "Share buybacks reduce equity and often signal management confidence, impacting short-term stock prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-metal-share-buyback-last-day-to-buy-for-eligibility-today-record-date-on-december-29-11798427329716.html",
+  "date": "2026-12-28",
+  "time": 1798428159,
+  "weight": 3,
+  "sector": "Metals & Mining",
+  "action": {
+   "type": "Buyback",
+   "company": "Vedanta Aluminium Metal",
+   "detail": "Record date is December 29, 2026, and the last date to buy is December 28, 2026."
+  },
+  "terms": [
+   {
+    "term": "Buyback",
+    "meaning": "A corporate action where a company repurchases its own shares from the open market to reduce the number of shares outstanding."
+   },
+   {
+    "term": "Record Date",
+    "meaning": "The cut-off date established by a company to determine which shareholders are eligible to receive a corporate benefit."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US markets today: Why Nvidia, AMD, Intel and other AI chip stocks will remain in focus amid AI-related cyberattacks buzz",
+  "summary": "US artificial intelligence chip stocks are expected to remain in focus due to emerging reports of AI-assisted cyberattacks across Asia.",
+  "why": "Cybersecurity threats can influence regulatory policies and valuation multiples for major global technology companies.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-nvidia-amd-intel-and-other-ai-chip-stocks-will-remain-in-focus-amid-ai-related-cyberattacks-buzz-11798426227795.html",
+  "date": "2026-12-28",
+  "time": 1798427558,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cybersecurity",
+    "meaning": "The practice of protecting systems, networks, and programs from digital attacks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Negative Breakout: These 6 stocks closed below their 200-DMAs",
+  "summary": "Six Nifty200 stocks closed below their 200-day moving averages on December 24, according to technical analysis data.",
+  "why": "Technical indicators like the 200-DMA help investors gauge long-term market sentiment and support levels for major stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/137095728.cms",
+  "date": "2026-12-28",
+  "time": 1798427147,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "200-DMA",
+    "meaning": "The average closing price of a security over the last 200 trading days, used to determine long-term market trends."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold Drops as Investors Track Impact of Rising Mideast Tensions",
+  "summary": "Gold prices declined as the US dollar strengthened and investors monitored ongoing clashes in the Middle East.",
+  "why": "Gold is a major safe-haven asset, and its price movements reflect shifts in global risk sentiment and currency values.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/gold-drops-as-investors-track-impact-of-rising-mideast-tensions-11798427118799.html",
+  "date": "2026-12-28",
+  "time": 1798427118,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "US Dollar",
+    "meaning": "The official currency of the United States and the world's primary reserve currency."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bengal mine blast: Rescue operations enter 15th day, 20 still feared trapped",
+  "summary": "Rescue operations at a mine blast in Bengal entered their 15th day as agencies work to install a third pump for dewatering.",
+  "why": "Accidents at major state-backed mining sites can temporarily disrupt production and draw regulatory scrutiny.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-15th-day-on-december-28-2026-rescue-operations/article71863860.ece",
+  "date": "2026-12-28",
+  "time": 1798427079,
+  "weight": 1,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian shares likely to open higher on steady oil",
+  "summary": "Indian shares are projected to open higher as Brent crude oil prices remained steady near ninety dollars per barrel.",
+  "why": "Crude oil prices directly affect India's import bill, inflation rates, and corporate margins.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/indian-shares-likely-to-open-higher-on-steady-oil-11798426631697.html",
+  "date": "2026-12-28",
+  "time": 1798426937,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Brent Crude",
+    "meaning": "A major trading classification of sweet light crude oil that serves as a benchmark price for purchases of oil worldwide."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "JSW enters India’s passenger vehicle market with ambitious expansion plans",
+  "summary": "JSW entered the Indian passenger vehicle market with targets to sell one million passenger vehicles annually and one hundred thousand electric commercial vehicles by 2030.",
+  "why": "New entrants in the competitive Indian passenger and electric vehicle market can disrupt existing market shares and capital expenditure plans.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/jsw-motors-india-passenger-vehicle-market-sajjan-jindal-automobile-expansion-plans-11796923219935.html",
+  "date": "2026-12-28",
+  "time": 1798426809,
+  "weight": 3,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "Electric Vehicles",
+    "meaning": "Vehicles that are powered by one or more electric motors using energy stored in rechargeable batteries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Oil falls as U.S. push for direct talks with Iran reduces West Asia tensions",
   "summary": "Global crude oil prices declined after the US pushed for direct talks with Iran, which lowered West Asian geopolitical tensions.",
   "why": "Lower crude oil prices help reduce import costs and inflation pressures for net-importer economies like India.",
@@ -1322,6 +1527,28 @@
   "sector": "None",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Conversions and reservation | Explained",
+  "summary": "The Madras High Court ruled that reservations for certain Christian communities must be supported by evidence of social backwardness.",
+  "why": "Judicial rulings on reservations impact public policy, employment criteria, and educational admissions framework.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/conversions-and-reservation-explained/article71861866.ece",
+  "date": "2026-12-27",
+  "time": 1798390737,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Reservation",
+    "meaning": "A system of affirmative action in India that provides representation in education and jobs for historically disadvantaged groups."
+   }
+  ],
   "check_figures": false
  },
  {
