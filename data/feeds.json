@@ -1,5 +1,74 @@
 [
  {
+  "headline": "One year in, New York Mayor Mamdani fights for affordability",
+  "summary": "New York Mayor Mamdani is working on affordability issues after one year in office. He has also surprisingly found common ground with Donald Trump.",
+  "why": "It reflects shifts in American political leadership and policy approaches.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/one-year-in-new-york-mayor-mamdani-fights-for-affordability/article71863812.ece",
+  "date": "2026-12-28",
+  "time": 1798424389,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Euro set for worst year since 2015; yen on intervention watch",
+  "summary": "The euro is heading toward its worst annual decline against the dollar since 2015 while the yen remains monitored for potential currency intervention. Traders are anticipating further interest rate changes from the Federal Reserve and the European Central Bank.",
+  "why": "Currency fluctuations impact global trade, import costs, and international investment returns.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms",
+  "date": "2026-12-28",
+  "time": 1798424175,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Federal Reserve",
+    "meaning": "The central bank of the United States that manages monetary policy and interest rates."
+   },
+   {
+    "term": "Intervention",
+    "meaning": "When a government or central bank buys or sells its own currency to influence its exchange rate."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee, bonds eye quiet end to tumultuous year; oil in focus",
+  "summary": "The Indian rupee and government bonds are expected to finish the year quietly with low trading activity. Crude oil prices and the strength of the US dollar remain key risks for inflation and currency movement.",
+  "why": "Exchange rate stability and bond yields affect borrowing costs and foreign investments in India.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/rupee-bonds-eye-quiet-end-to-tumultuous-year-oil-in-focus/articleshow/137094760.cms",
+  "date": "2026-12-28",
+  "time": 1798423959,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Fiscal deficit",
+    "meaning": "The amount by which a government's total spending exceeds its total income."
+   },
+   {
+    "term": "Range-bound",
+    "meaning": "When an asset trades within a specific upper and lower price limit over a period of time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
   "summary": "U.S. political leaders have cautioned against any potential military action targeting Cuba.",
   "why": "Geopolitical tensions can impact global trade routes, commodity prices, and investor sentiment worldwide.",
@@ -61,6 +130,28 @@
    {
     "term": "equities",
     "meaning": "Shares or ownership interests representing a stake in a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex Today | Nifty 50 | Stock Market Live Updates: Gift Nifty drops marginally; Asian stocks slip",
+  "summary": "Gift Nifty experienced a slight drop during live market updates while Asian stock markets generally declined.",
+  "why": "Pre-market indicators help investors gauge early sentiment for the Indian stock market open.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
+  "date": "2026-12-28",
+  "time": 1798422499,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Gift Nifty",
+    "meaning": "An index derivative traded on the NSE International Exchange that reflects the potential opening direction of the Nifty 50."
    }
   ],
   "check_figures": false
