@@ -1,5 +1,197 @@
 [
  {
+  "headline": "Svatantra Microfin shares fall 10% to crack below IPO price, hit 52-week low; is this a buy opportunity or exit?",
+  "summary": "Svatantra Microfin's share price dropped by 10%, falling below its initial public offering price.",
+  "why": "It shows weak investor demand after listing, which can impact retail investor sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/svatantra-microfin-shares-fall-10-to-crack-below-ipo-price-hit-52-week-low-is-this-a-buy-opportunity-or-exit-11798433555288.html",
+  "date": "2026-12-28",
+  "time": 1798434059,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "IPO",
+   "company": "Svatantra Microfin",
+   "detail": "IPO price of ₹100"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "Initial Public Offering is when a private company sells shares to the public for the first time."
+   },
+   {
+    "term": "52-week low",
+    "meaning": "The lowest price a stock has traded at over the past year."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cyberattacks impact on bank shares: Axis vs Bank of India vs Maharashtra vs SBI — Best stock to buy amid incidents",
+  "summary": "Banking and financial stocks faced selling pressure following cyberattack incidents.",
+  "why": "Cybersecurity threats can erode investor confidence and impact financial stock valuations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/cyberattacks-impact-on-bank-shares-axis-vs-bank-of-india-vs-maharashtra-vs-sbi-best-stock-to-buy-amid-incidents-11798431046745.html",
+  "date": "2026-12-28",
+  "time": 1798434005,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "NBFC",
+    "meaning": "Non-Banking Financial Company provides financial services without holding a full banking license."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ultraviolette Automotive in talks with Fundamentum, Catamaran to raise ₹300 crore",
+  "summary": "Ultraviolette Automotive is in talks with investors to raise funds.",
+  "why": "Fundraising reflects capital availability and growth appetite in the electric vehicle sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/ultraviolette-fundamentum-catamaran-rs-300-crore-fundraise-11798378306582.html",
+  "date": "2026-12-28",
+  "time": 1798433587,
+  "weight": 2,
+  "sector": "Auto",
+  "action": {
+   "type": "Fund raise",
+   "company": "Ultraviolette Automotive",
+   "detail": "Raising ₹300 crore"
+  },
+  "terms": [
+   {
+    "term": "Capital",
+    "meaning": "Financial wealth used by a company to start or run its business."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock markets down in early trade, dragged by banks, foreign fund outflows",
+  "summary": "Indian stock market indices declined in early trade due to selling in banks and foreign fund outflows.",
+  "why": "Foreign fund outflows and banking sector weakness can lead to broader market downturns.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/stock-markets-down-in-early-trade-dragged-by-banks-foreign-fund-outflows/article71863952.ece",
+  "date": "2026-12-28",
+  "time": 1798433479,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "The benchmark stock market index of the Bombay Stock Exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "OYO share price jumps 11% to a fresh high, gains 47% from IPO price | Can the rally continue? What investors should know",
+  "summary": "OYO's parent company's share price rose, extending gains above its initial public offering price.",
+  "why": "Debt reduction using IPO proceeds can improve a company's financial health and investor appeal.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/oyo-share-price-jumps-11-to-a-fresh-high-gains-47-from-ipo-price-can-the-rally-continue-what-investors-should-know-11798430973087.html",
+  "date": "2026-12-28",
+  "time": 1798433162,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Borrowings",
+    "meaning": "Money that a company has borrowed and owes to lenders."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee falls 9 paise to 93.10 against US dollar in early trade",
+  "summary": "The Indian rupee weakened against the US dollar in early trading sessions.",
+  "why": "A weaker rupee makes imports more expensive and can increase domestic inflationary pressures.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-9-paise-to-9310-against-us-dollar-in-early-trade/article71863945.ece",
+  "date": "2026-12-28",
+  "time": 1798432949,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Forex",
+    "meaning": "Foreign exchange market where different currencies are traded."
+   },
+   {
+    "term": "US Dollar Index",
+    "meaning": "A measure of the value of the US dollar relative to a basket of foreign currencies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "GMDC among 4 stocks showing RSI Trending Up. Own any?",
+  "summary": "Four stocks showed an upward trend in their Relative Strength Index according to market data.",
+  "why": "Technical indicators help traders identify potential momentum shifts in stock prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/gmdc-among-4-stocks-showing-rsi-trending-up-own-any/slideshow/137097206.cms",
+  "date": "2026-12-28",
+  "time": 1798432905,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "RSI",
+    "meaning": "Relative Strength Index is a momentum indicator that measures recent price changes to evaluate overbought or oversold conditions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tight supply, surge in events augur well for hospitality sector",
+  "summary": "Tight supply and a strong calendar of events are expected to benefit the hospitality sector.",
+  "why": "Favorable demand dynamics can improve revenue and earnings for hotel and hospitality companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/mark-to-market/hotel-stocks-outlook-2027-demand-revival-new-room-supply-hospitality-sector-11798428211036.html",
+  "date": "2026-12-28",
+  "time": 1798432294,
+  "weight": 1,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Occupancy",
+    "meaning": "The proportion of rooms or space that are filled at a given time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Yes Bank shares jump 5% today on fundraise plan, Japan's SMFG stake hike | Is it time to book profits? Target, returns",
   "summary": "Yes Bank shares rose after the company announced plans to raise funds and a Japanese firm increased its stake.",
   "why": "Changes in ownership and fundraising plans can significantly impact a bank's stock valuation and investor confidence.",
@@ -60,6 +252,32 @@
   "check_figures": false
  },
  {
+  "headline": "Tech picks: Eternal among 4 stocks to buy for healthy returns in short term",
+  "summary": "Analysts highlighted four short-term stock picks amidst market concerns over rising crude prices and bond yields.",
+  "why": "Macroeconomic factors like crude prices and bond yields heavily influence overall equity valuations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-eternal-among-4-stocks-to-buy-for-healthy-returns-in-short-term/slideshow/137097054.cms",
+  "date": "2026-12-28",
+  "time": 1798431577,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Stop-loss",
+    "meaning": "An order to a broker to sell a security when it reaches a certain price to limit losses."
+   },
+   {
+    "term": "Bond yields",
+    "meaning": "The return an investor realizes on a bond."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Hexaware’s new CEO Vivek Jetley to get $2.4 million in first-year cash pay",
   "summary": "Hexaware appointed Vivek Jetley as its new CEO with a substantial compensation package for his first year.",
   "why": "Executive compensation packages highlight leadership costs and performance targets in major technology firms.",
@@ -81,6 +299,28 @@
    {
     "term": "signing bonus",
     "meaning": "A financial incentive given to a new employee upon accepting a job offer."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bosch among 4 stocks close crossing below VWAP. Do you own any?",
+  "summary": "Four stocks showed closing prices near or below their volume-weighted average price.",
+  "why": "VWAP helps traders gauge the true intraday direction and value of a stock.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-close-crossing-below-vwap-do-you-own-any/slideshow/137096882.cms",
+  "date": "2026-12-28",
+  "time": 1798431066,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "VWAP",
+    "meaning": "Volume-Weighted Average Price is the average price a security has traded at throughout the day, based on both volume and price."
    }
   ],
   "check_figures": false
