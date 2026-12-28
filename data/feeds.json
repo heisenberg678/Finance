@@ -1,5 +1,149 @@
 [
  {
+  "headline": "HDFC Bank shares set to end 12-year winning streak in 2026 despite 26% rebound from year's low: What went wrong?",
+  "summary": "HDFC Bank shares are heading for their first yearly decline in twelve years despite a late recovery. Issues regarding management, governance, and future growth caused investors to pull back.",
+  "why": "It shows how major leadership and governance concerns can impact the stock performance of India's largest private bank.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-shares-set-to-end-12-year-winning-streak-in-2026-despite-26-rebound-from-years-low-what-went-wrong-11798449793341.html",
+  "date": "2026-12-28",
+  "time": 1798451245,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "rebound",
+    "meaning": "A sudden recovery in share prices after a period of decline."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Govt to fast-track e-Rupee PDS pilot, merge ration apps into unified portal: House panel report",
+  "summary": "The government plans to speed up trials of the digital rupee for the public distribution system and combine ration apps into a single platform. This follows recommendations from a parliamentary panel.",
+  "why": "It marks progress in the government's adoption of digital currency for welfare distribution.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/policy/govt-to-fast-track-e-rupee-pds-pilot-merge-ration-apps-into-unified-portal-house-panel-report/article71864536.ece",
+  "date": "2026-12-28",
+  "time": 1798451218,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "pilot",
+    "meaning": "A small-scale trial run of a new program or technology before launching it widely."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Govt proposes graded penalties, points system in New Motor Vehicles Bill",
+  "summary": "The government has suggested new tiered fines and a license point system for repeat traffic offenders. These changes are part of proposed amendments to existing motor vehicle laws.",
+  "why": "It affects public policy and compliance regulations for vehicle owners.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/govt-proposes-graded-penalties-points-system-in-new-motor-vehicles-bill/article71864460.ece",
+  "date": "2026-12-28",
+  "time": 1798451133,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Top 10 stocks to buy in 2027: Motilal Oswal sees up to 37% upside in these shares; check target prices",
+  "summary": "A brokerage firm has released a list of ten stocks for the upcoming year with expected gains of up to 37 percent. The recommended shares include companies like Titan and Tech Mahindra.",
+  "why": "Brokerage picks often influence retail investor buying decisions in the stock market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/top-10-stocks-to-buy-in-2027-motilal-oswal-sees-up-to-37-upside-in-these-shares-check-target-prices-11798447041062.html",
+  "date": "2026-12-28",
+  "time": 1798451052,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "target price",
+    "meaning": "An analyst's prediction of a future stock price that a company should reach."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US markets today: Will Santa rally continue in Xerox, Kodak shares amid AI-powered cyberattacks? Experts' views, targets",
+  "summary": "American markets saw share prices rise amid year-end trends and concerns over digital security threats. Specific stocks like Xerox experienced notable gains over consecutive sessions.",
+  "why": "Global market trends often influence investor sentiment in domestic markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-will-santa-rally-continue-in-xerox-kodak-shares-amid-ai-powered-cyberattacks-experts-views-targets-11798446562583.html",
+  "date": "2026-12-28",
+  "time": 1798449799,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Santa rally",
+    "meaning": "A tendency for stock prices to rise during the last week of the year and the first few days of the next."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Iran says it received ‘message’ from U.S. on direct talks",
+  "summary": "Tehran stated it received a message from the United States regarding direct talks, which it views as psychological warfare. Reports had suggested American officials wanted negotiations to prevent further escalation.",
+  "why": "Geopolitical tensions in the Middle East can influence global oil prices and market stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece",
+  "date": "2026-12-28",
+  "time": 1798449691,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Gujarat unveils new tourism policy; rolls out sops for concerts, gaming & creative industries",
+  "summary": "A new state tourism policy introduces financial support for small businesses, events, and creative industries. The initiative provides capital subsidies and custom packages for high-investment projects.",
+  "why": "State-level policy changes impact regional economic growth and business investments.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/policy/gujarat-unveils-new-tourism-policy-rolls-out-sops-for-concerts-gaming-creative-industries/article71864532.ece",
+  "date": "2026-12-28",
+  "time": 1798449534,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "subsidy",
+    "meaning": "Financial support given by the government to help an industry or business keep prices low or encourage growth."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "13 dead in Bolivia in El Nino-linked heat wave",
   "summary": "A heat wave linked to El Nino has caused thirteen deaths in Bolivia. The weather phenomenon has also caused droughts in Central America and heavy rains in Andean countries.",
   "why": "Extreme weather events can impact global agriculture and commodity prices.",
