@@ -1,5 +1,65 @@
 [
  {
+  "headline": "Left parties condemn U.S. attack on Cuba, urge India to press Washington to halt aggression",
+  "summary": "Left parties in India have strongly criticized the United States for an attack on Cuba and called on the Indian government to intervene.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/left-parties-condemn-us-attack-on-cuba-urge-india-to-press-washington-to-halt-aggression/article71866101.ece",
+  "date": "2026-12-28",
+  "time": 1798476402,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting",
+  "summary": "Sudan has officially declared Ethiopia an aggressor state following border clashes that caused widespread displacement.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece",
+  "date": "2026-12-28",
+  "time": 1798476216,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s commodity exporters brace for EU’s deforestation rules",
+  "summary": "Indian commodity exporters are preparing for new European Union deforestation regulations that threaten billions in trade.",
+  "why": "It threatens a significant portion of Indian exports by imposing stricter environmental standards for entering the European market.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/indias-commodity-exporters-brace-for-eus-deforestation-rules/article71865846.ece",
+  "date": "2026-12-28",
+  "time": 1798475238,
+  "weight": 3,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "deforestation rules",
+    "meaning": "Regulations that restrict imports of goods produced on land obtained by clearing forests."
+   },
+   {
+    "term": "commodity exporters",
+    "meaning": "Businesses that sell raw materials or primary agricultural products to other countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "CPI(M) accuses Centre, State of holding back funds for Madurai Corporation",
   "summary": "A political party in Tamil Nadu criticized the central and state governments for withholding funds from a municipal corporation.",
   "why": "It highlights fiscal federalism issues and fund allocations for local government bodies.",
