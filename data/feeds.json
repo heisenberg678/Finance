@@ -1,5 +1,122 @@
 [
  {
+  "headline": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
+  "summary": "The Upper House of Parliament approved a spending bill while the Finance Minister defended a previous tax reduction for businesses. The administration asked for extra funds to cover expenses like agricultural subsidies.",
+  "why": "Government spending and subsidies directly impact the fiscal deficit and economic policy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece",
+  "date": "2026-12-28",
+  "time": 1798442899,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Appropriation Bill",
+    "meaning": "A legislative motion that allows the government to withdraw funds from the Consolidated Fund of India for expenses."
+   },
+   {
+    "term": "Subsidy",
+    "meaning": "Financial support given by the government to help reduce the cost of essential goods like fertilizers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold price prediction 2027: MCX rate 8% down in 2026! ₹1 lakh or ₹1.50 lakh? Where will it go next year? Explained",
+  "summary": "Domestic gold futures dropped in value over the course of the year. Reports highlighted the price decline compared to the previous year-end close.",
+  "why": "Gold price trends affect domestic inflation expectations and retail investment demand.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-mcx-rate-8-down-in-2026-rs-1-lakh-or-rs-1-50-lakh-where-will-it-go-next-year-explained-11798435730941.html",
+  "date": "2026-12-28",
+  "time": 1798442705,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "MCX",
+    "meaning": "Multi Commodity Exchange where commodities like gold are traded in India."
+   },
+   {
+    "term": "Futures",
+    "meaning": "Contracts to buy or sell an asset at a predetermined price on a future date."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
+  "summary": "A regional government dismissed foreign reports regarding a foreign leader's comments on a potential military conflict. The territory is claimed by a neighboring global power.",
+  "why": "Geopolitical tensions between major global powers affect international trade and market sentiment.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/article71864302.ece",
+  "date": "2026-12-28",
+  "time": 1798442388,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "SpiceJet to prioritise salary payments, MD Ajay Singh says ‘willing to leave if necessary’: Report",
+  "summary": "The head of an airline told staff that paying employee wages and keeping the brand alive are his primary focuses. He also mentioned willingness to step down if needed.",
+  "why": "Internal leadership statements signal potential financial distress or turnaround efforts at listed firms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/spicejet-to-prioritise-salary-payments-md-ajay-singh-says-willing-to-leave-if-necessary-report-11798441766873.html",
+  "date": "2026-12-28",
+  "time": 1798442035,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Managing Director",
+    "meaning": "A board member responsible for the daily operations and management of a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bank of India shares fall 10% in 10 days after 3rd cyber attack disclosure this month; should you buy, sell or hold?",
+  "summary": "A public sector bank saw its stock drop following multiple digital security incidents. The lender temporarily halted online money transfers and beneficiary additions.",
+  "why": "Technology disruptions and security breaches erode investor confidence and impact bank stock prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/bank-of-india-share-price-fall-10-in-10-days-after-3rd-cyber-attack-disclosure-this-month-should-you-buy-sell-or-hold-11798440075203.html",
+  "date": "2026-12-28",
+  "time": 1798441836,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "PSU lender",
+    "meaning": "A bank owned majorly by the government."
+   },
+   {
+    "term": "Cyber attack",
+    "meaning": "An unauthorized attempt to access or damage computer systems and digital networks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Multibagger stock Sterlite Technologies shares jumps 4%, rallies 469% in 2026 —Can the rally continue? What's next?",
   "summary": "Sterlite Technologies shares rose significantly after securing large international orders for optical connectivity. The win builds on positive financial results and rising demand for digital infrastructure.",
   "why": "Large international orders can boost revenues and market confidence for tech hardware companies.",
@@ -21,6 +138,28 @@
    {
     "term": "Hyperscale",
     "meaning": "Large-scale computing and data infrastructure used by major technology providers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Vizianagaram to spend ₹200 crore on irrigation works under Jala Dhara-Jala Harathi",
+  "summary": "A local administration announced a substantial financial outlay for water infrastructure projects. Work including clearing encroachments is scheduled to finish by a specified spring date.",
+  "why": "Local infrastructure spending boosts regional economic activity and agricultural productivity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/vizianagaram-to-spend-200-crore-on-irrigation-works-under-jala-dhara-jala-harathi/article71863803.ece",
+  "date": "2026-12-28",
+  "time": 1798441153,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Desilted",
+    "meaning": "The process of removing silt and sediment from the bottom of a water body to increase its capacity."
    }
   ],
   "check_figures": false
