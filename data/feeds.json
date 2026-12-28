@@ -1,5 +1,294 @@
 [
  {
+  "headline": "Rajamahendravaram MP seeks ₹295.30 crore for Yerrakaluva river rejuvenation",
+  "summary": "A Member of Parliament requested significant government funding for a river rejuvenation project to protect local agriculture and infrastructure.",
+  "why": "It affects regional public spending and agricultural protection in the area.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/rajamahendravaram-mp-seeks-29530-crore-for-yerrakaluva-river-rejuvenation/article71865129.ece",
+  "date": "2026-12-28",
+  "time": 1798469248,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Rejuvenation",
+    "meaning": "The process of restoring something to its previous good condition."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian Oil dividend 2026 record date soon: Check amount, stock returns, deadline to buy share for eligibility",
+  "summary": "Indian Oil Corporation announced an interim dividend and set the eligibility and record dates.",
+  "why": "Provides direct cash returns to shareholders owning the stock by the specified date.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-record-date-soon-check-amount-stock-returns-deadline-to-buy-share-for-eligibility-11798468592533.html",
+  "date": "2026-12-28",
+  "time": 1798469228,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": {
+   "type": "Dividend",
+   "company": "Indian Oil Corporation",
+   "detail": "Interim dividend of ₹3 per share with record date on December 30, 2026, and buy deadline on December 29."
+  },
+  "terms": [
+   {
+    "term": "Record date",
+    "meaning": "The cut-off date established by a company to determine which shareholders are eligible to receive a dividend."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Collection from capital gain tax crossed ₹2 lakh cr in FY26 for second successive years",
+  "summary": "Tax collections from capital gains exceeded a large milestone for the second consecutive fiscal year.",
+  "why": "It indicates government tax revenue trends from investments and asset sales.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/collection-from-capital-gain-tax-crossed-2-lakh-cr-in-fy26-for-second-successive-years/article71865668.ece",
+  "date": "2026-12-28",
+  "time": 1798468974,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Capital gain tax",
+    "meaning": "A tax levied on the profit earned from the sale of an asset like stocks or real estate."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "New Year’s Eve party rush to drive up quick-commerce, food delivery orders",
+  "summary": "New Year celebrations are expected to drive a substantial surge in quick-commerce and food delivery transactions.",
+  "why": "Reflects seasonal demand spikes for consumer delivery platforms and retail businesses.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/new-years-eve-party-rush-to-drive-up-quick-commerce-food-delivery-orders/article71865774.ece",
+  "date": "2026-12-28",
+  "time": 1798468943,
+  "weight": 1,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Quick-commerce",
+    "meaning": "A type of e-commerce focused on extremely fast deliveries of small quantities of goods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Andhra Pradesh Chief Minister unveils AI Living Labs at Secretariat",
+  "summary": "The Andhra Pradesh Chief Minister inaugurated AI Living Labs to foster technological skills and innovation.",
+  "why": "Promotes regional technological development and startup innovation ecosystems.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-chief-minister-unveils-ai-living-labs-at-secretariat/article71865638.ece",
+  "date": "2026-12-28",
+  "time": 1798468923,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Skilling",
+    "meaning": "The process of learning or training people in specific functional abilities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tirupati MP pushes for govt.-school preference in higher education admissions",
+  "summary": "A Member of Parliament urged the government to consider preferences for rural and economically weaker students in premier higher education institutes.",
+  "why": "Pertains to educational policy changes for marginalized sections in premier institutions.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/tirupati-mp-pushes-for-govt-school-preference-in-higher-education-admissions/article71865627.ece",
+  "date": "2026-12-28",
+  "time": 1798468838,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Reservation",
+    "meaning": "A system of affirmative action that sets aside seats in educational institutions for certain groups."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Syria says 'nowhere near' normalisation with Israel",
+  "summary": "Syrian officials stated that normalisation of relations with Israel is not close despite previous negotiations.",
+  "why": "Impacts geopolitical stability and diplomatic relations in the Middle East.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/syria-says-nowhere-near-normalisation-with-israel/article71865682.ece",
+  "date": "2026-12-28",
+  "time": 1798468435,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Normalisation",
+    "meaning": "The restoration of normal diplomatic and economic relations between countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Over 260 new private hospitals join Arogyasri and EHS: Health Minister",
+  "summary": "Numerous new private hospitals have been integrated into government health schemes.",
+  "why": "Expands healthcare access under public health insurance initiatives.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/over-260-new-private-hospitals-join-arogyasri-and-ehs-health-minister/article71865235.ece",
+  "date": "2026-12-28",
+  "time": 1798468363,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "Private hospitals",
+    "meaning": "Medical facilities owned and operated by private entities rather than the government."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "L&T, NVIDIA join hands to build gigawatt-scale AI factory in India",
+  "summary": "L&T and NVIDIA partnered to construct a large-scale artificial intelligence factory in India through a joint venture.",
+  "why": "Boosts India's domestic artificial intelligence infrastructure and enterprise computing capabilities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/lt-nvidia-join-hands-to-build-gigawatt-scale-ai-factory-in-india/article71865398.ece",
+  "date": "2026-12-28",
+  "time": 1798468326,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "L&T",
+   "detail": "LTN Compute created through L&T and NVIDIA partnership to build a gigawatt-scale AI factory."
+  },
+  "terms": [
+   {
+    "term": "Compute",
+    "meaning": "The processing power used by computers to run calculations and software applications."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian poultry players seek access to broken rice from FCI stocks",
+  "summary": "Indian poultry companies requested access to broken rice from state stocks to combat high feed costs.",
+  "why": "Highlights input cost pressures on the poultry sector due to expensive raw materials.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-poultry-players-seek-access-to-broken-rice-from-fci-stocks/article71865671.ece",
+  "date": "2026-12-28",
+  "time": 1798467997,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cost economics",
+    "meaning": "The study of factors affecting the expenses and profitability of producing goods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Contra funds: Smart contrarian bet or value trap? 6 things to know",
+  "summary": "An overview was published discussing the strategy, risks, and suitability of contra mutual funds.",
+  "why": "Helps investors understand alternative mutual fund strategies for portfolio diversification.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/contra-funds-smart-contrarian-bet-or-value-trap-6-things-to-know/slideshow/137113921.cms",
+  "date": "2026-12-28",
+  "time": 1798467985,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Contra funds",
+    "meaning": "Mutual funds that take a contrarian investment strategy by buying assets that are currently out of favor."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "At booking, airlines ensure families are seated together: Government",
+  "summary": "The government stated that airlines ensure families are seated together during booking with available free seat options.",
+  "why": "Affects passenger regulations and consumer experiences in civil aviation.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/at-booking-airlines-ensure-families-are-seated-together-government/article71865448.ece",
+  "date": "2026-12-28",
+  "time": 1798467740,
+  "weight": 1,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Telangana Assembly passes Fire Service Amendment Bill amid Opposition concerns",
+  "summary": "The Telangana Assembly approved a fire service amendment bill introducing new safety audits and premise sealing provisions.",
+  "why": "Imposes regulatory changes on building safety and real estate development standards.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-assembly-passes-fire-service-amendment-bill-amid-opposition-concerns/article71865029.ece",
+  "date": "2026-12-28",
+  "time": 1798467594,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Third-party audit",
+    "meaning": "An independent evaluation conducted by an outside organization to verify compliance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Dedicated land acquisition unit sanctioned for Vizhinjam Port",
   "summary": "A dedicated land acquisition unit was approved to speed up the land-buying process for the Vizhinjam Port project.",
   "why": "Faster land acquisition helps prevent project delays and cost overruns in major infrastructure developments.",
