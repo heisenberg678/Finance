@@ -1,5 +1,149 @@
 [
  {
+  "headline": "Multibagger stock Sterlite Technologies shares jumps 4%, rallies 469% in 2026 —Can the rally continue? What's next?",
+  "summary": "Sterlite Technologies shares rose significantly after securing large international orders for optical connectivity. The win builds on positive financial results and rising demand for digital infrastructure.",
+  "why": "Large international orders can boost revenues and market confidence for tech hardware companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-sterlite-technologies-shares-jumps-4-rallies-469-in-2026-can-the-rally-continue-whats-next-11798438872548.html",
+  "date": "2026-12-28",
+  "time": 1798441160,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Multibagger",
+    "meaning": "A stock whose price multiplies manifold over a period, delivering massive returns to investors."
+   },
+   {
+    "term": "Hyperscale",
+    "meaning": "Large-scale computing and data infrastructure used by major technology providers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cyient DLM share price falls for 2nd day, hits 20% lower circuit; why is defence company's stock falling today?",
+  "summary": "Cyient DLM's share price dropped sharply after the aerospace and defence manufacturer lowered its revenue projections for the fiscal year.",
+  "why": "Downward revisions in company guidance often trigger sharp sell-offs as investors adjust future earnings expectations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-share-price-falls-for-2nd-day-hits-20-lower-circuit-why-is-defence-companys-stock-falling-today-11798439501421.html",
+  "date": "2026-12-28",
+  "time": 1798441053,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Lower circuit",
+    "meaning": "The lowest limit a stock's price is allowed to fall to in a single trading session as per exchange rules."
+   },
+   {
+    "term": "Revenue guidance",
+    "meaning": "An official forecast provided by a company regarding its expected sales or revenue for future periods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Small-cap stock rises 9% today despite Sensex, Nifty 50 fall | Should you add in your portfolio? Experts' views",
+  "summary": "A small-cap company's stock advanced notably despite a broader market decline, opening higher on the National Stock Exchange.",
+  "why": "Tracking individual stock movements helps investors understand market sentiment across different market capitalizations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-greenply-industries-rises-9-today-despite-sensex-nifty-50-fall-should-you-add-in-your-portfolio-11798438522074.html",
+  "date": "2026-12-28",
+  "time": 1798440922,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Small-cap",
+    "meaning": "Companies with a relatively small market capitalization, typically characterized by higher growth potential and volatility."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Saraswat Bank’s digital banking services likely to be restored by Monday evening",
+  "summary": "Saraswat Bank temporarily disabled its online and mobile platforms following the detection of a cyber incident. The lender reported that customer accounts remain unaffected and services should normalize soon.",
+  "why": "Operational resilience and cybersecurity breaches in financial institutions affect consumer trust and regulatory compliance.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/saraswat-banks-digital-banking-services-likely-to-be-restored-by-monday-evening/article71864217.ece",
+  "date": "2026-12-28",
+  "time": 1798440829,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cyber incident",
+    "meaning": "An unauthorized breach, attack, or technical disruption affecting digital systems and computer networks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal",
+  "summary": "Following trade tensions and tariff disputes, India and the US progressed toward an interim trade agreement. Both nations aim to significantly increase annual bilateral trade in the coming years.",
+  "why": "Trade deals between major economies directly impact cross-border commerce, export earnings, and macroeconomic growth.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/donald-trump-threw-tariffs-visa-hurdles-and-tantrums-at-india-then-came-the-trade-deal/articleshow/137099655.cms",
+  "date": "2026-12-28",
+  "time": 1798439952,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tariff",
+    "meaning": "A tax imposed by a government on imported goods and services from other countries."
+   },
+   {
+    "term": "Bilateral",
+    "meaning": "Relating to or involving two countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Government shifts focus to highway upkeep, shipbuilding capacity expansion in 2027",
+  "summary": "The Indian government is pivoting its national road network strategy toward maintenance and quality, alongside expanding domestic shipbuilding clusters. These initiatives aim to improve infrastructure longevity and provide demand visibility for maritime yards.",
+  "why": "Government capital expenditure plans and policy shifts dictate growth opportunities for engineering, construction, and manufacturing sectors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/government-shifts-focus-to-highway-upkeep-shipbuilding-capacity-expansion-in-2027/articleshow/137099755.cms",
+  "date": "2026-12-28",
+  "time": 1798439511,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Demand visibility",
+    "meaning": "Clarity and predictability regarding future orders and customer demand for a business or sector."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Tamil Nadu all-party meeting on Mekedatu gets under way in Chennai",
   "summary": "Tamil Nadu held an all-party meeting led by the Chief Minister to discuss opposition to a dam construction.",
   "why": "Inter-state resource disputes can impact regional infrastructure and agricultural policies.",
