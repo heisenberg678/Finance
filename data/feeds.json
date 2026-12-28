@@ -1,5 +1,205 @@
 [
  {
+  "headline": "How YourNest is building an anti-hype deeptech portfolio around chips, energy and factories",
+  "summary": "YourNest is planning to allocate the majority of its fourth fund into chips, clean energy, advanced computing, and factory technology. The firm focuses on startups that may take years to begin generating revenue.",
+  "why": "It indicates where venture capital is placing long-term bets within emerging technology sectors in India.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/how-yournest-is-building-an-anti-hype-deeptech-portfolio-around-chips-energy-and-factories-11798447880315.html",
+  "date": "2026-12-28",
+  "time": 1798458470,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Fund raise",
+   "company": "YourNest",
+   "detail": "₹1,500 crore fourth fund"
+  },
+  "terms": [
+   {
+    "term": "deeptech",
+    "meaning": "Startups founded on significant scientific advances or engineering innovation."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+  "summary": "The central bank published annual statistical data covering liabilities, assets, and financial ratios for the Indian banking sector. This comprehensive dataset details bank performance, employee counts, and priority sector advances.",
+  "why": "It provides crucial baseline data for tracking the financial health and credit deployment of Indian banks.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+  "date": "2026-12-28",
+  "time": 1798458300,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "non-performing assets",
+    "meaning": "Loans or advances that are in default or in arrears because the borrower has not made scheduled payments for a specified period."
+   },
+   {
+    "term": "contingent liabilities",
+    "meaning": "Potential obligations that may arise depending on the outcome of a future uncertain event."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Kirloskar family dispute: Brothers move to oust Sanjay as KBL managing director",
+  "summary": "A family dispute within the Kirloskar group escalated as family members moved to block the reappointment and remuneration of Sanjay Kirloskar as managing director of Kirloskar Brothers. Their combined shareholding is sufficient to potentially defeat the resolution.",
+  "why": "Management disputes and promoter friction can introduce corporate governance concerns and impact stock volatility.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/kirloskar-brothers-sanjay-kirloskar-md-reappointment-atul-rahul-kil-vote-11798453715270.html",
+  "date": "2026-12-28",
+  "time": 1798457866,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "resolution",
+    "meaning": "A formal motion voted on by shareholders at a corporate meeting."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Japan's SMFG plans to raise stake in Yes Bank; open offer, fresh equity issue likely: Report. Shares up 18% in December",
+  "summary": "Sumitomo Mitsui Financial Group is reportedly considering increasing its stake in Yes Bank to a controlling majority. This potential move could turn the Indian private lender into a subsidiary of the Japanese group.",
+  "why": "A major foreign financial institution taking a controlling stake in a domestic bank marks a significant shift in ownership and capital injection.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/japans-smfg-plans-to-raise-stake-in-yes-bank-open-offer-fresh-equity-issue-likely-report-shares-up-18-in-december-11798452941983.html",
+  "date": "2026-12-28",
+  "time": 1798457409,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Yes Bank",
+   "detail": "Raising stake from about 25% to 60-62%"
+  },
+  "terms": [
+   {
+    "term": "subsidiary",
+    "meaning": "A company controlled by a parent company that owns a majority of its voting stock."
+   },
+   {
+    "term": "open offer",
+    "meaning": "A public invitation by an acquirer to shareholders to buy shares at a specified price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Report on Trend and Progress of Banking in India 2025-26",
+  "summary": "The Reserve Bank of India released its report detailing the performance of commercial banks, co-operative banks, and non-banking financial institutions. The data shows strong capital buffers and a multi-decadal low in gross non-performing assets.",
+  "why": "It offers a comprehensive health check on the Indian banking sector's asset quality and profitability.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+  "date": "2026-12-28",
+  "time": 1798457400,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "capital to risk-weighted assets ratio",
+    "meaning": "A measure of a bank's capital expressed as a percentage of its risk-weighted credit exposures."
+   },
+   {
+    "term": "return on assets",
+    "meaning": "An indicator showing how profitable a company is relative to its total assets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "The deeper data points behind PhonePe's first profit",
+  "summary": "PhonePe reported its first half-year profit, driven by a 25% rise in revenue and increased contribution from its lending business. Expense growth for staffing, infrastructure, and promotions simultaneously slowed down or declined.",
+  "why": "Reaching profitability demonstrates the financial viability and scaling success of major fintech platforms in India.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/the-deeper-data-points-behind-phonepes-first-profit-11798455411558.html",
+  "date": "2026-12-28",
+  "time": 1798457002,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Results",
+   "company": "PhonePe",
+   "detail": "Revenue rose 25%"
+  },
+  "terms": [
+   {
+    "term": "treasury income",
+    "meaning": "Earnings generated from managing an organization's cash and financial assets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "GRSE vs Mazagon Dock vs Adani Ports vs Shipping Corporation of India: Best shipping and maritime defence stocks to buy?",
+  "summary": "Market analysts are evaluating shipping and maritime defence stocks like GRSE, Mazagon Dock, Adani Ports, and Shipping Corporation of India amidst growing investor interest on Dalal Street.",
+  "why": "Sectoral buzz drives retail and institutional capital inflows into niche segments like defence and shipping equities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/grse-vs-mazagon-dock-vs-adani-ports-vs-shipping-corporation-of-india-best-shipping-and-maritime-defence-stocks-to-buy-11798453349543.html",
+  "date": "2026-12-28",
+  "time": 1798456910,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Dalal Street",
+    "meaning": "A metonym for the financial district of Mumbai where the major Indian stock exchanges are located."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Fine Organic Industries among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
+  "summary": "Four stocks in the BSE 500 index reached new 52-week highs following strong recent monthly gains. Fine Organic Industries, Engineers India, and Honasa Consumer were among the companies hitting these peaks.",
+  "why": "It highlights market momentum and investor demand for specific mid-to-large-cap equities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/fine-organic-industries-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/137108343.cms",
+  "date": "2026-12-28",
+  "time": 1798456847,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "52-week high",
+    "meaning": "The highest price at which a stock has traded during the past year."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Nellore Corporation wins National Water Award for best urban local body in South Zone",
   "summary": "The Nellore Corporation received a national award recognizing it as the top urban local body in the southern region. Andhra Pradesh secured a higher number of these accolades compared to the previous year.",
   "why": "It highlights local governance standards and public administration efficiency.",
