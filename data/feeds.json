@@ -1,5 +1,140 @@
 [
  {
+  "headline": "IIP growth slows to 13-month low of 2.8% in November 2026 due to unfavourable base effect",
+  "summary": "Industrial output growth in India slowed to a 13-month low of 2.8% in November 2026, largely driven by an unfavorable base effect from the shifting festival calendar.",
+  "why": "It signals moderating industrial momentum, which influences monetary policy and overall economic growth.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/markets/iip-growth-slows-to-13-month-low-of-28-in-november-2026-due-to-unfavourable-base-effect/article71865593.ece",
+  "date": "2026-12-28",
+  "time": 1798478313,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "IIP",
+    "meaning": "Index of Industrial Production, a measure of manufacturing and industrial activity in the economy over time."
+   },
+   {
+    "term": "Base effect",
+    "meaning": "The distortion in growth rates caused by comparing current figures to unusually high or low figures from the same period a year ago."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "CERT-In warns of Apple vulnerability for second time in a week",
+  "summary": "India's cyber agency issued a security warning regarding vulnerabilities in older Apple operating systems, advising users to update their devices.",
+  "why": "Cybersecurity alerts for major technology products impact consumer safety and software update adoption rates.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/sci-tech/technology/cert-in-warns-of-apple-vulnerability-for-second-time-in-a-week/article71865753.ece",
+  "date": "2026-12-28",
+  "time": 1798478038,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Vulnerability",
+    "meaning": "A weakness in software or hardware that can be exploited by cyber attackers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+  "summary": "The death toll in the Israel-Hamas conflict reached 75,000 according to Gaza's Health Ministry, while Israeli officials commented on the humanitarian crisis.",
+  "why": "Geopolitical conflicts in key regions can affect global trade, supply chains, and commodity prices.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
+  "date": "2026-12-28",
+  "time": 1798477527,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s chemical import-substitution push needs infrastructure first, says Epigral chief",
+  "summary": "The head of Epigral stated that India's push to replace chemical imports requires better infrastructure development first.",
+  "why": "Infrastructure bottlenecks directly impact manufacturing costs and the success of domestic industrial policies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/indias-chemical-import-substitution-push-needs-infrastructure-first-says-epigral-chief/article71865680.ece",
+  "date": "2026-12-28",
+  "time": 1798477469,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Import-substitution",
+    "meaning": "An economic policy of replacing foreign imports with domestic production."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "As critics blame Collegium, a judge’s opinion flagged executive ‘control’ over appointments",
+  "summary": "A Supreme Court judge highlighted that the executive branch holds significant control over judicial appointments rather than judges themselves.",
+  "why": "Governance and institutional frameworks form the foundation of country risk assessments and economic stability.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/as-critics-blame-collegium-a-judges-opinion-flagged-executive-control-over-appointments/article71865614.ece",
+  "date": "2026-12-28",
+  "time": 1798477264,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Collegium",
+    "meaning": "The system by which judges are appointed and transferred in the higher judiciary in India."
+   },
+   {
+    "term": "Executive",
+    "meaning": "The branch of government responsible for implementing and administering laws."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Political parties criticise India for facilitating Hasina's attempt to enter Bangladesh: BNP",
+  "summary": "Bangladesh's BNP criticized India for allegedly facilitating Sheikh Hasina's entry attempt, while Dhaka's extradition request remains under processing.",
+  "why": "Bilateral diplomatic relations influence regional stability and cross-border trade agreements.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/political-parties-criticise-india-for-facilitating-hasinas-attempt-to-enter-bangladesh-bnp/article71866237.ece",
+  "date": "2026-12-28",
+  "time": 1798477009,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Extradition",
+    "meaning": "The official process where one country surrenders a suspect or convicted criminal to another country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Left parties condemn U.S. attack on Cuba, urge India to press Washington to halt aggression",
   "summary": "Left parties in India have strongly criticized the United States for an attack on Cuba and called on the Indian government to intervene.",
   "why": "",
