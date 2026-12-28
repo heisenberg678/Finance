@@ -1,5 +1,261 @@
 [
  {
+  "headline": "Gold slips as Fed rate-hike bets dampen appeal",
+  "summary": "Gold prices fell because expectations of an interest rate increase by the US central bank reduced the metal's attractiveness.",
+  "why": "It shows how monetary policy expectations directly affect precious metal prices globally.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/gold-slips-as-fed-rate-hike-bets-dampen-appeal-11798418388173.html",
+  "date": "2026-12-28",
+  "time": 1798418387,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Fed",
+    "meaning": "Short for the Federal Reserve, which is the central bank of the United States."
+   },
+   {
+    "term": "rate-hike",
+    "meaning": "An increase in benchmark interest rates by a central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "How JSW is bankrolling its big auto bet",
+  "summary": "The promoter family is financing its automotive expansion using internal businesses and a large bank loan backed by shares.",
+  "why": "It highlights how large business houses leverage multiple group assets to fund capital-intensive new ventures.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/jsw-projects-funding-jsw-green-mobility-motors-sbi-loan-sajjan-jindal-ev-push-11798359577401.html",
+  "date": "2026-12-28",
+  "time": 1798418103,
+  "weight": 2,
+  "sector": "Auto",
+  "action": {
+   "type": "Fund raise",
+   "company": "JSW",
+   "detail": "₹7,173-crore bank loan facility"
+  },
+  "terms": [
+   {
+    "term": "bank loan facility",
+    "meaning": "A pre-approved arrangement by a bank to lend money to a borrower up to a certain limit."
+   },
+   {
+    "term": "promoter",
+    "meaning": "An individual or group that founds and holds a major stake in a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Budget may boost funds for ministries key to poverty reduction",
+  "summary": "The upcoming government budget may increase allocations for ministries focused on reducing poverty and providing basic services.",
+  "why": "Higher social sector spending can boost domestic consumption and support vulnerable populations.",
+  "category": "India",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/union-budget-fy28-poverty-reduction-ministries-welfare-schemes-india-11798353519347.html",
+  "date": "2026-12-28",
+  "time": 1798418103,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "budget",
+    "meaning": "An annual financial statement of the government's estimated revenues and expenditures."
+   },
+   {
+    "term": "livelihood",
+    "meaning": "Means of securing the necessities of life."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Raja Venkatraman recommends three stocks for 28 December",
+  "summary": "Market expert Raja Venkatraman published his technical analysis and stock recommendations for a specific trading day.",
+  "why": "Retail investors often follow analyst stock picks for short-term trading strategies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-28-december-11798375621644.html",
+  "date": "2026-12-28",
+  "time": 1798417817,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "technical outlook",
+    "meaning": "An evaluation of a stock's future price direction based on past market data and charts."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Paints is becoming a more consumer-centric category: Birla Opus marketing head",
+  "summary": "An executive at Birla Opus stated that the paint industry is shifting toward consumer-centric approaches with product traceability to challenge established leaders.",
+  "why": "Intense competition in the paints sector can lead to pricing wars and higher marketing expenditures for incumbents.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/paints-is-becoming-a-more-consumer-centric-category-birla-opus-marketing-head-11798360915158.html",
+  "date": "2026-12-28",
+  "time": 1798417814,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "traceability",
+    "meaning": "The ability to track all processes from the procurement of raw materials to the final product."
+   },
+   {
+    "term": "consumer-centric",
+    "meaning": "Focusing on creating a positive experience and high value for the customer."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Amid cybersecurity boom, IT firms scout for a new growth lever",
+  "summary": "Indian IT firms are exploring cybersecurity as a growth area, though its current revenue share remains small.",
+  "why": "Technology companies rely on new service verticals to sustain long-term revenue growth.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/mark-to-market/cybersecurity-growth-indian-it-firms-revenue-opportunities-11798350912838.html",
+  "date": "2026-12-28",
+  "time": 1798417811,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "cybersecurity",
+    "meaning": "The practice of protecting systems, networks, and programs from digital attacks."
+   },
+   {
+    "term": "post-quantum cryptography",
+    "meaning": "Encryption methods that are secure against an attack by a quantum computer."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "FII underweight on India has narrowed, but there is ample room for inflows: Mirae Asset's Surana",
+  "summary": "A fund manager noted that foreign institutional investors are less underweight on India, with expected earnings growth driven by sectors like financials and autos.",
+  "why": "Foreign capital inflows are a primary driver of major trends and valuations in Indian equities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/fpi-inflows-india-stock-market-earnings-growth-mirae-asset-neelesh-surana-11798347806634.html",
+  "date": "2026-12-28",
+  "time": 1798417809,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "FII",
+    "meaning": "Foreign Institutional Investor, an entity investing in funds in India from outside the country."
+   },
+   {
+    "term": "earnings growth",
+    "meaning": "The increase in a company's net income or profits over a specific period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock recommendations for 28 December from MarketSmith India",
+  "summary": "MarketSmith India released its daily list of top-performing stock recommendations for investors.",
+  "why": "Stock picks provide guidance for retail investors planning their daily trades.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-28-december-from-marketsmith-india-11798171301334.html",
+  "date": "2026-12-28",
+  "time": 1798417806,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "recommendations",
+    "meaning": "Expert suggestions on which securities to buy or sell."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India's private equity IPO exits surged in 2026. Valuations will face greater scrutiny in 2027",
+  "summary": "Private equity and venture capital investors achieved major monetizations through initial public offerings, prompting closer scrutiny of valuations.",
+  "why": "Large PE exits signal strong primary market activity and shape future IPO pricing strategies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/ipo/indias-private-equity-ipo-exits-surged-in-2026-valuations-will-face-greater-scrutiny-in-2027-11797746918374.html",
+  "date": "2026-12-28",
+  "time": 1798417803,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "private equity",
+    "meaning": "Investments in private companies not publicly traded on a stock exchange."
+   },
+   {
+    "term": "monetized",
+    "meaning": "Converted into cash or liquid assets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+  "summary": "Japanese stocks are projected to rally further due to government policy support and easing pressure on bond yields.",
+  "why": "Global stock market trends influence international capital allocation and foreign portfolio flows.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027-11798417103426.html",
+  "date": "2026-12-28",
+  "time": 1798417102,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "bond yields",
+    "meaning": "The return an investor realizes on a bond."
+   },
+   {
+    "term": "rally",
+    "meaning": "A rapid increase in the general price level of the market or of a stock."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Bangladesh on edge, as Hasina pushes ahead with homecoming plan | LIVE",
   "summary": "A former leader plans to return to Bangladesh through a specific border crossing despite facing legal consequences there.",
   "why": "Political instability in a neighboring country can impact bilateral relations and regional security.",
@@ -387,6 +643,32 @@
    {
     "term": "exporters",
     "meaning": "Businesses that sell and send goods and services to other countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "All about fixed income laddering",
+  "summary": "Fixed income laddering is a strategy that helps investors manage cash flow needs and interest rate risks across different time horizons.",
+  "why": "It is a practical portfolio management technique for balancing steady returns with cash liquidity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/all-about-fixed-income-laddering/article71861347.ece",
+  "date": "2026-12-27",
+  "time": 1798392147,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "fixed income",
+    "meaning": "Investments like bonds that pay a set amount of interest or dividend until maturity."
+   },
+   {
+    "term": "laddering",
+    "meaning": "Buying bonds with different maturity dates to spread out reinvestment risk and maintain liquidity."
    }
   ],
   "check_figures": false
@@ -810,6 +1092,28 @@
   "check_figures": false
  },
  {
+  "headline": "A mixed bag for Keralam’s coastal people, but Mission Samudra unites them in unease",
+  "summary": "Coastal communities in Kerala faced economic and environmental challenges while reacting to new maritime regulations and sustainability rules.",
+  "why": "It highlights regional economic pressures and the impact of regulatory changes on traditional livelihoods.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/a-mixed-bag-for-keralams-coastal-people-but-mission-samudra-unites-them-in-unease/article71861708.ece",
+  "date": "2026-12-27",
+  "time": 1798385596,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "sustainability",
+    "meaning": "Avoidance of the depletion of natural resources in order to maintain an ecological balance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "In a first, Karnataka takes TDR exchange online after years of poor uptake",
   "summary": "Karnataka launched an online platform allowing landowners to buy and sell development rights certificates directly.",
   "why": "Digitizing property rights trading improves market transparency and liquidity for real estate assets.",
@@ -996,6 +1300,28 @@
   "check_figures": false
  },
  {
+  "headline": "Schengen border control delays raise fears of missed flights during holiday rush",
+  "summary": "Travelers faced worries about missing flights during the holiday rush due to unresolved delays at Schengen borders.",
+  "why": "Border delays can disrupt international travel and tourism revenue during peak holiday seasons.",
+  "category": "World News",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/schengen-border-control-delays-raise-fears-of-missed-flights-during-holiday-rush/article71862403.ece",
+  "date": "2026-12-27",
+  "time": 1798382515,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Schengen",
+    "meaning": "A zone comprising European countries that have abolished internal border controls."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Maldives reverses Christmas ban after U.S. backlash",
   "summary": "The Maldives reversed its ban on Christmas following backlash from the United States.",
   "why": "It reflects international diplomatic pressures on domestic policy decisions.",
@@ -1010,6 +1336,32 @@
   "sector": "None",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian logistics sector: Top 10 developments of 2026",
+  "summary": "The Indian logistics sector experienced major developments in 2026, driven by geopolitical issues, infrastructure growth, and technology.",
+  "why": "Efficient logistics are critical for supply chain costs and overall economic competitiveness.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/indian-logistics-sector-top-10-developments-of-2026/article71862369.ece",
+  "date": "2026-12-27",
+  "time": 1798382269,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "multimodal infrastructure",
+    "meaning": "Transport networks that combine different modes like road, rail, and water."
+   },
+   {
+    "term": "digitalisation",
+    "meaning": "The integration of digital technologies into everyday business operations."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -2857,6 +3209,28 @@
    {
     "term": "AUM",
     "meaning": "Assets Under Management, the total market value of investments or loans managed by a financial institution."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sheikh Hasina exile timeline: From 2024 ouster to December 28 return to Bangladesh",
+  "summary": "A timeline details former Bangladesh Prime Minister Sheikh Hasina's exile in India following her ouster and her planned return.",
+  "why": "Political developments in neighboring countries can influence geopolitical relations and bilateral trade.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/sheikh-hasina-exile-timeline-from-resignation-and-exile-to-december-28-return-to-bangladesh/article71858442.ece",
+  "date": "2026-12-27",
+  "time": 1798338126,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "exile",
+    "meaning": "The state of being barred from one's native country, typically for political reasons."
    }
   ],
   "check_figures": false
