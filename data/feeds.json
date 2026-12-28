@@ -1,5 +1,91 @@
 [
  {
+  "headline": "Russian LNG tankers rushe to make it to EU before looming ban",
+  "summary": "Two ships carrying liquefied natural gas from Russia are rushing to deliver their cargo to Europe before new European Union restrictions begin on January 1.",
+  "why": "It shows how shifting trade rules and sanctions continue to alter global energy supply routes.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/russian-lng-tankers-rushe-to-make-it-to-eu-before-looming-ban/article71863848.ece",
+  "date": "2026-12-28",
+  "time": 1798429880,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "LNG",
+    "meaning": "Liquefied natural gas, which is gas cooled to a liquid state so it can be easily shipped across the ocean."
+   },
+   {
+    "term": "FDI",
+    "meaning": "Foreign direct investment, when a company or investor from one country buys a stake in a business located in another country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders",
+  "summary": "Sumitomo Mitsui Banking Corporation intends to increase its ownership in Yes Bank from 24.99 percent to a majority stake of 51 percent.",
+  "why": "A major foreign bank taking majority control of an Indian lender highlights growing international confidence in India's banking sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-banks-are-eyeing-indian-lenders-11798427881498.html",
+  "date": "2026-12-28",
+  "time": 1798429091,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Yes Bank",
+   "detail": "Over 1.3 trillion yen, expected announcement on December 30"
+  },
+  "terms": [
+   {
+    "term": "Open offer",
+    "meaning": "An offer made by an acquiring company to buy shares directly from existing minority shareholders."
+   },
+   {
+    "term": "Subsidiary",
+    "meaning": "A company that is controlled by another larger company which owns more than half of its shares."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IRCTC dividend 2026: Board to meet today to announce cash reward for shareholders; record date this week",
+  "summary": "The board of IRCTC is meeting to decide on an interim cash payout for shareholders, with a tentative record date set for early January.",
+  "why": "Dividend announcements directly affect the returns realized by stock investors holding the company's shares.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-board-to-meet-today-to-announce-cash-reward-for-shareholders-record-date-this-week-11798427169302.html",
+  "date": "2026-12-28",
+  "time": 1798428960,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "Dividend",
+   "company": "IRCTC",
+   "detail": "Record date January 1"
+  },
+  "terms": [
+   {
+    "term": "Interim dividend",
+    "meaning": "A reward payout distributed to shareholders by a company before its financial year has ended."
+   },
+   {
+    "term": "Record date",
+    "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a declared dividend."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Money Market Operations as on December 24, 2026",
   "summary": "The Reserve Bank of India published daily money market operations data detailing volumes and rates across various segments like call money, repos, and standing deposit facilities.",
   "why": "It helps traders and analysts track the liquidity conditions and short-term interest rates in the banking system.",
@@ -451,6 +537,23 @@
     "meaning": "An index derivative traded on the NSE International Exchange that reflects the potential opening direction of the Nifty 50."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian government’s move to curb FDI in tobacco sector may hurt 6 million growers: Industry sources",
+  "summary": "Industry sources warn that proposed government limits on foreign investment in the tobacco industry could negatively impact millions of farmers.",
+  "why": "Changes in foreign investment rules can directly impact agricultural livelihoods and sector growth.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-governments-move-to-curb-fdi-in-tobacco-sector-may-hurt-6-million-growers-industry-sources/article71862202.ece",
+  "date": "2026-12-28",
+  "time": 1798422180,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
