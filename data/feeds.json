@@ -1,5 +1,53 @@
 [
  {
+  "headline": "Kandla port signs 30-year pact with Essar for ₹2,276-crore cargo terminal",
+  "summary": "Kandla port partnered with Essar to build a new cargo terminal through a public-private arrangement.",
+  "why": "Large infrastructure investments boost trade capacity and private sector involvement in public assets.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/kandla-port-signs-30-year-pact-with-essar-for-2276-crore-cargo-terminal/article71865771.ece",
+  "date": "2026-12-28",
+  "time": 1798480786,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Public-Private Partnership",
+    "meaning": "An arrangement between a government body and a private company to jointly develop a project."
+   },
+   {
+    "term": "Build-Operate-Transfer",
+    "meaning": "A model where a private entity builds and runs a facility for a period before handing it back to the government."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Amaravati Quantum Valley to host online meet on testbed for start-ups",
+  "summary": "An upcoming online meeting will discuss testing facilities for new startup companies.",
+  "why": "Support systems for startups help foster innovation and entrepreneurial growth.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valley-to-host-online-meet-on-testbed-for-start-ups/article71866116.ece",
+  "date": "2026-12-28",
+  "time": 1798480611,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "testbed",
+    "meaning": "A platform used for conducting rigorous experimentation and testing of new products or technologies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Rajya Sabha clears Railways Amendment Bill",
   "summary": "The upper house of Parliament passed a bill concerning the railway sector to fund modern transit systems and improve safety.",
   "why": "It enables funding for advanced rail networks and enhances public infrastructure safety.",
