@@ -1,5 +1,127 @@
 [
  {
+  "headline": "Tamil Nadu all-party meeting on Mekedatu gets under way in Chennai",
+  "summary": "Tamil Nadu held an all-party meeting led by the Chief Minister to discuss opposition to a dam construction.",
+  "why": "Inter-state resource disputes can impact regional infrastructure and agricultural policies.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-all-party-meeting-mekedatu-dam-cm-vijay-chennai/article71864177.ece",
+  "date": "2026-12-28",
+  "time": 1798439030,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold Declines With Equities as Chip Concerns Dampen Sentiment",
+  "summary": "Gold prices dropped alongside stock markets due to fears of trade tensions between the US and China.",
+  "why": "Changes in global sentiment and trade tensions directly affect investor behavior and commodity prices.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/gold-declines-with-equities-as-chip-concerns-dampen-sentiment-11798438458551.html",
+  "date": "2026-12-28",
+  "time": 1798438458,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Equities",
+    "meaning": "Shares or ownership interests representing a portion of a company's capital."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Three municipal corporations in Telangana’s CURE seek fresh loans for H-CITI projects",
+  "summary": "Three municipal corporations in Telangana are applying for new loans to fund specific urban projects.",
+  "why": "Municipal borrowing trends reflect local government spending and municipal bond health.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/three-municipal-corporations-in-telanganas-cure-seek-fresh-loans-for-h-citi-projects/article71835774.ece",
+  "date": "2026-12-28",
+  "time": 1798438289,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India eyes $85 trillion preferential market access as 8-9 trade pacts loom in 2027",
+  "summary": "India is pursuing multiple trade agreements targeting large preferential market access despite global trade disruptions.",
+  "why": "New trade pacts can significantly boost exports and economic growth for Indian businesses.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/india-eyes-85-trillion-preferential-market-access-as-8-9-trade-pacts-loom-in-2027/article71864115.ece",
+  "date": "2026-12-28",
+  "time": 1798438062,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Preferential market access",
+    "meaning": "A trading agreement where countries give lower tariffs or better access to each other's goods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Aegis Logistics’ 120% dream run faces a cooldown test as LPG windfalls fade",
+  "summary": "Aegis Logistics is facing valuation and growth challenges as previous tailwinds from liquefied petroleum gas windfalls diminish.",
+  "why": "High valuations leave little room for disappointment when temporary business tailwinds fade.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/mark-to-market/aegis-logistics-share-price-valuation-lpg-demand-tristar-acquisition-11798435111838.html",
+  "date": "2026-12-28",
+  "time": 1798437966,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Standalone multiple",
+    "meaning": "A valuation metric comparing a company's standalone share price to its per-share earnings."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Explained: The LBP irrigation system and how it is distributing water to farmers of three districts in T.N. in an El Niño year",
+  "summary": "An irrigation system in Tamil Nadu is managing water distribution for farmers during an El Nino year.",
+  "why": "Weather disruptions affect agricultural output, rural incomes, and food inflation.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/explained-the-lbp-irrigation-system-and-how-it-is-distributing-water-to-farmers-of-three-districts-in-tn-in-an-el-nino-year/article71864073.ece",
+  "date": "2026-12-28",
+  "time": 1798437806,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "El Nino",
+    "meaning": "A climate pattern involving warming surface waters that can disrupt normal weather and rainfall."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Shalimar Paints stock hits 10% upper circuit on UAE project update; should you buy or wait? Check key levels",
   "summary": "Shalimar Paints shares rose to the 10% upper circuit following an update regarding its UAE clinker plant.",
   "why": "It shows how company project updates can cause sharp intraday stock price movements.",
