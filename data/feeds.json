@@ -1,5 +1,143 @@
 [
  {
+  "headline": "Yes Bank shares jump 5% today on fundraise plan, Japan's SMFG stake hike | Is it time to book profits? Target, returns",
+  "summary": "Yes Bank shares rose after the company announced plans to raise funds and a Japanese firm increased its stake.",
+  "why": "Changes in ownership and fundraising plans can significantly impact a bank's stock valuation and investor confidence.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/yes-bank-shares-jump-5-today-on-fundraise-plan-japans-smfg-stake-hike-is-it-time-to-book-profits-target-returns-11798430444613.html",
+  "date": "2026-12-28",
+  "time": 1798432170,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Fund raise",
+   "company": "Yes Bank",
+   "detail": "Share price opened at Rs 20.60 on December 28."
+  },
+  "terms": [
+   {
+    "term": "intraday high",
+    "meaning": "The highest price a stock reaches during a single trading day."
+   },
+   {
+    "term": "stake hike",
+    "meaning": "An increase in the percentage of ownership a person or company holds in another business."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Anjali Labtech share price & IPO listing live: Stock market debut, listing price and more",
+  "summary": "Anjali Labtech debuted on the stock market after its initial public offering was heavily oversubscribed.",
+  "why": "Strong subscription numbers and listing performance show investor demand for new market offerings.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/anjali-labtech-share-price-anjali-labtech-ipo-listing-live-updates-dec-28/article71852762.ece",
+  "date": "2026-12-28",
+  "time": 1798431973,
+  "weight": 2,
+  "sector": "None",
+  "action": {
+   "type": "IPO",
+   "company": "Anjali Labtech Limited",
+   "detail": "IPO size of Rs 1,100 crore listed on December 28 after 103.27 times subscription."
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "When a private company offers its shares to the public for the first time to raise money."
+   },
+   {
+    "term": "subscription",
+    "meaning": "The number of applications or shares requested by investors compared to the shares actually offered."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Hexaware’s new CEO Vivek Jetley to get $2.4 million in first-year cash pay",
+  "summary": "Hexaware appointed Vivek Jetley as its new CEO with a substantial compensation package for his first year.",
+  "why": "Executive compensation packages highlight leadership costs and performance targets in major technology firms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/hexaware-new-ceo-vivek-jetley-salary-compensation-package-11798381477464.html",
+  "date": "2026-12-28",
+  "time": 1798431342,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "operating margin",
+    "meaning": "The percentage of revenue left after paying for variable costs of production."
+   },
+   {
+    "term": "signing bonus",
+    "meaning": "A financial incentive given to a new employee upon accepting a job offer."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "MCX gold rate today falls 1% to ₹1.24 lakh/10 grams, silver price at ₹1.48 lakh/kg; check support, resistance levels",
+  "summary": "Precious metals saw a decline in prices, with gold and silver dropping on the commodity exchange.",
+  "why": "Commodity price movements affect inflation expectations and safe-haven investment trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/commodities/mcx-gold-rate-today-falls-1-to-rs-1-24-lakh-10-grams-silver-price-at-rs-1-48-lakh-kg-check-support-resistance-levels-11798430169358.html",
+  "date": "2026-12-28",
+  "time": 1798430797,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "support",
+    "meaning": "A price level where a falling asset's price tends to stop dropping due to buying interest."
+   },
+   {
+    "term": "resistance",
+    "meaning": "A price level where a rising asset's price tends to face selling pressure and stop climbing."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SK Hynix announces production of eight-layer HBM4E chips, pushes against growing competition from Samsung, Micron",
+  "summary": "SK Hynix started mass production of new memory chips to compete in the expanding artificial intelligence market.",
+  "why": "Developments in semiconductor manufacturing influence global technology supply chains and competitive positioning.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/sk-hynix-announces-production-of-eight-layer-hbm4e-chips-pushes-against-growing-competition-from-samsung-micron-11798428382293.html",
+  "date": "2026-12-28",
+  "time": 1798430543,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "mass production",
+    "meaning": "The manufacturing of large quantities of standardized products quickly."
+   },
+   {
+    "term": "AI memory market",
+    "meaning": "The sector providing specialized semiconductor chips used to store data for artificial intelligence applications."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Russian LNG tankers rushe to make it to EU before looming ban",
   "summary": "Two ships carrying liquefied natural gas from Russia are rushing to deliver their cargo to Europe before new European Union restrictions begin on January 1.",
   "why": "It shows how shifting trade rules and sanctions continue to alter global energy supply routes.",
