@@ -1,5 +1,131 @@
 [
  {
+  "headline": "Sensex today | Stock Market Live Updates: Stock to buy today: Tips Music (₹775.30)",
+  "summary": "Analysts recommend buying Tips Music shares at the current price and adding more if the price drops.",
+  "why": "It gives stock specific trading advice for retail market participants.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-28-december-2026/article71861759.ece",
+  "date": "2026-12-28",
+  "time": 1798420640,
+  "weight": 1,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "accumulate",
+    "meaning": "To gradually buy more shares of a company over time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders",
+  "summary": "Axis Bank announced a cybersecurity breach but confirmed that normal operations and customer services are working normally.",
+  "why": "Data security incidents can impact customer trust and operational stability in major financial institutions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html",
+  "date": "2026-12-28",
+  "time": 1798420589,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "cybersecurity breach",
+    "meaning": "An unauthorized access or attack on a computer system or network."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "What to know about rising tensions between the U.S. and Cuba",
+  "summary": "The United States military is running training exercises in the Caribbean and sending extra personnel to Guantanamo Bay amid rising tensions with Cuba.",
+  "why": "Geopolitical conflicts can create uncertainty in global markets and influence international relations.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
+  "date": "2026-12-28",
+  "time": 1798420008,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Five PE-VC-backed firms join India's growing IPO pipeline",
+  "summary": "Five private equity and venture capital backed businesses have submitted draft papers to launch initial public offerings.",
+  "why": "An active IPO pipeline indicates strong capital market activity and new investment avenues for the public.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/ipo/five-pe-vc-backed-firms-join-india-growing-ipo-pipeline-11798195135011.html",
+  "date": "2026-12-28",
+  "time": 1798419604,
+  "weight": 3,
+  "sector": "None",
+  "action": {
+   "type": "IPO",
+   "company": "Vertis Infrastructure Trust, Straive, Quest Global, Acko, Scripbox",
+   "detail": "Draft IPO papers filed for expected public market entries in 2027."
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "When a private company sells shares to the public for the first time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
+  "summary": "Donald Trump criticized the Federal Reserve while the central bank raised interest rates to 4.25 percent due to ongoing inflation.",
+  "why": "Changes in United States interest rates influence global capital flows, currency valuations, and international equity markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
+  "date": "2026-12-28",
+  "time": 1798419046,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "inflation",
+    "meaning": "The general increase in prices over time which reduces purchasing power."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Manoj Jarange ends hunger strike on ninth day after government assurances, warns of Mumbai agitation",
+  "summary": "Manoj Jarange called off his hunger strike after receiving government assurances and gave authorities a three month deadline to meet demands.",
+  "why": "Domestic political agitations and government concessions can impact regional economic stability and state policy decisions.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/maharashtra/manoj-jarange-ends-hunger-strike-on-ninth-day-after-government-assurances-warns-of-mumbai-agitation/article71862911.ece",
+  "date": "2026-12-28",
+  "time": 1798418831,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Gold slips as Fed rate-hike bets dampen appeal",
   "summary": "Gold prices fell because expectations of an interest rate increase by the US central bank reduced the metal's attractiveness.",
   "why": "It shows how monetary policy expectations directly affect precious metal prices globally.",
@@ -1464,6 +1590,28 @@
    {
     "term": "CMD",
     "meaning": "Chairman and Managing Director, the head of a company's board and executive operations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Global shipping banks on resilience",
+  "summary": "Global shipping companies are dealing with disrupted freight rates and altered schedules due to geopolitical tensions and United States tariffs.",
+  "why": "Supply chain disruptions and higher freight costs affect global trade economics and corporate profit margins.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/global-shipping-banks-on-resilience/article71862333.ece",
+  "date": "2026-12-27",
+  "time": 1798381393,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "tariffs",
+    "meaning": "Taxes imposed by a government on imported goods."
    }
   ],
   "check_figures": false
