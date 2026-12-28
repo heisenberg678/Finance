@@ -1,5 +1,87 @@
 [
  {
+  "headline": "AJAX Engineering Share Price: Stock gains 37% in 6 months; What is fuelling the rally? Check brokerage target price",
+  "summary": "Shares of AJAX Engineering increased by about 37 percent over six months, though they dropped slightly recently due to investors booking profits. A brokerage firm maintained a positive rating and increased its target price based on industry growth and a recent acquisition.",
+  "why": "It shows how market trends and business acquisitions can influence a specific company's stock valuation.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/ajax-engineering-share-price-stock-gains-37-in-6-months-what-is-fuelling-the-rally-check-brokerage-target-price-11798441508766.html",
+  "date": "2026-12-28",
+  "time": 1798446838,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "AJAX Engineering",
+   "detail": "Target price raised to ₹930 by Nuvama"
+  },
+  "terms": [
+   {
+    "term": "Profit booking",
+    "meaning": "Selling an investment to lock in gains after its price has risen."
+   },
+   {
+    "term": "Target price",
+    "meaning": "An analyst's prediction of the future price of a stock."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Deendayal Port Authority in Gujarat signs 30 year concession pact with Essar",
+  "summary": "Deendayal Port Authority signed a thirty-year agreement with Essar to develop a port project using a public-private partnership model. The facility will be able to handle very large vessels.",
+  "why": "Public-private infrastructure projects are key drivers of capital expenditure and economic growth in the logistics sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/deendayal-port-authority-in-gujarat-signs-30-year-concession-pact-with-essar/article71864451.ece",
+  "date": "2026-12-28",
+  "time": 1798446699,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "PPP model",
+    "meaning": "A partnership between government and private sector for public infrastructure projects."
+   },
+   {
+    "term": "Concession pact",
+    "meaning": "An agreement granting a private entity the right to operate a specific business within government property."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers",
+  "summary": "A new Bill was introduced in the Lok Sabha to amend the Tobacco Board Act in order to reduce compliance difficulties for farmers. The proposed legislation changes minor offences from criminal to civil penalties.",
+  "why": "Regulatory reforms affecting agricultural boards can impact business operating costs and ease of doing business for farmers.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tobacco-board-amendment-bill-introduced-in-lok-sabha-to-ease-regulatory-burden-on-farmers/article71864468.ece",
+  "date": "2026-12-28",
+  "time": 1798446698,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Compliance requirements",
+    "meaning": "Rules and regulations that businesses or individuals must follow."
+   },
+   {
+    "term": "Civil penalties",
+    "meaning": "Financial fines or non-criminal punishments for breaking regulations instead of imprisonment."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors",
   "summary": "Axis Mutual Fund suggests that a drop in crude oil prices to seventy dollars could spark a stock market rally. The firm recommends investing in capital goods, auto ancillaries, and electronics manufacturing.",
   "why": "Lower oil prices reduce costs for many businesses and can boost overall market sentiment.",
@@ -23,6 +105,23 @@
     "meaning": "Companies that manufacture parts and components used in automobiles."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "2026 dealt India a tough hand: The year's biggest numbers in five cards",
+  "summary": "A financial media publication summarized major national economic data and statistics for the year.",
+  "why": "Year-end financial summaries help investors understand macroeconomic trends and overall national performance.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/indicators/2026-dealt-india-a-tough-hand-the-years-biggest-numbers-in-five-cards/freeform/137102736/",
+  "date": "2026-12-28",
+  "time": 1798446158,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
