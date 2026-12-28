@@ -1,26 +1,18 @@
 {
  "date": "2026-12-28",
- "time": 1798462335,
+ "time": 1798474913,
  "themes": [
   {
-   "title": "Indian Stock Market Performance and IPO Activity",
-   "text": "Anjali LabTech achieved a 55 percent return on its first trading day following its listing. Meanwhile, India's primary market reached a record high by raising Rs 1.97 lakh crore through initial public offerings in 2026."
+   "title": "Indian Stock Market Trends and IPO Surge",
+   "text": "India's primary market reached a record high by raising Rs 1.97 lakh crore through IPOs in 2026. The Nifty 50 benchmark index rebounded above 25,300 driven by banking, IT, and realty sectors, while experts noted a large portion of IPO capital is being used to repay debt."
   },
   {
-   "title": "Banking Sector Developments and RBI Regulatory Actions",
-   "text": "The Reserve Bank of India released reports detailing strong capital buffers and multi-decadal low gross non-performing assets for commercial banks. Additionally, the central bank imposed monetary penalties on several cooperative banks and financial institutions for non-compliance with statutory provisions and guidelines."
+   "title": "Banking Cybersecurity and Regulatory Actions",
+   "text": "A cyber-attack on a public bank and security incidents at Bank of India and Axis Bank raised questions regarding banking cybersecurity implementations. Meanwhile, the Reserve Bank of India revoked the permissions of eight non-banking financial companies due to rising loan app fraud."
   },
   {
-   "title": "Macroeconomic Indicators and Industrial Output",
-   "text": "India's industrial production expansion slowed down significantly due to weaker activity in manufacturing and mining. Furthermore, a FICCI survey projected India's overall GDP growth to slow down to 7 percent in the fourth quarter of fiscal year 2027."
-  },
-  {
-   "title": "Foreign Investments and Corporate Mergers",
-   "text": "Sumitomo Mitsui Financial Group and Sumitomo Mitsui Banking Corporation reported plans to increase their stake in Yes Bank to a controlling majority of 51 percent. Meanwhile, the Reserve Bank of India introduced a flexible route for foreign investment in corporate debt by removing limits and maturity requirements."
-  },
-  {
-   "title": "Currency Fluctuations and Global Market Influences",
-   "text": "The Indian rupee weakened significantly against the United States dollar, touching a one-month low. Global stock markets also traded cautiously at the end of the year due to tensions surrounding new U.S. restrictions on chip exports to China and geopolitical events involving Cuba."
+   "title": "Foreign Investments, Currency, and Global Markets",
+   "text": "The domestic currency recorded its largest drop in six months due to reduced foreign institutional investments and tighter liquidity. Additionally, the Reserve Bank of India introduced a flexible route for foreign investment in corporate debt by removing limits and maturity requirements."
   }
  ]
 }

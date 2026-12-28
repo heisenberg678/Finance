@@ -1,5 +1,248 @@
 [
  {
+  "headline": "CPI(M) accuses Centre, State of holding back funds for Madurai Corporation",
+  "summary": "A political party in Tamil Nadu criticized the central and state governments for withholding funds from a municipal corporation.",
+  "why": "It highlights fiscal federalism issues and fund allocations for local government bodies.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Madurai/cpim-accuses-centre-state-of-holding-back-funds-for-madurai-corporation/article71866126.ece",
+  "date": "2026-12-28",
+  "time": 1798474692,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Thermal power plants’ coal stocks rise to 27.2 MT; critical units decline to 55",
+  "summary": "Coal inventories at domestic thermal power plants increased, though several units still faced low stock levels.",
+  "why": "Adequate fuel reserves are crucial for maintaining uninterrupted electricity generation for industrial and domestic use.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/thermal-power-plants-coal-stocks-rise-to-272-mt-critical-units-decline-to-55/article71865661.ece",
+  "date": "2026-12-28",
+  "time": 1798474594,
+  "weight": 1,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Thermal Power Plants",
+    "meaning": "Power stations that generate electricity by burning fossil fuels such as coal."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SBI Funds International to manage $200 million Social Impact Fund",
+  "summary": "A subsidiary of an Indian public sector bank received a letter of intent to manage a social impact fund.",
+  "why": "It marks institutional involvement in managing large-scale capital aimed at social development projects.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sbi-funds-international-to-manage-200-million-social-impact-fund/article71865387.ece",
+  "date": "2026-12-28",
+  "time": 1798474231,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Fund raise",
+   "company": "SBI Funds International",
+   "detail": "200 million dollars"
+  },
+  "terms": [
+   {
+    "term": "Social Impact Fund",
+    "meaning": "An investment fund created to generate measurable social or environmental benefit alongside a financial return."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "NABARD pegs credit potential for Cuddalore district at ₹38,686.06 crore for 2027-28",
+  "summary": "A national agricultural bank estimated the potential credit requirement for a specific district.",
+  "why": "Credit projections guide banks and policymakers in allocating funds to priority sectors in rural and semi-urban regions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/nabard-pegs-credit-potential-for-cuddalore-district-at-3868606-crore-for-2027-28/article71864421.ece",
+  "date": "2026-12-28",
+  "time": 1798473865,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Credit Potential",
+    "meaning": "The estimated maximum limit of bank loans that can be absorbed by various economic sectors in an area."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka scraps nearly 18,000 vehicles; over 13,000 privately owned and 4,821 government vehicles",
+  "summary": "A state government scrapped thousands of older vehicles, though the region has a limited number of authorized scrapping facilities.",
+  "why": "Vehicle scrappage policies impact the automobile replacement market and environmental standards.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-scraps-nearly-18000-vehicles-over-13000-privately-owned-and-4821-government-vehicles/article71865810.ece",
+  "date": "2026-12-28",
+  "time": 1798473763,
+  "weight": 1,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "Scrapping Facilities",
+    "meaning": "Authorized centers designed to safely dismantle and recycle end-of-life vehicles."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India-Bangladesh trade through Petrapole likely to resume on Tuesday",
+  "summary": "Trade activity between India and Bangladesh through a specific border crossing was halted, leaving numerous export trucks stranded.",
+  "why": "Border closures temporarily disrupt international trade flows and affect export businesses.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/india-bangladesh-trade-through-petrapole-likely-to-resume-on-tuesday/article71866017.ece",
+  "date": "2026-12-28",
+  "time": 1798473700,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
+  "summary": "U.S. stock indices declined due to concerns over proposed restrictions on advanced chip exports to China and geopolitical strikes.",
+  "why": "Global technology share price drops can impact investor sentiment and tech sector valuations in India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms",
+  "date": "2026-12-28",
+  "time": 1798473670,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Chipmakers",
+    "meaning": "Companies that design and manufacture semiconductor computer chips."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Can India attract more foreign capital by easing tax and regulatory hurdles? Here’s what McKinsey report said",
+  "summary": "A McKinsey report suggested that simplifying tax laws and speeding up regulatory approvals can help India attract more foreign capital.",
+  "why": "Regulatory reforms directly affect the ease of doing business and foreign direct investment inflows into the country.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/can-india-attract-more-foreign-capital-by-easing-tax-and-regulatory-hurdles-here-s-what-mckinsey-report-said-11798471355055.html",
+  "date": "2026-12-28",
+  "time": 1798473439,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Foreign Capital",
+    "meaning": "Investments from outside a country into its businesses, stocks, or infrastructure."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Andhra Pradesh seeks curbs on fish meal exports to ease aqua sector woes",
+  "summary": "A state government requested export curbs on fish meal and additional financial assistance to support its local aquaculture sector.",
+  "why": "Export restrictions on raw materials can alter domestic pricing and profitability for local fish farming industries.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-seeks-curbs-on-fish-meal-exports-to-ease-aqua-sector-woes/article71866037.ece",
+  "date": "2026-12-28",
+  "time": 1798473417,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Aquaculture",
+    "meaning": "The farming of aquatic organisms such as fish, crustaceans, and molluscs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IRCTC to operate Bharat Gaurav train from Madurai covering five pilgrimage destinations, including Ayodhya",
+  "summary": "A state-backed tourism corporation announced a pilgrimage train tour covering multiple destinations.",
+  "why": "It reflects consumer spending trends in specialized domestic tourism and seasonal travel packages.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/irctc-to-operate-bharat-gaurav-train-from-madurai-covering-five-pilgrimage-destinations-including-ayodhya/article71865878.ece",
+  "date": "2026-12-28",
+  "time": 1798473286,
+  "weight": 1,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+  "summary": "India expressed deep concern over military strikes in Cuba and called for regional restraint.",
+  "why": "Geopolitical instability in foreign regions can create volatility in global commodity markets and trade routes.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
+  "date": "2026-12-28",
+  "time": 1798473203,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Odisha CM hails ‘productive’ meeting on Mahanadi issue; BJD claims State govt. is under pressure",
+  "summary": "Ministers and Chief Ministers held a meeting in New Delhi to discuss inter-state water sharing.",
+  "why": "Inter-state water disputes can significantly impact regional agricultural production and industrial water supplies.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/odisha/odisha-cm-hails-productive-meeting-on-mahanadi-issue-bjd-claims-state-govt-is-under-pressure/article71865506.ece",
+  "date": "2026-12-28",
+  "time": 1798472935,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Telangana government puts farmers, women at centre of welfare programmes in 2026",
   "summary": "The state government of Telangana has focused its upcoming welfare initiatives around farmers and women.",
   "why": "State welfare budgets and policy priorities can influence regional economic growth and resource allocation.",
