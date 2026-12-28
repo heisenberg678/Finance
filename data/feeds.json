@@ -1,5 +1,166 @@
 [
  {
+  "headline": "Loan app fraud surges; RBI cancels licences of eight NBFCs: FM informs Parliament",
+  "summary": "The Reserve Bank of India revoked the permissions of eight non-banking financial companies due to rising loan app fraud and cyber threats.",
+  "why": "It shows increased regulatory action against digital lending fraud to protect consumers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/loan-app-fraud-surges-rbi-cancels-licences-of-eight-nbfcs-fm-informs-parliament/article71865183.ece",
+  "date": "2026-12-28",
+  "time": 1798465620,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "NBFC",
+    "meaning": "A financial company that offers banking services without holding a formal banking license."
+   },
+   {
+    "term": "Cybersecurity",
+    "meaning": "The practice of protecting systems and programs from digital attacks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "J&K circular economy policy proposes special clusters to recycle horticulture waste",
+  "summary": "Jammu and Kashmir introduced a circular economy policy focused on creating special clusters to process and recycle horticulture waste.",
+  "why": "It promotes sustainable waste management and creates value from agricultural byproducts.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/jk-circular-economy-policy-proposes-special-clusters-to-recycle-horticulture-waste/article71865456.ece",
+  "date": "2026-12-28",
+  "time": 1798465364,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Circular economy",
+    "meaning": "An economic system aimed at eliminating waste and the continual use of resources."
+   },
+   {
+    "term": "Composting",
+    "meaning": "Recycled organic matter used as a fertilizer for plants."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "GST law amendment to validate bunched SCNs will remove ambiguity due to conflicting rulings: FM",
+  "summary": "The finance minister stated that a proposed amendment to the GST law will validate bunched show cause notices to resolve legal conflicts.",
+  "why": "It clarifies tax litigation procedures and compliance rules for businesses operating in India.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852465.ece",
+  "date": "2026-12-28",
+  "time": 1798465209,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "GST",
+    "meaning": "An indirect tax applied on the supply of goods and services in India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "How are billionaires playing the AI boom in 2027? UBS survey reveals where the super-rich are investing",
+  "summary": "A survey by UBS reveals how ultra-wealthy investors plan to allocate their funds and adjust their artificial intelligence investments.",
+  "why": "It highlights global investor sentiment and capital allocation trends in high-growth technology sectors.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/how-are-billionaires-playing-the-ai-boom-in-2027-ubs-survey-reveals-where-the-super-rich-are-investing-11798463198356.html",
+  "date": "2026-12-28",
+  "time": 1798465191,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Exposure",
+    "meaning": "The amount of money invested in a particular asset or sector."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Telangana proposes 249 additional buses; 128 for rural, remote areas",
+  "summary": "Telangana proposed the procurement of additional buses to improve public transportation in rural areas.",
+  "why": "It impacts public infrastructure development and demand for commercial vehicle manufacturers.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-proposes-249-additional-buses-128-for-rural-remote-areas/article71865231.ece",
+  "date": "2026-12-28",
+  "time": 1798464904,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Farmers shift to best suited crops amid water scarcity",
+  "summary": "Indian farmers are changing crop patterns in response to water shortages, though the government expects minimal impact on winter yields.",
+  "why": "It affects agricultural output, food inflation, and rural economic stability.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-shift-to-best-suited-crops-amid-water-scarcity/article71865297.ece",
+  "date": "2026-12-28",
+  "time": 1798464670,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Rabi crops",
+    "meaning": "Agricultural crops sown in winter and harvested in the spring in India."
+   },
+   {
+    "term": "Deficit",
+    "meaning": "An amount by which something is less than expected or required."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka Chief Minister rules out release of water for irrigation",
+  "summary": "The Karnataka Chief Minister decided against releasing water from reservoirs for irrigation purposes.",
+  "why": "It impacts agricultural output, farmer incomes, and regional water resource management.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-rules-out-release-of-water-for-irrigation/article71864838.ece",
+  "date": "2026-12-28",
+  "time": 1798464346,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Irrigation",
+    "meaning": "The supply of water to land or crops to assist growth."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "'Time to bet on local again': Zerodha's Nikhil Kamath on why buyers may ditch Amazon, Flipkart for independent brands",
   "summary": "A well-known brokerage leader believes independent domestic brands might attract more shoppers than major online retailers like Amazon and Flipkart.",
   "why": "Shifts in consumer preferences can significantly impact the market share and valuations of e-commerce giants.",
@@ -17,6 +178,50 @@
    {
     "term": "independent brands",
     "meaning": "Stand-alone companies that sell their own products rather than relying on massive third-party marketplaces."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "From Apple to Nvidia: How MagSeven companies fared in 2026",
+  "summary": "Apple outperformed other Magnificent Seven stocks with a notable gain, while Nvidia experienced a decline due to changing spending trends.",
+  "why": "It provides insight into the performance of major global technology stocks that influence international markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-apple-to-nvidia-how-magseven-companies-fared-in-2026/slideshow/137111954.cms",
+  "date": "2026-12-28",
+  "time": 1798463756,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Laggard",
+    "meaning": "A company whose stock performs worse than its peers or the broader market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Dalal Street bets big on cybersecurity. But is the rally running ahead of reality?",
+  "summary": "Stock market investors are heavily investing in cybersecurity shares, prompting questions about whether valuations are rising too quickly.",
+  "why": "It warns investors about potential overvaluation in high-demand market sectors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/dalal-street-bets-big-on-cybersecurity-but-is-the-rally-running-ahead-of-reality/videoshow/137111732.cms",
+  "date": "2026-12-28",
+  "time": 1798463640,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Rally",
+    "meaning": "A rapid increase in the general price level of the market or of a stock."
    }
   ],
   "check_figures": false
