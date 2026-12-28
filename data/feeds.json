@@ -392,6 +392,28 @@
   "check_figures": false
  },
  {
+  "headline": "Chasing the ghost price trap",
+  "summary": "The article discusses the psychological pricing trap where people rely heavily on an initial reference number, affecting both everyday purchases and share prices.",
+  "why": "It highlights how cognitive biases can lead to poor financial decision-making in the markets.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/chasing-the-ghost-price-trap/article71861334.ece",
+  "date": "2026-12-27",
+  "time": 1798392134,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "price trap",
+    "meaning": "A situation where buyers are psychologically manipulated into paying more or making poor financial decisions based on a misleading initial price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Congress seeks withdrawal of L-G nominated members for Ladakh hill councils",
   "summary": "The Congress party wants the Lieutenant Governor of Ladakh to remove his nominated members from the local hill councils. They claim this action undermines the democratic process.",
   "why": "It reflects ongoing regional governance disputes in a sensitive border union territory.",
