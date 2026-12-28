@@ -1,5 +1,156 @@
 [
  {
+  "headline": "'Time to bet on local again': Zerodha's Nikhil Kamath on why buyers may ditch Amazon, Flipkart for independent brands",
+  "summary": "A well-known brokerage leader believes independent domestic brands might attract more shoppers than major online retailers like Amazon and Flipkart.",
+  "why": "Shifts in consumer preferences can significantly impact the market share and valuations of e-commerce giants.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/time-to-bet-on-local-again-zerodhas-nikhil-kamath-on-why-buyers-may-ditch-amazon-flipkart-for-independent-brands-11798460578492.html",
+  "date": "2026-12-28",
+  "time": 1798463758,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "independent brands",
+    "meaning": "Stand-alone companies that sell their own products rather than relying on massive third-party marketplaces."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "CPI(M) urges Karnataka government to hold public consultation before developing two islands on Phalguni river for tourism purposes",
+  "summary": "A political party is asking the state government to conduct public consultations before pushing forward with a river tourism project.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Mangalore/cpim-urges-karnataka-government-to-hold-public-consultation-before-developing-two-islands-on-phalguni-river-for-tourism-purposes/article71864860.ece",
+  "date": "2026-12-28",
+  "time": 1798463572,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Parliament approves 3 GST amendment bills",
+  "summary": "Parliament has given its approval to three amendments related to the Goods and Services Tax.",
+  "why": "Changes to tax laws alter compliance requirements and affect costs for small businesses and consumers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/parliament-approves-3-gst-amendment-bills/article71865179.ece",
+  "date": "2026-12-28",
+  "time": 1798463230,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "GST",
+    "meaning": "An indirect tax applied across India on the supply of goods and services."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IRCTC dividend 2026: Railway PSU declares highest-ever payout of ₹6 since stock split; record date, payment date fixed",
+  "summary": "A public sector railway company has declared its largest dividend payout per share following a previous stock split.",
+  "why": "Higher dividend payouts directly increase cash returns for retail and institutional investors holding the stock.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-railway-psu-declares-highest-ever-payout-of-rs-6-since-stock-split-record-date-payment-date-fixed-11798462345464.html",
+  "date": "2026-12-28",
+  "time": 1798463164,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Dividend",
+   "company": "IRCTC",
+   "detail": "Dividend of ₹6 per share with a record date of January 1, 2027."
+  },
+  "terms": [
+   {
+    "term": "dividend",
+    "meaning": "A portion of a company's profit paid out to its shareholders."
+   },
+   {
+    "term": "record date",
+    "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a dividend."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Southern Railway to speed up 74 trains from January 1",
+  "summary": "The railway zone is speeding up a large number of train services along with timing adjustments and new stoppages.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/southern-railway-to-speed-up-74-trains-from-january-1/article71864802.ece",
+  "date": "2026-12-28",
+  "time": 1798463077,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s rabi sowing tops 90% of normal area, even as wheat acreage trails by 10%",
+  "summary": "India's rabi crop sowing has progressed past the majority of its normal area, with oilseeds performing strongly despite a minor lag in wheat acreage.",
+  "why": "Crop sowing progress is a critical indicator of future agricultural output and food inflation trends.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-rabi-sowing-tops-90-of-normal-area-even-as-wheat-acreage-trails-by-10/article71865043.ece",
+  "date": "2026-12-28",
+  "time": 1798463064,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "rabi",
+    "meaning": "Agricultural crops sown in winter and harvested in the spring in India."
+   },
+   {
+    "term": "acreage",
+    "meaning": "The total area of land sown or cultivated with crops."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "House panel flags 74% surge in FCI godown rent",
+  "summary": "A parliamentary panel has highlighted a major jump in godown rental costs and recommended various digital and structural storage reforms.",
+  "why": "Rising storage and rental costs for public food stocks can burden government expenditures and fiscal management.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/house-panel-flags-74-surge-in-fci-godown-rent/article71864983.ece",
+  "date": "2026-12-28",
+  "time": 1798462103,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Anjali LabTech gives 55% return on Day 1 of listing itself",
   "summary": "Anjali LabTech generated a 55 percent return for investors on its first day of trading after being listed.",
   "why": "Strong stock market debuts reflect high investor appetite for newly listed equities.",
@@ -97,6 +248,23 @@
     "meaning": "Hostile or destructive behavior or action by one country against another."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "From misty hills to global stages: How Meghalaya is turning live music into livelihoods",
+  "summary": "Meghalaya is successfully boosting local livelihoods and tourism through various music and cultural events, backed by significant economic activity and future planning.",
+  "why": "Event-driven tourism contributes to regional economic growth and local income generation.",
+  "category": "India",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/from-misty-hills-to-global-stages-how-meghalaya-is-turning-live-music-into-livelihoods/articleshow/137109463.cms",
+  "date": "2026-12-28",
+  "time": 1798461235,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
