@@ -1,5 +1,312 @@
 [
  {
+  "headline": "Nellore Corporation wins National Water Award for best urban local body in South Zone",
+  "summary": "The Nellore Corporation received a national award recognizing it as the top urban local body in the southern region. Andhra Pradesh secured a higher number of these accolades compared to the previous year.",
+  "why": "It highlights local governance standards and public administration efficiency.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/nellore-corporation-wins-national-water-award-for-best-urban-local-body-in-south-zone/article71864804.ece",
+  "date": "2026-12-28",
+  "time": 1798456716,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Over 50 farmers ‘seek euthanasia’ in Maharashtra, cite drought and mounting debt",
+  "summary": "Numerous agriculturalists in Maharashtra requested euthanasia due to severe drought conditions and high debt levels. They blamed delayed crop insurance payouts and water shortages for worsening their financial crisis.",
+  "why": "It highlights systemic rural distress and the critical need for timely financial relief and risk management in agriculture.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/maharashtra/over-50-farmers-seek-euthanasia-in-maharashtra-cite-drought-and-mounting-debt/article71864841.ece",
+  "date": "2026-12-28",
+  "time": 1798456631,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Crop insurance",
+    "meaning": "A policy purchased by agricultural producers to protect against the loss of crops due to natural disasters."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tenneco Clean Air India share price jumps 14%: What's driving the surge? Check growth triggers and key levels to watch",
+  "summary": "Tenneco Clean Air India shares rose significantly following strong sales growth and new business pipelines. Market experts noted positive technical indicators alongside concerns regarding shrinking profit margins.",
+  "why": "It demonstrates how revenue expansion and growth strategies can heavily influence short-term stock performance.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/tenneco-clean-air-india-share-price-jumps-14-whats-driving-the-surge-check-growth-triggers-and-key-levels-to-watch-11798455731472.html",
+  "date": "2026-12-28",
+  "time": 1798456454,
+  "weight": 2,
+  "sector": "Auto",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Tenneco Clean Air India",
+   "detail": "Share price surged over 14%, with price targets mentioned between ₹540 and ₹580."
+  },
+  "terms": [
+   {
+    "term": "Technical breakout",
+    "meaning": "A stock price moving above a defined resistance level, often signaling further upward price movement."
+   },
+   {
+    "term": "Margin",
+    "meaning": "The difference between the cost of making a product and the price it sells for, expressed as a percentage."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock markets rebound on value buying; Sensex climbs 340 points, Nifty ends near 25,400",
+  "summary": "Domestic equity benchmarks recovered from intraday lows as investors engaged in bargain hunting. The Sensex and Nifty both registered solid gains by the end of the trading session.",
+  "why": "Market rebounds driven by value buying show that investors step in to acquire quality stocks after sharp corrections.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/markets/stock-markets-rebound-on-value-buying-sensex-climbs-340-points-nifty-ends-near-25400/article71864812.ece",
+  "date": "2026-12-28",
+  "time": 1798456415,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Value buying",
+    "meaning": "Purchasing assets that appear to be trading for less than their intrinsic or fair worth."
+   },
+   {
+    "term": "Benchmark",
+    "meaning": "A standard index used as a reference to measure the performance of the overall stock market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India's industrial output growth slows in November as manufacturing, mining lose steam",
+  "summary": "India's industrial production expansion slowed down significantly due to weaker activity in manufacturing and mining. Contractions in specific sectors like cement, fertilizers, and energy further pulled down the core index.",
+  "why": "A slowdown in factory output signals cooling economic activity, which can influence monetary policy decisions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/indias-industrial-output-growth-slows-to-2-8-in-november-11798438781181.html",
+  "date": "2026-12-28",
+  "time": 1798456055,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Core sector",
+    "meaning": "The main foundational industries in an economy, such as energy, cement, and steel, that drive overall industrial output."
+   },
+   {
+    "term": "Industrial production",
+    "meaning": "A measure of output from the manufacturing, mining, and utility sectors of an economy."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee slumps 50 paise to close at 93.51 against U.S. dollar",
+  "summary": "The Indian currency weakened significantly against the United States dollar. Traders attributed the decline to global dollar strength, elevated bond yields, and reduced holiday liquidity.",
+  "why": "A weaker rupee makes imported items like crude oil costlier, fueling domestic inflation and impacting trade balances.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/markets/rupee-slumps-50-paise-to-close-at-9351-against-us-dollar/article71864810.ece",
+  "date": "2026-12-28",
+  "time": 1798455954,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Treasury yields",
+    "meaning": "The rate of return the U.S. government pays to investors who buy its debt securities."
+   },
+   {
+    "term": "Liquidity",
+    "meaning": "The ease with which assets can be bought or sold in a market without causing drastic price changes."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Proxy adviser questions independence of Sundaram Clayton board; shares slide 10%",
+  "summary": "A proxy advisory firm raised concerns about whether the board of Sundaram Clayton can function free from promoter influence. Following this announcement, the company's equity value declined.",
+  "why": "Corporate governance concerns can severely erode investor confidence and negatively impact a company's stock price.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/proxy-adviser-sundaram-clayton-share-price-tvs-group-promoter-conflict-11798451479102.html",
+  "date": "2026-12-28",
+  "time": 1798455869,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "Proxy adviser",
+    "meaning": "An independent firm that provides institutional investors with voting recommendations on corporate governance matters."
+   },
+   {
+    "term": "Promoter",
+    "meaning": "The founding individual or group that holds a controlling stake and drives the formation of a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Samsung hit by data breach: Hackers steal 1,625 employee records through vendor, South Korea launches probe",
+  "summary": "Samsung Electronics suffered a security breach after attackers compromised cloud systems via a third-party vendor credential. The incident resulted in the unauthorized exposure of specific employee identification details.",
+  "why": "Cybersecurity failures can lead to regulatory penalties, loss of consumer trust, and significant remediation expenses for corporations.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/samsung-hit-by-data-breach-hackers-steal-1-625-employee-records-through-vendor-south-korea-launches-probe-11798455243380.html",
+  "date": "2026-12-28",
+  "time": 1798455766,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Data breach",
+    "meaning": "A security incident where unauthorized individuals gain access to confidential or private information."
+   },
+   {
+    "term": "Cloud systems",
+    "meaning": "Networked computer servers hosted on the internet to store, manage, and process data rather than local servers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IPO Listing Today: Anjali LabTech shares up 55% from issue price band - should investors book profits or hold?",
+  "summary": "Anjali LabTech made a strong debut on the stock exchanges, trading significantly higher than its initial public offering price. Market participants are debating whether to secure profits or maintain their holdings.",
+  "why": "Strong IPO listings reflect high market appetite for newly public companies and can shape future public offerings.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/ipo-listing-today-anjali-labtech-shares-up-55-from-issue-price-band-should-investors-book-profits-or-hold-11798452532321.html",
+  "date": "2026-12-28",
+  "time": 1798455731,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": {
+   "type": "IPO",
+   "company": "Anjali LabTech",
+   "detail": "Shares surged nearly 55% from the IPO price band."
+  },
+  "terms": [
+   {
+    "term": "Initial public offering",
+    "meaning": "The process through which a private company offers its shares to the public for the first time."
+   },
+   {
+    "term": "Listing",
+    "meaning": "The official admission of a company's shares to trade on a recognized stock exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Vizhinjam port gets dedicated land acquisition unit to fast-track projects",
+  "summary": "A dedicated land acquisition department has been established to speed up development work at the Vizhinjam port. This administrative change aims to resolve delays in securing land for the infrastructure initiative.",
+  "why": "Faster land acquisition helps prevent cost overruns and delays in major national infrastructure projects.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/vizhinjam-port-gets-dedicated-land-acquisition-unit-to-fast-track-projects/article71864773.ece",
+  "date": "2026-12-28",
+  "time": 1798455567,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Farmers in Karnataka’s Chitradurga depend on Vani Vilas Sagar backwater, borewells to keep plantations alive",
+  "summary": "Agriculturalists in Chitradurga are relying on backwaters and borewells to save their crops from drought. Many growers have set up pumping infrastructure to bring water directly to their farms.",
+  "why": "Groundwater depletion during droughts poses long-term risks to farm productivity and rural livelihoods.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/farmers-in-karnatakas-chitradurga-depend-on-vani-vilas-sagar-backwater-borewells-to-keep-plantations-alive/article71864586.ece",
+  "date": "2026-12-28",
+  "time": 1798455553,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Borewell",
+    "meaning": "A deep narrow shaft drilled into the ground to extract underground water."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Opposition seeks parliamentary panel scrutiny of Railways (Amendment) Bill over privatisation concerns",
+  "summary": "Several opposition lawmakers requested that a parliamentary committee review the Railways Amendment Bill due to worries about privatization. The Railway Minister defended the legislation as necessary for running the high-speed corridor.",
+  "why": "Legislative changes regarding public transport infrastructure can open up critical sectors to private investment and operational reform.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/opposition-seeks-parliamentary-panel-scrutiny-of-railways-amendment-bill-over-privatisation-concerns/article71864725.ece",
+  "date": "2026-12-28",
+  "time": 1798455124,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Privatisation",
+    "meaning": "The transfer of ownership, property, or business from the government to private sector entities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Growth of factory output dipped sharply to 2.8% in November",
+  "summary": "Factory production expansion dropped markedly during the month of November. Officials attributed part of this deceleration to a calendar shift involving festivals that reduced total working days.",
+  "why": "Understanding seasonal calendar effects helps economists accurately gauge underlying macroeconomic trends without misinterpreting temporary dips.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/growth-of-factory-output-dipped-sharply-to-28-in-november/article71864768.ece",
+  "date": "2026-12-28",
+  "time": 1798454987,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Ceigall India gets shareholders nod to raise ₹1,000 crore",
   "summary": "Ceigall India received approval from its shareholders to raise capital.",
   "why": "Fundraising can dilute existing equity but provides capital for corporate expansion and growth.",
