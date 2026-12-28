@@ -1,5 +1,74 @@
 [
  {
+  "headline": "From Eternal, Titan to SBI: Which Nifty stock delivered the highest returns for Indian stock market investors in 2026?",
+  "summary": "Despite a tough start, certain Indian stocks generated positive returns as oil prices fell and foreign funds returned, though overall the main index remained negative due to late-year declines.",
+  "why": "It shows how macroeconomic factors and foreign investments influence overall market returns.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/from-eternal-titan-to-sbi-which-nifty-stock-delivered-the-highest-returns-for-indian-stock-market-investors-in-2026-11798442233205.html",
+  "date": "2026-12-28",
+  "time": 1798444157,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Equities",
+    "meaning": "Shares or ownership interests in companies traded on a stock exchange."
+   },
+   {
+    "term": "Constituents",
+    "meaning": "The individual companies that make up a stock market index."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Equitas Small Finance Bank secures $80 million from IFC, private financers",
+  "summary": "A small finance bank has raised a total of eighty million dollars from an international finance corporation and private lenders, alongside an equivalent amount in local currency.",
+  "why": "External capital infusions strengthen the lending capacity and financial position of small finance banks.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/money-and-banking/equitas-small-finance-bank-secures-80-million-from-ifc-private-financers/article71864360.ece",
+  "date": "2026-12-28",
+  "time": 1798443782,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Fund raise",
+   "company": "Equitas Small Finance Bank",
+   "detail": "Raised $80 million plus INR equivalent to $30 million"
+  },
+  "terms": [
+   {
+    "term": "Private financing",
+    "meaning": "Capital raised directly from private investors or institutions rather than through public markets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "U.S. hit military targets in Cuba, says Trump",
+  "summary": "The U.S. president reported that military strikes successfully destroyed a foreign naval and military facility, removing offensive weapons.",
+  "why": "Geopolitical conflicts and military actions can heavily impact global markets, oil prices, and investor sentiment.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece",
+  "date": "2026-12-28",
+  "time": 1798443627,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
   "summary": "The Upper House of Parliament approved a spending bill while the Finance Minister defended a previous tax reduction for businesses. The administration asked for extra funds to cover expenses like agricultural subsidies.",
   "why": "Government spending and subsidies directly impact the fiscal deficit and economic policy.",
