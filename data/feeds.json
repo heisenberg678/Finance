@@ -1,5 +1,137 @@
 [
  {
+  "headline": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+  "summary": "U.S. political leaders have cautioned against any potential military action targeting Cuba.",
+  "why": "Geopolitical tensions can impact global trade routes, commodity prices, and investor sentiment worldwide.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece",
+  "date": "2026-12-28",
+  "time": 1798422745,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "war of aggression",
+    "meaning": "An unprovoked military attack or invasion by one country against another."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Top stocks to watch today: Yes Bank, RVNL, IREDA shares in focus on Monday, Dec 28 | Full list here",
+  "summary": "Several companies including Yes Bank, RVNL, and IREDA are highlighted as stocks to watch in trading sessions.",
+  "why": "Helps investors identify active securities that may experience higher trading volumes and price movement.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-rvnl-ireda-shares-in-focus-on-monday-dec-28-full-list-here-11798421352980.html",
+  "date": "2026-12-28",
+  "time": 1798422699,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "shares",
+    "meaning": "Units of ownership in a corporation."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+  "summary": "Indian equities are facing challenges that threaten their long-standing annual winning streak amid a fading artificial intelligence boost.",
+  "why": "Broad market corrections alter portfolio valuations and affect investor confidence in domestic growth.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/indias-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades-11798422615070.html",
+  "date": "2026-12-28",
+  "time": 1798422614,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "equities",
+    "meaning": "Shares or ownership interests representing a stake in a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee likely to navigate global storms with resilience in 2027",
+  "summary": "The Indian rupee recovered from a weak October and analysts expect positive momentum to continue into the upcoming year, though risks remain.",
+  "why": "Currency strength affects import costs, inflation, and foreign investment returns in domestic financial markets.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-navigate-global-storms-with-resilience-in-2027/articleshow/137094292.cms",
+  "date": "2026-12-28",
+  "time": 1798421942,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "capital flows",
+    "meaning": "The movement of money for investment, trade, or business production across national borders."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Buzzing stocks: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA, Data Patterns among others",
+  "summary": "RailTel secured a work order worth over forty crore rupees for court digitisation in specific states.",
+  "why": "New contract wins add to a company's order book and can positively influence its revenue and stock price.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/buzzing-stocks-ntpc-green-bharat-forge-beml-orcin-railtel-data-patterns-among-others/article71861760.ece",
+  "date": "2026-12-28",
+  "time": 1798421655,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "work order",
+    "meaning": "A document or contract detailing specific tasks or services to be performed for a client."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bullion braces for choppy holiday trade; focus on Fed rate outlook",
+  "summary": "Gold and silver prices are expected to remain volatile due to thin holiday trading and upcoming global economic data releases.",
+  "why": "Precious metals serve as safe-haven assets and their price movements reflect global inflation and interest rate expectations.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/commodities/bullion-braces-for-choppy-holiday-trade-focus-on-fed-rate-outlook/articleshow/137094234.cms",
+  "date": "2026-12-28",
+  "time": 1798421509,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "futures",
+    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Donald Trump won’t sign China AI chip Bill but will let it become law",
   "summary": "The U.S. President allowed a bill restricting artificial intelligence chip exports to China to become law without his signature.",
   "why": "It impacts international trade relations and the global supply chain for technology companies.",
@@ -44,6 +176,28 @@
   "check_figures": false
  },
  {
+  "headline": "China market players seek coordinated support: Report",
+  "summary": "Chinese market participants have suggested frameworks for coordinating state stabilisation funds with central bank facilities during market stress.",
+  "why": "State interventions in major global economies can stabilise asset prices and influence international investor sentiment.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/china-market-players-seek-coordinated-support-report/articleshow/137094137.cms",
+  "date": "2026-12-28",
+  "time": 1798421068,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "collateral",
+    "meaning": "An asset pledged by a borrower to secure a loan against default."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Stock market outlook today, Dec 28: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
   "summary": "Indian benchmark indices are predicted to open lower based on muted signals from overseas futures.",
   "why": "It gives investors an early indication of how the Indian stock market might open.",
@@ -61,6 +215,28 @@
    {
     "term": "GIFT Nifty",
     "meaning": "A derivative contract based on the Nifty 50 index traded from the Gujarat International Finance Tec-City."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Four blind spots for investors in Indian stocks in 2027",
+  "summary": "Analysts warn that currency weakness, artificial intelligence disruptions, job losses, and climate factors pose risks for Indian equity investors.",
+  "why": "Identifying structural risks helps investors reallocate capital away from vulnerable sectors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/four-blind-spots-for-investors-in-indian-stocks-in-2027/articleshow/137094161.cms",
+  "date": "2026-12-28",
+  "time": 1798420848,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "outsourcing",
+    "meaning": "Hiring external companies or individuals to perform tasks typically handled internally by company employees."
    }
   ],
   "check_figures": false
@@ -705,6 +881,28 @@
    {
     "term": "mediate",
     "meaning": "To help two arguing sides reach an agreement."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
+  "summary": "The Kudumbashree Saras Mela attracted many daily visitors and generated significant turnover through women-led enterprises and tribal art.",
+  "why": "Micro-enterprise fairs reflect consumer spending levels and support grassroots economic activity.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/women-led-enterprises-tribal-art-draw-crowds-to-kudumbashree-saras-mela/article71862436.ece",
+  "date": "2026-12-28",
+  "time": 1798397225,
+  "weight": 1,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "turnover",
+    "meaning": "The total sales generated by a business or event over a specific period."
    }
   ],
   "check_figures": false
