@@ -1,5 +1,301 @@
 [
  {
+  "headline": "Bengaluru Business Corridor: Tenders for 78% of project invited; land acquisition remains a hurdle",
+  "summary": "Tenders were invited for a large portion of a major infrastructure corridor despite land acquisition challenges.",
+  "why": "Delays in infrastructure corridors can escalate project costs and stall regional economic growth.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-business-corridor-tenders-for-78-of-project-invited-land-acquisition-remains-a-hurdle/article71865139.ece",
+  "date": "2026-12-28",
+  "time": 1798470732,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "land acquisition",
+    "meaning": "The process by which the government acquires private land for public infrastructure development."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SpiceJet crisis: FIA seeks Centre’s intervention to safeguard Indian carriers",
+  "summary": "An aviation industry body has requested government intervention to protect local airlines facing severe financial difficulties.",
+  "why": "It highlights systemic financial stress in the aviation sector, which impacts lenders and economic connectivity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/companies/spicejet-crisis-fia-seeks-centres-intervention-to-safeguard-indian-carriers/article71865795.ece",
+  "date": "2026-12-28",
+  "time": 1798470692,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "financial distress",
+    "meaning": "A condition where a company struggles to meet its financial obligations and debts."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Nikhil Kamath raises ‘fake’ product concerns on Amazon, says consumers may prefer buying directly from brands",
+  "summary": "An investor highlighted fake product concerns on a major e-commerce platform and noted rising consumer preference for direct-to-consumer brands.",
+  "why": "Shifting consumer preferences toward direct brands can impact the market share and valuation of traditional retail giants.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/nikhil-kamath-raises-fake-product-concerns-on-amazon-says-consumers-may-prefer-buying-directly-from-brands-11798468925276.html",
+  "date": "2026-12-28",
+  "time": 1798470582,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "generic brands",
+    "meaning": "Products sold without a widely recognized brand name, typically competing on price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rajya Sabha member calls for a national policy to revive dying rivers",
+  "summary": "A parliament member requested a national policy to revive dying rivers.",
+  "why": "Environmental policies concerning water resources have long-term implications for agriculture and industry.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/rajya-sabha-member-calls-for-a-national-policy-to-revive-dying-rivers/article71865744.ece",
+  "date": "2026-12-28",
+  "time": 1798470568,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "BJP MP Manjunath writes to Lok Sabha speaker seeking early clearance for Mekedatu",
+  "summary": "A member of parliament urged the speaker for early clearance of a contentious water project.",
+  "why": "Clearance for inter-state water projects affects regional irrigation and municipal water supply economics.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/bjp-mp-manjunath-writes-to-lok-sabha-speaker-seeking-early-clearance-for-mekedatu/article71865712.ece",
+  "date": "2026-12-28",
+  "time": 1798470377,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
+  "summary": "A cyber-attack on a prominent public bank raised questions regarding the adequacy of banking cybersecurity implementations.",
+  "why": "Security breaches in commercial banks pose systemic risks to financial stability and customer trust.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
+  "date": "2026-12-28",
+  "time": 1798470123,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "cyber-attack",
+    "meaning": "An unauthorized attempt to access, disrupt, or damage a computer system or network."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+  "summary": "The proliferation of private commercial satellite networks highlights vulnerabilities regarding dependence on privately controlled space infrastructure.",
+  "why": "Geopolitical and commercial reliance on private space infrastructure impacts national security and strategic telecommunications.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
+  "date": "2026-12-28",
+  "time": 1798470016,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "sovereign capabilities",
+    "meaning": "A nation's independent ability to produce and maintain vital technologies without foreign reliance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran’s term and IPO hang in the balance",
+  "summary": "The holding trusts were given a deadline to resolve internal disputes amid upcoming leadership and public offering events.",
+  "why": "Uncertainty at a major conglomerate holding company can affect investor sentiment and upcoming capital market plans.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html",
+  "date": "2026-12-28",
+  "time": 1798469715,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "IPO",
+   "company": "Tata Sons",
+   "detail": ""
+  },
+  "terms": [
+   {
+    "term": "holding company",
+    "meaning": "A company that owns other companies' outstanding stock but typically does not produce goods itself."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre introduces Motor Vehicles (Amendment) Bill, 2026",
+  "summary": "The central government introduced a new bill to streamline and tighten vehicle permits and licensing rules.",
+  "why": "Regulatory changes in vehicle compliance can affect transport operating costs and the auto industry.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/news/centre-introduces-motor-vehicles-amendment-bill-2026/article71865764.ece",
+  "date": "2026-12-28",
+  "time": 1798469631,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "permits",
+    "meaning": "Official documents granting authorization to engage in a specific commercial activity like transport."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee fell the most in six months on slower FII inflow",
+  "summary": "The domestic currency recorded its largest drop in six months due to reduced foreign institutional investments and tighter liquidity.",
+  "why": "Depreciation in the currency impacts import costs, inflation, and foreign investment flows.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/rupee-fell-the-most-in-six-months-on-slower-fii-inflow/article71865755.ece",
+  "date": "2026-12-28",
+  "time": 1798469587,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "liquidity",
+    "meaning": "The availability of liquid assets or cash in a market or economy."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "CPI (ML) Mass Line condemns US military action against Cuba",
+  "summary": "A political party faction condemned foreign military action against a sovereign country.",
+  "why": "International military conflicts can influence global commodity prices and geopolitical stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/cpi-ml-mass-line-condemns-us-military-action-against-cuba/article71865433.ece",
+  "date": "2026-12-28",
+  "time": 1798469539,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Responding to people’s problems is govt. responsibility, says Shivakumar",
+  "summary": "The state chief minister announced substantial funding allocations for urban development in specific regions.",
+  "why": "Government capital expenditure on regional development boosts local economic activity and construction demand.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/responding-to-peoples-problems-is-govt-responsibility-says-shivakumar/article71865339.ece",
+  "date": "2026-12-28",
+  "time": 1798469533,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Share buyback: Vedanta Aluminium stock in focus, record date tomorrow; VAML gets Govt's 5-star export house status",
+  "summary": "An aluminum manufacturer announced a share buyback and received a government export house status.",
+  "why": "Buybacks reduce the share count in the market and can signal management confidence in company valuation.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/share-buyback-vedanta-aluminium-stock-in-focus-record-date-tomorrow-vaml-gets-govts-5-star-export-house-status-11798469013965.html",
+  "date": "2026-12-28",
+  "time": 1798469502,
+  "weight": 3,
+  "sector": "Metals & Mining",
+  "action": {
+   "type": "Buyback",
+   "company": "Vedanta Aluminium Metal",
+   "detail": "Record date on December 29 at ₹425 per share for 8 crore shares"
+  },
+  "terms": [
+   {
+    "term": "share buyback",
+    "meaning": "A corporate action where a company repurchases its own shares from the marketplace."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "ALMM solar cell: Net metering, open access projects can submit time extension claims till January 15",
+  "summary": "The ministry extended the timeline for submitting time extension claims for certain solar cell projects.",
+  "why": "Regulatory timelines for renewable energy projects directly impact capital expenditure and project completion for developers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/almm-solar-cell-net-metering-open-access-projects-can-submit-time-extension-claims-till-january-15/article71865778.ece",
+  "date": "2026-12-28",
+  "time": 1798469499,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "net metering",
+    "meaning": "A billing mechanism that credits solar energy system owners for the electricity they add to the grid."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Rajamahendravaram MP seeks ₹295.30 crore for Yerrakaluva river rejuvenation",
   "summary": "A Member of Parliament requested significant government funding for a river rejuvenation project to protect local agriculture and infrastructure.",
   "why": "It affects regional public spending and agricultural protection in the area.",
@@ -17,6 +313,28 @@
    {
     "term": "Rejuvenation",
     "meaning": "The process of restoring something to its previous good condition."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "From siege to open attack: Trump’s actions against Cuba",
+  "summary": "Military strikes against a foreign nation drew scrutiny over lack of congressional approval and international agreements.",
+  "why": "Geopolitical military actions can trigger volatility in global energy markets and investor risk sentiment.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/from-siege-to-open-attack-trumps-actions-against-cuba/article71865801.ece",
+  "date": "2026-12-28",
+  "time": 1798469228,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "congressional sanction",
+    "meaning": "Official approval or authorization granted by a legislative body."
    }
   ],
   "check_figures": false
