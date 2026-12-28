@@ -1,22 +1,26 @@
 {
  "date": "2026-12-28",
- "time": 1798437783,
+ "time": 1798449755,
  "themes": [
   {
-   "title": "Indian Primary Market and IPO Activity",
-   "text": "India's primary market reached a record high by raising Rs 1.97 lakh crore through IPOs in 2026. Several companies recently debuted or are preparing to launch public offerings, with private equity and venture capital firms achieving major monetizations through these listings."
+   "title": "RBI Measures and Foreign Debt Investment",
+   "text": "The Reserve Bank of India introduced a flexible route for foreign investment in corporate debt by removing limits and maturity requirements. Overseas investors can now buy eligible bonds without portfolio-investor registration to draw foreign money and lower borrowing costs for firms."
   },
   {
-   "title": "Banking Sector Developments and Cyber Incidents",
-   "text": "Yes Bank shares rose following plans to raise funds and reports that Japan's SMFG intends to increase its stake to a majority 51 percent. Meanwhile, banking and financial stocks faced pressure after Axis Bank and other lenders reported cybersecurity incidents, though operations remained unaffected."
+   "title": "Banking Sector Cyber Incidents and Stock Pressures",
+   "text": "Several public and private banks experienced cyber security incidents and digital disruptions, leading to temporary halts in online transfers and selling pressure on bank shares. Lenders like Bank of India and Axis Bank reported the incidents while assuring customers that normal operations and accounts remain unaffected."
   },
   {
-   "title": "Macroeconomic Trends, Rupee, and Commodities",
-   "text": "The Indian rupee and government bonds are experiencing a quiet end to the year while navigating currency and petroleum price risks. Global commodity prices, including gold and silver, declined on the exchange due to a strengthening US dollar and shifting interest rate expectations from central banks."
+   "title": "Yes Bank Stake Acquisition and Fund Raising",
+   "text": "Sumitomo Mitsui Banking Corporation intends to increase its ownership in Yes Bank from 24.99 percent to a majority stake of 51 percent. Yes Bank shares advanced following the news of this potential cross-border transaction and plans to raise funds."
   },
   {
-   "title": "Corporate Expansion and Sector Updates",
-   "text": "JSW entered the Indian passenger vehicle market with ambitious targets to sell one million passenger vehicles annually by 2030, funded by the promoter family through internal businesses and bank loans. Other firms like Ramky Infrastructure and Olectra Greentech saw their share prices rise following major project and order wins."
+   "title": "IPO Market Activity and Valuations",
+   "text": "India's primary market reached a record high by raising Rs 1.97 lakh crore through initial public offerings in 2026, with a large pipeline expected for 2027. Private equity and venture capital exits surged, prompting closer scrutiny of valuations amid new listings and ongoing public offerings."
+  },
+  {
+   "title": "Global Tech Trade and Chip Export Restrictions",
+   "text": "Global stock markets traded weakly as the U.S. President allowed a bill restricting artificial intelligence chip exports to China to become law. The new export rules on microchips and related tensions impacted market sentiment across Asian and global equities."
   }
  ]
 }

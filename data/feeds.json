@@ -1,5 +1,197 @@
 [
  {
+  "headline": "13 dead in Bolivia in El Nino-linked heat wave",
+  "summary": "A heat wave linked to El Nino has caused thirteen deaths in Bolivia. The weather phenomenon has also caused droughts in Central America and heavy rains in Andean countries.",
+  "why": "Extreme weather events can impact global agriculture and commodity prices.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/13-dead-in-bolivia-in-el-nino-linked-heat-wave/article71864318.ece",
+  "date": "2026-12-28",
+  "time": 1798449353,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "El Nino",
+    "meaning": "A climate cycle in the Pacific Ocean that changes global weather patterns and temperatures."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Small-cap stock under ₹50 with 1:10 stock split history jumps 10% following Sensex, Nifty rebound; do you own?",
+  "summary": "Hazoor Multi Projects shares rose after the firm secured a one-year National Highways Authority of India contract worth over one hundred thirty crores. The company will collect tolls and maintain facilities at a Tamil Nadu plaza.",
+  "why": "New infrastructure contracts provide revenue visibility and can drive short-term stock price movements.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-rs-50-with-1-10-stock-split-history-jumps-10-following-sensex-nifty-rebound-do-you-own-11798445844385.html",
+  "date": "2026-12-28",
+  "time": 1798449157,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Small-cap",
+    "meaning": "A company with a relatively small total market capitalization."
+   },
+   {
+    "term": "Toll",
+    "meaning": "A fee charged for using a bridge or road."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "DefenceTech Startup UNMANND raises $5 million in seed funding led by Accel and Speciale Invest",
+  "summary": "Defence technology startup UNMANND raised five million dollars in seed funding led by Accel and Speciale Invest. The company previously raised two million dollars in a pre-seed round.",
+  "why": "Venture capital funding helps early-stage startups scale their operations and technology development.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece",
+  "date": "2026-12-28",
+  "time": 1798449010,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Fund raise",
+   "company": "UNMANND",
+   "detail": "$5 million raised in seed funding"
+  },
+  "terms": [
+   {
+    "term": "Seed funding",
+    "meaning": "The first official round of financing used to start a new business."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI measures on debt to draw foreign money, lower borrowing costs for firms: Report",
+  "summary": "The Reserve Bank of India introduced a flexible route for foreign investment in corporate debt by removing limits and maturity requirements. Overseas investors can now buy eligible bonds without portfolio-investor registration.",
+  "why": "Easier foreign access to corporate debt can increase capital inflows and lower borrowing costs for Indian firms.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/rbi-measures-on-debt-to-draw-foreign-money-lower-borrowing-costs-for-firms-report/articleshow/137104017.cms",
+  "date": "2026-12-28",
+  "time": 1798448423,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Corporate debt",
+    "meaning": "Bonds issued by companies to raise capital from investors."
+   },
+   {
+    "term": "Maturity",
+    "meaning": "The date when the final payment of a loan or bond is due."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "HYDRAA protected 3,750 acres Telangana govt properties worth ₹1.8 lakh crore: Legislative Affairs Minister",
+  "summary": "The Hyderabad Disaster Response and Asset Protection Agency protected government properties and reclaimed parks, roads, and footpaths worth nearly two lakh crore rupees. The details were shared by the Telangana Legislative Affairs Minister.",
+  "why": "Government recovery of valuable urban land can affect municipal development and real estate dynamics.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/hydraa-protected-3750-acres-telangana-govt-properties-legislative-affairs-minister/article71864507.ece",
+  "date": "2026-12-28",
+  "time": 1798448331,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Asset Protection",
+    "meaning": "Measures taken to safeguard property and resources from loss or seizure."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SpiceJet in talks with multiple investors, Ajay Singh assures staff airline will not shut down",
+  "summary": "SpiceJet is in talks with multiple investors and received funds under a government-backed scheme while awaiting further financial support. Ajay Singh assured staff that the airline will not shut down.",
+  "why": "Airline fundraising and liquidity updates are critical for assessing operational continuity and solvency in the aviation sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-in-talks-with-multiple-investors-ajay-singh-assures-staff-airline-will-not-shut-down/article71864448.ece",
+  "date": "2026-12-28",
+  "time": 1798447523,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": {
+   "type": "Fund raise",
+   "company": "SpiceJet",
+   "detail": "Received Rs 150 crore under ECLGS"
+  },
+  "terms": [
+   {
+    "term": "Investor",
+    "meaning": "A person or entity that commits capital with the expectation of financial returns."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Park Medi World shares rise despite muted trends on Dalal Street; Equirus Securities sees 37% more gains | Target, SL",
+  "summary": "Park Medi World shares rose during the trading session despite muted market trends. Equirus Securities has given a positive target for potential gains on the stock.",
+  "why": "Brokerage reports and target prices can influence retail investor buying interest in small-cap stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/park-medi-world-shares-rise-despite-muted-trends-on-dalal-street-equirus-securities-sees-37-more-gains-target-sl-11798445427488.html",
+  "date": "2026-12-28",
+  "time": 1798447446,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "Intraday high",
+    "meaning": "The highest price a security reaches during a single trading day."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Suzlon Energy share price jumps 7%; renewable energy stock down 40% in 2026: Should you buy or sell? Outlook for 2027",
+  "summary": "Suzlon Energy share price jumped seven percent despite being down for the year. Market experts maintain a positive outlook due to the company's strong order book.",
+  "why": "A robust order book gives investors visibility into future revenues for capital-intensive renewable energy firms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/suzlon-energy-share-price-jumps-7-renewable-energy-stock-down-40-in-2026-should-you-buy-or-sell-outlook-for-2027-11798446835953.html",
+  "date": "2026-12-28",
+  "time": 1798447378,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Order book",
+    "meaning": "The total value of orders a company has received but not yet fulfilled."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "AJAX Engineering Share Price: Stock gains 37% in 6 months; What is fuelling the rally? Check brokerage target price",
   "summary": "Shares of AJAX Engineering increased by about 37 percent over six months, though they dropped slightly recently due to investors booking profits. A brokerage firm maintained a positive rating and increased its target price based on industry growth and a recent acquisition.",
   "why": "It shows how market trends and business acquisitions can influence a specific company's stock valuation.",
@@ -25,6 +217,32 @@
    {
     "term": "Target price",
     "meaning": "An analyst's prediction of the future price of a stock."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI's SACHET portal gets 8,936 complaints between April-Nov against digital lending apps: Sitharaman",
+  "summary": "The government reported an increase in complaints regarding digital lending apps through the SACHET portal. The Reserve Bank of India has also revoked licences of several non-banking financial companies for guideline violations.",
+  "why": "Stricter regulatory oversight on digital lenders protects consumers and impacts the operations of fintech firms.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/finance/rbis-sachet-portal-gets-8936-complaints-between-april-nov-against-digital-lending-apps-sitharaman/articleshow/137103287.cms",
+  "date": "2026-12-28",
+  "time": 1798446707,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "NBFC",
+    "meaning": "A company that provides financial services without holding a full banking license."
+   },
+   {
+    "term": "Whitelist",
+    "meaning": "A list of approved entities permitted to provide specific services."
    }
   ],
   "check_figures": false
