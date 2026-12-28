@@ -1,5 +1,167 @@
 [
  {
+  "headline": "Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors",
+  "summary": "Axis Mutual Fund suggests that a drop in crude oil prices to seventy dollars could spark a stock market rally. The firm recommends investing in capital goods, auto ancillaries, and electronics manufacturing.",
+  "why": "Lower oil prices reduce costs for many businesses and can boost overall market sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html",
+  "date": "2026-12-28",
+  "time": 1798446377,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Crude oil",
+    "meaning": "Unprocessed petroleum extracted from the ground before it is refined into usable fuels like petrol and diesel."
+   },
+   {
+    "term": "Auto ancillaries",
+    "meaning": "Companies that manufacture parts and components used in automobiles."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre moves a bill to strengthen land acquisition process for roads",
+  "summary": "The central government introduced a bill to improve accountability and transparency in land acquisition for roads through digital innovations.",
+  "why": "Streamlining land acquisition helps infrastructure projects finish faster without major delays.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/policy/centre-moves-a-bill-to-strengthen-land-acquisition-process-for-roads/article71864411.ece",
+  "date": "2026-12-28",
+  "time": 1798445777,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Land acquisition",
+    "meaning": "The process by which the government acquires private land for public use or infrastructure development."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "U.S. strikes Cuba LIVE updates: Trump warns of 'severe' attack if Cuba retaliates",
+  "summary": "The United States announced it attacked a drone program in Cuba, citing national security threats. President Trump warned of severe retaliation if Cuba strikes back.",
+  "why": "Escalating geopolitical tensions between the US and other nations can create volatility across global financial markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece",
+  "date": "2026-12-28",
+  "time": 1798445579,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "National security",
+    "meaning": "The requirement to maintain the survival of the state through the use of economic, military, and political power."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka CM seeks PM Modi’s appointment for all-party delegation on drought, invites LoP Ashok",
+  "summary": "Karnataka Chief Minister D.K. Shivakumar requested an appointment with Prime Minister Modi for an all-party delegation regarding severe drought conditions.",
+  "why": "Severe droughts can hurt agricultural yields and increase government spending on relief funds.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-seeks-pm-modis-appointment-for-all-party-delegation-on-drought-invites-lop-ashok/article71864312.ece",
+  "date": "2026-12-28",
+  "time": 1798445448,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Drought",
+    "meaning": "A prolonged period of abnormally low rainfall leading to a shortage of water."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Net worth ₹9,000 crore: SpiceJet MD Ajay Singh accused of leading lavish lifestyle amid airline crisis | Reports",
+  "summary": "Employees accused SpiceJet management of diverting funds to luxury properties and new ventures while salaries remain unpaid. They also alleged large advances were given to Managing Director Ajay Singh.",
+  "why": "Corporate governance issues and unpaid salaries highlight serious operational and financial distress in a listed company.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/net-worth-9-000-crore-spicejet-md-ajay-singh-accused-of-leading-lavish-lifestyle-amid-airline-crisis-reports-11798443859332.html",
+  "date": "2026-12-28",
+  "time": 1798444973,
+  "weight": 3,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Net worth",
+    "meaning": "The total value of all assets minus liabilities owned by an individual or company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Why this newly listed stock fell over 6% after hitting 52-week high today amid weak market | Do you own?",
+  "summary": "A newly listed stock fell over six percent after reaching its fifty-two week high amid a weak market. The stock opened higher on the NSE before dropping to an intraday low.",
+  "why": "Sharp pullbacks in newly listed stocks reflect sudden shifts in investor sentiment during weak market conditions.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/newly-listed-stock-appl-containers-fell-over-6-after-hitting-52-week-high-today-amid-weak-market-do-you-own-11798441991066.html",
+  "date": "2026-12-28",
+  "time": 1798444906,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "52-week high",
+    "meaning": "The highest price at which a stock has traded during the past year."
+   },
+   {
+    "term": "Intraday low",
+    "meaning": "The lowest price a security reaches during a single trading day."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Natural rubber sector faces production challenges despite price gains in 2026",
+  "summary": "The domestic natural rubber sector faced production hurdles during the year despite rising prices. These challenges came from climate uncertainties, high input costs, and structural issues.",
+  "why": "Supply constraints and high production costs can impact profitability for rubber-dependent industries.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/natural-rubber-sector-faces-production-challenges-despite-price-gains-in-2026/article71864131.ece",
+  "date": "2026-12-28",
+  "time": 1798444672,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Input costs",
+    "meaning": "The expenses incurred by businesses to create goods or services, such as raw materials and labor."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "From Eternal, Titan to SBI: Which Nifty stock delivered the highest returns for Indian stock market investors in 2026?",
   "summary": "Despite a tough start, certain Indian stocks generated positive returns as oil prices fell and foreign funds returned, though overall the main index remained negative due to late-year declines.",
   "why": "It shows how macroeconomic factors and foreign investments influence overall market returns.",
@@ -299,6 +461,28 @@
    {
     "term": "Cyber incident",
     "meaning": "An unauthorized breach, attack, or technical disruption affecting digital systems and computer networks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre proposes risk-based inspections of port facilities; stevedores seek clarity on safety accountability",
+  "summary": "The government proposed a risk-based inspection scheme for port facilities using technology to select targets. Meanwhile, stevedores expressed concerns regarding ambiguous safety responsibilities.",
+  "why": "Changes in port inspection rules affect logistics efficiency and maritime trade compliance costs.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/centre-proposes-risk-based-inspections-of-port-facilities-stevedores-seek-clarity-on-safety-accountability/article71864201.ece",
+  "date": "2026-12-28",
+  "time": 1798440664,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Stevedores",
+    "meaning": "Workers or companies engaged in loading and unloading ships at a port."
    }
   ],
   "check_figures": false
