@@ -1,5 +1,213 @@
 [
  {
+  "headline": "Shalimar Paints stock hits 10% upper circuit on UAE project update; should you buy or wait? Check key levels",
+  "summary": "Shalimar Paints shares rose to the 10% upper circuit following an update regarding its UAE clinker plant.",
+  "why": "It shows how company project updates can cause sharp intraday stock price movements.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/shalimar-paints-stock-hits-10-upper-circuit-on-uae-project-update-should-you-buy-or-wait-check-key-levels-11798436596946.html",
+  "date": "2026-12-28",
+  "time": 1798437684,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "upper circuit",
+    "meaning": "The maximum price limit a stock can reach in a single trading session."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
+  "summary": "Prosecutors in Singapore have charged Megaspeed in a case connected to Nvidia.",
+  "why": "It highlights international legal scrutiny involving technology supply chains.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece",
+  "date": "2026-12-28",
+  "time": 1798437458,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "export controls",
+    "meaning": "Government laws that regulate the shipment of sensitive technology or goods abroad."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Atomberg Technologies shares rise 42% from IPO price; up 4% today despite tepid market | What's next for shareholders?",
+  "summary": "Atomberg Technologies shares traded higher than their initial public offering price.",
+  "why": "It tracks the post-listing performance of a newly traded company.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/atomberg-technologies-shares-rise-42-from-ipo-price-up-4-today-despite-tepid-market-whats-next-for-shareholders-11798434371001.html",
+  "date": "2026-12-28",
+  "time": 1798437456,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "PVR Inox shares fall 8% despite release of big-ticket films Avengers: Doomsday, Dune, King - why? Should you buy now?",
+  "summary": "PVR Inox shares dropped despite strong weekend box office collections from recent major film releases.",
+  "why": "It highlights instances where strong operational performance does not immediately prevent stock price corrections.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/pvr-inox-shares-fall-8-despite-release-of-big-ticket-films-avengers-doomsday-dune-king-why-should-you-buy-now-11798436695702.html",
+  "date": "2026-12-28",
+  "time": 1798437242,
+  "weight": 1,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Weak demand, rise in imports to keep pulses price under check despite dip in rabi sowing",
+  "summary": "According to the IPGA, pulse prices remained weak due to increased selling pressure and higher imports.",
+  "why": "It gives insight into agricultural commodity prices and supply trends.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/weak-demand-rise-in-imports-to-keep-pulses-price-under-check-despite-dip-in-rabi-sowing/article71864108.ece",
+  "date": "2026-12-28",
+  "time": 1798437083,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "rabi sowing",
+    "meaning": "The planting of winter crops in India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Healthtech firms are hiring at the top. Growth plans drive leadership changes.",
+  "summary": "Healthtech companies are making top-level leadership changes to focus on profitability.",
+  "why": "It reflects strategic shifts in management priorities within the healthcare technology sector.",
+  "category": "India",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/start-ups/healthtech-startups-leadership-reshuffle-profitability-growth-11798426339270.html",
+  "date": "2026-12-28",
+  "time": 1798436945,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
+  "summary": "India's primary market reached a record high by raising Rs 1.97 lakh crore through IPOs in 2026.",
+  "why": "It demonstrates robust capital raising activity and investor participation in the stock market.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
+  "date": "2026-12-28",
+  "time": 1798436855,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "primary market",
+    "meaning": "The market where companies issue new securities to the public for the first time."
+   },
+   {
+    "term": "mainboard",
+    "meaning": "The main segment of a stock exchange for larger companies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ramky Infrastructure share price jumps 14% on project win buzz | What technical charts signal now, check key levels",
+  "summary": "Ramky Infrastructure shares rose after its subsidiary secured an agreement to develop UP Textile City.",
+  "why": "It shows how large infrastructure contract wins can drive a company's stock price higher.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/ramky-infrastructure-share-price-jumps-14-on-project-win-buzz-what-technical-charts-signal-now-check-key-levels-11798435148303.html",
+  "date": "2026-12-28",
+  "time": 1798436822,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "PPP project",
+    "meaning": "A cooperative arrangement between government and private sector businesses."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Strong market debut for Anjali LabTech; shares surge nearly 50%",
+  "summary": "Anjali LabTech experienced a strong market debut on the NSE with a significant share price surge.",
+  "why": "It shows strong initial investor demand for newly listed equities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/strong-market-debut-for-anjali-labtech-shares-surge-nearly-50/article71864076.ece",
+  "date": "2026-12-28",
+  "time": 1798436315,
+  "weight": 1,
+  "sector": "None",
+  "action": {
+   "type": "IPO",
+   "company": "Anjali LabTech",
+   "detail": "Listed at ₹807.40, up by 49.79%"
+  },
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Overseas Direct Investment for October 2026",
+  "summary": "The Reserve Bank of India has published the data for Overseas Direct Investment for November 2026.",
+  "why": "It tracks how much Indian capital is flowing into foreign investments.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258",
+  "date": "2026-12-28",
+  "time": 1798435800,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Overseas Direct Investment",
+    "meaning": "Investment made by domestic investors in foreign business entities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Domestic demand cushions hospitality sector against global headwinds",
   "summary": "Strong local demand helped the hospitality industry despite challenges abroad. Cruise tourism and easier travel rules also supported the sector.",
   "why": "It shows how domestic consumption sustains the service industry when global conditions are weak.",
