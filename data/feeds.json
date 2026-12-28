@@ -1,5 +1,127 @@
 [
  {
+  "headline": "Telangana government puts farmers, women at centre of welfare programmes in 2026",
+  "summary": "The state government of Telangana has focused its upcoming welfare initiatives around farmers and women.",
+  "why": "State welfare budgets and policy priorities can influence regional economic growth and resource allocation.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-government-puts-farmers-women-at-centre-of-welfare-programmes-in-2026/article71865677.ece",
+  "date": "2026-12-28",
+  "time": 1798472663,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "LPG under-recovery at ₹339 per cylinder; OMCs’ accumulated losses top ₹74,000 crore",
+  "summary": "State-run oil marketing companies are facing significant losses as the cost of LPG remains below the purchase price.",
+  "why": "Persistent under-recoveries can strain the financials of state-owned energy companies and impact government fiscal health.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/lpg-under-recovery-at-339-per-cylinder-omcs-accumulated-losses-top-74000-crore/article71865270.ece",
+  "date": "2026-12-28",
+  "time": 1798472484,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Under-recovery",
+    "meaning": "The revenue loss oil companies face when they sell fuel below the cost price due to government pricing controls."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Dhaka wants Hasina’s extradition but she wants to return on her own: Govt sources",
+  "summary": "Bangladesh is seeking the extradition of its former prime minister, who has returned to Delhi after being denied entry.",
+  "why": "Geopolitical developments and cross-border diplomatic relations can impact regional stability and national security.",
+  "category": "World News",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/dhaka-wants-hasinas-extradition-but-she-wants-to-return-on-her-own-govt-sources/article71865993.ece",
+  "date": "2026-12-28",
+  "time": 1798472167,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Extradition",
+    "meaning": "The formal process where one country asks another to send back a person accused of a crime."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Telangana Cyber Security Bureau alerts banks after recent cyberattacks, calls for stronger security",
+  "summary": "The Telangana Cyber Security Bureau met with bank representatives to discuss cybersecurity measures and faster fund recovery.",
+  "why": "Enhanced digital defense protocols are critical for preventing financial fraud and maintaining trust in banking systems.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-cyber-security-bureau-alerts-banks-after-recent-cyberattacks-calls-for-stronger-security/article71865474.ece",
+  "date": "2026-12-28",
+  "time": 1798471999,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cybersecurity",
+    "meaning": "The practice of protecting systems and data from digital attacks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "No official document from Kerala on excess ethanol in petrol: Oil Ministry",
+  "summary": "The Oil Ministry stated that Kerala has not provided official documents regarding excess ethanol content in petrol samples.",
+  "why": "Fuel quality standards and blending mandates can influence costs and operations for oil marketing companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/no-official-document-from-kerala-on-excess-ethanol-in-petrol-oil-ministry/article71865929.ece",
+  "date": "2026-12-28",
+  "time": 1798471533,
+  "weight": 1,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "‘Absolutely unwarranted’: IIFL’s Nirmal Jain slams tax notice",
+  "summary": "IIFL Finance criticized a tax notice alleging that cash repayments from borrowers were divided to bypass cash transaction limits.",
+  "why": "Tax disputes involving major financial firms can affect investor confidence and create contingent liabilities.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/absolutely-unwarranted-iifl-nirmal-jain-slams-tax-notice-11798466269397.html",
+  "date": "2026-12-28",
+  "time": 1798471156,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Provision",
+    "meaning": "An amount set aside by a company in its financial statements to cover a probable future expense or loss."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Bengaluru Business Corridor: Tenders for 78% of project invited; land acquisition remains a hurdle",
   "summary": "Tenders were invited for a large portion of a major infrastructure corridor despite land acquisition challenges.",
   "why": "Delays in infrastructure corridors can escalate project costs and stall regional economic growth.",
