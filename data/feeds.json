@@ -1,5 +1,27 @@
 [
  {
+  "headline": "Gates Expands Philanthropic Reach With New $10 Billion Nonprofit",
+  "summary": "Bill Gates established a new charitable organization named Gates Global Philanthropy Inc. Tax documents show he provided over $10 billion to launch it last year.",
+  "why": "Massive charitable endowments can deploy large sums of capital into global development and healthcare initiatives.",
+  "category": "World News",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/gates-expands-philanthropic-reach-with-new-10-billion-nonprofit-11798490057489.html",
+  "date": "2026-12-29",
+  "time": 1798490057,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "nonprofit",
+    "meaning": "An organization set up for public benefit or social causes rather than to earn profits for owners."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "US Treasury yields rise after weak auctions revive supply worries",
   "summary": "United States government bond yields increased following weak debt auctions that brought back concerns over bond supply.",
   "why": "Changes in United States bond yields can influence global financial markets and capital flows.",
@@ -63,6 +85,23 @@
     "meaning": "Former students of a school, college, or university."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "FM Sitharaman hosts women MPs across party lines at official residence; PM Modi attends gathering",
+  "summary": "Finance Minister Nirmala Sitharaman invited female members of parliament to her official residence in an event joined by Prime Minister Narendra Modi. The meeting celebrated the recent legislative clearance for the Nari Shakti Vandan Adhiniyam.",
+  "why": "It marks progress toward implementing legislative quotas that could boost female political representation in India.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/fm-sitharaman-hosts-women-mps-across-party-lines-at-official-residence-pm-modi-attends-gathering/article71866472.ece",
+  "date": "2026-12-28",
+  "time": 1798482569,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
