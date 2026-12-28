@@ -1,5 +1,27 @@
 [
  {
+  "headline": "SpiceJet CMD rules out shutdown",
+  "summary": "The airline's head denied that operations will stop and asked staff to demand delayed government funds.",
+  "why": "It affects the financial stability and operational continuity of a listed airline company.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/spicejet-cmd-rules-out-shutdown/article71865806.ece",
+  "date": "2026-12-29",
+  "time": 1798491879,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "CMD",
+    "meaning": "Chairman and Managing Director, the top executive position in a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Gates Expands Philanthropic Reach With New $10 Billion Nonprofit",
   "summary": "Bill Gates established a new charitable organization named Gates Global Philanthropy Inc. Tax documents show he provided over $10 billion to launch it last year.",
   "why": "Massive charitable endowments can deploy large sums of capital into global development and healthcare initiatives.",
@@ -122,6 +144,28 @@
    {
     "term": "trustee",
     "meaning": "A person responsible for administering property or assets for the benefit of others."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
+  "summary": "Russia stated that its missile accidentally entered Finland, where it was intercepted by jets.",
+  "why": "Geopolitical tensions in Europe can impact global markets and commodity prices.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece",
+  "date": "2026-12-28",
+  "time": 1798482406,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "missile",
+    "meaning": "A self-propelled weapon system designed to deliver an explosive warhead."
    }
   ],
   "check_figures": false
