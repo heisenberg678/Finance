@@ -1,5 +1,71 @@
 [
  {
+  "headline": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+  "summary": "The U.S. President allowed a bill restricting artificial intelligence chip exports to China to become law without his signature.",
+  "why": "It impacts international trade relations and the global supply chain for technology companies.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+  "date": "2026-12-28",
+  "time": 1798421312,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "export-control",
+    "meaning": "Rules set by a government to manage or stop the shipping of certain goods and technologies to other countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cautious opening seen for Indian stocks",
+  "summary": "Indian markets are expected to open cautiously as investors await lower crude prices, renewed foreign fund inflows, and upcoming economic data.",
+  "why": "Market sentiment and upcoming earnings will dictate short-term trading directions in India.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/cautious-opening-seen-for-indian-stocks/article71863790.ece",
+  "date": "2026-12-28",
+  "time": 1798421076,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "IIP data",
+    "meaning": "Index of Industrial Production measures the growth of different sectors in the Indian economy."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock market outlook today, Dec 28: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+  "summary": "Indian benchmark indices are predicted to open lower based on muted signals from overseas futures.",
+  "why": "It gives investors an early indication of how the Indian stock market might open.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-28-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798418799869.html",
+  "date": "2026-12-28",
+  "time": 1798420871,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "GIFT Nifty",
+    "meaning": "A derivative contract based on the Nifty 50 index traded from the Gujarat International Finance Tec-City."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Sensex today | Stock Market Live Updates: Stock to buy today: Tips Music (₹775.30)",
   "summary": "Analysts recommend buying Tips Music shares at the current price and adding more if the price drops.",
   "why": "It gives stock specific trading advice for retail market participants.",
@@ -39,6 +105,28 @@
    {
     "term": "cybersecurity breach",
     "meaning": "An unauthorized access or attack on a computer system or network."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Global stocks hesitant as US bill to curb China's chip access casts shadow",
+  "summary": "Global stock markets are trading weakly at the end of the year due to tensions surrounding new U.S. restrictions on chip exports to China.",
+  "why": "Global risk sentiment directly impacts foreign capital flows into emerging markets like India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms",
+  "date": "2026-12-28",
+  "time": 1798420384,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Fed minutes",
+    "meaning": "A detailed record of the U.S. Federal Reserve's policy meeting discussions on interest rates."
    }
   ],
   "check_figures": false
@@ -1531,6 +1619,23 @@
     "meaning": "An issue of shares by a company to a select group of investors at a specific price."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "A packed year for cargo sector",
+  "summary": "Better infrastructure and efficiency improvements point to a positive demand outlook for the cargo sector in the upcoming year.",
+  "why": "Growth in cargo demand reflects broader economic activity and industrial shipping health.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/a-packed-year-for-cargo-sector/article71862354.ece",
+  "date": "2026-12-27",
+  "time": 1798381953,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
