@@ -1,5 +1,323 @@
 [
  {
+  "headline": "Ceigall India gets shareholders nod to raise ₹1,000 crore",
+  "summary": "Ceigall India received approval from its shareholders to raise capital.",
+  "why": "Fundraising can dilute existing equity but provides capital for corporate expansion and growth.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/ceigall-india-gets-shareholders-nod-to-raise-1000-crore/article71864638.ece",
+  "date": "2026-12-28",
+  "time": 1798454272,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "Fund raise",
+   "company": "Ceigall India",
+   "detail": "Rs 1,000 crore"
+  },
+  "terms": [
+   {
+    "term": "Fundraise",
+    "meaning": "The process of gathering voluntary contributions or capital by issuing shares or debt."
+   },
+   {
+    "term": "Shareholders' nod",
+    "meaning": "Formal approval given by the owners of a company for a corporate action."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Aviation Minister Rammohan Naidu says government ‘sensitive’ of high airfare, intervenes in extraordinary circumstances",
+  "summary": "The Civil Aviation Minister stated that the government monitors high airfares and intervenes during extraordinary situations.",
+  "why": "Government statements on airfares can impact pricing strategies and profitability of aviation companies.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/aviation-minister-says-government-sensitive-of-high-airfare-intervenes-in-extraordinary-circumstances/article71864625.ece",
+  "date": "2026-12-28",
+  "time": 1798454235,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Jet fuel",
+    "meaning": "A specialized type of petroleum-based fuel used to power aircraft turbine engines."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Nine polluted river stretches identified in Tamil Nadu; Adyar, Cooum among most polluted",
+  "summary": "The Central Pollution Control Board identified multiple polluted river stretches in Tamil Nadu.",
+  "why": "Environmental compliance data can influence civic funding allocation and industrial regulations.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/nine-polluted-river-stretches-identified-in-tamil-nadu-adyar-cooum-among-most-polluted/article71864705.ece",
+  "date": "2026-12-28",
+  "time": 1798453953,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Polluted river stretch",
+    "meaning": "A section of a river where water quality fails to meet specified environmental criteria."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Investment environment becomes more complex in 2027, says Axis Mutual Fund",
+  "summary": "Axis Mutual Fund noted that the investment environment has grown more complex despite economic recovery.",
+  "why": "Fund house commentary guides retail investors on asset allocation and market risks.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/investment-environment-becomes-more-complex-in-2027-says-axis-mutual-fund/article71864720.ece",
+  "date": "2026-12-28",
+  "time": 1798453814,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Mutual Fund",
+    "meaning": "An investment vehicle that pools money from multiple investors to purchase securities."
+   },
+   {
+    "term": "Economic recovery",
+    "meaning": "A phase of business cycle following a recession where the economy regains growth."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US Markets today: Nasdaq Futures down 1%; Nvidia, Anthropic, Micron fall up to 4%; can Cuba tensions spoil Santa Rally?",
+  "summary": "US stock market futures opened lower with technology shares, including AI-related stocks, declining.",
+  "why": "Weakness in global technology futures often influences sentiment in domestic IT stocks.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-futures-down-1-nvidia-anthropic-micron-fall-up-to-4-can-cuba-tensions-spoil-santa-rally-11798453202283.html",
+  "date": "2026-12-28",
+  "time": 1798453761,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Futures",
+    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
+   },
+   {
+    "term": "Santa Rally",
+    "meaning": "A calendar effect where stock prices tend to rise during the last week of December."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "₹80,000 crore road development plan for Telangana: Komatireddy",
+  "summary": "A road development plan involving a substantial financial outlay was announced for Telangana.",
+  "why": "Large infrastructure spending drives economic activity and benefits construction and cement sectors.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/80000-crore-road-development-plan-for-telangana-komatireddy/article71864659.ece",
+  "date": "2026-12-28",
+  "time": 1798453743,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Corridor",
+    "meaning": "A designated route or path designed to facilitate transport infrastructure."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period",
+  "summary": "The Reserve Bank of India extended its regulatory directions on a specific co-operative bank for another three months.",
+  "why": "It highlights regulatory oversight on smaller co-operative banks to protect public interest.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
+  "date": "2026-12-28",
+  "time": 1798453500,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Co-operative Urban Bank",
+    "meaning": "A type of small bank registered as a co-operative society that operates in urban areas."
+   },
+   {
+    "term": "Directive",
+    "meaning": "An official order or instruction issued by a regulatory authority like the central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Upbeat dollar drags rupee to one-month low of 93.49",
+  "summary": "The Indian rupee weakened against the US dollar, recording its sharpest single-day fall in months.",
+  "why": "A weaker rupee makes imports like crude oil and electronics costlier, potentially fueling inflation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/forex/upbeat-dollar-drags-rupee-to-one-month-low-of-9349/article71864715.ece",
+  "date": "2026-12-28",
+  "time": 1798453410,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Depreciation",
+    "meaning": "A decrease in the value of a country's currency relative to other foreign currencies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Three arrested in Meghalaya coal mine blast case; toll may rise to 18",
+  "summary": "Three individuals were arrested following a coal mine blast in Meghalaya, with rescue operations continuing.",
+  "why": "Mine safety incidents can lead to stringent regulatory crackdowns on regional mining operations.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/other-states/reports-from-assam-put-the-death-toll-at-18-as-rescue-workers-continue-search-operation-for-the-third-successive-day-pressure-groups-and-activists-demand-independent-probe/article71864518.ece",
+  "date": "2026-12-28",
+  "time": 1798453381,
+  "weight": 1,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Rescue operation",
+    "meaning": "Efforts to save people from dangerous situations such as accidents or disasters."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cupid shares crash 8%, multibagger stock still up 260% in 2026; Key support, resistance levels to watch | Outlook ahead",
+  "summary": "Cupid shares fell despite receiving approval for futures and options trading and a proposed increase in promoter holding.",
+  "why": "Sharp price corrections in high-performing stocks signal changing momentum and short-term volatility.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-crash-8-multibagger-stock-still-up-260-in-2026-key-support-resistance-levels-to-watch-outlook-ahead-11798450835991.html",
+  "date": "2026-12-28",
+  "time": 1798453347,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Multibagger",
+    "meaning": "A stock that gives returns manifold of its initial investment cost."
+   },
+   {
+    "term": "Profit-taking",
+    "meaning": "Selling shares to lock in accumulated gains after a price rise."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Oil companies' LPG under-recovery rises for third straight month to ₹339 per cylinder in November: Govt",
+  "summary": "Government data showed that oil companies' under-recovery on LPG cylinders increased for the third consecutive month.",
+  "why": "Higher under-recovery impacts the profitability and fiscal health of state-owned oil marketing companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/oil-companies-lpg-under-recovery-rises-for-third-straight-month-to-339-per-cylinder-in-november-govt/article71864519.ece",
+  "date": "2026-12-28",
+  "time": 1798453298,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Under-recovery",
+    "meaning": "The financial shortfall oil companies experience when selling products below cost."
+   },
+   {
+    "term": "Retail price",
+    "meaning": "The final price paid by consumers for a product."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Housing sales rise 1% to 3.99 lakh units in 2026; value up 2% to Rs 6.13 lakh cr: Anarock",
+  "summary": "Housing sales volume across major Indian cities increased slightly while total sales value and average prices grew.",
+  "why": "Housing sales data reflects consumer demand and the health of the real estate and banking sectors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms",
+  "date": "2026-12-28",
+  "time": 1798452721,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Fresh supply",
+    "meaning": "New residential real estate properties introduced into the market by developers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "European shares muted as energy gains offset tech losses",
+  "summary": "European shares remained mostly unchanged as gains in energy stocks balanced losses in technology companies.",
+  "why": "Global geopolitical developments impact crude oil prices and international equity sentiment.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-muted-as-energy-gains-offset-tech-losses/articleshow/137105985.cms",
+  "date": "2026-12-28",
+  "time": 1798452509,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "STOXX 600",
+    "meaning": "A stock index tracking large, mid and small cap companies across European countries."
+   },
+   {
+    "term": "Under-recovery",
+    "meaning": "The loss incurred by oil marketing companies when selling fuel below market-determined prices."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Land disputes, poor monitoring, inter-agency coordination delays stall MPLADS works: Centre",
   "summary": "The Centre stated that issues such as land disputes and poor coordination are delaying projects under the MPLADS scheme.",
   "why": "It highlights administrative bottlenecks in government-funded local development projects.",
@@ -31,6 +349,32 @@
   "sector": "Agriculture",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Japan's Nikkei ends lower on chip industry worries",
+  "summary": "Japanese stock indices closed lower due to uncertainties in the chip industry and geopolitical cues.",
+  "why": "Asian market trends often dictate early trading sentiment in global financial markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-ends-lower-on-chip-industry-worries/articleshow/137105944.cms",
+  "date": "2026-12-28",
+  "time": 1798452238,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Nikkei",
+    "meaning": "A stock market index for the Tokyo Stock Exchange."
+   },
+   {
+    "term": "Takeover speculation",
+    "meaning": "Market rumors that a company might be acquired by another firm."
+   }
+  ],
   "check_figures": false
  },
  {
