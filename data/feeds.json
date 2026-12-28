@@ -1,5 +1,31 @@
 [
  {
+  "headline": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets",
+  "summary": "The US dollar increased in value following an airstrike against Cuba, which caused investors to move away from emerging-market assets in favor of safer options.",
+  "why": "Global currency movements and shifts in investor risk appetite can impact foreign capital flows into Indian markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/dollar-jumps-em-assets-dip-as-cuba-strike-boosts-haven-bets-11798494927048.html",
+  "date": "2026-12-29",
+  "time": 1798494926,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "haven",
+    "meaning": "An investment that is expected to retain or increase in value during times of market uncertainty."
+   },
+   {
+    "term": "emerging-market",
+    "meaning": "An economy of a developing nation that is becoming more engaged with global markets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "SpiceJet CMD rules out shutdown",
   "summary": "The airline's head denied that operations will stop and asked staff to demand delayed government funds.",
   "why": "It affects the financial stability and operational continuity of a listed airline company.",

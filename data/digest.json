@@ -1,14 +1,22 @@
 {
  "date": "2026-12-29",
- "time": 1798483905,
+ "time": 1798495342,
  "themes": [
   {
-   "title": "Municipal Bond Sector Struggles",
-   "text": "The American municipal bond sector faced its worst December performance since 1981. This downturn occurred as investors withdrew their funds from the sector."
+   "title": "US Dollar and Bond Yields Rise",
+   "text": "The US dollar increased in value following an airstrike against Cuba, leading investors to favor safe options over emerging-market assets. Additionally, United States government bond yields increased after weak debt auctions revived concerns over bond supply."
   },
   {
-   "title": "Educational Institution Receives Donation",
-   "text": "An educational institution received a financial contribution from its alumni. The funds were donated by members who graduated in a specific year."
+   "title": "American Municipal Bonds Face Worst December",
+   "text": "The American municipal bond sector experienced its worst December performance since 1981. This downturn occurred as investors withdrew their funds from the sector."
+  },
+  {
+   "title": "SpiceJet Operations and Funding",
+   "text": "The head of SpiceJet denied that the airline's operations will stop. The official also asked staff to demand delayed government funds."
+  },
+  {
+   "title": "New Philanthropic Nonprofit",
+   "text": "Bill Gates established a new charitable organization named Gates Global Philanthropy Inc. Tax documents show he provided over $10 billion to launch the nonprofit last year."
   }
  ]
 }
