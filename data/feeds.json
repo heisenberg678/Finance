@@ -1,5 +1,205 @@
 [
  {
+  "headline": "Anjali LabTech gives 55% return on Day 1 of listing itself",
+  "summary": "Anjali LabTech generated a 55 percent return for investors on its first day of trading after being listed.",
+  "why": "Strong stock market debuts reflect high investor appetite for newly listed equities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/anjali-labtech-gives-55-return-on-day-1-of-listing-itself/article71865093.ece",
+  "date": "2026-12-28",
+  "time": 1798461857,
+  "weight": 3,
+  "sector": "None",
+  "action": {
+   "type": "IPO",
+   "company": "Anjali LabTech",
+   "detail": "Listed at ₹837.35 against the IPO price of ₹539 on Day 1."
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "Initial Public Offering, the process by which a private company offers shares to the public for the first time."
+   },
+   {
+    "term": "Listing",
+    "meaning": "The official introduction of a company's shares on a stock exchange for public trading."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SpiceJet co-founder Singh offers to exit embattled airline he once rescued",
+  "summary": "The co-founder of SpiceJet has offered to step down from the struggling airline to help facilitate new investments.",
+  "why": "Management restructuring in distressed companies is often crucial for attracting capital injections.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-co-founder-singh-offers-to-exit-embattled-airline-he-once-rescued/article71864930.ece",
+  "date": "2026-12-28",
+  "time": 1798461647,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Co-founder",
+    "meaning": "One of the individuals who helped start a business enterprise."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US Markets Today: Nvidia, Intel, Broadcom shares fall up to 4% on chip concerns, Cuba strikes rattle Wall Street",
+  "summary": "Major American technology and chip companies saw their share prices drop due to stricter export restrictions to China and geopolitical tensions.",
+  "why": "Global technology stock movements often set the risk sentiment for domestic IT equities.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-intel-broadcom-shares-fall-up-to-4-on-chip-concerns-cuba-strikes-rattle-wall-street-11798459983001.html",
+  "date": "2026-12-28",
+  "time": 1798461568,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Pre-market trading",
+    "meaning": "Trading that takes place before the regular stock exchange opening hours."
+   },
+   {
+    "term": "Treasury yields",
+    "meaning": "The return an investor receives on holding US government debt securities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cuban President rejects U.S. justification for strike, says military ready to respond",
+  "summary": "The Cuban President stated that the country's armed forces are ready to respond following a limited US strike that left one person injured.",
+  "why": "Geopolitical conflicts can disrupt global supply chains and influence commodity prices.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/cuban-president-rejects-us-justification-for-strike-says-military-ready-to-respond/article71865035.ece",
+  "date": "2026-12-28",
+  "time": 1798461269,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Aggression",
+    "meaning": "Hostile or destructive behavior or action by one country against another."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates",
+  "summary": "Gold and silver prices declined due to a stronger US dollar and expectations of interest rate hikes by the Federal Reserve.",
+  "why": "Precious metal price trends directly impact domestic bullion import costs and domestic inflation expectations.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/gold-silver-prices-forecast-2027-dollar-strength-fed-rate-hike-bets-cloud-recovery-prospects-experts-shares-rates-11798457493852.html",
+  "date": "2026-12-28",
+  "time": 1798460964,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Monetary policy",
+    "meaning": "Actions taken by a central bank to influence the availability and cost of money and credit."
+   },
+   {
+    "term": "Rate hike",
+    "meaning": "An increase in the benchmark interest rate by a central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Nifty 50 prediction for tomorrow, Tuesday, December 29: Can Nifty reclaim 25,500 on F&O expiry? Check expert view",
+  "summary": "The Nifty 50 benchmark index rebounded to close above 25,300, driven by buying activity in banking, IT, and realty sectors.",
+  "why": "Tracking index movement and technical support levels helps traders navigate derivative contract expiries.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-tuesday-december-29-can-nifty-50-reclaim-25500-on-f-and-o-expiry-check-expert-view-11798458342568.html",
+  "date": "2026-12-28",
+  "time": 1798460728,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Benchmark index",
+    "meaning": "A standard portfolio of securities used to measure the performance of a stock market."
+   },
+   {
+    "term": "F&O expiry",
+    "meaning": "The date on which futures and options derivative contracts expire and must be settled."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Railway employees to observe nationwide protest week from January 4",
+  "summary": "Railway employees will hold a nationwide protest week to demand the restoration of the Old Pension Scheme and an end to outsourcing.",
+  "why": "Public sector employee protests can highlight ongoing labor policy disputes affecting large national workforces.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/railway-employees-to-observe-nationwide-protest-week-from-january-4/article71864801.ece",
+  "date": "2026-12-28",
+  "time": 1798460703,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Outsourcing",
+    "meaning": "Hiring external parties to perform services or create goods instead of internal employees."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Auction of Government of India Dated Securities",
+  "summary": "The central bank announced a government security auction to raise a total notified amount of ₹36,000 crore through two different dated securities.",
+  "why": "Government bond auctions influence domestic interest rates and yield curves, which are vital for overall market liquidity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
+  "date": "2026-12-28",
+  "time": 1798460400,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Dated securities",
+    "meaning": "Long-term financial instruments issued by the government that promise to pay a fixed rate of interest."
+   },
+   {
+    "term": "Non-competitive bids",
+    "meaning": "Bids where an investor agrees to accept the yield determined at the auction without specifying a price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Conversion/Switch of State Government Securities",
   "summary": "The Reserve Bank of India announced a conversion or switch of state government securities.",
   "why": "It helps state governments manage their debt profile and impacts liquidity in the bond market.",
