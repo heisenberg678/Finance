@@ -1,5 +1,27 @@
 [
  {
+  "headline": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
+  "summary": "The Chief Minister of Andhra Pradesh has directed officials to plan for the wider reach of state-run transport cargo services into rural areas. The initiative also focuses on managing passenger rush efficiently during festival and holiday periods.",
+  "why": "It impacts logistics and state-level public transport infrastructure in rural regions.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-bats-for-expansion-of-apsrtc-cargo-services-to-villages/article71865045.ece",
+  "date": "2026-12-29",
+  "time": 1798499831,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "cargo services",
+    "meaning": "Transport services used specifically for carrying goods and freight rather than passengers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets",
   "summary": "The US dollar increased in value following an airstrike against Cuba, which caused investors to move away from emerging-market assets in favor of safer options.",
   "why": "Global currency movements and shifts in investor risk appetite can impact foreign capital flows into Indian markets.",
