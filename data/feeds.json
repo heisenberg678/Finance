@@ -1,5 +1,132 @@
 [
  {
+  "headline": "Domestic demand cushions hospitality sector against global headwinds",
+  "summary": "Strong local demand helped the hospitality industry despite challenges abroad. Cruise tourism and easier travel rules also supported the sector.",
+  "why": "It shows how domestic consumption sustains the service industry when global conditions are weak.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/domestic-demand-cushions-hospitality-sector-against-global-headwinds/article71864042.ece",
+  "date": "2026-12-28",
+  "time": 1798435652,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "headwinds",
+    "meaning": "Economic challenges or forces that make growth harder."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Year-end lull, oil risks curb India bond moves",
+  "summary": "Indian government bond prices showed little movement due to year-end quietness and concerns over petroleum prices. The benchmark yield dropped slightly compared to the previous session.",
+  "why": "Bond yields dictate borrowing costs for the government and influence broader interest rates in the economy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/year-end-lull-oil-risks-curb-india-bond-moves/article71864040.ece",
+  "date": "2026-12-28",
+  "time": 1798435568,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "benchmark",
+    "meaning": "A standard against which the performance of other similar securities is measured."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Olectra Greentech shares surge over 8% after bagging ₹800 cr order win - Buy, sell, or hold? Key levels for investors",
+  "summary": "An electric vehicle maker's stock rose sharply after winning a large contract for buses. The share price has faced declines earlier in the year.",
+  "why": "Large contract wins directly impact a company's revenue and influence its stock market valuation.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/olectra-greentech-share-price-surges-over-8-after-bagging-rs-800-cr-order-win-buy-sell-or-hold-key-levels-for-investors-11798430452612.html",
+  "date": "2026-12-28",
+  "time": 1798434733,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "order win",
+    "meaning": "Securing a new commercial contract to supply goods or services."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Parliamentary panel calls for shorter sentences for Tamil Nadu fishermen in Sri Lankan courts",
+  "summary": "A parliamentary committee asked the Ministry of External Affairs to negotiate lighter penalties for fishermen from Tamil Nadu detained abroad. The panel highlighted the humanitarian and livelihood aspects of the dispute.",
+  "why": "Diplomatic interventions protect the livelihoods of local communities and affect bilateral relations.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/parliamentary-panel-calls-for-shorter-sentences-for-tamil-nadu-fishermen-in-sri-lankan-courts/article71863795.ece",
+  "date": "2026-12-28",
+  "time": 1798434703,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Yes Bank rises as Japan's SMFG aims to increase stake",
+  "summary": "A private sector lender's stock price advanced following reports of a foreign financial institution's plan to raise its shareholding. The potential transaction would rank among the largest cross-border investments of the year.",
+  "why": "Large foreign investments boost confidence in the Indian banking sector and bring in foreign capital.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/money-and-banking/yes-bank-rises-as-japans-smfg-aims-to-increase-stake/article71864027.ece",
+  "date": "2026-12-28",
+  "time": 1798434608,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "cross-border investment",
+    "meaning": "Capital flow from one country into a business based in another country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "European Gas Set for Longest Run of Weekly Declines Since 2023",
+  "summary": "Natural gas prices in Europe headed toward their longest weekly downward trend in years. Warm winter weather and high inventory levels helped drive the drop.",
+  "why": "Lower energy prices help ease inflationary pressures on European industries and consumers.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/european-gas-set-for-longest-run-of-weekly-declines-since-2023-11798434582659.html",
+  "date": "2026-12-28",
+  "time": 1798434582,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "inventory",
+    "meaning": "The stock of goods held by a business or region."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Svatantra Microfin shares fall 10% to crack below IPO price, hit 52-week low; is this a buy opportunity or exit?",
   "summary": "Svatantra Microfin's share price dropped by 10%, falling below its initial public offering price.",
   "why": "It shows weak investor demand after listing, which can impact retail investor sentiment.",
@@ -52,6 +179,32 @@
   "check_figures": false
  },
  {
+  "headline": "Hotel Polo Towers share price ends 10% below IPO price on debut day",
+  "summary": "A newly listed hospitality company closed its first trading day below its issue price. The public offering experienced lower demand from retail investors compared to institutional buyers.",
+  "why": "Weak listing performance reflects investor caution toward new stock market floats.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/hotel-polo-towers-share-price-ends-10-below-ipo-price-on-debut-day/article71852484.ece",
+  "date": "2026-12-28",
+  "time": 1798433874,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "IPO",
+   "company": "Hotel Polo Towers",
+   "detail": "₹418 crore IPO with 1.09 times subscription"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "When a private company sells shares to the public for the first time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Ultraviolette Automotive in talks with Fundamentum, Catamaran to raise ₹300 crore",
   "summary": "Ultraviolette Automotive is in talks with investors to raise funds.",
   "why": "Fundraising reflects capital availability and growth appetite in the electric vehicle sector.",
@@ -73,6 +226,28 @@
    {
     "term": "Capital",
     "meaning": "Financial wealth used by a company to start or run its business."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "South Korea shares slip on chip export curbs",
+  "summary": "South Korean stock indices dropped as new export rules on microchips impacted market sentiment. Foreign investors sold equities while bond yields saw mixed movements.",
+  "why": "Technology export curbs in major Asian markets can ripple across global technology supply chains.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/south-korea-shares-slip-on-chip-export-curbs/articleshow/137096454.cms",
+  "date": "2026-12-28",
+  "time": 1798433564,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "bond yields",
+    "meaning": "The return an investor gets on a fixed-income security."
    }
   ],
   "check_figures": false
@@ -117,6 +292,28 @@
    {
     "term": "Borrowings",
     "meaning": "Money that a company has borrowed and owes to lenders."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Swan Defence bags order for 4 tugs from Denmark-based Svitzer; doubles contract to 8 vessels",
+  "summary": "A defense company secured a contract to build marine vessels for a foreign firm and expanded its total order size. Deliveries for the additional vessels are scheduled to begin late in the decade.",
+  "why": "Export orders enhance the order book and long-term revenue visibility for manufacturing firms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/swan-defence-bags-order-for-4-tugs-from-denmark-based-svitzer-doubles-contract-to-8-vessels/article71863956.ece",
+  "date": "2026-12-28",
+  "time": 1798433079,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "regulatory filing",
+    "meaning": "Official documents submitted by a company to stock exchanges for public transparency."
    }
   ],
   "check_figures": false
