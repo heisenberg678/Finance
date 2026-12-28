@@ -1,5 +1,121 @@
 [
  {
+  "headline": "Land disputes, poor monitoring, inter-agency coordination delays stall MPLADS works: Centre",
+  "summary": "The Centre stated that issues such as land disputes and poor coordination are delaying projects under the MPLADS scheme.",
+  "why": "It highlights administrative bottlenecks in government-funded local development projects.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/news/land-disputes-poor-monitoring-inter-agency-coordination-delays-stall-mplads-works-centre/article71864668.ece",
+  "date": "2026-12-28",
+  "time": 1798452504,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Jal Shakti Ministry identifies Adilabad’s 26.4% fall in fertilizer sales as a ‘replicable model’",
+  "summary": "The Jal Shakti Ministry recognized Adilabad's significant drop in fertilizer sales as a model that can be replicated elsewhere.",
+  "why": "Efficient agricultural resource management can improve rural productivity and reduce subsidy burdens.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/jal-shakti-ministry-identifies-adilabads-264-fall-in-fertilizer-sales-as-a-replicable-model/article71864508.ece",
+  "date": "2026-12-28",
+  "time": 1798452458,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India's GDP growth to slow to 7% in Q4 FY27, inflation seen at 5.9%: FICCI Survey",
+  "summary": "A FICCI survey projects India's GDP growth to slow down to 7 percent in the fourth quarter of fiscal year 2027.",
+  "why": "Macroeconomic forecasts guide investors and policymakers in understanding future economic momentum.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/indias-gdp-growth-to-slow-to-7-in-q4-fy27-inflation-seen-at-59-ficci-survey/article71864439.ece",
+  "date": "2026-12-28",
+  "time": 1798452148,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "GDP growth",
+    "meaning": "The rate at which a country's total economic output increases over a specific period."
+   },
+   {
+    "term": "Inflation",
+    "meaning": "The general increase in prices and fall in the purchasing value of money over time."
+   }
+  ],
+  "check_figures": true
+ },
+ {
+  "headline": "Cyient DLM shares tumble 20%; hit lower circuit limit on Q3 FY27 revenue growth guidance cut",
+  "summary": "Cyient DLM shares dropped by 20 percent and hit the lower circuit after the company lowered its revenue growth guidance.",
+  "why": "Downgraded revenue projections directly impact investor sentiment and stock valuations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/cyient-dlm-shares-tumble-20-hit-lower-circuit-limit-on-q3-fy27-revenue-growth-guidance-cut/article71864522.ece",
+  "date": "2026-12-28",
+  "time": 1798451901,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Lower circuit limit",
+    "meaning": "The lowest price a stock is allowed to reach during a single trading session, preventing further trading drops."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Telangana bags ₹1,600 cr Central incentive for AgriStack push",
+  "summary": "Telangana secured a central financial incentive for leading the nationwide implementation of AgriStack.",
+  "why": "Financial incentives for state-level digital initiatives can accelerate the adoption of technology in agriculture.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/telangana-bags-1600-cr-central-incentive-for-agristack-push/article71864626.ece",
+  "date": "2026-12-28",
+  "time": 1798451811,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Sheikh Hasina came to India legally at Bangladesh government’s request, says official",
+  "summary": "An official stated that India received Sheikh Hasina legally and noted her intention to return to Bangladesh voluntarily.",
+  "why": "It concerns international diplomatic relations and bilateral matters between India and Bangladesh.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
+  "date": "2026-12-28",
+  "time": 1798451510,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "HDFC Bank shares set to end 12-year winning streak in 2026 despite 26% rebound from year's low: What went wrong?",
   "summary": "HDFC Bank shares are heading for their first yearly decline in twelve years despite a late recovery. Issues regarding management, governance, and future growth caused investors to pull back.",
   "why": "It shows how major leadership and governance concerns can impact the stock performance of India's largest private bank.",
