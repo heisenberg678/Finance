@@ -1,5 +1,193 @@
 [
  {
+  "headline": "Conversion/Switch of State Government Securities",
+  "summary": "The Reserve Bank of India announced a conversion or switch of state government securities.",
+  "why": "It helps state governments manage their debt profile and impacts liquidity in the bond market.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
+  "date": "2026-12-28",
+  "time": 1798459800,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "State Government Securities",
+    "meaning": "Bonds issued by state governments to borrow money from the market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "U.S.-Cuba tensions escalate: Timeline of key events from 1950s revolution to 2026 strikes",
+  "summary": "Tensions between the United States and Cuba have escalated, viewed through a timeline of key events from the 1950s revolution to recent strikes.",
+  "why": "Geopolitical tensions can impact global trade, diplomatic relations, and regional stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-cuba-relations-timeline-from-1950s-revolution-to-2026-strikes/article71864685.ece",
+  "date": "2026-12-28",
+  "time": 1798459639,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
+  "summary": "The Reserve Bank of India has imposed a monetary penalty on a district co-operative bank in Uttar Pradesh for non-compliance with statutory provisions and directions.",
+  "why": "It highlights regulatory enforcement and the importance of compliance for cooperative banking institutions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269",
+  "date": "2026-12-28",
+  "time": 1798459500,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Monetary Penalty",
+    "meaning": "A financial fine imposed by a regulatory authority for violating rules or laws."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Reserve Bank of India imposes monetary penalty on Udhamsinghnagar District Cooperative Bank Ltd., Rudrapur, Uttarakhand",
+  "summary": "The central bank penalized a cooperative bank in Uttarakhand for failing to comply with Know Your Customer directions.",
+  "why": "It reinforces the strict regulatory focus on anti-money laundering and customer verification protocols.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64268",
+  "date": "2026-12-28",
+  "time": 1798459500,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Know Your Customer",
+    "meaning": "Mandatory process for financial institutions to verify the identity of their clients."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Reserve Bank of India imposes monetary penalty on Wardha District Central Co-operative Bank Ltd., Maharashtra",
+  "summary": "The Reserve Bank of India penalized a cooperative bank in Maharashtra due to non-compliance with KYC regulations.",
+  "why": "Strict penalties signal zero tolerance for lapses in basic banking compliance standards.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64267",
+  "date": "2026-12-28",
+  "time": 1798459500,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Reserve Bank of India imposes monetary penalty on UP Money Limited",
+  "summary": "A monetary penalty was levied by the central bank on UP Money Limited for contravening the RBI Act and failing to comply with balance sheet and supervisory return guidelines.",
+  "why": "It shows that regulatory reporting obligations apply strictly to non-bank financial companies as well.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64266",
+  "date": "2026-12-28",
+  "time": 1798459500,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Supervisory Returns",
+    "meaning": "Periodic reports submitted by financial entities to regulators to assess their financial health."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI imposes monetary penalty on Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka",
+  "summary": "The Reserve Bank of India fined a Karnataka-based cooperative bank for failing to submit its accounts, balance sheet, and auditor's report within the prescribed timeframe.",
+  "why": "Timely financial disclosures are critical for maintaining transparency and regulatory oversight in the banking sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265",
+  "date": "2026-12-28",
+  "time": 1798459500,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Auditor's Report",
+    "meaning": "A formal opinion by an independent auditor on the financial statements of a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IEEMA seeks ₹25,000-crore national mission for electrical equipment sector in Union Budget",
+  "summary": "An industry association has asked the government in its pre-budget submission to create a dedicated national mission for the electrical equipment sector with a financial outlay.",
+  "why": "It could lead to increased government support and policy thrust for domestic electrical equipment manufacturers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/ieema-seeks-25000-crore-national-mission-for-electrical-equipment-sector-in-union-budget/article71864911.ece",
+  "date": "2026-12-28",
+  "time": 1798459270,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Union Budget",
+    "meaning": "The annual financial statement presented by the government detailing revenues and expenditures."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Govt says 18 airports under UDAN do not have scheduled flights now",
+  "summary": "The government stated that a number of airports under the UDAN scheme currently lack scheduled flights, and numerous routes have been discontinued after funding completion.",
+  "why": "It reflects on the operational challenges and long-term sustainability of regional connectivity initiatives.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/govt-says-18-airports-under-udan-do-not-have-scheduled-flights-now/article71864735.ece",
+  "date": "2026-12-28",
+  "time": 1798458629,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Viability Gap Funding",
+    "meaning": "Financial support given by the government to make infrastructure projects economically feasible."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "How YourNest is building an anti-hype deeptech portfolio around chips, energy and factories",
   "summary": "YourNest is planning to allocate the majority of its fourth fund into chips, clean energy, advanced computing, and factory technology. The firm focuses on startups that may take years to begin generating revenue.",
   "why": "It indicates where venture capital is placing long-term bets within emerging technology sectors in India.",
@@ -21,6 +209,28 @@
    {
     "term": "deeptech",
     "meaning": "Startups founded on significant scientific advances or engineering innovation."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Finance ministry think tank bats for wholesale-stage alcohol tax collection",
+  "summary": "A finance ministry think tank has recommended that state governments collect all taxes on alcoholic beverages at the wholesale stage.",
+  "why": "This tax collection method can streamline state revenues and affect pricing structures for alcoholic beverages.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/nipfp-bats-for-wholesale-stage-alcohol-tax-collection-state-excise-duty-sales-tax-retail-distribution-11798441730943.html",
+  "date": "2026-12-28",
+  "time": 1798458469,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Excise Duty",
+    "meaning": "A tax levied on goods manufactured or produced within the country."
    }
   ],
   "check_figures": false
