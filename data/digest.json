@@ -1,22 +1,22 @@
 {
  "date": "2026-12-29",
- "time": 1798506169,
+ "time": 1798517515,
  "themes": [
   {
-   "title": "Global Markets and Precious Metals",
-   "text": "Bullion prices increased slightly as market participants awaited central bank meeting notes for clues on borrowing costs. Meanwhile, the US dollar rose and emerging-market assets dipped following a military strike against Cuba that boosted safe-haven bets, while US Treasury yields increased due to weak debt auctions."
+   "title": "Banking Cybersecurity and Digital Outages",
+   "text": "State Bank of India, Standard Chartered, and Bandhan Bank experienced cybersecurity incidents or digital banking service outages. Consequently, the Ministry of Finance directed state-owned lenders to strengthen cyber vigilance and review their emergency response plans."
   },
   {
-   "title": "Corporate Shifts and Retail Strategies",
-   "text": "An Amazon-backed supermarket chain postponed its stock market listing to focus on growing its rapid delivery services. In aviation, the head of SpiceJet denied that operations will stop and urged staff to demand delayed government funds."
+   "title": "Crude Oil Prices and Market Openings",
+   "text": "Attacks in the Strait of Hormuz drove global crude oil prices past ninety-one dollars per barrel due to supply concerns. Because of this, Indian and global equity indices are expected to see flat or cautious market openings."
   },
   {
-   "title": "Technology Stock Volatility and Sector Shifts",
-   "text": "South Korean shares experienced extreme price swings following an artificial intelligence-driven surge, creating a difficult outlook for the upcoming year. In Japan, stock market investors shifted their focus toward smaller software and cybersecurity firms expecting higher profits from AI adoption."
+   "title": "US-Cuba Conflict and Safe-Haven Demand",
+   "text": "United States military strikes against Cuba caused Cuba to break off diplomatic ties and prompted an emergency UN Security Council meeting. This geopolitical tension increased safe-haven demand, driving the US dollar to a twenty-one-month high."
   },
   {
-   "title": "Geopolitical Conflict and Travel Disruptions",
-   "text": "Cuba severed its diplomatic ties with the United States following a military strike, prompting an emergency meeting by the UN Security Council. Air travel across the Americas faced heavy disruptions with many flights delayed or cancelled at major hubs like Miami."
+   "title": "Corporate Actions and Stock Market Movements",
+   "text": "Two CFOs at Vedanta Group companies resigned on the same day, while Can Fin Homes and Vedanta Aluminium Metal set today as their dividend and buyback record date. Additionally, the NSE added multiple companies to its futures and options segment."
   }
  ]
 }

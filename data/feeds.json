@@ -1,5 +1,269 @@
 [
  {
+  "headline": "Winter Session of Parliament Day 6 LIVE updates: Anti-doping, Railways Bills among three up for debate in Lok Sabha",
+  "summary": "Parliament is discussing several legislative items including the National Anti-Doping and Railways Amendment Bills.",
+  "why": "Legislative updates help track upcoming policy and regulatory changes in the country.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
+  "date": "2026-12-29",
+  "time": 1798517126,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Thanjavur civil enclave deferred over Tiruchi airport proximity; AAI seeks 441 acres for Vellore",
+  "summary": "Civil enclave development at Thanjavur is delayed due to its proximity to Tiruchi airport while Vellore awaits extra land and a licence.",
+  "why": "Airport infrastructure developments impact regional connectivity and commercial growth.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/news/national/thanjavur-civil-enclave-deferred-over-tiruchi-airport-proximity-aai-seeks-441-acres-for-vellore/article71867346.ece",
+  "date": "2026-12-29",
+  "time": 1798517020,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "US stock market today: Xerox share price jumps 35% despite Wall Street sell-off; rises 220% in 7 sessions",
+  "summary": "Xerox shares saw a significant surge despite an overall sell-off in the broader Wall Street market.",
+  "why": "Tracking major international stock movements provides insight into global market trends.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-today-xerox-share-price-jumps-35-despite-wall-street-sell-off-rises-220-in-7-sessions-11798514908415.html",
+  "date": "2026-12-29",
+  "time": 1798516949,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "sell-off",
+    "meaning": "A rapid and heavy selling of securities that causes prices to drop."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Two CFO resignations in a single day at 2 Vedanta Group companies – Vedanta Aluminium Metal and Vedanta Oil & Gas",
+  "summary": "Chief Financial Officers at two Vedanta Group companies resigned on the same day according to exchange filings.",
+  "why": "Senior management departures at major corporate groups can influence investor sentiment and stock performance.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html",
+  "date": "2026-12-29",
+  "time": 1798516909,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+  "summary": "Malaysia's Prime Minister dropped his deputy and offered a new role following political coalition tensions.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role/article71867380.ece",
+  "date": "2026-12-29",
+  "time": 1798516748,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "NSE F&O stocks list: Tata Motors, Meesho, Ola among 7 stocks to enter futures and options segment from Jan 27 - List",
+  "summary": "The NSE is adding multiple companies to its futures and options segment while removing another.",
+  "why": "Inclusion in the derivatives segment often impacts trading volumes and liquidity of a stock.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/nse-f-o-stocks-list-tata-motors-meesho-ola-electric-among-7-stocks-to-enter-futures-and-options-segment-from-jan-11798514742366.html",
+  "date": "2026-12-29",
+  "time": 1798516464,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "derivatives",
+    "meaning": "Financial contracts whose value depends on an underlying asset like a stock or index."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Union Bank of India eyes $1 billion infrastructure bond sale, bankers say",
+  "summary": "Union Bank of India is planning to raise funds through infrastructure bonds following previous successful issuances.",
+  "why": "Large bond issuances by public sector banks affect banking liquidity and long-term project financing.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms",
+  "date": "2026-12-29",
+  "time": 1798516261,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Fund raise",
+   "company": "Union Bank of India",
+   "detail": "100 billion rupees next month through infrastructure bonds."
+  },
+  "terms": [
+   {
+    "term": "infrastructure bonds",
+    "meaning": "Long-term debt instruments issued to finance large infrastructure projects."
+   },
+   {
+    "term": "coupon",
+    "meaning": "The annual interest rate paid by a bond issuer to the bondholder."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "U.S. hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+  "summary": "The US targeted a Cuban military facility that officials previously said manufactured stoves and boats, though allegations claim it built drones.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-hits-cuban-military-plant-that-officials-said-in-april-made-fuel-saving-stoves-repaired-fishing-boats/article71867367.ece",
+  "date": "2026-12-29",
+  "time": 1798515835,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "SBI restores digital banking services including YONO, UPI after hours-long outage amid cybersecurity incidents | Details",
+  "summary": "SBI restored digital banking services following a temporary outage amidst a series of recent cybersecurity incidents at Indian lenders.",
+  "why": "Digital banking outages and cybersecurity threats pose significant operational and reputational risks to financial institutions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/sbi-restores-digital-banking-services-including-yono-upi-after-hours-long-outage-amid-cybersecurity-incidents-details-11798514806291.html",
+  "date": "2026-12-29",
+  "time": 1798515628,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "cybersecurity",
+    "meaning": "The practice of protecting systems and programs from digital attacks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Wedding-season demand, strong domestic indicators to support industrial activity in coming months: BoB",
+  "summary": "Bank of Baroda reports that domestic demand will support industrial activity while inflation is expected to peak and then ease.",
+  "why": "Macroeconomic forecasts help anticipate future monetary policy directions and industrial output.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/wedding-season-demand-strong-domestic-indicators-to-support-industrial-activity-in-coming-months-bob/article71867334.ece",
+  "date": "2026-12-29",
+  "time": 1798515546,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "inflation",
+    "meaning": "The general increase in prices and fall in the purchasing value of money over time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Copper prices may see stronger recovery from Q2 2027 as supply constraints tighten",
+  "summary": "Copper prices face near-term pressure but could recover due to supply constraints and tight inventories.",
+  "why": "Commodity price trends affect input costs for manufacturing and broader industrial sectors.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/copper-prices-may-see-stronger-recovery-from-q2-2027-as-supply-constraints-tighten/article71867330.ece",
+  "date": "2026-12-29",
+  "time": 1798515043,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "inventories",
+    "meaning": "The amount of goods or raw materials held in stock by a business or industry."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Coal supply to power plants touches single-day record high at 2.77 MT",
+  "summary": "Coal supply to power plants and coal stock accumulation reached record single-day highs.",
+  "why": "Adequate coal supply is crucial for uninterrupted thermal power generation and industrial stability.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/coal-supply-to-power-plants-touches-single-day-record-high-at-277-mt/article71867284.ece",
+  "date": "2026-12-29",
+  "time": 1798514981,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Syrma SGS Technology among 6 stocks closing above VWAP",
+  "summary": "Several stocks including Syrma SGS Technology ended the trading session above their volume-weighted average prices.",
+  "why": "Technical indicators help traders assess short-term stock momentum and price strength.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/syrma-sgs-technology-among-6-stocks-closing-above-vwap/slideshow/137126854.cms",
+  "date": "2026-12-29",
+  "time": 1798514883,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "VWAP",
+    "meaning": "Volume-Weighted Average Price, which is the average price a security has traded at throughout the day based on volume and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Dividend, buyback record date today: Can Fin Homes, Vedanta Aluminium Metal - Details",
   "summary": "Can Fin Homes and Vedanta Aluminium Metal have set today as the record date for their respective dividend and buyback payouts.",
   "why": "These corporate actions directly affect shareholder returns and stock prices.",
@@ -27,6 +291,23 @@
     "meaning": "A company buying back its own shares from the market to reduce the number of shares available."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "In 2026, India’s space economy fell out of step with the space programme",
+  "summary": "India's space economy has grown even as its overall space programme diverged from historical socioeconomic goals.",
+  "why": "Growth in the commercial space sector offers new avenues for investments and high-technology industries.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
+  "date": "2026-12-29",
+  "time": 1798514089,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
