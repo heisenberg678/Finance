@@ -1,5 +1,105 @@
 [
  {
+  "headline": "Strategists Downplay Intervention Threat Despite Yen Weakness",
+  "summary": "Market experts believe Japanese officials will delay defending their currency until it drops further.",
+  "why": "Currency weakness in major nations can create volatility in global financial markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/strategists-downplay-intervention-threat-despite-yen-weakness-11798512353946.html",
+  "date": "2026-12-29",
+  "time": 1798512353,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Yen",
+    "meaning": "The official currency used in Japan."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+  "summary": "Incoming Democratic leaders in the United States Congress plan to block presidential military actions regarding Cuba and Iran.",
+  "why": "Political shifts in major economies can influence international relations and global stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
+  "date": "2026-12-29",
+  "time": 1798511925,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock Market Outlook 2027: Earnings, oil prices and FPI flows to drive next leg of rally, says expert",
+  "summary": "Analysts state that future stock market growth will depend on corporate earnings, petroleum costs, and foreign investments, noting minor declines for benchmark indices.",
+  "why": "Understanding key drivers of market trends helps investors anticipate future returns.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html",
+  "date": "2026-12-29",
+  "time": 1798511784,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "YTD",
+    "meaning": "Year-to-date, measuring the performance from the start of the current year up to the present date."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Markets likely to open flat as Hormuz tanker attacks lift crude above $91",
+  "summary": "Indian indices are expected to start the session without major changes as crude oil prices climb past ninety-one dollars following attacks in the Strait of Hormuz.",
+  "why": "Rising crude prices and institutional investment flows directly impact the direction of the domestic stock market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/markets-likely-to-open-flat-as-hormuz-tanker-attacks-lift-crude-above-91/article71867316.ece",
+  "date": "2026-12-29",
+  "time": 1798511660,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "FPIs",
+    "meaning": "Foreign Portfolio Investors who invest in financial assets of another country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
+  "summary": "Shares of several rare earth mining companies in the United States rose significantly following increased trade tensions between the US and China.",
+  "why": "Trade disputes can quickly alter stock valuations within affected commodity sectors.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-usa-rare-earth-mp-materials-and-other-rare-earth-stocks-jump-after-escalation-in-us-china-trade-war-11798510455088.html",
+  "date": "2026-12-29",
+  "time": 1798511519,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Indian shares likely to see muted start as Hormuz attacks lift oil prices",
   "summary": "Domestic equity markets are expected to open flat after military attacks in the Strait of Hormuz drove global crude oil prices higher.",
   "why": "Higher oil prices can increase import costs for India and negatively impact corporate margins.",
