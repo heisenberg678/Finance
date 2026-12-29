@@ -1,5 +1,267 @@
 [
  {
+  "headline": "Kirloskar Ferrous share price surges 11%, but remains down 27% in 2026; Relief rally or trend reversal? Experts decode",
+  "summary": "Kirloskar Ferrous shares jumped significantly after reaching a low for the year, though they remain lower overall for the period. Analysts are watching a specific price resistance level and a prolonged plant shutdown.",
+  "why": "It helps investors assess whether a stock's short-term price rebound signals a lasting market recovery.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/kirloskar-ferrous-share-price-surges-11-but-remains-down-27-in-2026-relief-rally-or-trend-reversal-experts-decode-11798525064913.html",
+  "date": "2026-12-29",
+  "time": 1798528135,
+  "weight": 1,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Resistance level",
+    "meaning": "A price point where a stock faces selling pressure that stops it from rising further."
+   },
+   {
+    "term": "Relief rally",
+    "meaning": "A temporary recovery in stock prices following a significant market decline."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Singur farmers given consent forms for land purchase; signing doesn't bind them to sell: Official",
+  "summary": "Authorities distributed land purchase consent forms to farmers, noting that signing the documents does not legally obligate them to sell. A base price will be determined based on official recommendations.",
+  "why": "Land acquisition policies directly impact infrastructure project timelines and regional economic development.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/singur-farmers-given-consent-forms-for-land-purchase-signing-doesnt-bind-them-to-sell-official/article71867791.ece",
+  "date": "2026-12-29",
+  "time": 1798527866,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Base price",
+    "meaning": "The minimum price set as a starting point for negotiations or transactions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "FarEye IPO: Microsoft-backed delivery software firm files draft papers with SEBI",
+  "summary": "A delivery software firm backed by Microsoft submitted preliminary public offering papers to market regulators. The company operates across multiple countries and processed billions of delivery transactions.",
+  "why": "Upcoming initial public offerings provide new investment avenues in the technology sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/fareye-ipo-microsoft-backed-delivery-software-firm-files-draft-papers-with-sebi/article71867788.ece",
+  "date": "2026-12-29",
+  "time": 1798527600,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "IPO",
+   "company": "FarEye",
+   "detail": "Draft papers filed with SEBI"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "When a private company offers its shares to the public for the first time to raise capital."
+   },
+   {
+    "term": "Draft papers",
+    "meaning": "Preliminary documents submitted by a company to the regulator detailing its financial health and business plans before going public."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Premier Explosives shares rally 13% on new order from Defence Ministry, multibagger stock up 1,150% in 5 years; buy?",
+  "summary": "Premier Explosives shares increased after the company secured new defense contracts. The stock has delivered strong multi-year gains for investors.",
+  "why": "Large defense orders boost order books and drive revenue growth for manufacturing companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/premier-explosives-shares-rally-13-on-new-order-from-defence-ministry-multibagger-stock-up-1-150-in-5-years-buy-11798518790375.html",
+  "date": "2026-12-29",
+  "time": 1798527451,
+  "weight": 2,
+  "sector": "None",
+  "action": {
+   "type": "Results",
+   "company": "Premier Explosives",
+   "detail": "₹374.84 crore order from Ministry of Defence"
+  },
+  "terms": [
+   {
+    "term": "Multibagger",
+    "meaning": "A stock that multiplies its initial investment several times over."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "HDFC Bank falls, annual streak at risk",
+  "summary": "HDFC Bank shares traded lower during the session after opening with minor gains. Millions of shares changed hands in heavy market turnover.",
+  "why": "Price movements in major banking stocks significantly influence broader benchmark indices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-falls-annual-streak-at-risk/article71867749.ece",
+  "date": "2026-12-29",
+  "time": 1798527381,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Turnover",
+    "meaning": "The total value of shares traded in a market or specific stock over a given period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "After Hasina's failed bid to return to Bangladesh, trade resumes at South Bengal's border land ports",
+  "summary": "Cross-border trade and passenger movements resumed at a border land port following political developments in neighboring Bangladesh. Cargo operations and passenger clearance services recommenced in the morning hours.",
+  "why": "Border trade normalization directly affects bilateral commerce and regional supply chains.",
+  "category": "World News",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/after-hasinas-failed-bid-to-return-to-bangladesh-trade-resumes-at-south-bengals-border-land-ports/article71867741.ece",
+  "date": "2026-12-29",
+  "time": 1798527167,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Land port",
+    "meaning": "A designated border facility for the clearance of goods and travelers between neighboring countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Policies put electronics sector in top gear in 2026, exports to cross $60 billion by FY27-end",
+  "summary": "Government policies drove strong growth in the electronics manufacturing sector, with exports projected to surpass specific financial targets. Smartphones remain the primary driver of production alongside expanding segments.",
+  "why": "Expanding electronics manufacturing supports job creation and boosts India's export earnings.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/policy/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60-billion-by-fy27-end/article71867729.ece",
+  "date": "2026-12-29",
+  "time": 1798527097,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Exports",
+    "meaning": "Goods and services produced domestically and sold to customers in other countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Who is Rahul Arora? Vedanta Aluminium's new interim CFO has over 18 years of finance experience",
+  "summary": "Vedanta Aluminium appointed a new interim chief financial officer following the resignation of the previous executive. Simultaneously, the chief financial officer of Vedanta Oil and Gas stepped down to pursue external opportunities.",
+  "why": "CFO departures in major industrial groups can signal corporate restructuring or shifting management priorities.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/who-is-rahul-arora-vedanta-aluminiums-new-interim-cfo-has-over-18-years-of-finance-experience-11798524777153.html",
+  "date": "2026-12-29",
+  "time": 1798526858,
+  "weight": 1,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "CFO",
+    "meaning": "The senior executive responsible for managing the financial actions and risks of a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Exports withstand global trade turbulence in 2026; focus shifts to FTA gains, diversification in 2027",
+  "summary": "Indian exports remained resilient amid global trade challenges, with strategic focus shifting toward trade agreements and market diversification. Geopolitical conflicts and military strikes further complicated shipping logistics and costs for exporters.",
+  "why": "Global shipping disruptions and trade agreements directly impact the profitability of domestic export industries.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/exports-withstand-global-trade-turbulence-in-2026-focus-shifts-to-fta-gains-diversification-in-2027/article71867614.ece",
+  "date": "2026-12-29",
+  "time": 1798526815,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "FTA",
+    "meaning": "A treaty between countries to reduce or eliminate tariffs and trade barriers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "An Assembly siege: What triggered the protest by tribal groups in Chhattisgarh | Explained",
+  "summary": "Tribal groups staged protests outside the state assembly after official data indicated that nearly all local mineral mines had been transferred to private corporations. Activists raised concerns over resource allocation policies.",
+  "why": "Mineral concession policies and local protests affect mining operations and industrial raw material supplies.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/chhattisgarh/an-assembly-siege-what-triggered-the-protest-by-tribal-groups-in-chhattisgarh-explained/article71856334.ece",
+  "date": "2026-12-29",
+  "time": 1798526786,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Bauxite",
+    "meaning": "A rock primarily used as the world's main source of aluminum."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
+  "summary": "A brokerage forecasts earnings growth for the Nifty index and highlights ten recommended stocks across specific investment themes. Valuation multiples currently sit below their ten-year average.",
+  "why": "Brokerage stock picks and earnings forecasts guide retail and institutional investment strategies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
+  "date": "2026-12-29",
+  "time": 1798526711,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Forward earnings",
+    "meaning": "An estimate of a company's profit for future periods, used to calculate valuation multiples."
+   },
+   {
+    "term": "Financialisation",
+    "meaning": "The increasing role of financial markets and institutions in the economy."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Gold vs silver price prediction 2027: Which precious metal to buy for higher returns? Rate forecast by experts",
   "summary": "Experts predict that gold and silver prices will stay sideways to positive through 2027.",
   "why": "It helps investors evaluate precious metals for potential returns in their portfolios.",
@@ -174,6 +436,28 @@
   "check_figures": false
  },
  {
+  "headline": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
+  "summary": "Numerous Indian companies are projected to see pre-listing shareholder lock-in periods expire over the coming months. While eligibility allows for selling, it does not guarantee that shareholders will liquidate their holdings.",
+  "why": "Lock-in expirations can increase stock supply in the market and potentially lead to higher volatility.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
+  "date": "2026-12-29",
+  "time": 1798525136,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Lock-in expiry",
+    "meaning": "The end of a restricted period during which early investors and insiders are barred from selling their shares."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "What is the points-based system for road violations proposed by Nitin Gadkari? | Explained",
   "summary": "Nitin Gadkari proposed a points-based penalty system for road traffic violations.",
   "why": "Changes in national transport regulations and fine structures impact compliance requirements for commercial and private vehicle owners.",
@@ -248,6 +532,32 @@
   "sector": "IT & Technology",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Alphabet Stock: Why Google parent shares are under pressure",
+  "summary": "Alphabet shares experienced downward pressure as investors scrutinized high capital expenditures on artificial intelligence relative to returns. Additional headwinds included pending export restrictions on AI chips and general year-end profit-taking.",
+  "why": "Big tech spending trends and regulatory chip curbs dictate sentiment across global equity markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms",
+  "date": "2026-12-29",
+  "time": 1798524312,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Capital expenditure",
+    "meaning": "Funds used by a company to acquire or upgrade physical assets such as equipment and facilities."
+   },
+   {
+    "term": "Free cash flow",
+    "meaning": "Cash generated by a company after accounting for cash outflows to support operations and maintain capital assets."
+   }
+  ],
   "check_figures": false
  },
  {
