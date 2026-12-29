@@ -1,5 +1,116 @@
 [
  {
+  "headline": "Telangana government to restore State museum with ₹27 crore",
+  "summary": "The government of Telangana has allocated 27 crore rupees to renovate the State museum.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-government-to-restore-state-museum-with-27-crore/article71869954.ece",
+  "date": "2026-12-29",
+  "time": 1798563733,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "U.S. attack on Cuba may have indirect impact on India, say analysts",
+  "summary": "Analysts suggest that military actions by the United States against Cuba could have secondary effects on India.",
+  "why": "Global geopolitical tensions can create indirect economic repercussions for emerging economies like India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/us-attack-on-cuba-may-have-indirect-impact-on-india-say-analysts/article71869876.ece",
+  "date": "2026-12-29",
+  "time": 1798563539,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "LTCG tax collections jump nearly 10-fold to ₹1.81 trillion in FY26: Government data",
+  "summary": "Collections from the tax on long-term capital gains grew substantially to 1.81 trillion rupees during the 2026 financial year due to higher retail participation and tax revisions.",
+  "why": "It shows substantial government revenue growth from equity markets driven by increased retail investor activity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/ltcg-tax-collections-jump-nearly-10-fold-to-rs-1-81-trillion-in-fy26-government-data-11798561642524.html",
+  "date": "2026-12-29",
+  "time": 1798563357,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "LTCG tax",
+    "meaning": "A tax levied on the profit made from selling an investment held for a longer period."
+   },
+   {
+    "term": "STCG",
+    "meaning": "Tax applied to profits earned from selling investments that were held for a short duration."
+   }
+  ],
+  "check_figures": true
+ },
+ {
+  "headline": "Reliance's new strategy leader has 21 years of Army experience: Who is Colonel Ashutosh Sharma?",
+  "summary": "Colonel Ashutosh Sharma, having two decades of military experience, has been appointed to lead strategy at Reliance.",
+  "why": "It highlights corporate hiring trends bringing military leadership into major conglomerates for strategic execution.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/reliances-new-strategy-leader-has-21-years-of-army-experience-who-is-colonel-ashutosh-sharma-11798554896853.html",
+  "date": "2026-12-29",
+  "time": 1798562825,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
+  "summary": "A parliamentary committee noted that state governments are primarily responsible for tracking and acting against illegal mining, which saw tens of thousands of detected cases in fiscal 2025-26.",
+  "why": "Regulatory enforcement in the mining sector impacts state revenues and industrial raw material supplies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
+  "date": "2026-12-29",
+  "time": 1798562555,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Private defence is a right, revenge is not, Supreme Court on ‘encounter’ deaths",
+  "summary": "The Supreme Court stated that individuals have a right to private defense but not revenge, referencing past inquiry reports into extrajudicial police killings.",
+  "why": "Judicial pronouncements on rule of law and police accountability affect the country's governance framework.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/private-defence-is-a-right-revenge-is-not-supreme-court-on-encounter-deaths/article71869661.ece",
+  "date": "2026-12-29",
+  "time": 1798562525,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Sugar stock limits relaxed until March 31, 2027",
   "summary": "The Department relaxed the sugar stockholding limit for bulk consumers to 30 days, provided the extra stock comes entirely from imported sugar.",
   "why": "Relaxing limits with import conditions helps manage domestic availability and balance international trade in agricultural commodities.",
@@ -13331,127 +13442,6 @@
     "meaning": "Businesses that sell and send goods and services to other countries."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "All about fixed income laddering",
-  "summary": "Fixed income laddering is a strategy that helps investors manage cash flow needs and interest rate risks across different time horizons.",
-  "why": "It is a practical portfolio management technique for balancing steady returns with cash liquidity.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/all-about-fixed-income-laddering/article71861347.ece",
-  "date": "2026-12-27",
-  "time": 1798392147,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "fixed income",
-    "meaning": "Investments like bonds that pay a set amount of interest or dividend until maturity."
-   },
-   {
-    "term": "laddering",
-    "meaning": "Buying bonds with different maturity dates to spread out reinvestment risk and maintain liquidity."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Chasing the ghost price trap",
-  "summary": "The article discusses the psychological pricing trap where people rely heavily on an initial reference number, affecting both everyday purchases and share prices.",
-  "why": "It highlights how cognitive biases can lead to poor financial decision-making in the markets.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/chasing-the-ghost-price-trap/article71861334.ece",
-  "date": "2026-12-27",
-  "time": 1798392134,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "price trap",
-    "meaning": "A situation where buyers are psychologically manipulated into paying more or making poor financial decisions based on a misleading initial price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Congress seeks withdrawal of L-G nominated members for Ladakh hill councils",
-  "summary": "The Congress party wants the Lieutenant Governor of Ladakh to remove his nominated members from the local hill councils. They claim this action undermines the democratic process.",
-  "why": "It reflects ongoing regional governance disputes in a sensitive border union territory.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/ladakh/congress-seeks-withdrawal-of-l-g-nominated-members-for-ladakh-hill-councils/article71862681.ece",
-  "date": "2026-12-27",
-  "time": 1798391812,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "At least 549 people killed in 1,740 terrorism-related incidents in Pakistan's Khyber Pakhtunkhwa in 2026",
-  "summary": "Police reports show that violent incidents in Pakistan's Khyber Pakhtunkhwa region resulted in numerous casualties over the year. Authorities also confiscated large quantities of weapons and explosives during this period.",
-  "why": "High levels of regional violence and instability impact cross-border security and geopolitical risk.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/at-least-549-people-killed-in-1740-terrorism-related-incidents-in-pakistans-khyber-pakhtunkhwa-in-2026/article71862809.ece",
-  "date": "2026-12-27",
-  "time": 1798391188,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Conversions and reservation | Explained",
-  "summary": "The Madras High Court ruled that reservations for certain Christian communities must be supported by evidence of social backwardness.",
-  "why": "Judicial rulings on reservations impact public policy, employment criteria, and educational admissions framework.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/conversions-and-reservation-explained/article71861866.ece",
-  "date": "2026-12-27",
-  "time": 1798390737,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Reservation",
-    "meaning": "A system of affirmative action in India that provides representation in education and jobs for historically disadvantaged groups."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Congress says govt forcing tribals to give up rights in Nicobar and Chhattisgarh",
-  "summary": "The Congress party alleges that the government is pressuring tribal populations to surrender their land rights for projects in Nicobar and Chhattisgarh. An opposition leader has demanded the release of a high-powered committee report regarding the Nicobar development.",
-  "why": "Land acquisition and tribal rights controversies often delay major infrastructure projects and affect public policy.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/congress-says-govt-forcing-tribals-to-give-up-rights-in-nicobar-and-chhattisgarh/article71862495.ece",
-  "date": "2026-12-27",
-  "time": 1798390605,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
