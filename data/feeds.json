@@ -1,5 +1,101 @@
 [
  {
+  "headline": "Hog futures sag on larger-than-expected US supplies",
+  "summary": "Prices of pork livestock contracts fell in the United States because available inventory turned out to be higher than anticipated.",
+  "why": "It reflects commodity price trends and agricultural supply dynamics in international markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/hog-futures-sag-on-larger-than-expected-us-supplies-11798504669998.html",
+  "date": "2026-12-29",
+  "time": 1798504669,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Futures",
+    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold inches higher as investors await Fed minutes for rate clues",
+  "summary": "Bullion prices increased slightly as market participants awaited the release of central bank meeting notes for indications regarding future borrowing costs.",
+  "why": "Global interest rate expectations directly influence capital flows and asset prices worldwide, including in India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/gold-inches-higher-as-investors-await-fed-minutes-for-rate-clues-11798504488032.html",
+  "date": "2026-12-29",
+  "time": 1798504487,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Fed minutes",
+    "meaning": "Detailed records of the US Federal Reserve's policy meetings that provide clues about future interest rate decisions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Year of layoffs, stagnant pay for Keralam’s salaried class",
+  "summary": "Salaried employees in Kerala faced job cuts and unchanged salaries over the past year, with retaining employment proving difficult in the technology industry.",
+  "why": "Employment and wage trends in key sectors impact consumer spending and broader economic growth.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/year-of-layoffs-stagnant-pay-for-keralams-salaried-class/article71865905.ece",
+  "date": "2026-12-29",
+  "time": 1798504253,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Layoffs",
+    "meaning": "The termination of employees by a company, usually for economic reasons rather than poor performance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "More Retail turns to quick commerce for growth, delays IPO plans",
+  "summary": "A supermarket chain backed by Amazon decided to postpone its stock market listing in order to focus on growing its rapid delivery services.",
+  "why": "Shifts in public listing plans affect primary market activity and investor participation in retail sector growth.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/more-retail-turns-to-quick-commerce-for-growth-11798451862274.html",
+  "date": "2026-12-29",
+  "time": 1798504212,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "IPO",
+   "company": "More Retail",
+   "detail": ""
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "Initial Public Offering, the process by which a private company offers its shares to the public for the first time."
+   },
+   {
+    "term": "Quick commerce",
+    "meaning": "A retail model focused on extremely fast delivery of goods, typically within minutes."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Korea’s World-Beating Stock Rally Turns Into AI Cautionary Tale",
   "summary": "South Korean shares experienced extreme price swings after a massive surge driven by artificial intelligence. The high volatility creates a difficult outlook for the upcoming year.",
   "why": "It serves as a warning for global tech investors about the risks of sudden trends in artificial intelligence stocks.",
@@ -345,6 +441,28 @@
    {
     "term": "missile",
     "meaning": "A self-propelled weapon system designed to deliver an explosive warhead."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "A year when rising living costs hit Keralam’s working class hard",
+  "summary": "Working-class households in Kerala experienced severe financial strain due to escalating prices for everyday goods throughout the year.",
+  "why": "Widespread inflation erodes household savings and affects domestic consumption patterns.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/a-year-when-rising-living-costs-hit-keralams-working-class-hard/article71865639.ece",
+  "date": "2026-12-28",
+  "time": 1798482104,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cost-of-living crisis",
+    "meaning": "A situation where the cost of basic necessities rises much faster than personal incomes."
    }
   ],
   "check_figures": false
