@@ -1,5 +1,179 @@
 [
  {
+  "headline": "Emami shares rally 9% on heavy volumes, hit a four-week high; what's driving the FMCG stock higher?",
+  "summary": "Shares of FMCG firm Emami climbed around 9% to touch a four-week peak on strong trading activity, even though there was no obvious fundamental catalyst.",
+  "why": "Significant price jumps accompanied by heavy volume can signal strong institutional interest or speculative shifts in consumer goods stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/emami-shares-rally-9-on-heavy-volumes-hit-a-four-week-high-whats-driving-the-fmcg-stock-higher-11798532632419.html",
+  "date": "2026-12-29",
+  "time": 1798536979,
+  "weight": 1,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "volumes",
+    "meaning": "The total number of shares bought and sold for a given security during a specific period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Result of Yield/Price Based Auction of State Government Securities",
+  "summary": "The Reserve Bank of India has announced the results for its yield and price-based auction of state government securities.",
+  "why": "State government bond auctions reveal borrowing costs for states and set baseline yields for regional government debt.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64273",
+  "date": "2026-12-29",
+  "time": 1798536900,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "auction",
+    "meaning": "A public sale system where financial assets are sold to the bidders offering the best price or yield."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Remunerative prices push up turmeric acreage in Erode despite water shortage",
+  "summary": "Favourable crop prices have encouraged farmers in Erode to plant more turmeric, compensating for higher labour, fertiliser, and irrigation costs.",
+  "why": "Strong market prices can motivate agricultural production despite input inflation and water constraints, impacting future commodity supplies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/remunerative-prices-push-up-turmeric-acreage-in-erode-despite-water-shortage/article71868097.ece",
+  "date": "2026-12-29",
+  "time": 1798536658,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "profit margins",
+    "meaning": "The percentage of revenue that remains as profit after deducting all production and operating costs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian sailor killed in attack on commercial vessel in Strait of Hormuz",
+  "summary": "An attack on a commercial vessel in the Strait of Hormuz resulted in the death of an Indian seafarer, while 16 other Indian crew members survived safely.",
+  "why": "Attacks in vital trade corridors like the Strait of Hormuz threaten global trade flows, spike shipping insurance, and impact energy transit.",
+  "category": "World News",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/news/indian-sailor-killed-in-attack-on-commercial-vessel-in-strait-of-hormuz/article71868137.ece",
+  "date": "2026-12-29",
+  "time": 1798536320,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "BSE to levy 15% additional margin on select equity derivatives from January 1",
+  "summary": "BSE Clearing announced an extra 15% margin on equity derivatives where the top 10 clients control more than 20% of the market-wide position limit.",
+  "why": "Targeting concentrated holdings with higher margins reduces systemic settlement risks from large single-client defaults.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/bse-to-levy-15-additional-margin-on-select-equity-derivatives-from-january-1/article71868173.ece",
+  "date": "2026-12-29",
+  "time": 1798536159,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "equity derivatives",
+    "meaning": "Financial contracts whose value is derived from the price movement of an underlying company's shares."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tamil Nadu CM Vijay inaugurates projects worth ₹418.64 crore in Tirunelveli district",
+  "summary": "Tamil Nadu's Chief Minister launched developmental projects valued at ₹418.64 crore and laid foundation stones for 44 upcoming works in Tirunelveli.",
+  "why": "Government capital spending on local infrastructure supports regional commercial activity and generates construction demand.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-projects-worth-41864-crore-in-tirunelveli-district/article71867887.ece",
+  "date": "2026-12-29",
+  "time": 1798536133,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "F&O trading: BSE to charge 15% additional exposure margin on 22 futures and options stocks from January 1 | List",
+  "summary": "BSE Clearing Limited will impose an additional 15% exposure margin on 22 derivative contracts starting from January 1, 2027.",
+  "why": "Higher margin requirements elevate the capital required to trade derivatives, helping curb speculative excess and reduce clearing risk.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/fo-trading-bse-to-charge-15-additional-exposure-margin-on-22-futures-and-options-stocks-from-january-1-list-11798535162376.html",
+  "date": "2026-12-29",
+  "time": 1798535820,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "exposure margin",
+    "meaning": "An extra cash or collateral buffer demanded by exchanges to protect against unexpected adverse price swings."
+   },
+   {
+    "term": "futures and options",
+    "meaning": "Derivative contracts where buyers and sellers trade the right or obligation to buy or sell an asset at a set price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Industrial growth to remain weak in coming months; India's FY27 GDP growth seen at 7.3%: Crisil",
+  "summary": "Rating agency Crisil projected India's FY27 GDP growth at 7.3%, warning that elevated interest rates, inflation, and muted rural demand will slow industrial activity.",
+  "why": "Industrial momentum directly impacts corporate profitability, loan expansion, and the broader macroeconomic growth trajectory.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/industrial-growth-to-remain-weak-in-coming-months-indias-fy27-gdp-growth-seen-at-73-crisil/article71868025.ece",
+  "date": "2026-12-29",
+  "time": 1798535511,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "GDP growth",
+    "meaning": "The annual percentage increase in the total value of all finished goods and services produced by an economy."
+   },
+   {
+    "term": "inflation",
+    "meaning": "The general increase in prices over time, leading to a loss of purchasing power for currency."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Bonus shares, stock split: Up 180% in 2026! Multibagger stock hits new high rising 10% after announcement of record date",
   "summary": "A stock's price surged significantly following the announcement of a record date for bonus shares and a stock split.",
   "why": "Corporate actions like bonus shares and splits affect share liquidity and retail investor participation.",
@@ -12979,40 +13153,6 @@
   "url": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
   "date": "2026-12-27",
   "time": 1798311253,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "American couple held in Jaipur for shooting ‘sexually-explicit’ videos of children, ‘circulating’ those online",
-  "summary": "An American couple was arrested in Jaipur for allegedly shooting and circulating explicit videos of children online. They were living in a rented accommodation at the time of their arrest.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/american-couple-held-in-jaipur-for-shooting-sexually-explicit-videos-of-children-circulating-those-online/article71860213.ece",
-  "date": "2026-12-27",
-  "time": 1798310732,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Newborn among 22 stranded persons rescued in J&K's Udhampur",
-  "summary": "Rescue personnel safely evacuated several stranded persons, including a newborn, from a hazard zone in Jammu and Kashmir. All rescued individuals were shifted to a safe location.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/newborn-among-22-stranded-persons-rescued-in-jks-udhampur/article71860185.ece",
-  "date": "2026-12-27",
-  "time": 1798310309,
   "weight": 1,
   "sector": "None",
   "action": null,
