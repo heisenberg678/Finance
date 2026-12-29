@@ -1,5 +1,191 @@
 [
  {
+  "headline": "Telangana’s new road safety bureau likely to be operational in two months",
+  "summary": "Telangana is launching a new road safety bureau to handle traffic management and accident prevention across state highways.",
+  "why": "It affects regional transport infrastructure and public administration.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/telanganas-new-road-safety-bureau-likely-to-be-operational-in-two-months/article71868235.ece",
+  "date": "2026-12-29",
+  "time": 1798547773,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Telangana EVs | Govt extends 100% tax exemption for electric vehicles till end of 2027",
+  "summary": "Telangana extended its full tax exemption for electric vehicles until the end of 2027.",
+  "why": "It encourages EV adoption and impacts the regional automobile market.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-evs-govt-extends-100-tax-exemption-for-electric-vehicles-till-end-of-2027/article71868701.ece",
+  "date": "2026-12-29",
+  "time": 1798547761,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tax exemption",
+    "meaning": "Freedom from the obligation to pay a specific tax imposed by the government."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tobacco farmers split over role of FDI curbs in price fall in Andhra Pradesh",
+  "summary": "Tobacco farmers in Andhra Pradesh are divided on whether foreign direct investment curbs or oversupply caused falling prices.",
+  "why": "It highlights policy impacts on agricultural commodity prices and farmer incomes.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/tobacco-farmers-split-over-role-of-fdi-curbs-in-price-fall-in-andhra-pradesh/article71868397.ece",
+  "date": "2026-12-29",
+  "time": 1798546877,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Foreign Direct Investment",
+    "meaning": "An investment made by a company or individual in one country in business interests in another country."
+   },
+   {
+    "term": "Oversupply",
+    "meaning": "A situation in which the supply of a commodity exceeds the demand for it."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India gold rate forecast 2027: After 33% correction from peak, is a rebound on the cards next year? Experts weigh in",
+  "summary": "Gold prices dropped by a third from their peak, while some experts project a potential rebound in the coming year.",
+  "why": "It provides insight into gold market trends and future investment expectations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/commodities/india-gold-rate-forecast-2027-after-33-correction-from-peak-is-gold-set-for-a-rebound-next-year-experts-weigh-in-11798544945172.html",
+  "date": "2026-12-29",
+  "time": 1798546663,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Correction",
+    "meaning": "A drop of 10% or more in the price of an asset from its recent peak."
+   },
+   {
+    "term": "Upside",
+    "meaning": "The potential amount by which the price of an asset can increase."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month",
+  "summary": "Several prominent stocks hit fresh 52-week lows amid a broader market downturn.",
+  "why": "It highlights declining sentiment in major listed equities during market corrections.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-4-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137140162.cms",
+  "date": "2026-12-29",
+  "time": 1798546541,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "52-week low",
+    "meaning": "The lowest price at which a stock has traded over the past year."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "360 ONE WAM, Divis Lab, KFin Tech shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
+  "summary": "Indian benchmark indices fell as geopolitical tensions in the Middle East drove up global crude oil prices.",
+  "why": "Rising crude prices negatively impact India's import costs and stock market sentiment.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/360-one-wam-divis-lab-kfin-tech-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11798544773774.html",
+  "date": "2026-12-29",
+  "time": 1798546440,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Benchmark indices",
+    "meaning": "Standard indexes like Nifty 50 and Sensex used to measure the overall performance of the stock market."
+   },
+   {
+    "term": "Brent crude",
+    "meaning": "A major trading classification of sweet light crude oil that serves as a benchmark price for purchases worldwide."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ojanvu unveils cloud-accessible, room-temperature quantum computer, seeks $2 million funding",
+  "summary": "A quantum computing startup unveiled its cloud-accessible system and is seeking capital funding.",
+  "why": "It showcases early-stage funding and technological advancements in deep tech.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/ojanvu-unveils-cloud-accessible-room-temperature-quantum-computer-seeks-2-million-funding/article71868521.ece",
+  "date": "2026-12-29",
+  "time": 1798546204,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Fund raise",
+   "company": "Ojanvu",
+   "detail": "Seeking $2 million funding"
+  },
+  "terms": [
+   {
+    "term": "Startup",
+    "meaning": "A newly emerged business enterprise designed to grow rapidly."
+   },
+   {
+    "term": "Quantum computer",
+    "meaning": "An advanced type of computer that uses quantum mechanics principles to solve complex problems faster."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Nandyal MP Byreddy Shabari raises plight of Banganapalli mango farmers in Lok Sabha",
+  "summary": "An MP raised the concerns of mango farmers in Lok Sabha, and a Union Minister stated he would take up the proposal with relevant departments.",
+  "why": "It points to parliamentary attention on agricultural trade and support.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-mp-byreddy-shabari-raises-plight-of-banganapalli-mango-farmers-in-lok-sabha/article71868584.ece",
+  "date": "2026-12-29",
+  "time": 1798546123,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Tata Group's 2026 roller coaster: ₹3 lakh crore market-cap loss, TCS selloff and 10 defining events | Experts decode",
   "summary": "Tata Group lost a massive amount in combined market value over the year, driven largely by a sharp drop in its IT services firm due to tech spending trends and artificial intelligence fears. Meanwhile, the conglomerate continued funding new ventures in advanced manufacturing and technology sectors.",
   "why": "Changes in the valuation of a major corporate house significantly impact broader stock market indices and investor sentiment.",
@@ -10955,6 +11141,83 @@
   "check_figures": false
  },
  {
+  "headline": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 930",
+  "summary": "SEBI issued a recovery certificate and general remittance advice against a defaulter for market manipulation using social media in a company's shares.",
+  "why": "It shows regulatory enforcement against stock manipulation involving social media.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-amesh-surajlal-jaiswal-pan-afzpj0067q-defaulter-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-_106526.html",
+  "date": "2026-12-28",
+  "time": 1798396200,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Recovery Certificate",
+    "meaning": "An official document issued to recover money owed to a regulatory authority or court."
+   },
+   {
+    "term": "Scrip",
+    "meaning": "A term commonly used in the stock market to refer to a company's shares or certificates."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "General Remittance Advice against: M.L. Nagda (PAN: AAOPN7420K), A.R.Shingewar (PAN: AABPS3329R) and Madangopal Murllidhar Mundhra (PAN: AKBPM2697N), jointly & severally, [Defaulters], in the matter of Liberty Phosphate ",
+  "summary": "SEBI issued recovery certificates and remittance advice against multiple defaulters in the matter of a specific company.",
+  "why": "It demonstrates regulatory recovery actions against individuals or entities.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-m-l-nagda-pan-aaopn7420k-a-r-shingewar-pan-aabps3329r-and-madangopal-murllidhar-mundhra-pan-akbpm2697n-jointly-and-severally-defaulters-in-the-matter-o-_106524.html",
+  "date": "2026-12-28",
+  "time": 1798396200,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "General Remittance Advice against: Phool Chand Bisay (PAN: AIQPB4211L), Vinayak Homes and Real Estate (PAN: AADCV4004B), Jitendra Bisay (PAN: AFZPB2659A) and Yogendra Bisay (PAN: AFQPB2353A), jointly & severally, [Defaul",
+  "summary": "SEBI issued recovery certificates and general remittance advice against multiple parties linked to a real estate entity.",
+  "why": "It reflects regulatory penalties and recovery mechanisms in the real estate sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-phool-chand-bisay-pan-aiqpb4211l-vinayak-homes-and-real-estate-pan-aadcv4004b-jitendra-bisay-pan-afzpb2659a-and-yogendra-bisay-pan-afqpb2353a-jointly-_106522.html",
+  "date": "2026-12-28",
+  "time": 1798396200,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "General Remittance Advice against: Active Rural Development India Limited (PAN: AAJCA8863D), Dilip Kumar Diwakar (PAN: ABGPD2004E), Polanki Umashankar Rao (PAN: ATYPR9064L), Ganesh Kumar Singh (PAN: BMSPS6948C) and Vanda",
+  "summary": "SEBI issued recovery certificates and remittance advice against a rural development company and several individuals.",
+  "why": "It highlights regulatory actions against non-compliant entities.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-active-rural-development-india-limited-pan-aajca8863d-dilip-kumar-diwakar-pan-abgpd2004e-polanki-umashankar-rao-pan-atypr9064l-ganesh-kumar-singh-pan-b-_106518.html",
+  "date": "2026-12-28",
+  "time": 1798396200,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "DPRs being prepared for four elevated corridors in Chennai: Gadkari",
   "summary": "Detailed project reports are currently being made for four new elevated roads in Chennai.",
   "why": "Infrastructure development boosts construction activity and improves regional transport efficiency.",
@@ -13132,230 +13395,6 @@
     "meaning": "An international treaty between countries to reduce or eliminate tariffs and trade barriers."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026?",
-  "summary": "Foreign portfolio investors turned cautious following US rate concerns and strong dollar pressures after record buying in November.",
-  "why": "Foreign capital flows heavily influence the direction of domestic equity markets and the rupee.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html",
-  "date": "2026-12-27",
-  "time": 1798357121,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "FPIs",
-    "meaning": "Investors who deposit funds in a foreign country and buy assets such as stocks or bonds."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "2026 has been full of achievements for India: PM Modi in 'Mann Ki Baat'",
-  "summary": "The Prime Minister stated that India's total exports reached $860 billion during the year.",
-  "why": "Export figures are key indicators of a country's global trade performance and economic output.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/pm-modi-mann-ki-baat-december-26-2026/article71861491.ece",
-  "date": "2026-12-27",
-  "time": 1798356334,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Exports",
-    "meaning": "Goods and services produced in one country and sold to buyers in another country."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bank of Maharashtra cyber fraud: Couple arrested in Pune; cash, bank cards seized in raids",
-  "summary": "A couple was arrested in connection with a cyber fraud case involving a major bank.",
-  "why": "Highlights cybersecurity risks and financial fraud within the banking sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids/article71861467.ece",
-  "date": "2026-12-27",
-  "time": 1798354933,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "FPIs pull out over ₹1 lakh crore from Indian equities in 2026",
-  "summary": "Foreign portfolio investors pulled out substantial amounts from Indian equities over the course of the year.",
-  "why": "Massive foreign capital outflows exert downward pressure on domestic stock valuations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/fpis-pull-out-over-1-lakh-crore-from-indian-equities-in-2026/article71861423.ece",
-  "date": "2026-12-27",
-  "time": 1798352922,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Oil prices, trading activity of foreign investors, IIP data to drive markets this week: Analysts",
-  "summary": "Traders will track macroeconomic indicators, oil prices, and foreign investor activity as markets prepare for the new year.",
-  "why": "Identifies key drivers that dictate near-term stock market direction and volatility.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/oil-prices-trading-activity-of-foreign-investors-iip-data-to-drive-markets-this-week-analysts/article71861365.ece",
-  "date": "2026-12-27",
-  "time": 1798352287,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "India's oil and gas sector: 2027 outlook - from crisis management to strategic resilience",
-  "summary": "Geopolitical risks will continue to impact crude procurement and refining economics within India's oil and gas sector.",
-  "why": "Crude oil prices and refining margins directly affect national inflation and corporate profitability.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/commodities/indias-oil-and-gas-sector-2027-outlook-from-crisis-management-to-strategic-resilience/article71861409.ece",
-  "date": "2026-12-27",
-  "time": 1798352139,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts",
-  "summary": "Experts project gold prices to recover following central bank buying and potential interest rate adjustments.",
-  "why": "Informs investors and commodity traders about potential shifts in precious metal valuations.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece",
-  "date": "2026-12-27",
-  "time": 1798351870,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
-  "summary": "A list of ten high dividend-yielding stocks including Coal India and REC has been highlighted for investors to watch.",
-  "why": "Helps income-focused investors identify companies with steady payout histories.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html",
-  "date": "2026-12-27",
-  "time": 1798351311,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Dividend yield",
-    "meaning": "A financial ratio that shows how much a company pays out in dividends each year relative to its stock price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Delhi High Court and the ordinary citizen: Rulings that shaped everyday lives in 2026",
-  "summary": "The Delhi High Court addressed accessibility issues for visually impaired users on a ride-hailing platform.",
-  "why": "Judicial rulings on digital accessibility affect tech platforms operating in India.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/Delhi/the-high-court-and-the-ordinary-citizen-rulings-that-shaped-everyday-lives-in-2026/article71859014.ece",
-  "date": "2026-12-27",
-  "time": 1798350839,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: report",
-  "summary": "Several major technology companies received the highest number of H-1B visa approvals.",
-  "why": "Demonstrates the reliance of top IT firms on foreign skilled labor in international markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report/article71861311.ece",
-  "date": "2026-12-27",
-  "time": 1798350517,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Cement makers ramp up capacity as slower growth, fuel costs squeeze margins",
-  "summary": "Cement manufacturers are expanding production capacity despite margin pressures caused by rising fuel costs and slower volume growth.",
-  "why": "Indicates supply-demand dynamics and profitability trends within the construction and infrastructure sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/cement-makers-ramp-up-capacity-as-slower-growth-fuel-costs-squeeze-margins/article71861341.ece",
-  "date": "2026-12-27",
-  "time": 1798348908,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Margins",
-    "meaning": "The percentage by which revenue exceeds the costs associated with producing goods."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Pondicherry University to launch five online degrees in January 2027",
-  "summary": "Pondicherry University announced the launch of new online degree programs.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/education/pondicherry-university-to-launch-five-online-degrees-in-january-2027/article71861315.ece",
-  "date": "2026-12-27",
-  "time": 1798348482,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
