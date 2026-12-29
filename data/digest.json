@@ -1,10 +1,22 @@
 {
  "date": "2026-12-30",
- "time": 1798569658,
+ "time": 1798580543,
  "themes": [
   {
-   "title": "US Treasury Yields Rise",
-   "text": "The yield on the United States 10-year Treasury note reached its highest point in almost a month. This happened following a weak demand for 7-year notes at an auction."
+   "title": "Global Markets and Currency Trends",
+   "text": "The United States 10-year Treasury note yield rose to its highest level in nearly a month following a lukewarm auction demand. Meanwhile, the US dollar reached a 22-month high as markets awaited upcoming Federal Reserve meeting minutes, and crude oil prices dipped below ninety dollars during quiet holiday trading."
+  },
+  {
+   "title": "Tax Regulation and Leadership Changes in India",
+   "text": "New reporting categories for reverse charge mechanisms have been introduced on the GST network, which raises compliance questions for businesses regarding tax credits. Additionally, the Indian government has appointed a new head for the central direct taxes administration board."
+  },
+  {
+   "title": "Corporate Legal and Security Incidents",
+   "text": "Investigative authorities filed charges against multiple individuals in a major cryptocurrency fraud scheme involving over 1.59 lakh Bitcoins. At the same time, Johnson and Johnson is proceeding with a multi-billion dollar talc settlement, and Google reported a data breach where a hacker stole source code for two artificial intelligence models."
+  },
+  {
+   "title": "Political and Regional Developments",
+   "text": "United States and Cuban diplomats sparred at the United Nations over recent airstrikes ahead of a Security Council meeting. In India, the Union Home Minister chaired a security review meeting on Manipur, and election officials directed agencies to monitor the illegal flow of money and goods during Punjab polls."
   }
  ]
 }

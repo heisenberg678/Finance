@@ -1,5 +1,27 @@
 [
  {
+  "headline": "Oil Dips Below $90 in Quiet Holiday Trading With Focus on Hormuz",
+  "summary": "Crude oil prices fell below ninety dollars due to slow holiday trading despite ongoing shipping attacks.",
+  "why": "Changes in oil prices directly impact global inflation and energy costs in India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/oil-dips-below-90-in-quiet-holiday-trading-with-focus-on-hormuz-11798579331271.html",
+  "date": "2026-12-30",
+  "time": 1798579330,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Strait of Hormuz",
+    "meaning": "A critical sea passage for global oil shipments connecting the Persian Gulf with the Gulf of Oman."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "CBI files chargesheets against 23 accused in Gain Bitcoin cases involving over 1.59 lakh Bitcoins",
   "summary": "Investigative authorities filed charges against multiple individuals regarding a major cryptocurrency fraud scheme.",
   "why": "It highlights regulatory and criminal risks in the digital currency sector.",
@@ -91,6 +113,36 @@
    {
     "term": "RCM",
     "meaning": "Reverse Charge Mechanism where the recipient of goods or services pays the tax directly instead of the supplier."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "J&J moves ahead with $5.5 billion talc settlement",
+  "summary": "Johnson and Johnson is proceeding with a major legal settlement regarding its talc products.",
+  "why": "Resolving massive liabilities removes a long-term financial risk for a major multinational company.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/jj-moves-ahead-with-55-billion-talc-settlement/article71870126.ece",
+  "date": "2026-12-30",
+  "time": 1798571104,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Johnson and Johnson",
+   "detail": "Amount: $5.5 billion"
+  },
+  "terms": [
+   {
+    "term": "settlement",
+    "meaning": "An official agreement that resolves a legal dispute without a full court trial."
+   },
+   {
+    "term": "bankruptcy",
+    "meaning": "A legal status of a company that cannot repay its debts to creditors."
    }
   ],
   "check_figures": false
@@ -13426,54 +13478,6 @@
    {
     "term": "frontier",
     "meaning": "The border between two countries."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bangladesh on edge amid unrest ahead of Hasina’s planned return",
-  "summary": "Violent protests and clashes erupted across Bangladesh, resulting in casualties among security personnel ahead of a planned political return.",
-  "why": "Civil unrest in a neighboring nation can affect cross-border trade and regional economic stability.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/bangladesh-on-edge-amid-unrest-ahead-of-hasinas-planned-return/article71863151.ece",
-  "date": "2026-12-28",
-  "time": 1798413619,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "unrest",
-    "meaning": "A state of disturbance and violent protest in public."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bangladesh sends fresh request for Hasina's extradition",
-  "summary": "The Bangladeshi government requested the handover of a political figure who announced plans to cross the border from India.",
-  "why": "Diplomatic tensions between neighbouring countries can influence international relations and trade policies.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/bangladesh-sends-fresh-request-for-hasinas-extradition/article71863146.ece",
-  "date": "2026-12-28",
-  "time": 1798413156,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "extradition",
-    "meaning": "The legal surrender of a fugitive to the jurisdiction of another country."
-   },
-   {
-    "term": "port",
-    "meaning": "A designated point of entry at a border for travelers and goods."
    }
   ],
   "check_figures": false
