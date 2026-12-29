@@ -1,5 +1,148 @@
 [
  {
+  "headline": "Multibagger auto ancillary stock rallies 620% in 3 years, Motilal Oswal sees another 25% upside - Do you own it? Outlook",
+  "summary": "Brokerage firm Motilal Oswal started coverage on Lumax Auto Technologies with a Buy rating and set a target price implying further gains.",
+  "why": "Analyst ratings can influence investor decisions and short-term stock price movements.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/multibagger-auto-ancillary-stock-rallies-620-in-3-years-motilal-oswal-sees-another-25-upside-do-you-own-it-target-11798529862211.html",
+  "date": "2026-12-29",
+  "time": 1798533052,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "upside",
+    "meaning": "The expected increase in the price of a stock."
+   },
+   {
+    "term": "target",
+    "meaning": "The predicted future price of a stock set by financial analysts."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Telangana makes it through 14 days without any Nipah cases; seventh & last positive test result on December 12",
+  "summary": "Telangana has gone two weeks without any new Nipah cases while active contacts remain under a twenty-one-day quarantine.",
+  "why": "Public health updates help monitor disease outbreaks and potential regional economic disruptions.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-makes-it-through-14-days-without-any-nipah-cases-seventh-last-positive-test-result-on-december-12/article71867954.ece",
+  "date": "2026-12-29",
+  "time": 1798532898,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "quarantine",
+    "meaning": "Isolating people who may have been exposed to a disease to prevent its spread."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Truck crash kills at least 41 in Nigeria",
+  "summary": "A truck crash in Nigeria resulted in numerous fatalities after the driver reportedly lost control while speeding.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/truck-crash-kills-at-least-41-in-nigeria/article71868066.ece",
+  "date": "2026-12-29",
+  "time": 1798532831,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Assetz plans to file updated papers for ₹1,200-crore IPO in Jan 2027, eyes Q2FY27 listing",
+  "summary": "Real estate developer Assetz plans to submit updated papers for a public share offering in January 2027 and target a subsequent listing.",
+  "why": "It represents a significant private equity exit and fundraising event in the real estate sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/assetz-plans-to-file-updated-papers-for-1200-crore-ipo-in-jan-2027-eyes-q2fy27-listing/article71867993.ece",
+  "date": "2026-12-29",
+  "time": 1798532012,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "IPO",
+   "company": "Assetz",
+   "detail": "₹1,200-crore IPO in Jan 2027"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "When a private company sells shares to the public for the first time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock to buy: Timken India shares gain 9% in a year; Can the small-cap stock gain momentum? Expert view, target price",
+  "summary": "Timken India shares increased after a brokerage pointed to positive technical indicators and recent financial results.",
+  "why": "Brokerage recommendations often drive trading volume and retail investor interest in specific stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-to-buy-timken-india-shares-gain-9-in-a-year-can-the-small-cap-stock-gain-momentum-expert-view-target-price-11798530227836.html",
+  "date": "2026-12-29",
+  "time": 1798532006,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "stop-loss",
+    "meaning": "An order placed to sell a security when it reaches a certain price to limit losses."
+   },
+   {
+    "term": "small-cap",
+    "meaning": "A company with a relatively small total market capitalization."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cyient DLM shares have crashed over 35% in the past three trading sessions…lets understand why and what lies ahead.",
+  "summary": "Cyient DLM shares dropped significantly following a lowered business outlook caused by supply constraints and declining margins.",
+  "why": "Guidance disappointments can trigger sharp stock sell-offs and reassessments of company valuations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-have-crashed-over-35-in-the-past-three-trading-sessions-lets-understand-why-and-what-lies-ahead-11798531183202.html",
+  "date": "2026-12-29",
+  "time": 1798531879,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "guidance",
+    "meaning": "A company's forecast of its future revenues and earnings."
+   },
+   {
+    "term": "margin",
+    "meaning": "The percentage of revenue that remains as profit after deducting expenses."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "RVNL dividend 2026: Last chance to buy Railway shares for extra money; know record date, amount per share, payment date",
   "summary": "Rail Vikas Nigam announced a dividend of one rupee per share with December 31 set as the record date.",
   "why": "Investors tracking corporate payouts need to know the record date to ensure they qualify for the dividend.",
@@ -25,6 +168,28 @@
    {
     "term": "record date",
     "meaning": "The cutoff date established by a company to determine which shareholders are eligible to receive a declared dividend."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre's natural farming push gathers pace across states",
+  "summary": "The central government is expanding natural farming initiatives across states to help reduce high fertilizer subsidy burdens.",
+  "why": "Changes in fertilizer subsidies directly impact government fiscal deficits and agricultural input costs.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/india-natural-farming-mission-andhra-pradesh-maharashtra-rajasthan-11798517985508.html",
+  "date": "2026-12-29",
+  "time": 1798531790,
+  "weight": 3,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "subsidy",
+    "meaning": "Financial support given by the government to help lower the cost of essential goods."
    }
   ],
   "check_figures": false
