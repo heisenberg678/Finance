@@ -1,5 +1,105 @@
 [
  {
+  "headline": "BSE vs NSE vs Groww vs Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks",
+  "summary": "Brokerage firm Motilal Oswal updated its earnings estimates and target prices for several major capital market companies.",
+  "why": "It gives investors professional guidance on the valuation and outlook of financial service stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html",
+  "date": "2026-12-29",
+  "time": 1798538063,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Target price",
+    "meaning": "An analyst's prediction of the future price of a stock."
+   },
+   {
+    "term": "Brokerage",
+    "meaning": "A firm that charges a fee to execute buy and sell orders for investors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "MSMEs lifeline of Indian economy: Karnataka Governor Sudha Yadav",
+  "summary": "A state governor stated that micro, small, and medium enterprises are vital to the economy and emphasized adopting modern technology.",
+  "why": "It highlights government and institutional support for small businesses driving employment and economic output.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/msmes-lifeline-of-indian-economy-karnataka-governor-sudha-yadav/article71866268.ece",
+  "date": "2026-12-29",
+  "time": 1798538044,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "MSME",
+    "meaning": "Micro, Small and Medium Enterprises forming the backbone of the industrial sector."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "HUDCO share price jumps 7%, still down 32% in 2026: Relief rally or fresh uptrend? Check support and resistance levels",
+  "summary": "HUDCO shares increased following a large loan for climate-resilient infrastructure and a funding commitment for urban redevelopment.",
+  "why": "Large infrastructure financing deals impact the stock valuation and growth outlook of development finance companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/hudco-share-price-jumps-7-still-down-32-in-2026-relief-rally-or-fresh-uptrend-check-support-and-resistance-levels-11798533667978.html",
+  "date": "2026-12-29",
+  "time": 1798537645,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Relief rally",
+    "meaning": "A brief recovery in stock prices after a long period of decline."
+   },
+   {
+    "term": "Support",
+    "meaning": "A price level where a falling stock tends to stop dropping because buying interest increases."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Small-cap pharma stock under ₹100 shows resilience against sharp sell-off in Indian stock market today; do you own?",
+  "summary": "Lord’s Mark Industries obtained certification that allows it to sell its surgical and wound care products in European markets.",
+  "why": "Regulatory approvals open up new international markets, potentially driving future revenue growth for small-cap companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/smallcap-pharma-stock-under-rs-100-shows-resilience-against-sharp-sell-off-in-indian-stock-market-today-do-you-own-11798535991082.html",
+  "date": "2026-12-29",
+  "time": 1798537404,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "Certification",
+    "meaning": "An official document proving that a product meets certain regulatory standards."
+   },
+   {
+    "term": "Small-cap",
+    "meaning": "A company with a relatively small total market capitalization."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Emami shares rally 9% on heavy volumes, hit a four-week high; what's driving the FMCG stock higher?",
   "summary": "Shares of FMCG firm Emami climbed around 9% to touch a four-week peak on strong trading activity, even though there was no obvious fundamental catalyst.",
   "why": "Significant price jumps accompanied by heavy volume can signal strong institutional interest or speculative shifts in consumer goods stocks.",
@@ -39,6 +139,32 @@
    {
     "term": "auction",
     "meaning": "A public sale system where financial assets are sold to the bidders offering the best price or yield."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Basmati export revenue seen rising 18-20% despite West Asia disruptions",
+  "summary": "India's basmati export revenue is expected to grow significantly despite regional transport disruptions, driven by higher realisations.",
+  "why": "Higher export revenues boost foreign exchange earnings and benefit agricultural commodity markets.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-basmati-rice-export-revenue-seen-rising-18-20-despite-west-asia-disruptions/articleshow/137134866.cms",
+  "date": "2026-12-29",
+  "time": 1798536727,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Realisation",
+    "meaning": "The actual amount of money a company receives from selling its goods."
+   },
+   {
+    "term": "Working-capital",
+    "meaning": "The money used to run day-to-day business operations."
    }
   ],
   "check_figures": false
@@ -13063,96 +13189,6 @@
   "url": "https://www.thehindu.com/news/national/kerala/a-year-into-its-tenure-udf-council-claims-gains-in-civic-services-financial-management/article71859046.ece",
   "date": "2026-12-27",
   "time": 1798314611,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Law extending protection to unauthorised structures in Delhi till December 31, 2030, gets Presidential assent",
-  "summary": "A law extending protection to unauthorized structures in a major city received presidential assent.",
-  "why": "Urban real estate regulations and legal protections impact property markets and urban planning.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/law-extending-protection-to-unauthorised-structures-in-delhi-till-december-31-2030-gets-presidential-assent/article71860229.ece",
-  "date": "2026-12-27",
-  "time": 1798313077,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Several Rajasthan Govt. websites remain inoperative for third day amid ransomware threat",
-  "summary": "Several government websites in Rajasthan remained non-functional due to a ransomware threat. System logs were shared with a national cybersecurity agency for analysis and security measures.",
-  "why": "Cybersecurity threats to government infrastructure highlight vulnerabilities in public digital systems.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
-  "date": "2026-12-27",
-  "time": 1798312034,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Ransomware",
-    "meaning": "A type of malicious software that blocks access to a computer system until a sum of money is paid."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "NIA again recovers large explosive materials in Lanjhi IED blast of 2021 in Jharkhand",
-  "summary": "The National Investigation Agency recovered large explosive materials related to a past IED blast in Jharkhand. The recovery was based on disclosures made by an accused person in custody.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/jharkhand/nia-again-recovers-large-explosive-materials-in-lanjhi-ied-blast-of-2021-in-jharkhand/article71859788.ece",
-  "date": "2026-12-27",
-  "time": 1798311917,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Congress, PDP demand opening of Zojila Tunnel for stranded civilians in Ladakh, Kashmir",
-  "summary": "Political parties demanded the immediate opening of the Zojila Tunnel to help stranded civilians and drivers in Kashmir and Ladakh. They urged transport ministries and the administration to facilitate safe passage.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/congress-pdp-demand-opening-of-zojila-tunnel-for-stranded-civilians-in-ladakh-kashmir/article71860126.ece",
-  "date": "2026-12-27",
-  "time": 1798311637,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30",
-  "summary": "A court allowed a jailed Member of Parliament to attend Parliament for three days. He remains in custody over specific allegations despite the end of his detention under a security act.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
-  "date": "2026-12-27",
-  "time": 1798311253,
   "weight": 1,
   "sector": "None",
   "action": null,
