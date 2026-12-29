@@ -1,22 +1,10 @@
 {
- "date": "2026-12-29",
- "time": 1798567916,
+ "date": "2026-12-30",
+ "time": 1798569658,
  "themes": [
   {
-   "title": "Indian Stock Markets and Bond Pressures",
-   "text": "Indian stock indices declined during derivatives expiry amid bank sell-offs, rising crude prices, and currency depreciation. Additionally, Indian government bonds declined as rising US Treasury yields and additional domestic spending plans exerted pressure on yields."
-  },
-  {
-   "title": "Corporate and Regulatory Developments in the Financial Sector",
-   "text": "Jio Financial Services received approval from the insurance regulator to start a general insurance business. Meanwhile, SEBI introduced stricter advertising rules for online bond platforms to warn investors that fixed returns are not guaranteed."
-  },
-  {
-   "title": "Macroeconomic Growth and Banking Resilience",
-   "text": "Reserve Bank of India data shows that households accounted for the majority of deposits while banks maintained resilience amid global uncertainties. Economists also predict India's economic expansion will stay strong in 2027, driven by capital spending and exports."
-  },
-  {
-   "title": "Cybersecurity and Digital Finance Risks",
-   "text": "A cybersecurity report revealed that organizations in the Indian financial sector experience thousands of weekly digital attacks. Following recent cybersecurity incidents, state-owned lenders were directed by the Ministry of Finance to strengthen digital security measures."
+   "title": "US Treasury Yields Rise",
+   "text": "The yield on the United States 10-year Treasury note reached its highest point in almost a month. This happened following a weak demand for 7-year notes at an auction."
   }
  ]
 }
