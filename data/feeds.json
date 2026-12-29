@@ -1,5 +1,265 @@
 [
  {
+  "headline": "Jio Financial gets Irdai nod to start general insurance business with Allianz",
+  "summary": "Jio Financial Services received approval from the insurance regulator to start a general insurance business. It formed a joint venture with Germany's Allianz.",
+  "why": "This allows a major financial player to enter the insurance sector, increasing competition and expanding its service offerings.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/jio-financial-gets-irdai-nod-to-start-general-insurance-business-with-allianz-11798554500103.html",
+  "date": "2026-12-29",
+  "time": 1798556912,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Jio Financial",
+   "detail": "50:50 joint venture partnership"
+  },
+  "terms": [
+   {
+    "term": "Underwriting",
+    "meaning": "The process by which an insurance company assesses risk and decides whether to provide coverage and at what cost."
+   },
+   {
+    "term": "Reinsurance",
+    "meaning": "Insurance that is purchased by an insurance company from other companies to manage risk."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "No compromise on road quality: Greater Bengaluru Development Minister Krishna Byre Gowda warns civic officials",
+  "summary": "A minister in Greater Bengaluru warned civic officials to maintain high road quality standards. He directed them to use proper bitumen content in all road works.",
+  "why": "Public infrastructure spending and quality control impact local economic development and urban management.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/bangalore/no-compromise-on-road-quality-greater-bengaluru-development-minister-krishna-byre-gowda-warns-civic-officials/article71869361.ece",
+  "date": "2026-12-29",
+  "time": 1798556876,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Atchannaidu seeks Centre’s support to shield horticulture from El Nino impact",
+  "summary": "An official sought central government support to protect horticulture from the El Nino impact and requested a research centre. He also sought GST relief for the aquaculture sector during a meeting with the Finance Minister.",
+  "why": "Policy interventions and tax reliefs in agriculture and allied sectors impact rural incomes and food supply chains.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/atchannaidu-seeks-centres-support-to-shield-horticulture-from-el-nino-impact/article71869024.ece",
+  "date": "2026-12-29",
+  "time": 1798556503,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Horticulture",
+    "meaning": "The branch of agriculture that deals with the art, science, technology, and business of growing plants."
+   },
+   {
+    "term": "Aquaculture",
+    "meaning": "The breeding, rearing, and harvesting of fish, shellfish, and aquatic plants."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SC, ST lists grew by over 200 communities since 2011 Census",
+  "summary": "Parliamentary bills passed since 2014 expanded the Scheduled Castes and Scheduled Tribes lists by adding numerous communities.",
+  "why": "Modifications to reservation lists influence social welfare policies, affirmative action, and public sector employment access.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/sc-st-lists-grew-by-over-200-communities-since-2011-census/article71869069.ece",
+  "date": "2026-12-29",
+  "time": 1798555986,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Scheduled Castes",
+    "meaning": "Official designations given to various groups of historically disadvantaged people in India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "GI Amendment Bill seeks to leverage FTAs, strengthen protection for Indian products",
+  "summary": "A proposed amendment bill aims to simplify overseas registration and strengthen enforcement for geographical indication products. It seeks to leverage free trade agreements to protect Indian products.",
+  "why": "Stronger protection for regional Indian goods can boost exports and safeguard traditional producer communities.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/gi-amendment-bill-seeks-to-leverage-ftas-strengthen-protection-for-indian-products/article71869495.ece",
+  "date": "2026-12-29",
+  "time": 1798555892,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "FTA",
+    "meaning": "A treaty between two or more countries to reduce or eliminate barriers to trade and investment."
+   },
+   {
+    "term": "Geographical Indication",
+    "meaning": "A sign used on products that have a specific geographical origin and possess qualities or a reputation due to that origin."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "One crore residential rooftop solar systems can generate 1,000 BU in 25 years",
+  "summary": "Data shows that a large number of residential rooftop solar systems can generate massive amounts of electricity over twenty-five years. Each properly maintained plant can generate four units per day per kilowatt-peak.",
+  "why": "Expanding rooftop solar capacity supports renewable energy adoption and decentralised power generation in the country.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/one-crore-residential-rooftop-solar-systems-can-generate-1000-bu-in-25-years/article71869446.ece",
+  "date": "2026-12-29",
+  "time": 1798555852,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Kilowatt-peak",
+    "meaning": "The nominal peak power of a solar panel system under standard test conditions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case?",
+  "summary": "A US court selected a Dutch fund as the lead plaintiff in a shareholder lawsuit against HDFC Bank and its CEO. The lawsuit alleges improper payments related to MSRDC.",
+  "why": "Legal disputes involving major banking institutions can affect investor confidence and share price volatility.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/hdfc-banks-alleged-msrdc-deal-under-us-scrutiny-dutch-fund-to-lead-investor-class-action-11798554173580.html",
+  "date": "2026-12-29",
+  "time": 1798555648,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Plaintiff",
+    "meaning": "A person or entity who brings a case against another in a court of law."
+   },
+   {
+    "term": "Lead Plaintiff",
+    "meaning": "The primary investor or party representing the class of plaintiffs in a class-action lawsuit."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Thrissur-Ponnani kole development plan set for major push; joint meeting to be convened",
+  "summary": "Authorities scheduled a joint meeting to push forward a development plan focused on the rejuvenation of agricultural paddy fields and water management.",
+  "why": "Agricultural infrastructure and water resource management projects affect regional crop yields and local farming economies.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/thrissur-ponnani-kole-development-plan-set-for-major-push-joint-meeting-to-be-convened/article71869349.ece",
+  "date": "2026-12-29",
+  "time": 1798555521,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "PE-backed IPO exits hit record 50 in 2026 as investors turn to public markets",
+  "summary": "Private equity backed IPO exits reached a record high as investors increasingly turned to public markets. Meanwhile, private equity and venture capital investments registered year-on-year growth.",
+  "why": "High levels of private equity exits via public markets indicate robust liquidity and strong investor appetite in the stock exchange.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/pe-backed-ipo-exits-hit-record-50-in-2026-as-investors-turn-to-public-markets/article71869123.ece",
+  "date": "2026-12-29",
+  "time": 1798555440,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Private Equity",
+    "meaning": "Investments made in private companies that are not publicly traded on a stock exchange."
+   },
+   {
+    "term": "IPO",
+    "meaning": "The process of offering shares of a private corporation to the public in a new stock issuance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Laxman Savadi cautions DCC banks against NPAs",
+  "summary": "A political leader cautioned district central cooperative banks to remain vigilant against rising bad loans.",
+  "why": "Controlling non-performing assets is crucial for maintaining the financial health and lending capacity of cooperative banks.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/laxman-savadi-cautions-dcc-banks-against-npas/article71869076.ece",
+  "date": "2026-12-29",
+  "time": 1798555351,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "NPAs",
+    "meaning": "Loans or advances that are in default or in arrears for a specified prolonged period."
+   },
+   {
+    "term": "Cooperative Banks",
+    "meaning": "Financial entities established on a cooperative basis for the benefit of their members."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Police declare Andhra Pradesh a Maoist-free State in 2026",
+  "summary": "Police declared Andhra Pradesh free of Maoists after neutralising insurgents and securing surrenders to meet a central government deadline.",
+  "why": "Internal security improvements reduce geopolitical risk and foster a stable environment for regional economic investments.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/police-declare-andhra-pradesh-a-maoist-free-state-in-2026/article71865782.ece",
+  "date": "2026-12-29",
+  "time": 1798555307,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Left Wing Extremism",
+    "meaning": "Insurgent movements adhering to Maoist or communist ideologies operating outside state control."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "14 out of 22 services sub-sectors log double-digit growth in October",
   "summary": "A majority of services sub-sectors recorded double-digit growth in October, with average year-on-year growth during April–October FY27 reaching 11.1 per cent.",
   "why": "Strong service sector performance indicates robust economic activity.",
@@ -99,6 +359,32 @@
    {
     "term": "Testbed",
     "meaning": "A platform configured for conducting rigorous experimentation and testing of new technologies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed",
+  "summary": "SEBI introduced stricter advertising rules for online bond platforms to warn investors that fixed returns are not guaranteed. Advertisements must carry risk warnings and display issuer and yield details.",
+  "why": "This regulation protects retail investors from misleading marketing regarding fixed income debt products.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms",
+  "date": "2026-12-29",
+  "time": 1798554682,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Yield",
+    "meaning": "The earnings generated on an investment over a particular period, expressed as a percentage."
+   },
+   {
+    "term": "Credit Rating",
+    "meaning": "An evaluation of the credit risk of a prospective debtor, predicting their ability to pay back debt."
    }
   ],
   "check_figures": false
@@ -13155,258 +13441,6 @@
    {
     "term": "enriched uranium",
     "meaning": "A type of uranium that is processed to be used in nuclear reactors or weapons."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Schengen border control delays raise fears of missed flights during holiday rush",
-  "summary": "Travelers faced worries about missing flights during the holiday rush due to unresolved delays at Schengen borders.",
-  "why": "Border delays can disrupt international travel and tourism revenue during peak holiday seasons.",
-  "category": "World News",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/schengen-border-control-delays-raise-fears-of-missed-flights-during-holiday-rush/article71862403.ece",
-  "date": "2026-12-27",
-  "time": 1798382515,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Schengen",
-    "meaning": "A zone comprising European countries that have abolished internal border controls."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Maldives reverses Christmas ban after U.S. backlash",
-  "summary": "The Maldives reversed its ban on Christmas following backlash from the United States.",
-  "why": "It reflects international diplomatic pressures on domestic policy decisions.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/maldives-reverses-christmas-ban-after-us-backlash/article71862328.ece",
-  "date": "2026-12-27",
-  "time": 1798382273,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Indian logistics sector: Top 10 developments of 2026",
-  "summary": "The Indian logistics sector experienced major developments in 2026, driven by geopolitical issues, infrastructure growth, and technology.",
-  "why": "Efficient logistics are critical for supply chain costs and overall economic competitiveness.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/indian-logistics-sector-top-10-developments-of-2026/article71862369.ece",
-  "date": "2026-12-27",
-  "time": 1798382269,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "multimodal infrastructure",
-    "meaning": "Transport networks that combine different modes like road, rail, and water."
-   },
-   {
-    "term": "digitalisation",
-    "meaning": "The integration of digital technologies into everyday business operations."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "KEONICS to roll out Unified Digital Learning System across Karnataka from Jan. 1",
-  "summary": "KEONICS is launching a Unified Digital Learning System across Karnataka.",
-  "why": "E-governance and public tech rollouts impact regional IT infrastructure spending.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/keonics-to-roll-out-unified-digital-learning-system-across-karnataka-from-jan-1/article71862241.ece",
-  "date": "2026-12-27",
-  "time": 1798382158,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "YES Bank stock in focus on Monday over fundraising plan: Board to meet soon to explore preferential allotment for funds",
-  "summary": "YES Bank's board is meeting to discuss raising funds through a preferential allotment.",
-  "why": "Fundraising can impact the bank's capital adequacy and share price.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html",
-  "date": "2026-12-27",
-  "time": 1798382042,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Fund raise",
-   "company": "YES Bank",
-   "detail": "Board meeting on December 30, 2026 to consider preferential allotment."
-  },
-  "terms": [
-   {
-    "term": "preferential allotment",
-    "meaning": "An issue of shares by a company to a select group of investors at a specific price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "A packed year for cargo sector",
-  "summary": "Better infrastructure and efficiency improvements point to a positive demand outlook for the cargo sector in the upcoming year.",
-  "why": "Growth in cargo demand reflects broader economic activity and industrial shipping health.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/a-packed-year-for-cargo-sector/article71862354.ece",
-  "date": "2026-12-27",
-  "time": 1798381953,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "TTD to modernise ayurvedic pharmacy, resume drug production in phases",
-  "summary": "The TTD plans to modernise an ayurvedic pharmacy and gradually resume drug production.",
-  "why": "It revives traditional medicine production and regional manufacturing activity.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/ttd-to-modernise-ayurvedic-pharmacy-resume-drug-production-in-phases/article71862036.ece",
-  "date": "2026-12-27",
-  "time": 1798381863,
-  "weight": 1,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Lok Sabha to take up tribal rights debate on December 28; BJP issues three-line whip",
-  "summary": "The Lok Sabha will debate tribal rights, and the BJP issued a three-line whip.",
-  "why": "Parliamentary debates on tribal rights can influence public policy and legislation.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-debate-on-tribal-rights/article71862146.ece",
-  "date": "2026-12-27",
-  "time": 1798381735,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "three-line whip",
-    "meaning": "A strict instruction issued by a political party to its members to attend and vote in parliament as the party dictates."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Who was Diwakar Nigam? Newgen Software founder-CMD passes away; the IIT alumnus was NASSCOM founding member",
-  "summary": "Diwakar Nigam, the founder and CMD of Newgen Software and a founding member of NASSCOM, has passed away.",
-  "why": "The passing of a veteran tech founder can impact investor sentiment and leadership transitions in the firm.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/people/who-was-diwakar-nigam-newgen-software-founder-cmd-passes-away-the-iit-alumnus-was-nasscom-founding-member-11798380395595.html",
-  "date": "2026-12-27",
-  "time": 1798381560,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "CMD",
-    "meaning": "Chairman and Managing Director, the head of a company's board and executive operations."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Global shipping banks on resilience",
-  "summary": "Global shipping companies are dealing with disrupted freight rates and altered schedules due to geopolitical tensions and United States tariffs.",
-  "why": "Supply chain disruptions and higher freight costs affect global trade economics and corporate profit margins.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/global-shipping-banks-on-resilience/article71862333.ece",
-  "date": "2026-12-27",
-  "time": 1798381393,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "tariffs",
-    "meaning": "Taxes imposed by a government on imported goods."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Mercedes-Benz CEO wants business model overhaul as China sales plunge 31%: What’s driving the change?",
-  "summary": "Mercedes-Benz CEO Ola Källenius stated that the company needs a business model overhaul because sales in China dropped by 31 percent.",
-  "why": "Major drops in key international markets for luxury automakers can impact global industry trends.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/mercedesbenz-ceo-wants-business-model-overhaul-as-china-sales-plunge-31-per-cent-what-s-driving-the-change-11798378544657.html",
-  "date": "2026-12-27",
-  "time": 1798381290,
-  "weight": 2,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "Export model",
-    "meaning": "The strategy a company uses to sell goods produced in one country to customers in another."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Textile Ministry eyes wider exporter base to achieve $100-billion target, leverage FTAs",
-  "summary": "The Textile Ministry is aiming to expand its exporter base to reach a 100-billion-dollar target by leveraging free trade agreements.",
-  "why": "Export growth initiatives influence foreign exchange earnings and domestic industry expansion.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/textile-ministry-eyes-wider-exporter-base-to-achieve-100-billion-target-leverage-ftas/article71862233.ece",
-  "date": "2026-12-27",
-  "time": 1798381251,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "FTAs",
-    "meaning": "Free Trade Agreements treaties between countries to reduce or eliminate import and export barriers."
    }
   ],
   "check_figures": false
