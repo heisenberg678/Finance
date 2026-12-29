@@ -1,5 +1,100 @@
 [
  {
+  "headline": "RVNL dividend 2026: Last chance to buy Railway shares for extra money; know record date, amount per share, payment date",
+  "summary": "Rail Vikas Nigam announced a dividend of one rupee per share with December 31 set as the record date.",
+  "why": "Investors tracking corporate payouts need to know the record date to ensure they qualify for the dividend.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-record-date-last-chance-to-buy-railway-shares-for-extra-money-amount-per-share-payment-date-11798529580972.html",
+  "date": "2026-12-29",
+  "time": 1798531812,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "Dividend",
+   "company": "RVNL",
+   "detail": "₹1 per share, record date December 31"
+  },
+  "terms": [
+   {
+    "term": "interim dividend",
+    "meaning": "A dividend payment distributed to shareholders before the company's annual financial statements are finalized."
+   },
+   {
+    "term": "record date",
+    "meaning": "The cutoff date established by a company to determine which shareholders are eligible to receive a declared dividend."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Monthly LPG under-recovery rises 32% to ₹339 per cylinder in November; may hit ₹370 in December 2026",
+  "summary": "The under-recovery for selling domestic liquefied petroleum gas below market rates increased due to higher international prices and winter demand.",
+  "why": "Rising under-recoveries put financial pressure on state-owned oil marketing companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/companies/monthly-lpg-under-recovery-rises-32-to-339-per-cylinder-in-november-may-hit-370-in-december-2026/article71867900.ece",
+  "date": "2026-12-29",
+  "time": 1798531048,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "under-recovery",
+    "meaning": "The revenue loss oil marketing companies face when they sell fuels below the cost price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SBI, PNB, Bank of Baroda shares: Jefferies sees up to 22% upside in PSU Bank stocks as government plans FDI limit hike",
+  "summary": "Brokerage firm Jefferies expects public sector bank stocks to rise because the government is planning to increase the foreign direct investment limit.",
+  "why": "Higher foreign investment limits can increase liquidity and stock prices for state-owned banks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html",
+  "date": "2026-12-29",
+  "time": 1798531016,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Foreign Direct Investment",
+    "meaning": "An investment made by a company or individual in one country into business interests located in another country."
+   },
+   {
+    "term": "paid-up capital",
+    "meaning": "The amount of money a company has received from shareholders in exchange for shares of stock."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "T.N. CM Vijay to attend World Economic Forum conclave in Davos in Jan.",
+  "summary": "The Chief Minister of Tamil Nadu plans to attend the World Economic Forum conclave in Davos.",
+  "why": "State participation at global economic forums can help attract international investments.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-cm-vijay-to-travel-to-davos-in-jan-to-attend-world-economic-forum-conclave/article71867716.ece",
+  "date": "2026-12-29",
+  "time": 1798530446,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Sensex sinks 509 points as selling deepens",
   "summary": "Indian benchmark indices fell significantly due to heavy selling in major stocks like Reliance and HDFC Bank. Meanwhile, the rupee weakened against the dollar as crude oil prices rose, and precious metals gained.",
   "why": "A falling stock market and weaker rupee impact overall investor wealth and macroeconomic stability in India.",
