@@ -1,5 +1,189 @@
 [
  {
+  "headline": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
+  "summary": "The central bank has penalized a cooperative bank in Karnataka for regulatory non-compliance.",
+  "why": "It highlights strict regulatory enforcement on cooperative banks.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
+  "date": "2026-12-29",
+  "time": 1798551600,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "BSE to levy 15% additional margin on 22 F&O stocks from January 1",
+  "summary": "The stock exchange is increasing the margin requirement on selected derivatives to curb excessive leverage and risk.",
+  "why": "Higher margins reduce speculative trading and protect the market from sudden volatility.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/bse-to-levy-15-additional-margin-on-22-fo-stocks-from-january-1/article71868928.ece",
+  "date": "2026-12-29",
+  "time": 1798551447,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "margin",
+    "meaning": "The amount of money or collateral a trader must deposit with a broker to trade derivatives."
+   },
+   {
+    "term": "derivatives",
+    "meaning": "Financial contracts whose value depends on an underlying asset like a stock."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rajiv Yuva Vikasam scheme will be implemented in phases from Jan. 30: Minister Adluri",
+  "summary": "A state government welfare scheme has received numerous applications with partial funds released against the allocated budget.",
+  "why": "Government expenditure allocations affect state fiscal deficits and public welfare.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/rajiv-yuva-vikasam-scheme-will-be-implemented-in-phases-from-jan-30-minister-adluri/article71868529.ece",
+  "date": "2026-12-29",
+  "time": 1798551400,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
+  "summary": "The reserve bank has levied a monetary penalty on a cooperative bank located in Karnataka.",
+  "why": "It shows continued regulatory oversight on smaller cooperative lenders.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
+  "date": "2026-12-29",
+  "time": 1798551300,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Broker’s Call: IIFL Finance (Buy)",
+  "summary": "A research firm has issued a buy recommendation for a financial company.",
+  "why": "Research calls help investors decide on buying or selling specific stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/brokers-call-iifl-finance-buy/article71868715.ece",
+  "date": "2026-12-29",
+  "time": 1798550795,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
+  "summary": "A monetary penalty was imposed by the central bank on a cooperative bank in Karnataka.",
+  "why": "It reinforces the central bank's compliance standards across all banking tiers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280",
+  "date": "2026-12-29",
+  "time": 1798550700,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Bengaluru ranks third in foreign tourist arrivals, Karnataka fourth in domestic tourism",
+  "summary": "Tourist arrivals in a major southern city and state grew significantly according to a national tourism report.",
+  "why": "Growth in tourism boosts local businesses, hospitality revenues, and employment.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-ranks-third-in-foreign-tourist-arrivals-karnataka-fourth-in-domestic-tourism/article71868600.ece",
+  "date": "2026-12-29",
+  "time": 1798550463,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
+  "summary": "The banking regulator has penalized a district central cooperative bank in Karnataka.",
+  "why": "Regulatory penalties highlight governance lapses in cooperative institutions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279",
+  "date": "2026-12-29",
+  "time": 1798550400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "A.P. Information Commission imposes ₹75,000 penalty on officials in four RTI cases",
+  "summary": "An information commission has penalized officials for failing to provide information within statutory timelines under right to information laws.",
+  "why": "Enforcement of statutory timelines ensures government accountability.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-information-commission-imposes-75000-penalty-on-officials-in-four-rti-cases/article71868604.ece",
+  "date": "2026-12-29",
+  "time": 1798550070,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Mukul Agrawal portfolio stock up 440% in 5 years, SBI Sec bullish on Daawat rice maker, LT Foods | Check target price",
+  "summary": "A brokerage firm has given a positive recommendation on a food company stock despite a slight drop in its share price.",
+  "why": "Analyst ratings can influence investor sentiment and share price movements.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/mukul-agrawal-portfolio-stock-up-440-in-5-years-sbi-sec-bullish-on-daawat-rice-maker-lt-foods-check-target-price-11798549753937.html",
+  "date": "2026-12-29",
+  "time": 1798549984,
+  "weight": 1,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "brokerage",
+    "meaning": "A financial firm that buys and sells securities on behalf of clients."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Broker’s Call: Apollo Tyres (Buy)",
   "summary": "A brokerage firm issued a buy recommendation for Apollo Tyres based on its analysis.",
   "why": "Brokerage calls can influence investor sentiment and short-term stock price movements.",
@@ -38,6 +222,28 @@
    {
     "term": "Bulls",
     "meaning": "Investors who believe that stock prices are going to rise."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "NBFC stocks down up to 30% in 3 months! InCred sees up to 70% upside in these 9 stocks. Time to buy?",
+  "summary": "Non-banking financial company shares have experienced sharp price corrections over the last three months, though analysts see potential for recovery.",
+  "why": "Such sector-wide corrections can present buying opportunities or signal underlying sector risks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/nbfc-stocks-down-up-to-30-in-3-months-incred-sees-up-to-70-upside-in-these-9-stocks-time-to-buy/slideshow/137141461.cms",
+  "date": "2026-12-29",
+  "time": 1798548599,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "NBFC",
+    "meaning": "Companies that provide banking services without holding a banking license."
    }
   ],
   "check_figures": false
@@ -13204,216 +13410,6 @@
     "meaning": "A company that is controlled by a larger parent company."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "India rich in chilli varieties, buy homegrown hot sauces: Modi in Mann Ki Baat",
-  "summary": "The Prime Minister highlighted India's growth in chilli sauce exports and urged citizens to purchase domestic varieties.",
-  "why": "Promoting local goods can boost domestic agricultural industries and export revenues.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/india-rich-in-chilli-varieties-buy-homegrown-hot-sauces-modi-in-mann-ki-baat/article71861671.ece",
-  "date": "2026-12-27",
-  "time": 1798367136,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "exports",
-    "meaning": "Goods and services produced in one country and sold to buyers in another country."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
-  "summary": "The Tamil Nadu government declared a drought after experiencing a severe shortage of rainfall during the Northeast monsoon season.",
-  "why": "It affects agricultural output, farmer incomes, and rural demand in the state.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece",
-  "date": "2026-12-27",
-  "time": 1798365228,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "drought",
-    "meaning": "A prolonged period with abnormally low rainfall, leading to a shortage of water."
-   },
-   {
-    "term": "monsoon",
-    "meaning": "A seasonal wind pattern that brings heavy rainfall to a region."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Small cap stock to buy: Why HDFC Securities sees up to 30% returns - check share, target price",
-  "summary": "HDFC Securities recommended buying a specific smallcap retail stock, predicting a potential price increase of up to thirty percent.",
-  "why": "It provides stock recommendations that can influence retail investor decisions.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/small-cap-stock-to-buy-why-hdfc-securities-sees-up-to-30-percent-returns-check-share-target-price-11798362417794.html",
-  "date": "2026-12-27",
-  "time": 1798364912,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "smallcap",
-    "meaning": "A company with a relatively small total market capitalization."
-   },
-   {
-    "term": "brokerage",
-    "meaning": "A firm that charges a fee to execute buy and sell orders for investors."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Who is Ranjana Raj? Prime Minister Narendra Modi talks about Patna startup founder in Mann Ki Baat",
-  "summary": "Prime Minister Narendra Modi highlighted an entrepreneur named Ranjana Raj and her startup during his Mann Ki Baat address.",
-  "why": "It showcases the growing startup ecosystem and entrepreneurship in India.",
-  "category": "India",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/people/who-is-ranjana-raj-prime-minister-narendra-modi-talks-about-patna-startup-founder-in-mann-ki-baat-11798363264359.html",
-  "date": "2026-12-27",
-  "time": 1798363601,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what’s next in 2027?",
-  "summary": "Nifty Pharma stocks registered a significant surge driven by domestic demand and international factors.",
-  "why": "Highlights strong sectoral performance within the Indian stock market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html",
-  "date": "2026-12-27",
-  "time": 1798363514,
-  "weight": 3,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Volatile ride ahead, but rupee set to navigate global turbulence with more resilience in 2027",
-  "summary": "The Indian rupee experienced a recovery in November, gaining more than 4% from its lowest close.",
-  "why": "Currency resilience impacts import costs and macroeconomic stability in India.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/forex/volatile-ride-ahead-but-rupee-set-to-navigate-global-turbulence-with-more-resilience-in-2027/article71861547.ece",
-  "date": "2026-12-27",
-  "time": 1798363242,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
-  "summary": "Brokerages have outlined ten investment strategies for Indian equities in 2027 following market volatility.",
-  "why": "It provides sector allocation guidance for investors navigating the Indian stock market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
-  "date": "2026-12-27",
-  "time": 1798361182,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Stocks to watch tomorrow Monday, 28 December: Why RailTel, Data Patterns, SpiceJet, CIAN Agro, other shares are in focus",
-  "summary": "Several companies including RailTel, Data Patterns, and SpiceJet will be in focus when the stock market opens.",
-  "why": "Helps investors track specific equities expected to see high trading activity.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/stocks-to-watch-tomorrow-monday-28-december-why-railtel-data-patterns-spicejet-cian-agro-other-stocks-in-focus-11798358411642.html",
-  "date": "2026-12-27",
-  "time": 1798360544,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Fiscal data, auto sales, factory output: week-ahead numbers to track",
-  "summary": "Upcoming economic developments such as fiscal data and auto sales will shape market trends in the coming week.",
-  "why": "Macroeconomic data releases directly influence market sentiment and asset prices.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/india-economic-data-gst-auto-sales-fiscal-deficit-11798355645383.html",
-  "date": "2026-12-27",
-  "time": 1798360306,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Today’s Gold Rate in India December 27: Gold prices steady in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur (Other Cities)",
-  "summary": "Gold prices remained unchanged across multiple secondary cities on December 27.",
-  "why": "",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-27-2026/article71861542.ece",
-  "date": "2026-12-27",
-  "time": 1798359982,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Today’s Gold Rate in India December 27: Gold prices steady in Delhi, Mumbai, Kolkata, Chennai, Bengaluru (Metro Cities)",
-  "summary": "Gold prices held steady across major metropolitan cities on December 27.",
-  "why": "",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-27-2026/article71861541.ece",
-  "date": "2026-12-27",
-  "time": 1798359933,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
