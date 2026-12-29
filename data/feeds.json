@@ -1,5 +1,137 @@
 [
  {
+  "headline": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+  "summary": "China's foreign minister described relations with the United States as historic after more than a year of stability following earlier trade conflicts.",
+  "why": "Stable relations between the world's largest economies can reduce global market uncertainty.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece",
+  "date": "2026-12-29",
+  "time": 1798519005,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "trade war",
+    "meaning": "A situation where countries put heavy taxes on each other's goods to protect their own industries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Chief Financial Officer of Vedanta Oil and Gas steps down - Who is Arpit Mundra, and why did he resign?",
+  "summary": "Arpit Mundra has resigned from his position as the Chief Financial Officer of Vedanta Oil and Gas and will leave at the end of December.",
+  "why": "Changes in senior management can sometimes cause short-term uncertainty for investors in the company.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/chief-financial-officer-of-vedanta-oil-and-gas-steps-down-who-is-arpit-mundra-and-why-did-he-resign-11798518307473.html",
+  "date": "2026-12-29",
+  "time": 1798518806,
+  "weight": 1,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Chief Financial Officer",
+    "meaning": "The senior executive responsible for managing the financial actions of a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex, Nifty slip on expiry day",
+  "summary": "Indian benchmark indices Sensex and Nifty declined on the day of contract expiry following an earlier market recovery.",
+  "why": "Expiry days often experience higher volatility and sudden price swings in the stock market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-slip-on-expiry-day/article71867384.ece",
+  "date": "2026-12-29",
+  "time": 1798518131,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "expiry day",
+    "meaning": "The date when derivative contracts like futures and options expire and must be settled."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bengal mine blast: Rescue operation enters 16th day, 20 still feared trapped",
+  "summary": "Rescue operations at a mine in Bengal reached the sixteenth day following an explosion, with twenty people still missing.",
+  "why": "Industrial accidents impact operations and safety compliance within the mining sector.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-rescue-operation-enters-16th-day-20-still-feared-trapped/article71867406.ece",
+  "date": "2026-12-29",
+  "time": 1798518062,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "bulletin",
+    "meaning": "A short official statement or broadcast providing news or updates on a specific situation."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tata Trusts given time till January 15 to resolve disputes ‘amicably’ by Charity Commissioner",
+  "summary": "The Charity Commissioner of Maharashtra gave Tata Trusts until January 15 to resolve their internal disputes amicably to avoid legal action.",
+  "why": "Regulatory interventions involving major philanthropic trusts can impact their governance and operations.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/tata-trusts-given-time-till-january-15-to-resolve-disputes-amicably-by-charity-commissioner/article71867375.ece",
+  "date": "2026-12-29",
+  "time": 1798517755,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Charity Commissioner",
+    "meaning": "A regulatory authority that supervises and administers public trusts and charitable institutions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Top 10 microcap stocks turn multibaggers with gains of up to 400% in 2026! How many do you have?",
+  "summary": "Ten microcap stocks delivered massive triple-digit returns in 2026, significantly outperforming the broader market benchmarks.",
+  "why": "It highlights high returns available in smaller companies, which also carry higher investment risks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-10-microcap-stocks-turn-multibaggers-with-gains-of-up-to-400-in-2026-how-many-do-you-have/slideshow/137127377.cms",
+  "date": "2026-12-29",
+  "time": 1798517221,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "microcap stocks",
+    "meaning": "Shares of very small publicly traded companies with a low total market value."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Winter Session of Parliament Day 6 LIVE updates: Anti-doping, Railways Bills among three up for debate in Lok Sabha",
   "summary": "Parliament is discussing several legislative items including the National Anti-Doping and Railways Amendment Bills.",
   "why": "Legislative updates help track upcoming policy and regulatory changes in the country.",
