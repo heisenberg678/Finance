@@ -1,5 +1,144 @@
 [
  {
+  "headline": "Dividend, buyback record date today: Can Fin Homes, Vedanta Aluminium Metal - Details",
+  "summary": "Can Fin Homes and Vedanta Aluminium Metal have set today as the record date for their respective dividend and buyback payouts.",
+  "why": "These corporate actions directly affect shareholder returns and stock prices.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-can-fin-homes-vedanta-aluminium-metal-details-11798512838855.html",
+  "date": "2026-12-29",
+  "time": 1798514518,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Dividend",
+   "company": "Can Fin Homes",
+   "detail": "Can Fin Homes interim dividend ₹8.50, Vedanta Aluminium Metal buyback ₹3,400 crore on December 29"
+  },
+  "terms": [
+   {
+    "term": "record date",
+    "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a corporate action like a dividend."
+   },
+   {
+    "term": "buyback",
+    "meaning": "A company buying back its own shares from the market to reduce the number of shares available."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained",
+  "summary": "Major American semiconductor and artificial intelligence stocks declined during pre-market trading sessions.",
+  "why": "Movements in global tech giants often influence broader global investor sentiment and domestic tech stocks.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-how-nvidia-broadcom-amd-and-other-ai-stocks-performed-amid-fall-in-wall-street-futures-explained-11798511715238.html",
+  "date": "2026-12-29",
+  "time": 1798513774,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "pre-market trading",
+    "meaning": "Buying and selling of stocks that happens before the official opening of the main stock exchange hours."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Standard Chartered faces another online banking outage in December: What happened and which services were affected?",
+  "summary": "Standard Chartered suffered its second digital banking system failure of the month, affecting customers in multiple international regions.",
+  "why": "Technical failures at major global banks highlight operational risks in digital finance.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/standard-chartered-faces-another-online-banking-outage-in-december-what-happened-and-which-services-were-affected-11798513321683.html",
+  "date": "2026-12-29",
+  "time": 1798513645,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "banking outage",
+    "meaning": "A temporary disruption where customers cannot access digital or physical banking services."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bandhan Bank says detected a cyber security incident, banking services unaffected - what we know so far",
+  "summary": "Bandhan Bank experienced a cybersecurity breach, though core operations and digital payments remained operational.",
+  "why": "Cyber threats are crucial operational risks for financial institutions and customer data.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/bandhan-bank-says-detected-a-cyber-security-incident-banking-services-unaffected-what-we-know-so-far-11798512894958.html",
+  "date": "2026-12-29",
+  "time": 1798513247,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "cybersecurity incident",
+    "meaning": "An unauthorized attempt to access or disrupt a computer network or digital system."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bandhan Bank stock in focus today after lender reports cyber security incident; read full statement",
+  "summary": "Bandhan Bank shares will be actively monitored by investors following the disclosure of a cyber attack.",
+  "why": "Security breaches can temporarily impact investor confidence and stock valuation.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/bandhan-bank-stock-in-focus-today-after-lender-reports-cyber-security-incident-read-full-statement-11798512781731.html",
+  "date": "2026-12-29",
+  "time": 1798513091,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Bonds to be rangebound amid thin volumes",
+  "summary": "Indian bond yields are projected to stay within a narrow band due to low trading activity, while markets watch crude oil prices and banking liquidity.",
+  "why": "Bond yields dictate borrowing costs for the government and corporate sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/bonds-to-be-rangebound-amid-thin-volumes/article71867325.ece",
+  "date": "2026-12-29",
+  "time": 1798512991,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "yield",
+    "meaning": "The return an investor gets on a bond based on its current price and coupon payment."
+   },
+   {
+    "term": "liquidity deficit",
+    "meaning": "A situation where the banking system has less cash available than needed to meet credit demand."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Strategists Downplay Intervention Threat Despite Yen Weakness",
   "summary": "Market experts believe Japanese officials will delay defending their currency until it drops further.",
   "why": "Currency weakness in major nations can create volatility in global financial markets.",
