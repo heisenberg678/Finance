@@ -1,5 +1,391 @@
 [
  {
+  "headline": "14 out of 22 services sub-sectors log double-digit growth in October",
+  "summary": "A majority of services sub-sectors recorded double-digit growth in October, with average year-on-year growth during April–October FY27 reaching 11.1 per cent.",
+  "why": "Strong service sector performance indicates robust economic activity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/14-out-of-22-services-sub-sectors-log-double-digit-growth-in-october/article71869238.ece",
+  "date": "2026-12-29",
+  "time": 1798555103,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sub-sector",
+    "meaning": "A smaller, more specific division of a larger economic sector."
+   },
+   {
+    "term": "Year-on-year",
+    "meaning": "A method of comparing data from one period with the same period from the previous year."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Keralam govt. approves new Compressed Biogas policy",
+  "summary": "The Kerala government approved a new Compressed Biogas policy to help local bodies establish CBG plants.",
+  "why": "New clean energy policies create business opportunities in waste management and alternative fuels.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-approves-new-compressed-biogas-policy/article71869079.ece",
+  "date": "2026-12-29",
+  "time": 1798554827,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Compressed Biogas",
+    "meaning": "A purified form of biogas with properties similar to compressed natural gas."
+   },
+   {
+    "term": "Biodegradable waste",
+    "meaning": "Organic waste material that can be broken down by microorganisms into natural elements."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Horticulture field staff receive training to tackle El Nino impacts",
+  "summary": "Horticulture field staff received training to help farmers manage El Nino impacts such as depleted groundwater.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/horticulture-field-staff-receive-training-to-tackle-el-nino-impacts/article71869254.ece",
+  "date": "2026-12-29",
+  "time": 1798554774,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "El Nino",
+    "meaning": "A climate pattern that describes the unusual warming of surface waters in the eastern tropical Pacific Ocean."
+   },
+   {
+    "term": "Horticulture",
+    "meaning": "The branch of agriculture that deals with garden crops, generally fruits, vegetables, and ornamental plants."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Andhra Pradesh offers RTGS platform as testbed for quantum-safe solutions",
+  "summary": "Andhra Pradesh offered its RTGS platform as a testbed for startups and researchers to develop quantum-safe solutions.",
+  "why": "Technology initiatives in government systems foster domestic innovation in cybersecurity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-offers-rtgs-platform-as-testbed-for-quantum-safe-solutions/article71869181.ece",
+  "date": "2026-12-29",
+  "time": 1798554712,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cryptography",
+    "meaning": "The practice and study of techniques for secure communication in the presence of adversarial behavior."
+   },
+   {
+    "term": "Testbed",
+    "meaning": "A platform configured for conducting rigorous experimentation and testing of new technologies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Expedite search in blast-hit coal mine, Meghalaya CM Sangma tells officials",
+  "summary": "The Meghalaya Chief Minister instructed officials to expedite the search operation in a blast-hit coal mine.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/meghalaya/expedite-search-in-blast-hit-coal-mine-meghalaya-cm-sangma-tells-officials/article71869043.ece",
+  "date": "2026-12-29",
+  "time": 1798554595,
+  "weight": 1,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Industrial inputs, capital goods dominate India’s imports from China as economy grows: Govt",
+  "summary": "The government stated that industrial inputs and capital goods dominate India's imports from China.",
+  "why": "Understanding import composition helps assess industrial dependency on foreign suppliers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/industrial-inputs-capital-goods-dominate-indias-imports-from-china-as-economy-grows-govt/article71869042.ece",
+  "date": "2026-12-29",
+  "time": 1798554491,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Capital goods",
+    "meaning": "Physical assets that a company uses in the production of other goods and services."
+   },
+   {
+    "term": "Trade deficit",
+    "meaning": "The amount by which the cost of a country's imports exceeds the value of its exports."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Andhra Pradesh police busted ISIS terror links, espionage racket in 2026, says DGP",
+  "summary": "The Andhra Pradesh police reported a drop in total crime rate alongside an increase in cybercrimes for 2026.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-police-busted-isis-terror-links-espionage-racket-in-2026-says-dgp/article71868883.ece",
+  "date": "2026-12-29",
+  "time": 1798554381,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Jio Allianz General Insurance gets IRDAI approval, prepares to enter India’s non-life insurance market",
+  "summary": "Jio Allianz General Insurance received approval from IRDAI to enter the non-life insurance market in India.",
+  "why": "A new entrant in the insurance space increases competition and expands consumer choices.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/jio-allianz-general-insurance-gets-irdai-approval-prepares-to-enter-india-s-non-life-insurance-market-11798553373609.html",
+  "date": "2026-12-29",
+  "time": 1798554327,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "IPO",
+   "company": "Jio Allianz General Insurance",
+   "detail": ""
+  },
+  "terms": [
+   {
+    "term": "IRDAI",
+    "meaning": "The regulatory authority tasked with regulating and developing the insurance industry in India."
+   },
+   {
+    "term": "Non-life insurance",
+    "meaning": "Insurance policies such as auto, property, and travel that do not cover loss of life."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Adilabad police arrest cyber fraudster involved in ₹41 crore fake airline job racket",
+  "summary": "Adilabad police arrested a cyber fraudster connected to a fake airline job racket involving ₹41 crore.",
+  "why": "Large-scale financial frauds highlight systemic vulnerabilities in digital employment and banking transactions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/adilabad-police-arrest-cyber-fraudster-involved-in-41-crore-fake-airline-job-racket/article71868994.ece",
+  "date": "2026-12-29",
+  "time": 1798554297,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cyber fraud",
+    "meaning": "Fraudulent activities carried out using computers or the internet."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Thirty-four lakh beneficiaries under PM Surya Ghar receive zero electricity bills",
+  "summary": "Thirty-four lakh beneficiaries under the PM Surya Ghar scheme received zero electricity bills.",
+  "why": "Government adoption of renewable energy impacts household finances and power sector demand.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/policy/thirty-four-lakh-beneficiaries-under-pm-surya-ghar-receive-zero-electricity-bills/article71869320.ece",
+  "date": "2026-12-29",
+  "time": 1798554186,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "RTS plant",
+    "meaning": "A rooftop solar power plant installed on buildings to generate electricity."
+   },
+   {
+    "term": "Solar irradiance",
+    "meaning": "The power per unit area received from the sun in the form of electromagnetic radiation."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Invested in BSE shares at the start of 2026? Here's how much your investment would be worth now as stock surges 60%",
+  "summary": "BSE shares surged 60% year to date, driven by strong derivatives market share, trading volumes, earnings, and Nifty 50 inclusion.",
+  "why": "A surging stock exchange reflects growing investor participation and robust market volumes.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/invested-in-bse-shares-at-the-start-of-2026-heres-how-much-your-investment-would-be-worth-now-as-stock-surges-60-11798552137618.html",
+  "date": "2026-12-29",
+  "time": 1798554145,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Derivatives",
+    "meaning": "Financial contracts whose value depends on an underlying asset."
+   },
+   {
+    "term": "Nifty 50",
+    "meaning": "The flagship index of the National Stock Exchange of India representing fifty major companies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Higher welfare spending may raise states’ revenue expenditure in H2 FY27: Icra",
+  "summary": "Icra reported that higher welfare spending could raise states' revenue expenditure in H2 FY27 and potentially limit capital expenditure.",
+  "why": "State fiscal health and borrowing limits affect overall economic infrastructure spending.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/higher-welfare-spending-raise-state-revenue-ependiture-h2fy27-icra-capex-borrowing-limit-breach-11798548145870.html",
+  "date": "2026-12-29",
+  "time": 1798554066,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Revenue expenditure",
+    "meaning": "Spending that does not result in the creation of assets and is incurred for normal day-to-day operations."
+   },
+   {
+    "term": "Capital expenditure",
+    "meaning": "Funds used by a government or organization to acquire or upgrade physical assets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Speed up ₹5,000 drought relief to eligible farmers, Yathindra tells officials in Mysuru",
+  "summary": "Officials in Mysuru were directed to speed up drought relief payments after ₹84.64 crore was disbursed to farmers.",
+  "why": "Agricultural relief spending directly impacts rural cash flows and agrarian stability.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/speed-up-5000-drought-relief-to-eligible-farmers-yathindra-tells-officials-in-mysuru/article71868610.ece",
+  "date": "2026-12-29",
+  "time": 1798553993,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Drought relief",
+    "meaning": "Financial assistance provided by the government to support affected agricultural communities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "MP seeks special incentives for AI computing infra, semiconductor and data centre development",
+  "summary": "An MP submitted a memorandum to the Union Finance Minister seeking special incentives for AI computing infrastructure, semiconductors, and data centers.",
+  "why": "Policy incentives for high-tech manufacturing can shape capital investments in the technology sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/mp-seeks-special-incentives-for-ai-computing-infra-semiconductor-and-data-centre-development/article71869275.ece",
+  "date": "2026-12-29",
+  "time": 1798553882,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Semiconductor",
+    "meaning": "A material used to manufacture computer chips essential for modern electronic devices."
+   },
+   {
+    "term": "Data centre",
+    "meaning": "A physical facility used to house computer systems and associated components."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Poringalkuthu phase II expansion: SEIAA sets conditions to curb impact on Chalakudy river",
+  "summary": "SEIAA granted environmental clearance for the Poringalkuthu phase II expansion project with specific conditions.",
+  "why": "Environmental clearances are critical milestones for executing large infrastructure and energy projects.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/poringalkuthu-phase-ii-expansion-seiaa-sets-conditions-to-curb-impact-on-chalakudy-river/article71869046.ece",
+  "date": "2026-12-29",
+  "time": 1798553547,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Environmental clearance",
+    "meaning": "Official approval required for industrial or infrastructure projects to ensure ecological compliance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Don’t drill new borewells for fresh cultivation, Karnataka CM tells farmers",
+  "summary": "The Karnataka Chief Minister appealed to farmers not to drill new borewells or start fresh cultivation due to drought conditions.",
+  "why": "Water scarcity advisory measures affect agricultural output and rural credit repayment capacities.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/dont-drill-new-borewells-for-fresh-cultivation-karnataka-cm-tells-farmers/article71869169.ece",
+  "date": "2026-12-29",
+  "time": 1798553488,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Borewell",
+    "meaning": "A deep hole drilled into the ground to tap into underground water reservoirs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Govt’s move on extending duty free imports to set price trend for cotton in the new year",
   "summary": "The textile industry is urging the government to extend duty-free cotton imports due to a shortfall in domestic crop production.",
   "why": "Import duty policies dictate raw material costs and profit margins for domestic textile manufacturers.",
@@ -5107,6 +5493,32 @@
    {
     "term": "alumni",
     "meaning": "Former students of a school, college, or university."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+  "summary": "SEBI introduced a new advertisement code for Online Bond Platform Providers.",
+  "why": "New advertising norms can affect how online platforms market fixed-income products to retail investors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html",
+  "date": "2026-12-29",
+  "time": 1798482600,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "SEBI",
+    "meaning": "The regulatory body for securities and commodity market in India."
+   },
+   {
+    "term": "Bond",
+    "meaning": "A fixed income instrument that represents a loan made by an investor to a borrower."
    }
   ],
   "check_figures": false
@@ -12995,383 +13407,6 @@
    {
     "term": "FTAs",
     "meaning": "Free Trade Agreements treaties between countries to reduce or eliminate import and export barriers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "New Infosys office attendance rules from January 1, 2027: Employees will now have to spend 6 hours in office – Details",
-  "summary": "Infosys announced new office attendance rules effective January 1, 2027, requiring employees to spend six hours in the office.",
-  "why": "Changes in workplace policies by large IT firms reflect broader industry shifts toward physical office returns.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/new-infosys-office-attendance-rules-from-january-1-2027-employees-will-now-have-to-spend-6-hours-in-office-details-11798376726963.html",
-  "date": "2026-12-27",
-  "time": 1798380327,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Wall St Week Ahead-Investors eye Fed minutes to close out volatile US stocks year",
-  "summary": "Wall Street investors are looking ahead to Federal Reserve minutes as a volatile year for United States stocks comes to a close.",
-  "why": "Central bank policy signals guide global market directions and investor sentiment.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-11798380076788.html",
-  "date": "2026-12-27",
-  "time": 1798380076,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Fed minutes",
-    "meaning": "Detailed records of the US Federal Reserve's policy meetings that provide insight into future interest rate decisions."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IndusInd Bank shares jump 17% in 2026, set to end 2-year slump; what's driving recovery and how much upside ahead?",
-  "summary": "IndusInd Bank shares rose 17.5 percent in 2026, recovering from previous declines due to better profitability and asset quality.",
-  "why": "Stock recoveries in major banks signal strengthening financial health and improving investor confidence in the banking sector.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/indusind-bank-shares-jump-17-in-2026-set-to-end-2-year-slump-whats-driving-recovery-and-how-much-upside-ahead-11798374136677.html",
-  "date": "2026-12-27",
-  "time": 1798380013,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Asset quality",
-    "meaning": "A metric measuring the health of a bank's loan portfolio based on how many loans are being repaid on time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "The role of AI and data analytics in building a smarter and more connected agricultural ecosystem",
-  "summary": "An integrated platform combining traceability and artificial intelligence can help agricultural manufacturers and farmers improve market visibility.",
-  "why": "Technology integration in agriculture can improve supply chain efficiencies and market confidence.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/the-role-of-ai-and-data-analytics-in-building-a-smarter-and-more-connected-agricultural-ecosystem/article71859129.ece",
-  "date": "2026-12-27",
-  "time": 1798379988,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Traceability",
-    "meaning": "The ability to track the origin and journey of a product through all stages of production and distribution."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Keralam forms high-level committee to formulate affordable housing policy",
-  "summary": "Kerala formed a high-level committee to formulate an affordable housing policy addressing ownership, rentals, and financing.",
-  "why": "New state housing policies can impact real estate development and urban infrastructure financing.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/keralam-forms-high-level-committee-to-formulate-affordable-housing-policy/article71861964.ece",
-  "date": "2026-12-27",
-  "time": 1798379929,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Affordable housing",
-    "meaning": "Housing units that are deemed affordable to those with a median household income."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Travel operators’ association urges Centre to scrap toll on Electronics City elevated corridor",
-  "summary": "A travel operators association has requested the central government to remove the toll on an elevated corridor and publish audited project accounts.",
-  "why": "It affects transport costs and raises questions about public-private infrastructure project financing and toll transparency.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/travel-operators-association-urges-centre-to-scrap-toll-on-electronics-city-elevated-corridor/article71861993.ece",
-  "date": "2026-12-27",
-  "time": 1798379507,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Toll",
-    "meaning": "A fee charged to use a bridge or road."
-   },
-   {
-    "term": "Audited accounts",
-    "meaning": "Official financial records that have been independently checked for accuracy."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Mumbai man arrested for resuming fraudulent investment scheme while on bail",
-  "summary": "A man was arrested for restarting a fraudulent investment scheme while out on bail by promising unrealistic returns.",
-  "why": "It highlights the ongoing risks of financial fraud and the need for retail investors to stay vigilant against illegal schemes.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/maharashtra/mumbai-man-arrested-for-resuming-fraudulent-investment-scheme-while-on-bail/article71861827.ece",
-  "date": "2026-12-27",
-  "time": 1798379267,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Bail",
-    "meaning": "The temporary release of an accused person awaiting trial."
-   },
-   {
-    "term": "Fraudulent investment scheme",
-    "meaning": "A scam that tricks investors into giving money with false promises of high returns."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Solar prosumers from Keralam seek changes in revised draft Electricity (Rights of Consumers) Amendment Rules, send joint representation to Union Power Ministry",
-  "summary": "Solar prosumers from Kerala have asked the Union Power Ministry to amend draft electricity rules and set a statutory capacity floor.",
-  "why": "Changes in electricity consumer rules impact the economics of rooftop solar adoption and renewable energy generation.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/solar-prosumers-from-keralam-seek-changes-in-revised-draft-electricity-rights-of-consumers-amendment-rules-send-joint-representation-to-union-power-ministry/article71861706.ece",
-  "date": "2026-12-27",
-  "time": 1798379261,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Prosumer",
-    "meaning": "Someone who both produces and consumes energy."
-   },
-   {
-    "term": "Statutory floor",
-    "meaning": "A legally established minimum limit."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "TG govt. positive about Anganwadi wage hike: Seethakka",
-  "summary": "A government official stated that the Telangana government is positive about increasing wages for Anganwadi workers.",
-  "why": "Wage hikes for public sector support workers impact state government expenditures and fiscal deficits.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/tg-govt-positive-about-anganwadi-wage-hike-seethakka/article71861952.ece",
-  "date": "2026-12-27",
-  "time": 1798378914,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?",
-  "summary": "American stock markets recorded gains for the second week in a row as investors await central bank minutes and year-end trading trends.",
-  "why": "Global market trends and US interest rate policies heavily influence investor sentiment and fund flows in Indian markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html",
-  "date": "2026-12-27",
-  "time": 1798378850,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Santa rally",
-    "meaning": "A general rise in stock prices that often happens during the last week of December and the first few days of January."
-   },
-   {
-    "term": "Federal Reserve",
-    "meaning": "The central banking system of the United States."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?",
-  "summary": "Public sector undertakings have adjusted their dividend payouts, prompting a debate among investors regarding high yields versus rising payouts.",
-  "why": "Understanding dividend policies helps equity investors choose income-generating stocks over growth-focused ones.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html",
-  "date": "2026-12-27",
-  "time": 1798378396,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": {
-   "type": "Dividend",
-   "company": "ONGC",
-   "detail": "Raised dividend payouts"
-  },
-  "terms": [
-   {
-    "term": "Dividend yield",
-    "meaning": "A financial ratio that shows how much a company pays out in dividends each year relative to its stock price."
-   },
-   {
-    "term": "PSU",
-    "meaning": "A company owned and operated by the government."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Kazipet rail coach factory gears up for April-May rollout",
-  "summary": "The Kazipet rail coach factory is preparing to roll out its products between April and May.",
-  "why": "New manufacturing facilities boost regional industrial output, employment, and public sector railway capacity.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/Hyderabad/kazipet-rail-coach-factory-gears-up-for-april-may-rollout/article71861732.ece",
-  "date": "2026-12-27",
-  "time": 1798378115,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "MP seeks more trains, stoppages, rail infra upgrades for Anantapur",
-  "summary": "A local representative met the Railway Minister to request better train connectivity and infrastructure improvements for multiple districts.",
-  "why": "Transport infrastructure updates impact regional business costs and commuter movement.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/mp-seeks-more-trains-stoppages-rail-infra-upgrades-for-anantapur/article71861749.ece",
-  "date": "2026-12-27",
-  "time": 1798377896,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "SME migrations to mainboard remain subdued in 2026",
-  "summary": "The number of smaller companies upgrading to the main stock exchange board dropped to a multi-year low due to tougher qualification requirements.",
-  "why": "Stricter listing pathways affect how smaller companies raise capital from public markets.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sme-migrations-to-mainboard-remain-subdued-in-2026/article71861846.ece",
-  "date": "2026-12-27",
-  "time": 1798377553,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "mainboard",
-    "meaning": "The primary platform of a stock exchange where large and established companies are listed for public trading."
-   },
-   {
-    "term": "SME",
-    "meaning": "Small and Medium Enterprises that typically operate on a smaller scale than large corporations."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Anthropic spooked Indian IT's investors. Now it and OpenAI are part of the fix as AI eats into core business",
-  "summary": "Major artificial intelligence platforms are helping the Indian information technology sector deal with industry disruptions and discover new avenues for growth.",
-  "why": "Technology shifts directly impact the future revenues and business models of top Indian tech exporters.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html",
-  "date": "2026-12-27",
-  "time": 1798377465,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "disruption",
-    "meaning": "A major change in an industry caused by new technologies that alters traditional business models."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Modi’s trade agreements will boost jobs and economic growth, says Bommai",
-  "summary": "A politician stated that recent international trade agreements signed by the Prime Minister will support domestic employment and economic expansion.",
-  "why": "International trade deals can influence domestic industrial growth and employment figures.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/modis-trade-agreements-will-boost-jobs-and-economic-growth-says-bommai/article71859805.ece",
-  "date": "2026-12-27",
-  "time": 1798377439,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Minister rejects YSRCP claims on closure of MSME units in Andhra Pradesh",
-  "summary": "A government minister defended state industrial policies by rejecting opposition claims regarding small business closures.",
-  "why": "The health of small businesses is an important indicator of local manufacturing and employment health.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/minister-rejects-ysrcp-claims-on-closure-of-msme-units-in-andhra-pradesh/article71861743.ece",
-  "date": "2026-12-27",
-  "time": 1798376708,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "MSME",
-    "meaning": "Micro, Small, and Medium Enterprises that form the backbone of the manufacturing and service sectors."
    }
   ],
   "check_figures": false

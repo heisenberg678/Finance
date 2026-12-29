@@ -1,22 +1,22 @@
 {
  "date": "2026-12-29",
- "time": 1798542702,
+ "time": 1798555348,
  "themes": [
   {
-   "title": "Stock Market Volatility and Sector Trends",
-   "text": "Indian benchmark indices fell significantly due to heavy selling in major stocks like Reliance and HDFC Bank. Meanwhile, foreign investors poured a record amount of money into Indian equities, and several brokerage firms updated their earnings targets and stock recommendations."
+   "title": "Indian Stock Markets and Financial Sector Developments",
+   "text": "Indian benchmark indices fell due to heavy selling, rising crude oil prices, and geopolitical tensions, while the rupee weakened against the US dollar. At the same time, the Reserve Bank of India managed liquidity through Variable Rate Repo auctions and updated various digital banking and non-banking financial regulations."
   },
   {
-   "title": "Banking Sector Resilience and Digital Services",
-   "text": "RBI data shows that households accounted for the majority of deposits while banks maintained resilience amid global uncertainties. State Bank of India restored its digital banking services following a temporary technical outage amidst recent cybersecurity incidents."
+   "title": "Macroeconomic Trends, Banking, and Inflation Outlook",
+   "text": "Rating agency Crisil projected India's FY27 GDP growth at 7.3% while warning that elevated interest rates, inflation, and muted rural demand will slow industrial activity. The Reserve Bank of India noted that households account for the majority of deposits and raised concerns over inflation risks driven by food prices and global tensions."
   },
   {
-   "title": "Macroeconomic Outlook and Inflation Risks",
-   "text": "Crisil projected India's FY27 GDP growth at 7.3%, warning that elevated interest rates, inflation, and muted rural demand will slow industrial activity. The Reserve Bank of India raised the repo rate amid continued concerns over inflation risks driven by food prices and global tensions."
+   "title": "Corporate Earnings, Business Updates, and Sector Performance",
+   "text": "Tata Group experienced a market capitalization loss driven by its IT services firm, while Jio Allianz General Insurance received approval to enter India's non-life insurance market. Other firms faced specific pressures, such as Cyient DLM shares dropping following a lowered business outlook due to supply constraints."
   },
   {
-   "title": "Geopolitical Tensions and Commodity Pressures",
-   "text": "Crude oil prices climbed past ninety-one dollars following attacks in the Strait of Hormuz and military strikes in Cuba, weighing on the Indian rupee and driving safe-haven demand. These global disruptions continue to impact shipping logistics and inflation outlooks."
+   "title": "Agriculture, Commodities, and Environmental Challenges",
+   "text": "Drought conditions and monsoon deficits impacted states like Tamil Nadu and Karnataka, prompting relief packages and restrictions on drilling new borewells. Meanwhile, global crude oil prices climbed past ninety-one dollars following attacks in the Strait of Hormuz, affecting domestic energy and import costs."
   }
  ]
 }
