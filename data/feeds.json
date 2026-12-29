@@ -1,5 +1,311 @@
 [
  {
+  "headline": "Govt’s move on extending duty free imports to set price trend for cotton in the new year",
+  "summary": "The textile industry is urging the government to extend duty-free cotton imports due to a shortfall in domestic crop production.",
+  "why": "Import duty policies dictate raw material costs and profit margins for domestic textile manufacturers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/govts-move-on-extending-duty-free-imports-to-set-price-trend-for-cotton-in-the-new-year/article71869145.ece",
+  "date": "2026-12-29",
+  "time": 1798553297,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Duty-free imports",
+    "meaning": "Bringing goods into a country from abroad without paying any import taxes or custom duties."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "BJP delegation presents ambitious development package for Thrissur to PM Modi",
+  "summary": "A political delegation presented infrastructure and development demands for Thrissur to the Prime Minister, seeking special central assistance.",
+  "why": "Regional infrastructure spending proposals can impact local economic development and state allocations.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/bjp-delegation-presents-ambitious-development-package-for-thrissur-to-pm-modi/article71869147.ece",
+  "date": "2026-12-29",
+  "time": 1798553213,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Key rabi, zaid crops at stake as 413 Indian reservoirs are half-empty",
+  "summary": "Data from the Central Water Commission indicates that hundreds of Indian reservoirs are half-empty or lower, posing risks to crops.",
+  "why": "Water storage levels are critical for agricultural output, rural income, and food inflation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/key-rabi-zaid-crops-at-stake-as-413-indian-reservoirs-are-half-empty/article71869016.ece",
+  "date": "2026-12-29",
+  "time": 1798553183,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Reservoir",
+    "meaning": "A large natural or artificial lake used as a source of water supply."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Draft framework sets blending targets on alternative fuels for international flights",
+  "summary": "A draft framework requires international flight fuel suppliers to use domestically manufactured sustainable aviation fuel.",
+  "why": "New green mandates affect operational costs and compliance requirements for the aviation and energy sectors.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/draft-framework-sets-blending-targets-on-alternative-fuels-for-international-flights/article71868738.ece",
+  "date": "2026-12-29",
+  "time": 1798553174,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sustainable aviation fuel",
+    "meaning": "A cleaner alternative to fossil jet fuel made from sustainable resources to reduce carbon emissions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India is not prepared for comprehensive regulation of cryptos, finds Parliamentary Standing Committee",
+  "summary": "A parliamentary committee found India unready for comprehensive crypto regulation and advised reviewing current taxation alongside investor protection.",
+  "why": "Parliamentary recommendations shape upcoming legislative actions on digital currencies and taxes.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece",
+  "date": "2026-12-29",
+  "time": 1798552987,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Standing Committee",
+    "meaning": "A permanent committee appointed by a legislative body to review specific policy areas or bills."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SpiceJet extends flight suspension until at least January 20, sources say",
+  "summary": "Airline carrier SpiceJet has reportedly extended its flight suspension period.",
+  "why": "Operational disruptions severely impact the financial health, stock valuation, and market share of an airline.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-extends-flight-suspension-until-at-least-january-20-sources-say/article71869226.ece",
+  "date": "2026-12-29",
+  "time": 1798552909,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Rabi onion acreage dips 3% amid drought, moisture stress in key producing States",
+  "summary": "Rabi onion acreage has decreased due to drought conditions and moisture stress in major producing states following a decline in production.",
+  "why": "Lower crop acreage typically leads to supply shortages and higher retail food inflation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/rabi-onion-acreage-dips-3-amid-drought-moisture-stress-in-key-producing-states/article71869080.ece",
+  "date": "2026-12-29",
+  "time": 1798552781,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Acreage",
+    "meaning": "The total area of land planted with a particular crop."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India seeks to avoid premature legitimisation of crypto-assets, FinMin to House Panel",
+  "summary": "The Finance Ministry informed a parliamentary panel that India wants to avoid premature legitimisation of crypto-assets.",
+  "why": "Regulatory stances on virtual digital assets dictate the future legal framework for cryptocurrency trading and taxation in India.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/india-seeks-to-avoid-premature-legitimisation-of-crypto-assets-finmin-to-house-panel/article71869150.ece",
+  "date": "2026-12-29",
+  "time": 1798552699,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Crypto-assets",
+    "meaning": "Digital assets that use cryptography for security and operate on decentralized blockchain networks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US markets: Xerox shares fly 245% in 8 days, Eastman Kodak rises 45%; what's behind big jump? Can it last? Experts speak",
+  "summary": "Traditional US printing stocks like Xerox and Eastman Kodak saw massive surges over a short period, prompting analyst discussions.",
+  "why": "Sharp movements in global equities signal sudden shifts in market sentiment and speculative trading.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/why-xerox-shares-rally-245-in-8-days-eastman-kodak-stock-rises-45-experts-weigh-in-11798550508382.html",
+  "date": "2026-12-29",
+  "time": 1798552686,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Stock rally",
+    "meaning": "A sustained increase in the prices of shares across the stock market or in a specific company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "7th State Finance Commission submits its fourth report",
+  "summary": "The State Finance Commission submitted its fourth report, introducing concepts for local body financing.",
+  "why": "State finance reports determine revenue distribution and fiscal management policies for local municipal bodies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/7th-state-finance-commission-submits-its-fourth-report/article71868778.ece",
+  "date": "2026-12-29",
+  "time": 1798552656,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Finance Commission",
+    "meaning": "A constitutional body that evaluates and recommends the distribution of financial resources between governments."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Motor Vehicles, National Highways Amendment Bills sent to Parliamentary Standing Committee",
+  "summary": "Two transport and highway amendment bills proposing traffic violation points and land acquisition compensation were sent to a parliamentary committee.",
+  "why": "Changes to highway and motor vehicle laws affect infrastructure project timelines and logistics costs.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/motor-vehicles-national-highways-amendment-bills-sent-to-parliamentary-standing-committee/article71868914.ece",
+  "date": "2026-12-29",
+  "time": 1798552495,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Land acquisition",
+    "meaning": "The process by which the government acquires private land for public infrastructure projects."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka CM urges Centre to convene High-Level Committee for drought relief",
+  "summary": "Karnataka's Chief Minister urged the Union Home Minister to quickly convene a committee meeting to clear pending drought relief funds.",
+  "why": "Disbursal of disaster relief funds directly impacts state fiscal health and rural purchasing power.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-urges-centre-to-convene-high-level-committee-for-drought-relief/article71868740.ece",
+  "date": "2026-12-29",
+  "time": 1798552266,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Drought relief",
+    "meaning": "Financial assistance provided by the government to regions and populations affected by severe drought."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India bonds slide as US debt selloff compounds supply pain",
+  "summary": "Indian government bonds declined as rising US Treasury yields and additional domestic spending plans exerted pressure on yields.",
+  "why": "Higher bond yields raise overall borrowing costs for both the government and corporations in the economy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms",
+  "date": "2026-12-29",
+  "time": 1798551947,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Benchmark yield",
+    "meaning": "The annualized return of a benchmark government bond, used as a reference point for other borrowing costs."
+   },
+   {
+    "term": "Treasury yields",
+    "meaning": "The interest rate paid by the government on its debt securities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
+  "summary": "The Reserve Bank of India announced a 14-day Variable Rate Repo auction to manage liquidity conditions in the banking system.",
+  "why": "It directly influences short-term interest rates and money supply in the Indian financial system.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
+  "date": "2026-12-29",
+  "time": 1798551600,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Variable Rate Repo",
+    "meaning": "An auction method used by the central bank to inject liquidity into the banking system at an interest rate determined through bidding."
+   },
+   {
+    "term": "Liquidity",
+    "meaning": "The availability of liquid funds or cash in the banking system to support lending and financial operations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
   "summary": "The central bank has penalized a cooperative bank in Karnataka for regulatory non-compliance.",
   "why": "It highlights strict regulatory enforcement on cooperative banks.",
@@ -14,6 +320,28 @@
   "sector": "Banking & Finance",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "IDH to launch ‘Waste to wealth’ project to produce yarn from old clothes in 3 clusters",
+  "summary": "IDH is launching a waste-to-wealth project to recycle old clothes into yarn across multiple industrial clusters.",
+  "why": "Sustainable recycling initiatives can lower raw material costs and environmental impact for the textile sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/textiles-ministry-to-launch-waste-to-wealth-project-to-produce-yarn-from-old-clothes-in-league-with-idh/article71819251.ece",
+  "date": "2026-12-29",
+  "time": 1798551453,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Industrial clusters",
+    "meaning": "Geographic concentrations of interconnected businesses and institutions in a particular field."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -179,6 +507,28 @@
    {
     "term": "brokerage",
     "meaning": "A financial firm that buys and sells securities on behalf of clients."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US Stock Market live updates: US stock futures slip as AI concerns and Cuba tensions weigh, Treasury yields jump",
+  "summary": "US stock futures slipped due to artificial intelligence concerns, geopolitical tensions involving Cuba, and jumping Treasury yields.",
+  "why": "Global market sentiment heavily influences opening trends in Indian equity indices.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms",
+  "date": "2026-12-29",
+  "time": 1798549754,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Stock futures",
+    "meaning": "Financial contracts obligating the buyer to purchase stock at a predetermined future price and date."
    }
   ],
   "check_figures": false
@@ -1844,6 +2194,40 @@
     "meaning": "Financial support given by the government to help lower the cost of essential goods."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Today’s Gold Rate in India December 29: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+  "summary": "Gold prices for 22 and 24 carats increased across major metro cities in India.",
+  "why": "Retail gold price changes reflect domestic demand and international bullion market trends.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-29-2026/article71868001.ece",
+  "date": "2026-12-29",
+  "time": 1798531584,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Today’s Gold Rate in India December 29: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+  "summary": "Retail gold prices for 22 and 24 carats went up across various non-metro cities in India.",
+  "why": "Fluctuations in precious metal prices affect retail investment choices and consumer demand.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-29-2026/article71868002.ece",
+  "date": "2026-12-29",
+  "time": 1798531572,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -12988,426 +13372,6 @@
    {
     "term": "MSME",
     "meaning": "Micro, Small, and Medium Enterprises that form the backbone of the manufacturing and service sectors."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Govt eyes commissioning 7.8 GW of thermal power capacity by March 2027",
-  "summary": "The government announced plans to add significant thermal power generation capacity by early next year to satisfy rising electricity demand.",
-  "why": "Power capacity expansions are crucial to support industrial activity and overall economic growth.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/govt-eyes-commissioning-78-gw-of-thermal-power-capacity-by-march-2027/article71861916.ece",
-  "date": "2026-12-27",
-  "time": 1798376361,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "thermal power",
-    "meaning": "Electricity generated by using heat from burning coal, gas, or oil."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Congress works on ‘mantra to oppose everything’, people won’t bring it to power in 30 years: Amit Shah",
-  "summary": "The Home Minister criticized opposition policies and defended international trade visits aimed at safeguarding domestic producers.",
-  "why": "Political statements on trade pacts give insight into government protectionist or globalist stances.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/congress-works-on-mantra-to-oppose-everything-people-wont-bring-it-to-power-in-30-years-amit-shah/article71861806.ece",
-  "date": "2026-12-27",
-  "time": 1798376318,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Lokesh’s OSD wins national recognition for research in financial economics",
-  "summary": "An official working in a leadership office received national recognition for conducting research in financial economics.",
-  "why": "Academic and professional research in financial economics contributes to better policy formulation.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/lokeshs-osd-wins-national-recognition-for-research-in-financial-economics/article71861913.ece",
-  "date": "2026-12-27",
-  "time": 1798376263,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "French team to return in January for another round of Rafale negotiations",
-  "summary": "A French team will visit to negotiate a deal where a small number of fighter jets will be delivered ready to fly and the rest will be built in India.",
-  "why": "Large defense deals impact national spending and international trade relations.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/french-team-to-return-in-january-for-another-round-of-rafale-negotiations/article71861832.ece",
-  "date": "2026-12-27",
-  "time": 1798375997,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Govt trims wheat auction quota for processors amid tepid demand, opens sales to traders via rakes",
-  "summary": "The government reduced the quantity of wheat offered to processors in auctions because of low demand and allowed sales to traders using train rakes.",
-  "why": "Changes in government wheat supply policies affect food prices and agricultural commodity markets.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/govt-trims-wheat-auction-quota-for-processors-amid-tepid-demand-opens-sales-to-traders-via-rakes/article71861848.ece",
-  "date": "2026-12-27",
-  "time": 1798375137,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "offtake",
-    "meaning": "The amount of a product that is bought or consumed."
-   },
-   {
-    "term": "rakes",
-    "meaning": "Trains carrying freight."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "CRED to take 100% control of Newtap Finance after RBI nod — What does it mean for its ₹23,000 crore lending AUM",
-  "summary": "CRED received regulatory approval to buy the entire stake in Newtap Finance, giving it direct control over a regulated lending business.",
-  "why": "This acquisition allows fintech platforms to expand their regulated credit offerings directly.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/cred-to-take-100-control-of-newtap-finance-after-rbi-nod-what-does-it-mean-for-its-23-000-crore-lending-aum-11798372146987.html",
-  "date": "2026-12-27",
-  "time": 1798375112,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "Newtap Finance",
-   "detail": ""
-  },
-  "terms": [
-   {
-    "term": "AUM",
-    "meaning": "Assets under management, which is the total market value of investments a financial institution manages."
-   },
-   {
-    "term": "balance sheet",
-    "meaning": "A financial statement showing a company's assets, liabilities, and owners' equity at a specific time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Eternal stock in focus on Monday after hitting ₹500 cr order milestone across Blinkit, Zomato, District on Christmas",
-  "summary": "Eternal shares will be watched on Monday after crossing a major sales milestone on Christmas across its major platforms.",
-  "why": "High festive sales can positively influence investor sentiment and stock performance.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html",
-  "date": "2026-12-27",
-  "time": 1798374106,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "net order value",
-    "meaning": "The total monetary value of all orders placed by customers over a given period."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-  "summary": "Russian drone attacks killed ten people in Ukraine and damaged a Red Cross warehouse.",
-  "why": "Ongoing geopolitical conflicts can impact global commodity prices and supply chains.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
-  "date": "2026-12-27",
-  "time": 1798374096,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "WeWork India secures ₹464 crore Amgen contract for Hyderabad workspace: When will deal commence? Check tenure & details",
-  "summary": "WeWork India signed a large workspace management contract with Amgen Technology for a property in Hyderabad.",
-  "why": "Large commercial real estate deals reflect strong demand for managed office spaces.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/wework-india-secures-464-crore-amgen-contract-for-hyderabad-workspace-when-will-deal-commence-check-tenure-deta-11798369543659.html",
-  "date": "2026-12-27",
-  "time": 1798373815,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "tenure",
-    "meaning": "The period of time for which an office or agreement is held."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
-  "summary": "SK Hynix started early production of advanced memory chips to stay ahead in the industry.",
-  "why": "Developments in semiconductor manufacturing influence global technology supply chains and tech stocks.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early-11798373791743.html",
-  "date": "2026-12-27",
-  "time": 1798373791,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "memory chips",
-    "meaning": "Electronic components used in computers and devices to store data."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Single-speciality healthcare acquisitions set to continue in 2027, Tier-II, III cities in focus",
-  "summary": "Experts predict that acquisitions in specialized healthcare will continue to grow in smaller Indian cities.",
-  "why": "Growth in healthcare consolidation indicates expanding investment opportunities in the sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/single-speciality-healthcare-acquisitions-set-to-continue-in-2027-tier-ii-iii-cities-in-focus/article71861821.ece",
-  "date": "2026-12-27",
-  "time": 1798373420,
-  "weight": 1,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "oncology",
-    "meaning": "The branch of medicine that researches, diagnoses, and treats cancer."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say?",
-  "summary": "Precious metals dropped for the third consecutive week due to a stronger dollar and expectations of more interest rate hikes by the US central bank.",
-  "why": "It shows how global currency strength and monetary policy directly influence commodity prices.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html",
-  "date": "2026-12-27",
-  "time": 1798372103,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Federal Reserve",
-    "meaning": "The central bank of the United States that controls interest rates and monetary policy."
-   },
-   {
-    "term": "technical indicators",
-    "meaning": "Mathematical calculations based on price and volume used to predict future price movements."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Indian Oil dividend record date this week: Maharatna PSU to reward investors - Check amount, timeline and other details",
-  "summary": "Indian Oil Corporation announced an interim dividend for shareholders and set the record date for late December.",
-  "why": "Dividend announcements directly impact the short-term returns and cash flow of equity investors.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-record-date-this-week-maharatna-psu-to-reward-investors-check-amount-timeline-and-other-details-11798366605668.html",
-  "date": "2026-12-27",
-  "time": 1798370825,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": {
-   "type": "Dividend",
-   "company": "Indian Oil Corporation",
-   "detail": "₹3 per share, record date December 30, 2026"
-  },
-  "terms": [
-   {
-    "term": "interim dividend",
-    "meaning": "A dividend payment distributed to shareholders before the company's annual financial results are finalized."
-   },
-   {
-    "term": "record date",
-    "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a declared dividend."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "17,000 jobs at risk? Realme faces backlash from Indian distributors over proposed shift in business model",
-  "summary": "Realme's plan to change its distribution model has caused a dispute with Indian partners, prompting industry warnings over potential job and investment losses.",
-  "why": "Channel conflicts can disrupt supply chains and impact the retail availability and sales of consumer electronics.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/17000-jobs-at-risk-realme-faces-backlash-from-indian-distributors-over-proposed-shift-in-business-model-11798369536880.html",
-  "date": "2026-12-27",
-  "time": 1798370293,
-  "weight": 2,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "business model",
-    "meaning": "The plan implemented by a company to generate revenue and make a profit."
-   },
-   {
-    "term": "distributors",
-    "meaning": "Entities that buy products from manufacturers and sell them to retailers or end customers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List",
-  "summary": "Domestic stock market movement will be guided by upcoming macroeconomic data, central bank minutes, foreign fund flows, and commodity prices.",
-  "why": "Key economic data releases and liquidity indicators help investors gauge market direction and sentiment.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html",
-  "date": "2026-12-27",
-  "time": 1798369796,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "macroeconomic data",
-    "meaning": "Statistics that describe the performance, structure, and behavior of an entire economy."
-   },
-   {
-    "term": "FII flows",
-    "meaning": "The net movement of money into or out of a country's stock market by foreign institutional investors."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India's exports likely to sustain growth momentum in FY27 on wider market access through trade pacts: Govt",
-  "summary": "The government stated that foreign shipments will maintain their upward trend in the upcoming financial year due to new trade treaties and better logistics.",
-  "why": "Consistent export growth helps strengthen the domestic economy and supports currency stability.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-likely-to-sustain-growth-momentum-in-fy27-on-wider-market-access-through-trade-pacts-govt/articleshow/137080238.cms",
-  "date": "2026-12-27",
-  "time": 1798368621,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "exports",
-    "meaning": "Goods and services sold by domestic companies to buyers in foreign countries."
-   },
-   {
-    "term": "trade pacts",
-    "meaning": "Official agreements between countries to reduce taxes and barriers on traded goods."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Vedanta Aluminium share buyback record date this week: Check price, premium, size, route, and other details",
-  "summary": "The company has scheduled its share repurchase program record date for later this week, offering a specific price per share.",
-  "why": "Share buybacks reduce the number of publicly traded shares and can signal management confidence in the company's value.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html",
-  "date": "2026-12-27",
-  "time": 1798368501,
-  "weight": 3,
-  "sector": "Metals & Mining",
-  "action": {
-   "type": "Buyback",
-   "company": "Vedanta Aluminium",
-   "detail": "Up to 8 crore shares at ₹425 each totaling up to ₹3,400 crore with a record date of December 29, 2026."
-  },
-  "terms": [
-   {
-    "term": "buyback",
-    "meaning": "A corporate action where a company purchases its own shares back from the market."
-   },
-   {
-    "term": "record date",
-    "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a corporate benefit."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Olectra Greentech shares in focus as company bags ₹800-crore order for 700 electric buses; stock down 19% in 2026",
-  "summary": "Olectra Greentech received a large order to build and maintain hundreds of electric buses for a transport corporation.",
-  "why": "Large manufacturing orders impact a company's revenue and can influence its stock price.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/olectra-greentech-shares-in-focus-as-company-bags-rs-800-crore-order-for-700-electric-buses-stock-down-19-in-2026-11798365428142.html",
-  "date": "2026-12-27",
-  "time": 1798367247,
-  "weight": 2,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "subsidiary",
-    "meaning": "A company that is controlled by a larger parent company."
    }
   ],
   "check_figures": false
