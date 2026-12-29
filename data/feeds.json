@@ -118,6 +118,28 @@
   "check_figures": false
  },
  {
+  "headline": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
+  "summary": "Bangladesh has started a nationwide joint military operation after protests broke out following a failed attempt by former Prime Minister Sheikh Hasina to return.",
+  "why": "Political instability in a neighboring country can impact cross-border trade and regional security.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece",
+  "date": "2026-12-30",
+  "time": 1798571965,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "joint operation",
+    "meaning": "A military campaign involving different branches of armed forces working together."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Will businesses risk losing ITC over RCM lapses from Jan 2027? Experts explain potential e-invoicing compliance gaps",
   "summary": "New reporting categories for reverse charge mechanisms have been introduced on the GST network, raising compliance questions for businesses regarding tax credits.",
   "why": "Changes in tax compliance rules directly affect corporate tax liabilities and working capital management.",
@@ -13452,32 +13474,6 @@
    {
     "term": "monetized",
     "meaning": "Converted into cash or liquid assets."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
-  "summary": "Japanese stocks are projected to rally further due to government policy support and easing pressure on bond yields.",
-  "why": "Global stock market trends influence international capital allocation and foreign portfolio flows.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027-11798417103426.html",
-  "date": "2026-12-28",
-  "time": 1798417102,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "bond yields",
-    "meaning": "The return an investor realizes on a bond."
-   },
-   {
-    "term": "rally",
-    "meaning": "A rapid increase in the general price level of the market or of a stock."
    }
   ],
   "check_figures": false
