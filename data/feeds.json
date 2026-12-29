@@ -1,5 +1,243 @@
 [
  {
+  "headline": "101% return in 6 months: Divi’s Laboratories shares hit 52-week high - What's fuelling the pharma stock rally? Outlook",
+  "summary": "Divi’s Laboratories stock reached a new 52-week high after gaining significantly over six months, driven by positive sentiment in the CDMO sector and strong demand for complex drugs.",
+  "why": "It shows how sector-specific optimism and drug demand can drive strong momentum in individual pharma stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/101-return-in-6-months-divi-s-laboratories-shares-hit-52-week-high-whats-fuelling-the-pharma-stock-rally-outlook-11798522093441.html",
+  "date": "2026-12-29",
+  "time": 1798524541,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "CDMO",
+    "meaning": "Contract Development and Manufacturing Organization, a company that serves other companies in the pharmaceutical industry on a contract basis."
+   },
+   {
+    "term": "52-week high",
+    "meaning": "The highest price at which a stock has traded during the past year."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian equities have corrected, but are they cheap yet?",
+  "summary": "Recent market sell-offs have made some stock valuations more attractive, though earnings risks suggest investors should remain cautious.",
+  "why": "Understanding market-wide valuation levels helps investors identify entry points and manage downside risks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/indian-equities-stock-market-correction-buying-opportunities-large-caps-11798483419626.html",
+  "date": "2026-12-29",
+  "time": 1798524202,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Valuations",
+    "meaning": "The process of determining the current worth of an asset or company."
+   },
+   {
+    "term": "Correction",
+    "meaning": "A decline of 10% or more in the price of a security or market index from its recent peak."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Weathering the 2026 Storm: Gold and Silver’s Contrasting Journeys",
+  "summary": "Gold and silver both experienced early gains followed by steep price reversals.",
+  "why": "Tracking precious metal volatility provides insight into shifting investor risk sentiment.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/infographics/2026-12-29/gold-silver-prices-2026-volatile-market-record-highs-steep-lows/index.html",
+  "date": "2026-12-29",
+  "time": 1798524186,
+  "weight": 1,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "PNGS Reva Diamond Jewellery shares jump 17%, rally 58% from IPO price; can the surge continue? Key levels",
+  "summary": "PNGS Reva Diamond Jewellery shares rose significantly, trading well above their initial public offering price following strong quarterly results.",
+  "why": "Strong post-listing performance and profit growth highlight market appetite for select retail jewellery stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/pngs-reva-diamond-jewellery-shares-jump-17-rally-58-from-ipo-price-can-the-surge-continue-key-levels-11798521551454.html",
+  "date": "2026-12-29",
+  "time": 1798523674,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "Initial Public Offering, the process by which a private company offers shares to the public for the first time."
+   },
+   {
+    "term": "Net profit",
+    "meaning": "The actual profit a company makes after deducting all expenses from total revenue."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gocarin, ICAR-NIANP join hands to explore livestock nutrition research",
+  "summary": "Gocarin and ICAR-NIANP signed an agreement to cooperate on research and contract opportunities related to animal nutrition.",
+  "why": "Collaborative research agreements can advance specialized agricultural productivity sectors.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/gocarin-icar-nianp-join-hands-to-explore-livestock-nutrition-research/article71867643.ece",
+  "date": "2026-12-29",
+  "time": 1798523669,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "MoU",
+    "meaning": "Memorandum of Understanding, a formal document outlining a preliminary agreement between parties."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold rises on bargain-hunting; Fed minutes in focus",
+  "summary": "Spot gold prices increased due to bargain-hunting as investors awaited upcoming Federal Reserve minutes.",
+  "why": "Precious metal price movements often reflect broader macroeconomic expectations and central bank policy outlooks.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/gold/gold-rises-on-bargain-hunting-fed-minutes-in-focus/article71867619.ece",
+  "date": "2026-12-29",
+  "time": 1798523429,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Spot gold",
+    "meaning": "Gold that is bought and sold for immediate delivery and payment."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian seafarer killed in drone strike on Antigua and Barbuda-flagged vessel",
+  "summary": "An Indian seafarer was killed in a drone attack on a foreign-flagged vessel, prompting government support for repatriating the body.",
+  "why": "Geopolitical conflicts impacting commercial shipping routes can affect international trade and maritime safety.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece",
+  "date": "2026-12-29",
+  "time": 1798523395,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "US Markets: Best AI stock to buy in 2027 by Jefferies - It's neither Nvidia nor Anthropic; check share, target price",
+  "summary": "Jefferies issued a buy recommendation and a high price target for SpaceX, citing substantial revenue driven by artificial intelligence.",
+  "why": "Analyst coverage on major technology firms shapes investor positioning in high-growth sectors.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-best-ai-stock-to-buy-in-2027-by-jefferies-its-neither-nvidia-nor-anthropic-check-share-target-price-11798522687054.html",
+  "date": "2026-12-29",
+  "time": 1798523381,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Target price",
+    "meaning": "An analyst's projection of the future price of a stock."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Yes Bank slips after rally on SMFG stake reports",
+  "summary": "Yes Bank shares declined following previous gains on stake reports, with investors looking ahead to a board meeting on fundraising.",
+  "why": "Bank fundraising decisions and capital-raising plans directly influence share price volatility and lending capacity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-slips-after-rally-on-smfg-stake-reports/article71867645.ece",
+  "date": "2026-12-29",
+  "time": 1798523339,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Fund raise",
+   "company": "Yes Bank",
+   "detail": ""
+  },
+  "terms": [
+   {
+    "term": "Stake",
+    "meaning": "The percentage of a company's shares owned by an investor."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "4 flights cancelled at Lucknow airport due to fog, low visibility",
+  "summary": "Four flights were cancelled at Lucknow airport due to fog and low visibility.",
+  "why": "Weather-related flight disruptions can impact airline operational efficiency and short-term revenues.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/4-flights-cancelled-at-lucknow-airport-due-to-fog-low-visibility/article71867618.ece",
+  "date": "2026-12-29",
+  "time": 1798523150,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "This Tata group stock falls over 5% today; what’s driving the decline? Experts weigh in",
+  "summary": "Tata Consumer Products shares experienced a decline of over 5% during trading.",
+  "why": "Sharp movements in major consumer goods stocks can influence sector sentiment on the broader index.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/this-tata-group-stock-falls-over-5-today-what-s-driving-the-decline-experts-weigh-in-11798521537390.html",
+  "date": "2026-12-29",
+  "time": 1798522767,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Inflation outlook: Food prices, weak winter sowing and West Asia risks cloud 2027 outlook",
   "summary": "The Reserve Bank of India has raised the repo rate by a total of 75 basis points since October 2026. This decision reflects continued concerns over inflation risks driven by food prices, weak winter sowing, and global tensions.",
   "why": "Higher repo rates increase borrowing costs for businesses and consumers, influencing overall economic growth.",
