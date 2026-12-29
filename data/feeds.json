@@ -1,5 +1,247 @@
 [
  {
+  "headline": "MHI sanctions proposals worth ₹1,177 crore for EV chargers under PM E-DRIVE Scheme",
+  "summary": "The Ministry of Heavy Industries has approved funding to install thousands of electric vehicle public chargers across multiple states and union territories.",
+  "why": "This spending supports the growth of electric vehicle infrastructure in the country.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/policy/mhi-sanctions-proposals-worth-1177-crore-for-ev-chargers-under-pm-e-drive-scheme/article71869640.ece",
+  "date": "2026-12-29",
+  "time": 1798558644,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "EV chargers",
+    "meaning": "Equipment that supplies electrical energy to recharge electric vehicles."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Three extensions, no take-off: SpiceJet flights grounded till 21 January",
+  "summary": "SpiceJet has delayed its flight restart deadline again as it struggles with funding shortages, unpaid salaries, and vendor dues.",
+  "why": "Financial troubles in major airlines impact aviation sector competition and credit markets.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/three-extensions-no-take-off-spicejet-flights-grounded-till-21-january-11798555998688.html",
+  "date": "2026-12-29",
+  "time": 1798558536,
+  "weight": 3,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "repossessions",
+    "meaning": "The act of a lender taking back property or assets because the borrower failed to make payments."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IndiGo to start overseas flights from Navi Mumbai from February 15",
+  "summary": "IndiGo plans to launch international flights from Navi Mumbai starting in mid-February.",
+  "why": "Expanding operations to a new airport can boost an airline's revenue and regional connectivity.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/indigo-to-start-overseas-flights-from-navi-mumbai-from-february-15/article71869518.ece",
+  "date": "2026-12-29",
+  "time": 1798558028,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "international traffic",
+    "meaning": "Passenger travel between different countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Amended anti-doping law criminalises supply of banned drugs, not athletes: Mansukh Mandaviya",
+  "summary": "An amended anti-doping law passed by the Lok Sabha imposes heavy prison terms and fines on those who supply and traffic banned performance-enhancing drugs.",
+  "why": "Stricter legal penalties for drug suppliers change regulatory compliance standards in sports administration.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/amended-anti-doping-law-criminalises-supply-of-banned-drugs-not-athletes-mansukh-mandaviya/article71869377.ece",
+  "date": "2026-12-29",
+  "time": 1798557752,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "anti-doping law",
+    "meaning": "Legislation aimed at preventing the use of banned performance-enhancing substances in sports."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex, Nifty fall on F&O expiry; rupee weakens to six-week low",
+  "summary": "Indian stock indices declined during derivatives expiry amid bank sell-offs, rising crude prices, and currency depreciation.",
+  "why": "Market volatility during expiry dates directly impacts investor portfolios and trading volumes.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-fall-on-fo-expiry-rupee-weakens-to-six-week-low/article71868474.ece",
+  "date": "2026-12-29",
+  "time": 1798557609,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "F&O expiry",
+    "meaning": "The final settlement date for futures and options derivative contracts."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Regulator eases Sir Ratan Tata Trust freeze partially; wants two of its three trustees to give up life tenure",
+  "summary": "The Charity Commissioner partially removed a freeze on Sir Ratan Tata Trust, allowing it to appoint new trustees under specific conditions.",
+  "why": "Changes in leadership and governance at major trusts affect philanthropic funding and large corporate shareholdings.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/sir-ratan-tata-trust-freeze-lifted-charity-commissioner-section-30a-tata-sons-agm-11798554034073.html",
+  "date": "2026-12-29",
+  "time": 1798557422,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "trustees",
+    "meaning": "Individuals appointed to manage assets and property for the benefit of a trust."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s automotive sector to reach ₹23.65 trillion by FY28: Report",
+  "summary": "A report projects that India's automotive industry will grow significantly by fiscal year 2028, supported by strong balance sheets and investments.",
+  "why": "Growth in the auto sector drives manufacturing output, employment, and capital goods demand.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/indias-automotive-sector-to-reach-2365-trillion-by-fy28-report/article71869435.ece",
+  "date": "2026-12-29",
+  "time": 1798557412,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "leverage",
+    "meaning": "The use of borrowed capital to fund investments or business operations."
+   }
+  ],
+  "check_figures": true
+ },
+ {
+  "headline": "Alternicq inks MoU with Telangana for ₹500 cr. drug delivery devices project",
+  "summary": "Alternicq has signed an agreement with the Telangana government to establish a drug delivery devices project.",
+  "why": "State-level industrial investments boost regional manufacturing capacity and job creation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/alternicq-inks-mou-with-telangana-for-500-cr-drug-delivery-devices-project/article71869245.ece",
+  "date": "2026-12-29",
+  "time": 1798557314,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "MoU",
+    "meaning": "A formal agreement outlining the intentions of two or more parties before a binding contract is signed."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Keralam faces double whammy of failed monsoons, harsher summer as it heads into 2027",
+  "summary": "Kerala is experiencing significant rainfall deficits from both the northeast and southwest monsoons heading into the year 2027.",
+  "why": "Severe rain deficits threaten agricultural yields, water reserves, and rural economic output.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/keralam-faces-double-whammy-of-failed-monsoons-harsher-summer-as-it-heads-into-2027/article71869594.ece",
+  "date": "2026-12-29",
+  "time": 1798557259,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "monsoon",
+    "meaning": "A seasonal prevailing wind that brings heavy rains to a region."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka: No end to crushers’ strike; construction and civil works affected",
+  "summary": "An ongoing strike by stone crushers in Karnataka continues to disrupt local construction and civil engineering works.",
+  "why": "Material shortages from industry strikes delay real estate projects and increase construction costs.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
+  "date": "2026-12-29",
+  "time": 1798557065,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "crushers",
+    "meaning": "Machines or facilities used to break large rocks into smaller aggregates for construction."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "First phase of land resurvey in Telangana to be completed by January 31",
+  "summary": "Telangana aims to finish the first phase of its land resurvey by the end of January while proposing a shorter appeal window to resolve disputes faster.",
+  "why": "Clear land titles reduce legal disputes and improve transparency in real estate transactions.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/first-phase-of-land-resurvey-in-telangana-to-be-completed-by-january-31/article71868977.ece",
+  "date": "2026-12-29",
+  "time": 1798556926,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "land resurvey",
+    "meaning": "The process of measuring and mapping land boundaries to update official ownership records."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Jio Financial gets Irdai nod to start general insurance business with Allianz",
   "summary": "Jio Financial Services received approval from the insurance regulator to start a general insurance business. It formed a joint venture with Germany's Allianz.",
   "why": "This allows a major financial player to enter the insurance sector, increasing competition and expanding its service offerings.",
@@ -281,6 +523,28 @@
    {
     "term": "Year-on-year",
     "meaning": "A method of comparing data from one period with the same period from the previous year."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for 2027",
+  "summary": "Several major brokerages have selected fifteen stocks with strong return potential for the year 2027.",
+  "why": "Analyst stock picks influence retail and institutional investment trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/brokerages-choice-kotak-neo-motilal-oswal-icici-direct-pick-15-stocks-for-2027/slideshow/137144621.cms",
+  "date": "2026-12-29",
+  "time": 1798554830,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Brokerages",
+    "meaning": "Financial firms that buy and sell stocks and other securities on behalf of clients."
    }
   ],
   "check_figures": false
@@ -13190,257 +13454,6 @@
    {
     "term": "Euro adoption",
     "meaning": "The process of a country replacing its national currency with the euro."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
-  "summary": "Israel launched multiple airstrikes in eastern Lebanon amidst escalating regional conflicts.",
-  "why": "Escalating geopolitical tensions in the Middle East can trigger volatility in global crude oil prices and financial markets.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/article71862594.ece",
-  "date": "2026-12-27",
-  "time": 1798386286,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Budget Expectation 2027: CII seeks faster tax dispute resolution and simpler TDS rates",
-  "summary": "Industry body CII requested simpler tax deduction rules and faster resolution of tax disputes ahead of the upcoming Union Budget.",
-  "why": "Changes in tax dispute resolution and TDS can significantly ease corporate compliance burdens and improve cash flows.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/budget-expectation-2027-cii-seeks-faster-tax-dispute-resolution-and-simpler-tds-rates-11798385238307.html",
-  "date": "2026-12-27",
-  "time": 1798385854,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "TDS",
-    "meaning": "Tax Deducted at Source, where tax is collected directly from the income source by the payer."
-   },
-   {
-    "term": "Union Budget",
-    "meaning": "The annual financial statement presented by the government outlining revenues and expenditures."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "A mixed bag for Keralam’s coastal people, but Mission Samudra unites them in unease",
-  "summary": "Coastal communities in Kerala faced economic and environmental challenges while reacting to new maritime regulations and sustainability rules.",
-  "why": "It highlights regional economic pressures and the impact of regulatory changes on traditional livelihoods.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/a-mixed-bag-for-keralams-coastal-people-but-mission-samudra-unites-them-in-unease/article71861708.ece",
-  "date": "2026-12-27",
-  "time": 1798385596,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "sustainability",
-    "meaning": "Avoidance of the depletion of natural resources in order to maintain an ecological balance."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "In a first, Karnataka takes TDR exchange online after years of poor uptake",
-  "summary": "Karnataka launched an online platform allowing landowners to buy and sell development rights certificates directly.",
-  "why": "Digitizing property rights trading improves market transparency and liquidity for real estate assets.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/in-a-first-karnataka-takes-tdr-exchange-online-after-years-of-poor-uptake/article71862326.ece",
-  "date": "2026-12-27",
-  "time": 1798385272,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "TDR",
-    "meaning": "Transferable Development Rights, allowing landowners to trade development potential in certain areas."
-   },
-   {
-    "term": "Certificates",
-    "meaning": "Official documents proving ownership or rights to a specific asset."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?",
-  "summary": "Wall Street is awaiting the Federal Reserve meeting minutes as markets speculate on a potential interest rate hike.",
-  "why": "US monetary policy changes heavily influence global stock markets and foreign capital flows.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html",
-  "date": "2026-12-27",
-  "time": 1798385177,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Fed minutes",
-    "meaning": "Official written records of the US central bank's policy meetings that reveal their economic outlook and thinking on interest rates."
-   },
-   {
-    "term": "rate hike",
-    "meaning": "An increase in the benchmark interest set by a central bank."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Resume AC suburban train services with lower fares at Arakkonam station, commuters tell Southern Railway",
-  "summary": "Commuters have requested the Southern Railway to restart air-conditioned suburban train services with cheaper tickets.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/resume-ac-suburban-train-services-with-lower-fares-at-arakkonam-station-commuters-tell-southern-railway/article71862000.ece",
-  "date": "2026-12-27",
-  "time": 1798384808,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Groundwork begins on Naravaripalle’s 1MW solar plant",
-  "summary": "Initial site work has started for a one megawatt solar power project at Naravaripalle.",
-  "why": "Renewable energy projects contribute to infrastructure growth and clean energy targets.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/groundwork-begins-on-naravaripalles-1mw-solar-plant/article71862340.ece",
-  "date": "2026-12-27",
-  "time": 1798384741,
-  "weight": 1,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa Darshan",
-  "summary": "A politician has requested funds worth two hundred crore rupees for the development of the Kondagattu temple.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
-  "date": "2026-12-27",
-  "time": 1798384361,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Telangana records 10.7% growth, outpaces national average in 2026",
-  "summary": "Telangana's economy grew faster than the national average, with its per capita income rising to over four lakh rupees.",
-  "why": "State-level economic growth indicators show regional economic health and consumer purchasing power trends.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/telangana-records-107-growth-outpaces-national-average-in-2026/article71862308.ece",
-  "date": "2026-12-27",
-  "time": 1798384324,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "per capita income",
-    "meaning": "The average income earned per person in a specified area in a specified year."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Andhra Pradesh plans Stone Policy to boost value addition",
-  "summary": "The Andhra Pradesh government is drafting a new Stone Policy to enhance processing, branding, and exports.",
-  "why": "New state industrial policies can impact regional business activity and export volumes.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-plans-stone-policy-to-boost-value-addition/article71862465.ece",
-  "date": "2026-12-27",
-  "time": 1798384251,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "value addition",
-    "meaning": "The process of increasing the economic value of a product through processing or manufacturing."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "‘Poopoli 2027’ to bloom at Ambalavayal from December 29",
-  "summary": "The annual Poopoli flower festival is scheduled to begin in Ambalavayal featuring exhibitions and agricultural seminars.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/poopoli-2027-to-bloom-at-ambalavayal-from-december-29/article71862430.ece",
-  "date": "2026-12-27",
-  "time": 1798383847,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Iran says it will continue nuclear activities 'stronger than before'",
-  "summary": "Iran announced it will continue its nuclear activities despite uncertainty over its uranium stock.",
-  "why": "Geopolitical tensions involving Iran can impact global crude oil prices.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
-  "date": "2026-12-27",
-  "time": 1798382555,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "enriched uranium",
-    "meaning": "A type of uranium that is processed to be used in nuclear reactors or weapons."
    }
   ],
   "check_figures": false
