@@ -1,5 +1,109 @@
 [
  {
+  "headline": "Chip smuggling scandal: Singapore charges Megaspeed over illegal transfer of AI servers worth $160 million to China",
+  "summary": "Singaporean authorities have filed charges against Megaspeed for smuggling restricted artificial intelligence servers to China. The illegal shipment included hundreds of units containing advanced Nvidia processors.",
+  "why": "It highlights strict global enforcement of technology trade restrictions targeting advanced artificial intelligence hardware.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/chip-smuggling-scandal-singapore-charges-megaspeed-over-illegal-transfer-of-ai-servers-worth-160-million-to-china-11798507008605.html",
+  "date": "2026-12-29",
+  "time": 1798507840,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "AI servers",
+    "meaning": "Powerful computers built specifically to handle complex artificial intelligence and machine learning tasks."
+   },
+   {
+    "term": "export-control violations",
+    "meaning": "Breaking laws that restrict selling certain sensitive technologies or goods to specific foreign countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex today | Stock Market Live: Stock to buy today: Allied Blenders and Distillers (₹835.80)",
+  "summary": "A financial publication has recommended purchasing shares of Allied Blenders and Distillers at the current market price. Traders are advised to add more shares if the price drops to a specific lower level.",
+  "why": "It provides retail traders with specific stock picking and entry strategy recommendations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-29th-december-2026/article71865352.ece",
+  "date": "2026-12-29",
+  "time": 1798506511,
+  "weight": 1,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "A benchmark stock market index made up of thirty well-established companies listed on the Bombay Stock Exchange."
+   },
+   {
+    "term": "Nifty",
+    "meaning": "A major stock index representing the top fifty companies traded on the National Stock Exchange of India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Global Market Today: Asian shares gain on hopes Cuba tensions will be brief",
+  "summary": "Asian stock markets increased slightly as immediate concerns over US-Cuba tensions eased. Meanwhile, technology shares remained careful due to potential new legislative limits on artificial intelligence chip exports to China.",
+  "why": "Changes in international market sentiment and commodity prices directly influence global investment flows and domestic asset valuations.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-on-hopes-cuba-tensions-will-be-brief/articleshow/137124973.cms",
+  "date": "2026-12-29",
+  "time": 1798505436,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Treasury yields",
+    "meaning": "The return an investor receives on government debt securities issued by the United States."
+   },
+   {
+    "term": "Fed minutes",
+    "meaning": "Official detailed records of the United States central bank's policy meetings regarding interest rates and economic outlook."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
+  "summary": "The Ministry of Finance directed state-owned lenders to strengthen their digital security measures and evaluate their emergency response strategies. Institutions must follow existing directives from the government and the central bank to protect financial operations.",
+  "why": "Enhanced cybersecurity protocols are vital to prevent large-scale financial fraud and maintain stability in the banking system.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/finmin-asks-public-sector-banks-to-step-up-cyber-vigilance-review-response-plans/article71866481.ece",
+  "date": "2026-12-29",
+  "time": 1798504864,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "public sector banks",
+    "meaning": "Banks where the central government holds a major stake and majority ownership."
+   },
+   {
+    "term": "cyber vigilance",
+    "meaning": "The practice of closely monitoring computer systems to prevent unauthorized digital access and attacks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Hog futures sag on larger-than-expected US supplies",
   "summary": "Prices of pork livestock contracts fell in the United States because available inventory turned out to be higher than anticipated.",
   "why": "It reflects commodity price trends and agricultural supply dynamics in international markets.",
@@ -463,6 +567,32 @@
    {
     "term": "Cost-of-living crisis",
     "meaning": "A situation where the cost of basic necessities rises much faster than personal incomes."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "From euphoria to rout: Gold and silver suffer a spectacular reversal in 2026",
+  "summary": "Precious metals like gold and silver experienced a major downward price shift after a prior period of high market excitement. Industry outlook reports indicate that future price movements will depend heavily on broader global economic conditions.",
+  "why": "Shifts in precious metal prices affect safe-haven investing trends and investor portfolio allocations worldwide.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/from-euphoria-to-rout-gold-and-silver-suffer-a-spectacular-reversal-in-2026/article71859314.ece",
+  "date": "2026-12-28",
+  "time": 1798480916,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "macroeconomic environment",
+    "meaning": "The big-picture economic factors affecting an entire country or the global economy, such as inflation and growth rates."
+   },
+   {
+    "term": "WGC",
+    "meaning": "An international market development organization for the gold industry."
    }
   ],
   "check_figures": false
