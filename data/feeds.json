@@ -1,5 +1,31 @@
 [
  {
+  "headline": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+  "summary": "Intelligence officials briefed Donald Trump regarding Israeli claims that drones in Cuba posed a threat, though U.S. reporting has not confirmed this.",
+  "why": "It highlights international security tensions and intelligence sharing between major global powers.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say/article71870412.ece",
+  "date": "2026-12-30",
+  "time": 1798586343,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Intelligence",
+    "meaning": "Secret information gathered by governments about foreign threats or activities."
+   },
+   {
+    "term": "Corroborated",
+    "meaning": "Confirmed or supported with additional evidence."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "North Korea’s Kim says he has ‘good feelings’ towards Trump, state media reports",
   "summary": "North Korean leader Kim Jong Un expressed positive sentiments toward Donald Trump while criticizing U.S. actions in Cuba.",
   "why": "Diplomatic statements involving global leaders can influence international relations and geopolitical risk sentiment.",
@@ -13397,32 +13423,6 @@
   "sector": "None",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Gold slips as Fed rate-hike bets dampen appeal",
-  "summary": "Gold prices fell because expectations of an interest rate increase by the US central bank reduced the metal's attractiveness.",
-  "why": "It shows how monetary policy expectations directly affect precious metal prices globally.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/gold-slips-as-fed-rate-hike-bets-dampen-appeal-11798418388173.html",
-  "date": "2026-12-28",
-  "time": 1798418387,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Fed",
-    "meaning": "Short for the Federal Reserve, which is the central bank of the United States."
-   },
-   {
-    "term": "rate-hike",
-    "meaning": "An increase in benchmark interest rates by a central bank."
-   }
-  ],
   "check_figures": false
  }
 ]
