@@ -1,5 +1,163 @@
 [
  {
+  "headline": "Telangana to establish separate commissions for SCs and STs",
+  "summary": "The Telangana government introduced two bills in the Assembly to establish dedicated commissions for Scheduled Castes and Scheduled Tribes.",
+  "why": "Changes in state administrative frameworks can affect policy implementation and public welfare distribution.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-to-establish-separate-commissions-for-scs-and-sts/article71869862.ece",
+  "date": "2026-12-29",
+  "time": 1798560077,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Cardamom market shows positive trend as auctions resume amid El Niño threat",
+  "summary": "Cardamom auctions saw strengthening trends and higher buying volumes as drought conditions linked to El Nino raised supply concerns.",
+  "why": "Weather disruptions like El Nino directly impact agricultural output, commodity prices, and rural income.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/cardamom-market-shows-positive-trend-as-auctions-resume-amid-el-nino-threat/article71869699.ece",
+  "date": "2026-12-29",
+  "time": 1798559827,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "January 4 Tata Trusts meeting under spotlight amid Charity Commissioner’s warning",
+  "summary": "An upcoming Tata Trusts meeting faces scrutiny following a Charity Commissioner advisory and a call by Tata Sons to resolve internal trustee differences.",
+  "why": "Corporate governance and leadership cohesion at Tata Trusts directly impact the control and performance of the wider Tata Group.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/january-4-tata-trusts-meeting-under-spotlight-amid-charity-commissioners-warning/article71869720.ece",
+  "date": "2026-12-29",
+  "time": 1798559802,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India's growth to remain resilient in 2027, capex and exports to drive momentum, say economists",
+  "summary": "Economists predict India's economic expansion will stay strong in 2027 before slowing to about 7% in FY28. Growth during this phase is projected to be led by capital spending and exports.",
+  "why": "Projections of strong growth and government investment signal positive macroeconomic conditions and opportunities for investors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-growth-to-remain-resilient-in-2027-capex-and-exports-to-drive-momentum-say-economists/articleshow/137145394.cms",
+  "date": "2026-12-29",
+  "time": 1798559233,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "capex",
+    "meaning": "Funds used by companies or governments to acquire, upgrade, and maintain physical assets like buildings and machinery."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Kannur airport plans expansion with new flights, aviation complex",
+  "summary": "Kannur airport is expanding operations with Air India Express adding domestic flights and IndiGo beginning direct flights to Dubai in January 2027.",
+  "why": "Air travel connectivity supports regional infrastructure development, passenger traffic, and local trade.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/kannur-airport-plans-expansion-with-new-flights-aviation-complex/article71868748.ece",
+  "date": "2026-12-29",
+  "time": 1798559208,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Singur water reserves may last only till January 15: Ponguleti",
+  "summary": "A state minister reported that water levels in the Singur reservoir are depleted and may only sustain supply until mid-January.",
+  "why": "Water shortages can strain municipal services, urban living conditions, and local industrial or agricultural consumption.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/singur-water-reserves-may-last-only-till-january-15-ponguleti/article71869776.ece",
+  "date": "2026-12-29",
+  "time": 1798559182,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Structural transformation key to India achieving developed-nation status: economist Pulin Nayak",
+  "summary": "Economist Pulin Nayak stated that India must undergo structural transformation in order to become a developed nation.",
+  "why": "Long-term economic policy depends on transitioning labor and capital into higher-productivity sectors to achieve high-income status.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/structural-transformation-key-to-india-achieving-developed-nation-status-economist-pulin-nayak/article71869598.ece",
+  "date": "2026-12-29",
+  "time": 1798559144,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Telangana’s three-year energy snapshot: El Nino triggers record consumption in 2026, DISCOMs plan infra expansion",
+  "summary": "High power demand caused by El Nino in 2026 led Telangana's electricity distribution companies to outline infrastructure expansion plans.",
+  "why": "Surging electricity demand requires major utility investments and affects the financial health of state distribution companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/telanganas-three-year-energy-snapshot-el-nino-triggers-record-consumption-in-2026-discoms-plan-infra-expansion/article71869073.ece",
+  "date": "2026-12-29",
+  "time": 1798558893,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Ensure mobile network for students in Gavi: Kerala State Commission for Protection of Child Rights",
+  "summary": "Kerala's child rights panel instructed authorities to provide mobile network connectivity in Gavi so students can participate in online education.",
+  "why": "Highlights regulatory pushes to expand telecom infrastructure into remote regions to bridge digital access gaps.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/ensure-mobile-network-for-students-in-gavi-kerala-state-commission-for-protection-of-child-rights/article71869611.ece",
+  "date": "2026-12-29",
+  "time": 1798558773,
+  "weight": 1,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "MHI sanctions proposals worth ₹1,177 crore for EV chargers under PM E-DRIVE Scheme",
   "summary": "The Ministry of Heavy Industries has approved funding to install thousands of electric vehicle public chargers across multiple states and union territories.",
   "why": "This spending supports the growth of electric vehicle infrastructure in the country.",
@@ -39,6 +197,28 @@
    {
     "term": "repossessions",
     "meaning": "The act of a lender taking back property or assets because the borrower failed to make payments."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Market Trading Guide: Motilal Oswal among 4 stocks to buy on Wednesday for strong returns",
+  "summary": "Market analysts recommended four specific stocks, including Motilal Oswal, for short-term trading on Wednesday.",
+  "why": "Provides insight into technical trading picks and short-term speculative sentiment in Indian equities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-motilal-oswal-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/137145366.cms",
+  "date": "2026-12-29",
+  "time": 1798558474,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "stop losses",
+    "meaning": "An order placed with a broker to sell a security once it reaches a certain price to prevent further losses."
    }
   ],
   "check_figures": false
@@ -286,6 +466,28 @@
   "sector": "Infrastructure & Realty",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "8 remarkable trades in global markets in 2026",
+  "summary": "Global markets were shaped in 2026 by geopolitical events, inflation, and artificial intelligence, resulting in sharp market swings across stocks, oil, and crypto.",
+  "why": "Shows how major macroeconomic and geopolitical themes drive capital flows and volatility across international asset classes.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms",
+  "date": "2026-12-29",
+  "time": 1798556700,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "inflation",
+    "meaning": "The rate at which the general level of prices for goods and services rises, eroding purchasing power."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -13234,226 +13436,6 @@
    {
     "term": "Paddy",
     "meaning": "Unmilled rice grown in flooded fields."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Karur exports ₹6,000 crore worth home textile products annually: report",
-  "summary": "A report indicates that the town of Karur exports home textile products worth thousands of crores every year.",
-  "why": "High export revenues from textile hubs contribute significantly to India's foreign exchange earnings and manufacturing sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/Coimbatore/karur-exports-6000-crore-worth-home-textile-products-annually-report/article71862750.ece",
-  "date": "2026-12-27",
-  "time": 1798388975,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Home textile",
-    "meaning": "Cloth and fabric items used for household purposes like bedsheets and curtains."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Inspire by Duolingo, Hyderabad CEO announces 12-days paid break for 100+ employees, wins internet: ‘Need to apply here’",
-  "summary": "A company chief executive officer in Hyderabad gave all staff members a paid twelve-day holiday and provided their December salary early.",
-  "why": "It highlights evolving workplace benefits and employee retention strategies in Indian companies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/inspire-by-duolingo-hyderabad-ceo-announces-12-days-paid-break-for-100-employees-wins-internet-need-to-apply-here-11798386567412.html",
-  "date": "2026-12-27",
-  "time": 1798388938,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Paid leave",
-    "meaning": "Time away from work during which an employee continues to receive their regular salary."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Yes Bank to consider fundraising amid reports of SMFG plans to up stake",
-  "summary": "The private lender plans to review a capital-raising proposal amidst speculations about another firm increasing its shareholding.",
-  "why": "Capital raising can dilute existing shareholdings or strengthen the bank's balance sheet.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html",
-  "date": "2026-12-27",
-  "time": 1798388783,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Fund raise",
-   "company": "Yes Bank",
-   "detail": ""
-  },
-  "terms": [
-   {
-    "term": "Preferential allotment",
-    "meaning": "The process of issuing shares to a select group of investors at a predetermined price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "JD(S) leader sees over ₹12 crore funds diversion in Health Department in Kalaburagi",
-  "summary": "A local political figure alleged that millions of rupees were diverted from the health department into multiple private bank accounts.",
-  "why": "Allegations of fund diversion highlight public financial mismanagement and governance issues.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/jds-leader-sees-over-12-crore-funds-diversion-in-health-department-in-kalaburagi/article71862551.ece",
-  "date": "2026-12-27",
-  "time": 1798388218,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Cyber crime-related financial losses decline by 11.40% in Karimnagar Commissionerate limits in 2026",
-  "summary": "Financial losses resulting from cyber crimes showed a decrease within a specific commissionerate's jurisdiction.",
-  "why": "Lower cyber crime losses indicate improved digital security or enforcement effectiveness locally.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/cyber-crime-related-financial-losses-decline-by-1140-in-karimnagar-commissionerate-limits-in-2026/article71862639.ece",
-  "date": "2026-12-27",
-  "time": 1798387792,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Eviction drive in Assam's Hajo to clear 2,650 acres of encroachment",
-  "summary": "Authorities in Assam carried out an eviction operation to remove illegal occupants from a designated grazing reserve.",
-  "why": "Land clearance drives affect local real estate availability and state land administration.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/assam/eviction-drive-in-assams-hajo-to-clear-2650-acres-of-encroachment/article71862622.ece",
-  "date": "2026-12-27",
-  "time": 1798387543,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-  "summary": "The Iraqi government changed its military leadership amid heightened security threats and regional tensions with armed groups.",
-  "why": "Geopolitical instability in oil-producing regions can influence global crude prices and market sentiment.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iran-backed-militia/article71862664.ece",
-  "date": "2026-12-27",
-  "time": 1798387293,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know",
-  "summary": "Major Indian software exporters experienced an increase in visa approvals despite a steep drop in new registrations following a major fee hike.",
-  "why": "Changes in visa costs and approvals directly impact the operating margins and staffing models of Indian IT firms in the US.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/why-h-1b-approvals-surged-for-infosys-and-tcs-even-as-registrations-plunged-over-90-all-you-need-to-know-11798383392757.html",
-  "date": "2026-12-27",
-  "time": 1798387227,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "H-1B visa",
-    "meaning": "A document allowing US companies to employ foreign workers in specialized occupations."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Demand for four-lane road linking NH 66 Bypass with Infopark in Kochi gathers momentum",
-  "summary": "Local stakeholders are pushing for the development of a connecting road project, with its initial cost estimate expected to change.",
-  "why": "Infrastructure expansions improve regional logistics and commercial real estate potential.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/demand-for-four-lane-road-linking-nh-66-bypass-with-infopark-in-kochi-gathers-momentum/article71862367.ece",
-  "date": "2026-12-27",
-  "time": 1798387130,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Autorickshaw, taxi fares to go up in Keralam from January 1",
-  "summary": "Public transport fares for autos and taxis in Kerala are increasing starting in the new year.",
-  "why": "Increases in transport fares raise daily commuting costs for residents and can influence local inflation.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/autorickshaw-taxi-fares-to-go-up-in-keralam-from-january-1/article71862547.ece",
-  "date": "2026-12-27",
-  "time": 1798386782,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Not the US, Korea or Taiwan: Bulgaria's SOFIX surges 95% to become the world's best-performing stock index",
-  "summary": "Bulgaria's stock index became the best-performing index globally after a massive surge.",
-  "why": "It highlights shifting global investment trends and unusual outperformance in smaller European stock markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/not-the-us-korea-or-taiwan-bulgarias-sofix-surges-95-to-become-the-worlds-best-performing-stock-index-11798384110484.html",
-  "date": "2026-12-27",
-  "time": 1798386729,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "equity benchmark",
-    "meaning": "A standard index used to measure the performance of a stock market."
-   },
-   {
-    "term": "Euro adoption",
-    "meaning": "The process of a country replacing its national currency with the euro."
    }
   ],
   "check_figures": false
