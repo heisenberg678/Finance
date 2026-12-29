@@ -1,5 +1,75 @@
 [
  {
+  "headline": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
+  "summary": "Cuba has severed its diplomatic relations with the United States following a military strike. The Cuban president described the attack as limited and encouraged citizens to continue their daily routines.",
+  "why": "Major geopolitical tensions between countries can impact global stability and international markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece",
+  "date": "2026-12-29",
+  "time": 1798501995,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "diplomatic ties",
+    "meaning": "Official political relations and communication maintained between two different countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "UN Security Council to hold emergency meeting on Cuba on December 29",
+  "summary": "The United Nations Security Council scheduled an emergency meeting to address the recent United States attack on a naval shipyard in Havana. International bodies have largely criticized the military action.",
+  "why": "Emergency international meetings on military conflicts signal heightened geopolitical risks that can sway global markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+  "date": "2026-12-29",
+  "time": 1798501719,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Security Council",
+    "meaning": "A principal organ of the United Nations responsible for maintaining international peace and security."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Japan’s AI Trade Shifts Toward Small-Cap Software, Cyber Firms",
+  "summary": "Investors in the Japanese stock market are shifting their focus toward smaller software and cybersecurity companies. They believe the broader adoption of artificial intelligence will increase profits for these smaller tech firms.",
+  "why": "Shifts in investor interest highlight emerging sectors that could offer strong growth opportunities.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/japans-ai-trade-shifts-toward-small-cap-software-cyber-firms-11798501621682.html",
+  "date": "2026-12-29",
+  "time": 1798501621,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "small-cap",
+    "meaning": "Companies with a relatively small total stock market value."
+   },
+   {
+    "term": "cybersecurity",
+    "meaning": "The practice of protecting systems and programs from digital attacks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
   "summary": "The Chief Minister of Andhra Pradesh has directed officials to plan for the wider reach of state-run transport cargo services into rural areas. The initiative also focuses on managing passenger rush efficiently during festival and holiday periods.",
   "why": "It impacts logistics and state-level public transport infrastructure in rural regions.",
