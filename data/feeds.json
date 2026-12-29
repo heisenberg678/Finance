@@ -1,5 +1,197 @@
 [
  {
+  "headline": "Inflation outlook: Food prices, weak winter sowing and West Asia risks cloud 2027 outlook",
+  "summary": "The Reserve Bank of India has raised the repo rate by a total of 75 basis points since October 2026. This decision reflects continued concerns over inflation risks driven by food prices, weak winter sowing, and global tensions.",
+  "why": "Higher repo rates increase borrowing costs for businesses and consumers, influencing overall economic growth.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/inflation-outlook-food-prices-weak-winter-sowing-and-west-asia-risks-cloud-2027-outlook/article71867504.ece",
+  "date": "2026-12-29",
+  "time": 1798522568,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "repo rate",
+    "meaning": "The interest rate at which the central bank lends money to commercial banks."
+   },
+   {
+    "term": "MPC",
+    "meaning": "The committee responsible for fixing the benchmark interest rate in India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Higher US yields, oil drag govt bonds in muted trade",
+  "summary": "Government bond trading volumes dropped to a four-year low as higher US yields and oil prices dragged down the market. Only ₹11,800 crore of bonds changed hands on Monday.",
+  "why": "Low trading volumes indicate cautious investor sentiment in the debt market.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/higher-us-yields-oil-drag-govt-bonds-in-muted-trade/article71867502.ece",
+  "date": "2026-12-29",
+  "time": 1798522391,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "yields",
+    "meaning": "The earnings generated on an investment, expressed as a percentage."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock market tax revenue rises 8.4 times in 9 years, trade body seeks investor relief in Budget 2027",
+  "summary": "A trade body reported an 8.4-fold rise in stock market tax revenue over nine years and urged the government to provide investor relief in the upcoming Budget. Proposals include cutting capital gains taxes and raising exemption limits.",
+  "why": "Changes in capital gains taxes directly affect net returns for stock market investors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-market-tax-revenue-rises-84-times-in-9-years-trade-body-seeks-investor-relief-in-budget-2027/article71867445.ece",
+  "date": "2026-12-29",
+  "time": 1798522328,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "LTCG",
+    "meaning": "Tax levied on profits earned from selling an asset held for a longer duration."
+   },
+   {
+    "term": "STT",
+    "meaning": "A tax levied on the purchase and sale of securities listed on recognized stock exchanges in India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Oil advances as ship strikes drag on with diplomacy in deadlock",
+  "summary": "Global benchmark Brent crude advanced due to ship strikes and stalled diplomacy in the Middle East. The commodity is heading for its biggest annual gain since 2021 after a volatile year.",
+  "why": "Rising crude oil prices increase import bills and inflation pressures for net-importing nations like India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/oil-advances-as-ship-strikes-drag-on-with-diplomacy-in-deadlock/article71867506.ece",
+  "date": "2026-12-29",
+  "time": 1798522310,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "benchmark",
+    "meaning": "A standard against which the performance of a security or market can be measured."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Assetz plans ₹1,200 crore IPO in Q2 2027; eyes expansion in Maharashtra, Tamil Nadu",
+  "summary": "Assetz plans to launch an initial public offering to raise ₹1,200 crore in the second quarter of 2027. The company intends to use the funds for expansion into Maharashtra and Tamil Nadu.",
+  "why": "It creates a new investment opportunity for public market participants in the realty sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/assetz-plans-1200-crore-ipo-in-q2-2027-eyes-expansion-in-maharashtra-tamil-nadu/article71867473.ece",
+  "date": "2026-12-29",
+  "time": 1798522254,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "IPO",
+   "company": "Assetz",
+   "detail": "₹1,200 crore in Q2 2027"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "The process by which a private company offers shares to the public for the first time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IREDA shares rise 4% today after 15% fall in 2026 | What's behind the rally? Check target price, stop-loss, returns",
+  "summary": "Shares of IREDA rose by 4% on the stock exchange following a 15% decline in 2026. The stock touched an intraday high of ₹119.90 on December 29.",
+  "why": "It tracks price movements of a notable company stock for investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/ireda-shares-rise-4-today-after-15-fall-in-2026-whats-behind-the-rally-today-check-target-returns-11798518994169.html",
+  "date": "2026-12-29",
+  "time": 1798522017,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "intraday high",
+    "meaning": "The highest price a stock reaches during a single trading day."
+   },
+   {
+    "term": "stop-loss",
+    "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit losses."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India boosts duty-free sugar imports after global prices slump",
+  "summary": "India has increased duty-free sugar imports following a slump in global prices to control local inflation. Imports are projected to reach up to 3 million tonnes for the 2026-27 season after the duty-free program was extended through July.",
+  "why": "Higher imports can stabilize domestic food inflation and alter global trade flows for agricultural commodities.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/india-boosts-duty-free-sugar-imports-after-global-prices-slump/article71867430.ece",
+  "date": "2026-12-29",
+  "time": 1798521921,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "duty-free",
+    "meaning": "Exempt from local import taxes or tariffs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock markets rebound after falling in early trade",
+  "summary": "Indian stock indices Sensex and Nifty recovered from early losses. The rebound was supported by foreign fund inflows, buying in bank stocks, and positive trends in Asian markets.",
+  "why": "Inflows from foreign investors often drive broader market recoveries in Indian equities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/stock-markets-rebound-after-falling-in-early-trade/article71867514.ece",
+  "date": "2026-12-29",
+  "time": 1798521471,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "foreign fund inflows",
+    "meaning": "Money coming into domestic financial markets from foreign institutional investors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "A profitability test awaits: Can private banks sustain momentum?",
   "summary": "Private banks face profitability tests due to tighter monetary policy, rising borrowing costs, and new regulatory requirements. These factors are expected to weigh heavily on their operating margins.",
   "why": "It affects bank profitability and borrowing costs across the economy.",
@@ -43,6 +235,32 @@
    {
     "term": "CFO",
     "meaning": "The senior executive responsible for managing the financial actions of a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "USA Rare Earth stock jumps: What's driving the rally?",
+  "summary": "USA Rare Earth shares surged by 13% due to renewed US-China trade tensions and potential export restrictions from China. This happened despite weak earnings and ongoing commercialisation risks.",
+  "why": "Geopolitical tensions can create sudden volatility in specific commodity sectors.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/usa-rare-earth-stock-jumps-whats-driving-the-rally/slideshow/137128324.cms",
+  "date": "2026-12-29",
+  "time": 1798520445,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "export restrictions",
+    "meaning": "Government-imposed limits on the quantity or destination of goods sent out of a country."
+   },
+   {
+    "term": "earnings",
+    "meaning": "The amount of profit a company makes over a specific period."
    }
   ],
   "check_figures": false
