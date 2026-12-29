@@ -1,5 +1,57 @@
 [
  {
+  "headline": "Tata Group's 2026 roller coaster: ₹3 lakh crore market-cap loss, TCS selloff and 10 defining events | Experts decode",
+  "summary": "Tata Group lost a massive amount in combined market value over the year, driven largely by a sharp drop in its IT services firm due to tech spending trends and artificial intelligence fears. Meanwhile, the conglomerate continued funding new ventures in advanced manufacturing and technology sectors.",
+  "why": "Changes in the valuation of a major corporate house significantly impact broader stock market indices and investor sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/tata-groups-2026-roller-coaster-rs-3-lakh-crore-market-cap-loss-tcs-selloff-and-10-defining-events-experts-decode-11798540573395.html",
+  "date": "2026-12-29",
+  "time": 1798544668,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "market-cap",
+    "meaning": "The total dollar market value of a company's outstanding shares of stock."
+   },
+   {
+    "term": "conglomerate",
+    "meaning": "A large corporation made up of several different and independent business entities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+  "summary": "The central bank has released draft rules to amend regulations on branch closures for shadow banks in order to offer more operational flexibility. It is seeking feedback on these proposed changes from the public and regulated entities until January 19, 2027.",
+  "why": "It affects the regulatory framework and operational rules for lending institutions operating in the country.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
+  "date": "2026-12-29",
+  "time": 1798544400,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Non-Banking Financial Companies",
+    "meaning": "Financial institutions that offer various banking services but do not hold a banking license."
+   },
+   {
+    "term": "Regulated Entities",
+    "meaning": "Financial institutions and businesses that are monitored and controlled by a central regulatory authority."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
   "summary": "Investors are shifting their focus in 2027 from technology suppliers to end-users to find real productivity gains and earnings impacts from artificial intelligence.",
   "why": "It guides investors on where sector profitability and stock market returns may emerge next.",
@@ -13304,45 +13356,6 @@
   "sector": "None",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Stocks to buy under ₹100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia | Targets, stoploss",
-  "summary": "Market analysts have shared stock picks under Rs 100 alongside technical levels required for market improvement.",
-  "why": "Guides retail participants on specific low-priced equities and technical resistance levels.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-paisalo-digital-inox-wind-ujjivan-small-finance-bank-by-sumeet-bagadia-targets-stoploss-11798347146519.html",
-  "date": "2026-12-27",
-  "time": 1798348418,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Oracle's AI growth is strong, but can it overcome rising debt and negative cash flow?",
-  "summary": "Oracle's cloud and AI segments are expanding, though rising debt and negative free cash flow remain financial concerns.",
-  "why": "Evaluates whether strong revenue growth in tech firms translates to actual financial stability.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/oracles-ai-growth-is-strong-but-can-it-overcome-rising-debt-and-negative-cash-flow-11798344227707.html",
-  "date": "2026-12-27",
-  "time": 1798347869,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Free cash flow",
-    "meaning": "The cash a company generates after accounting for cash outflows to support operations and maintain its capital assets."
-   }
-  ],
   "check_figures": false
  }
 ]
