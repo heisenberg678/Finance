@@ -1,5 +1,100 @@
 [
  {
+  "headline": "North Korea’s Kim says he has ‘good feelings’ towards Trump, state media reports",
+  "summary": "North Korean leader Kim Jong Un expressed positive sentiments toward Donald Trump while criticizing U.S. actions in Cuba.",
+  "why": "Diplomatic statements involving global leaders can influence international relations and geopolitical risk sentiment.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports/article71870432.ece",
+  "date": "2026-12-30",
+  "time": 1798585218,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Chile Seeks to Ease Pollution Fears as Anglo HQ Is Evacuated",
+  "summary": "The Chilean government tried to calm pollution fears related to a copper mine operated by Anglo American Plc, following protests and a temporary office evacuation due to a suspicious item.",
+  "why": "Operational disruptions at major mining companies can impact global commodity supplies and metal prices.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/chile-seeks-to-ease-pollution-fears-as-anglo-hq-is-evacuated-11798585036533.html",
+  "date": "2026-12-30",
+  "time": 1798585036,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Copper mine",
+    "meaning": "An industrial site where copper ore is extracted from the earth."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Six industrial parks in A.P. under BHAVYA scheme, says Union Minister Jitin Prasada",
+  "summary": "A Union Minister announced that six sector-specific industrial parks covering thousands of acres in Andhra Pradesh are established under the BHAVYA scheme.",
+  "why": "Development of industrial parks can boost regional manufacturing capacity and employment.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/six-industrial-parks-in-ap-under-bhavya-scheme-says-union-minister-jitin-prasada/article71869394.ece",
+  "date": "2026-12-30",
+  "time": 1798584055,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Roadmap to provide uninterrupted power during summer in Andhra Pradesh",
+  "summary": "The Andhra Pradesh government announced a plan to supply uninterrupted power to homes, farmers, and industries during the summer without increasing costs.",
+  "why": "Reliable electricity supply is crucial for continuous industrial production and agricultural output.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/roadmap-to-provide-uninterrupted-power-during-summer-in-andhra-pradesh/article71869451.ece",
+  "date": "2026-12-30",
+  "time": 1798583981,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "2027-28 Telangana Budget preparation exercise kicks off",
+  "summary": "Telangana has started preparing its Budget for the year 2027-28, with a review of current spending and future proposals for the Agriculture and Textile departments.",
+  "why": "State budget allocations dictate public spending priorities for key sectors like agriculture and textiles.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/2027-28-telangana-budget-preparation-exercise-kicks-off/article71868999.ece",
+  "date": "2026-12-30",
+  "time": 1798583703,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Budget",
+    "meaning": "An official financial plan showing estimated government revenues and expenditures for a specific period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
   "summary": "Emerging-market stocks recovered from previous losses due to a rise in technology shares, driven by reduced worries regarding a US strike on Cuba and chip-export controls.",
   "why": "It shows how international political and policy worries directly influence global stock market directions.",
@@ -93,6 +188,62 @@
     "meaning": "A principal organ of the United Nations responsible for maintaining international peace and security."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "India remains committed to Kim Davy's extradition: MEA",
+  "summary": "The Ministry of External Affairs stated that India is still pursuing the extradition of Neils Holck, also known as Kim Davy, regarding the Purulia arms drop.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/india-remains-committed-to-kim-davys-extradition-mea/article71870246.ece",
+  "date": "2026-12-30",
+  "time": 1798575186,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Extradition",
+    "meaning": "The official process where one country transfers a suspected criminal to another country for trial."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "INLD alleges irregularities in paddy procurement in Haryana, seeks probe",
+  "summary": "The INLD has alleged corruption in the procurement of paddy in Haryana and demanded a formal investigation.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/haryana/inld-alleges-irregularities-in-paddy-procurement-in-haryana-seeks-probe/article71870260.ece",
+  "date": "2026-12-30",
+  "time": 1798573221,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan 6-11",
+  "summary": "The Grand Duke and Duchess of Luxembourg are scheduled to visit India with a delegation of ministers and industry leaders.",
+  "why": "High-level state visits often foster bilateral trade and economic partnerships between nations.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/grand-duke-and-duchess-of-luxembourg-to-make-maiden-state-visit-to-india-from-january-6-11/article71870176.ece",
+  "date": "2026-12-30",
+  "time": 1798572829,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13270,210 +13421,6 @@
    {
     "term": "rate-hike",
     "meaning": "An increase in benchmark interest rates by a central bank."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "How JSW is bankrolling its big auto bet",
-  "summary": "The promoter family is financing its automotive expansion using internal businesses and a large bank loan backed by shares.",
-  "why": "It highlights how large business houses leverage multiple group assets to fund capital-intensive new ventures.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/jsw-projects-funding-jsw-green-mobility-motors-sbi-loan-sajjan-jindal-ev-push-11798359577401.html",
-  "date": "2026-12-28",
-  "time": 1798418103,
-  "weight": 2,
-  "sector": "Auto",
-  "action": {
-   "type": "Fund raise",
-   "company": "JSW",
-   "detail": "₹7,173-crore bank loan facility"
-  },
-  "terms": [
-   {
-    "term": "bank loan facility",
-    "meaning": "A pre-approved arrangement by a bank to lend money to a borrower up to a certain limit."
-   },
-   {
-    "term": "promoter",
-    "meaning": "An individual or group that founds and holds a major stake in a company."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Budget may boost funds for ministries key to poverty reduction",
-  "summary": "The upcoming government budget may increase allocations for ministries focused on reducing poverty and providing basic services.",
-  "why": "Higher social sector spending can boost domestic consumption and support vulnerable populations.",
-  "category": "India",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/union-budget-fy28-poverty-reduction-ministries-welfare-schemes-india-11798353519347.html",
-  "date": "2026-12-28",
-  "time": 1798418103,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "budget",
-    "meaning": "An annual financial statement of the government's estimated revenues and expenditures."
-   },
-   {
-    "term": "livelihood",
-    "meaning": "Means of securing the necessities of life."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Raja Venkatraman recommends three stocks for 28 December",
-  "summary": "Market expert Raja Venkatraman published his technical analysis and stock recommendations for a specific trading day.",
-  "why": "Retail investors often follow analyst stock picks for short-term trading strategies.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-28-december-11798375621644.html",
-  "date": "2026-12-28",
-  "time": 1798417817,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "technical outlook",
-    "meaning": "An evaluation of a stock's future price direction based on past market data and charts."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Paints is becoming a more consumer-centric category: Birla Opus marketing head",
-  "summary": "An executive at Birla Opus stated that the paint industry is shifting toward consumer-centric approaches with product traceability to challenge established leaders.",
-  "why": "Intense competition in the paints sector can lead to pricing wars and higher marketing expenditures for incumbents.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/paints-is-becoming-a-more-consumer-centric-category-birla-opus-marketing-head-11798360915158.html",
-  "date": "2026-12-28",
-  "time": 1798417814,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "traceability",
-    "meaning": "The ability to track all processes from the procurement of raw materials to the final product."
-   },
-   {
-    "term": "consumer-centric",
-    "meaning": "Focusing on creating a positive experience and high value for the customer."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Amid cybersecurity boom, IT firms scout for a new growth lever",
-  "summary": "Indian IT firms are exploring cybersecurity as a growth area, though its current revenue share remains small.",
-  "why": "Technology companies rely on new service verticals to sustain long-term revenue growth.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/mark-to-market/cybersecurity-growth-indian-it-firms-revenue-opportunities-11798350912838.html",
-  "date": "2026-12-28",
-  "time": 1798417811,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "cybersecurity",
-    "meaning": "The practice of protecting systems, networks, and programs from digital attacks."
-   },
-   {
-    "term": "post-quantum cryptography",
-    "meaning": "Encryption methods that are secure against an attack by a quantum computer."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "FII underweight on India has narrowed, but there is ample room for inflows: Mirae Asset's Surana",
-  "summary": "A fund manager noted that foreign institutional investors are less underweight on India, with expected earnings growth driven by sectors like financials and autos.",
-  "why": "Foreign capital inflows are a primary driver of major trends and valuations in Indian equities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/fpi-inflows-india-stock-market-earnings-growth-mirae-asset-neelesh-surana-11798347806634.html",
-  "date": "2026-12-28",
-  "time": 1798417809,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "FII",
-    "meaning": "Foreign Institutional Investor, an entity investing in funds in India from outside the country."
-   },
-   {
-    "term": "earnings growth",
-    "meaning": "The increase in a company's net income or profits over a specific period."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Stock recommendations for 28 December from MarketSmith India",
-  "summary": "MarketSmith India released its daily list of top-performing stock recommendations for investors.",
-  "why": "Stock picks provide guidance for retail investors planning their daily trades.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-28-december-from-marketsmith-india-11798171301334.html",
-  "date": "2026-12-28",
-  "time": 1798417806,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "recommendations",
-    "meaning": "Expert suggestions on which securities to buy or sell."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India's private equity IPO exits surged in 2026. Valuations will face greater scrutiny in 2027",
-  "summary": "Private equity and venture capital investors achieved major monetizations through initial public offerings, prompting closer scrutiny of valuations.",
-  "why": "Large PE exits signal strong primary market activity and shape future IPO pricing strategies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/ipo/indias-private-equity-ipo-exits-surged-in-2026-valuations-will-face-greater-scrutiny-in-2027-11797746918374.html",
-  "date": "2026-12-28",
-  "time": 1798417803,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "private equity",
-    "meaning": "Investments in private companies not publicly traded on a stock exchange."
-   },
-   {
-    "term": "monetized",
-    "meaning": "Converted into cash or liquid assets."
    }
   ],
   "check_figures": false
