@@ -1,5 +1,27 @@
 [
  {
+  "headline": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+  "summary": "Diplomats from the United States and Cuba argued at the United Nations regarding recent airstrikes. Public protests and criticism from international allies occurred prior to a Security Council meeting.",
+  "why": "Geopolitical tensions can impact global stability and international trade markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
+  "date": "2026-12-30",
+  "time": 1798576093,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Security Council",
+    "meaning": "A principal organ of the United Nations responsible for maintaining international peace and security."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Dollar reaches 22-month high as Fed minutes loom",
   "summary": "The US dollar touched its highest level in nearly two years as markets awaited upcoming policy meeting records from the central bank.",
   "why": "Strength in the US dollar can impact global currency exchange rates and foreign investments.",
@@ -13443,28 +13465,6 @@
    {
     "term": "Interest rates",
     "meaning": "The cost of borrowing money or the return on savings paid by a bank."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
-  "summary": "Uttar Pradesh sent proposals to the central government for better regulation and tracking of codeine-based cough syrups and NDPS drugs.",
-  "why": "It affects pharmaceutical manufacturing compliance and regulatory oversight in the state.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece",
-  "date": "2026-12-28",
-  "time": 1798405769,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "NDPS drugs",
-    "meaning": "Drugs controlled under the law targeting narcotic drugs and psychotropic substances."
    }
   ],
   "check_figures": false
