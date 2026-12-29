@@ -1,5 +1,53 @@
 [
  {
+  "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+  "summary": "A cyber attacker managed to steal source code relating to two artificial intelligence models from Google.",
+  "why": "Security breaches at major tech firms can impact investor confidence and raise regulatory concerns about data protection.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html",
+  "date": "2026-12-30",
+  "time": 1798570445,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Source code",
+    "meaning": "The fundamental computer instructions written by programmers that make software work."
+   },
+   {
+    "term": "Data breach",
+    "meaning": "An incident where private or secure information is accessed without permission by an outsider."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Amit Shah chairs security review meeting on Manipur",
+  "summary": "The Union Home Minister led a meeting to evaluate the security situation and deployment of forces in Manipur following recent ethnic violence.",
+  "why": "Regional stability and internal security are crucial for local economic activity and investor sentiment in the country.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/amit-shah-chairs-security-review-meeting-on-manipur/article71870069.ece",
+  "date": "2026-12-30",
+  "time": 1798569939,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Security review",
+    "meaning": "An official meeting to evaluate existing safety measures and law enforcement strategies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "US 10-year yield highest in nearly a month, 7-year-note auction sees lukewarm demand",
   "summary": "The yield on the United States 10-year Treasury note reached its highest point in almost a month following a weak demand for 7-year notes at an auction.",
   "why": "Changes in US bond yields influence global borrowing costs and capital flows into emerging markets like India.",
@@ -13408,50 +13456,6 @@
    {
     "term": "Cybersecurity",
     "meaning": "The practice of protecting systems and networks from digital attacks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Trump seeks to ban remittances from U.S. to Somalia",
-  "summary": "The U.S. president is trying to stop money transfers from America to Somalia.",
-  "why": "It affects international financial flows and families who rely on overseas money transfers.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
-  "date": "2026-12-28",
-  "time": 1798398572,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "remittances",
-    "meaning": "Money that foreign workers send back to people in their home countries."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "A group of Caribbean nations offers to mediate as tensions between U.S., Cuba escalate",
-  "summary": "Several Caribbean countries offered to help resolve political conflicts between America and Cuba.",
-  "why": "Geopolitical tensions in the region can impact global trade and economic stability.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate/article71862885.ece",
-  "date": "2026-12-28",
-  "time": 1798398366,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "mediate",
-    "meaning": "To help two arguing sides reach an agreement."
    }
   ],
   "check_figures": false
