@@ -1,5 +1,31 @@
 [
  {
+  "headline": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
+  "summary": "Emerging-market stocks recovered from previous losses due to a rise in technology shares, driven by reduced worries regarding a US strike on Cuba and chip-export controls.",
+  "why": "It shows how international political and policy worries directly influence global stock market directions.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/tech-rally-lifts-emerging-market-stocks-as-chip-concerns-ease-11798581362507.html",
+  "date": "2026-12-30",
+  "time": 1798581362,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "chip-export controls",
+    "meaning": "Government rules that restrict selling computer chips to certain foreign buyers."
+   },
+   {
+    "term": "emerging-market stocks",
+    "meaning": "Shares of companies located in developing economies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Oil Dips Below $90 in Quiet Holiday Trading With Focus on Hormuz",
   "summary": "Crude oil prices fell below ninety dollars due to slow holiday trading despite ongoing shipping attacks.",
   "why": "Changes in oil prices directly impact global inflation and energy costs in India.",
@@ -13452,32 +13478,6 @@
    {
     "term": "rally",
     "meaning": "A rapid increase in the general price level of the market or of a stock."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bangladesh on edge, as Hasina pushes ahead with homecoming plan | LIVE",
-  "summary": "A former leader plans to return to Bangladesh through a specific border crossing despite facing legal consequences there.",
-  "why": "Political instability in a neighboring country can impact bilateral relations and regional security.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-live-updates-december-28-2026/article71863153.ece",
-  "date": "2026-12-28",
-  "time": 1798415297,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "extradition",
-    "meaning": "The official process of sending a person back to the country where they are accused of a crime."
-   },
-   {
-    "term": "frontier",
-    "meaning": "The border between two countries."
    }
   ],
   "check_figures": false
