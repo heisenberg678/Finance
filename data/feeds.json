@@ -1,5 +1,31 @@
 [
  {
+  "headline": "CBI files chargesheets against 23 accused in Gain Bitcoin cases involving over 1.59 lakh Bitcoins",
+  "summary": "Investigative authorities filed charges against multiple individuals regarding a major cryptocurrency fraud scheme.",
+  "why": "It highlights regulatory and criminal risks in the digital currency sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece",
+  "date": "2026-12-30",
+  "time": 1798577090,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Bitcoin",
+    "meaning": "A type of digital money that exists only on computers and is not controlled by any government."
+   },
+   {
+    "term": "Chargesheet",
+    "meaning": "A formal document prepared by police or investigators accusing a person of a crime."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
   "summary": "Diplomats from the United States and Cuba argued at the United Nations regarding recent airstrikes. Public protests and criticism from international allies occurred prior to a Security Council meeting.",
   "why": "Geopolitical tensions can impact global stability and international trade markets.",
@@ -96,6 +122,28 @@
   "check_figures": false
  },
  {
+  "headline": "Govt appoints Sunil Kumar Singh as CBDT chief",
+  "summary": "The government appointed a new head for the central direct taxes administration board.",
+  "why": "Leadership changes at the apex tax body affect national tax policy implementation and administration.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/govt-appoints-sunil-kumar-singh-as-cbdt-chief/article71870123.ece",
+  "date": "2026-12-30",
+  "time": 1798570362,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "CBDT",
+    "meaning": "The official body in India that deals with collecting and managing direct taxes like income tax."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Amit Shah chairs security review meeting on Manipur",
   "summary": "The Union Home Minister led a meeting to evaluate the security situation and deployment of forces in Manipur following recent ethnic violence.",
   "why": "Regional stability and internal security are crucial for local economic activity and investor sentiment in the country.",
@@ -113,6 +161,28 @@
    {
     "term": "Security review",
     "meaning": "An official meeting to evaluate existing safety measures and law enforcement strategies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "ECI directs agencies to keep strict vigilance against flow of money, drugs, other inducements during Punjab polls",
+  "summary": "Election officials instructed enforcement agencies to monitor the illegal movement of cash and goods during upcoming regional elections.",
+  "why": "Strict financial monitoring during elections aims to curb illegal cash flows and influence peddling.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/punjab/eci-directs-agencies-to-keep-strict-vigilance-against-flow-of-money-drugs-other-inducements-during-punjab-polls/article71870121.ece",
+  "date": "2026-12-30",
+  "time": 1798569561,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Vigilance",
+    "meaning": "Careful watchfulness to spot problems or illegal activities."
    }
   ],
   "check_figures": false
@@ -13404,67 +13474,6 @@
    {
     "term": "port",
     "meaning": "A designated point of entry at a border for travelers and goods."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
-  "summary": "A student movement in Serbia claims their candidate won the presidential election, though final official results are still pending.",
-  "why": "Political changes in European nations can influence foreign policy and international economic relations.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/serbia-election-result-radomir-saicic-president-december-28-2026/article71863137.ece",
-  "date": "2026-12-28",
-  "time": 1798412579,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "tally",
-    "meaning": "A current count of votes or scores in an election or contest."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
-  "summary": "A military strike led by Saudi Arabia in Yemen resulted in multiple fatalities, according to local reports.",
-  "why": "Geopolitical conflicts in the Middle East can impact global oil prices and supply stability.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/several-killed-in-saudi-strike-in-yemen-december-27-2026/article71863132.ece",
-  "date": "2026-12-28",
-  "time": 1798408257,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Japan Life Insurers Revamp Products in Battle for Savings",
-  "summary": "Life insurance companies in Japan are changing their policies to attract customer savings amid higher interest rates and tax-free investment competition.",
-  "why": "It shows how changing interest rates shift consumer savings behavior in global insurance markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html",
-  "date": "2026-12-28",
-  "time": 1798406830,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Interest rates",
-    "meaning": "The cost of borrowing money or the return on savings paid by a bank."
    }
   ],
   "check_figures": false
