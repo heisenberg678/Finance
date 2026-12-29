@@ -1,5 +1,123 @@
 [
  {
+  "headline": "Bonus shares, stock split: Up 180% in 2026! Multibagger stock hits new high rising 10% after announcement of record date",
+  "summary": "A stock's price surged significantly following the announcement of a record date for bonus shares and a stock split.",
+  "why": "Corporate actions like bonus shares and splits affect share liquidity and retail investor participation.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/bonus-shares-stock-split-up-180-in-2026-multibagger-stock-hits-new-high-rising-10-after-announcement-of-record-date-11798532121677.html",
+  "date": "2026-12-29",
+  "time": 1798534800,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Multibagger",
+    "meaning": "A stock that gives returns manifold its initial investment."
+   },
+   {
+    "term": "Record date",
+    "meaning": "The cut-off date set by a company to determine which shareholders are eligible for a corporate action."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Mint Explainer: Who is responsible for the Himalayas' growing plastic problem?",
+  "summary": "A waste audit in the Himalayas revealed packaging from major FMCG companies among discarded waste, highlighting recycling gaps.",
+  "why": "Environmental compliance and waste management regulations can affect the operating costs and liabilities of consumer goods companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/himalayan-plastic-waste-audit-pepsico-itc-fmcg-brands-11798518263872.html",
+  "date": "2026-12-29",
+  "time": 1798534315,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Producer accountability",
+    "meaning": "The responsibility of manufacturers for the environmental impacts of their products throughout their lifecycle."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Govt ensured adequate fertiliser supply despite Covid, Hormuz crises: Agriculture minister in LS",
+  "summary": "The agriculture minister stated in the Lok Sabha that adequate fertilizer was supplied during crises, exceeding the demand for the kharif season.",
+  "why": "Fertilizer availability directly impacts agricultural output and rural economic stability.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/govt-ensured-adequate-fertiliser-supply-despite-covid-hormuz-crises-agriculture-minister-in-ls/article71868070.ece",
+  "date": "2026-12-29",
+  "time": 1798534075,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Kharif",
+    "meaning": "Monsoon crops sown in India during the rainy season."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Top 10 IPO stories of 2026: Biggest IPOs & market highlights",
+  "summary": "A review of major initial public offerings in 2026 showed that most closed above their issue prices, including Carlsberg India.",
+  "why": "IPO market performance reflects investor sentiment and liquidity for primary market investments.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/top-10-ipo-stories-of-2026-biggest-ipos-market-highlights/article71867915.ece",
+  "date": "2026-12-29",
+  "time": 1798534007,
+  "weight": 2,
+  "sector": "None",
+  "action": {
+   "type": "IPO",
+   "company": "Carlsberg India",
+   "detail": "Listed on December 24 and ended 18.5% higher."
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "When a private company sells stock to the public for the first time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Multibagger stock: 129% up in 2026! Small-cap pharma stock hits 52-week high despite tepid market | Do you own?",
+  "summary": "A small-cap pharmaceutical stock reached a 52-week high despite a subdued market.",
+  "why": "Outperforming stocks in specific sectors can highlight pockets of strong investor demand during flat markets.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-129-up-in-2026-small-cap-pharma-stock-hits-52-week-high-despite-tepid-market-do-you-own-11798531567227.html",
+  "date": "2026-12-29",
+  "time": 1798533439,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "Small-cap",
+    "meaning": "Companies with a relatively small market capitalization."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Multibagger auto ancillary stock rallies 620% in 3 years, Motilal Oswal sees another 25% upside - Do you own it? Outlook",
   "summary": "Brokerage firm Motilal Oswal started coverage on Lumax Auto Technologies with a Buy rating and set a target price implying further gains.",
   "why": "Analyst ratings can influence investor decisions and short-term stock price movements.",
