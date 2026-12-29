@@ -1,5 +1,75 @@
 [
  {
+  "headline": "Indian shares likely to see muted start as Hormuz attacks lift oil prices",
+  "summary": "Domestic equity markets are expected to open flat after military attacks in the Strait of Hormuz drove global crude oil prices higher.",
+  "why": "Higher oil prices can increase import costs for India and negatively impact corporate margins.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/indian-shares-likely-to-see-muted-start-as-hormuz-attacks-lift-oil-prices-11798511102960.html",
+  "date": "2026-12-29",
+  "time": 1798511258,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "GIFT Nifty",
+    "meaning": "An index that tracks Indian stock market futures trading from Gujarat International Finance Tec-City."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+  "summary": "The US dollar traded near a twenty-one-month high due to safe-haven demand driven by military strikes in Cuba, while traders priced in a potential Federal Reserve rate hike.",
+  "why": "A strong US dollar and changing interest rate expectations can lead to capital outflows from emerging markets like India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/articleshow/137125621.cms",
+  "date": "2026-12-29",
+  "time": 1798510202,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "safe-haven demand",
+    "meaning": "Increased investor buying of assets considered secure during times of geopolitical uncertainty or economic turmoil."
+   },
+   {
+    "term": "rate hike",
+    "meaning": "An increase in benchmark interest rates by a central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Oil edges up as Hormuz attacks stoke supply concern",
+  "summary": "Crude oil prices rose in Asian trading sessions as shipping attacks near the Strait of Hormuz renewed fears of supply disruptions.",
+  "why": "Rising crude oil prices directly affect India's import bill, inflation levels, and fiscal deficit.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
+  "date": "2026-12-29",
+  "time": 1798510077,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Brent",
+    "meaning": "A major trading classification of sweet light crude oil that serves as a benchmark for oil prices worldwide."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Top stocks to watch today: Tata Motors, Ola Electric, Nykaa, RVNL shares in focus on Tuesday, Dec 29 | Full list here",
   "summary": "Several prominent equities including Tata Motors and Ola Electric are expected to see high trading activity today.",
   "why": "It helps investors track which shares might experience high price movements during the trading session.",
@@ -63,6 +133,23 @@
     "meaning": "The market where workers compete for jobs and employers search for workers."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
+  "summary": "Indian stock market benchmarks were indicated to open higher based on positive trends in GIFT Nifty and broader Asian markets.",
+  "why": "Market sentiment and regional cues dictate the initial trading momentum for domestic investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
+  "date": "2026-12-29",
+  "time": 1798507986,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -394,6 +481,23 @@
     "meaning": "Transport services used specifically for carrying goods and freight rather than passengers."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "ICJ 2026: verdicts, opinions and pending disputes",
+  "summary": "The International Court of Justice issued rulings on Myanmar and labor rights, with numerous international disputes remaining active.",
+  "why": "International legal rulings can influence geopolitical stability and cross-border trade relations.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/icj-2026-verdicts-opinions-and-pending-disputes/article71865563.ece",
+  "date": "2026-12-29",
+  "time": 1798497823,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
