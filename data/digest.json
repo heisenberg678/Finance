@@ -1,22 +1,22 @@
 {
  "date": "2026-12-29",
- "time": 1798530103,
+ "time": 1798542702,
  "themes": [
   {
-   "title": "Indian Stock Markets and Currency Pressure",
-   "text": "Indian benchmark indices like the Sensex fell significantly due to heavy selling, while the rupee weakened against the dollar. Market movements were also influenced by rising crude oil prices and global geopolitical tensions."
+   "title": "Stock Market Volatility and Sector Trends",
+   "text": "Indian benchmark indices fell significantly due to heavy selling in major stocks like Reliance and HDFC Bank. Meanwhile, foreign investors poured a record amount of money into Indian equities, and several brokerage firms updated their earnings targets and stock recommendations."
   },
   {
-   "title": "Corporate Developments and Leadership Changes",
-   "text": "Several major companies experienced high-profile events, including CFO resignations at Vedanta Group firms and internal governance disputes at Tata Trusts. Meanwhile, various firms announced upcoming IPOs, dividend payouts, and acquisitions."
+   "title": "Banking Sector Resilience and Digital Services",
+   "text": "RBI data shows that households accounted for the majority of deposits while banks maintained resilience amid global uncertainties. State Bank of India restored its digital banking services following a temporary technical outage amidst recent cybersecurity incidents."
   },
   {
-   "title": "Regulatory and Cost Pressures for Industries",
-   "text": "Automotive manufacturers face rising costs and compressed profit margins due to new regulations on emissions and safety. Additionally, private banks and the broader financial sector face profitability tests from tighter monetary policy and new regulatory requirements."
+   "title": "Macroeconomic Outlook and Inflation Risks",
+   "text": "Crisil projected India's FY27 GDP growth at 7.3%, warning that elevated interest rates, inflation, and muted rural demand will slow industrial activity. The Reserve Bank of India raised the repo rate amid continued concerns over inflation risks driven by food prices and global tensions."
   },
   {
-   "title": "Global Commodities, Inflation, and Trade Dynamics",
-   "text": "Global crude oil prices climbed past ninety-one dollars following attacks in the Strait of Hormuz, impacting inflation outlooks and government bonds. Concurrently, India increased duty-free sugar imports to control local inflation amid falling global prices."
+   "title": "Geopolitical Tensions and Commodity Pressures",
+   "text": "Crude oil prices climbed past ninety-one dollars following attacks in the Strait of Hormuz and military strikes in Cuba, weighing on the Indian rupee and driving safe-haven demand. These global disruptions continue to impact shipping logistics and inflation outlooks."
   }
  ]
 }

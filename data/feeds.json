@@ -1,5 +1,165 @@
 [
  {
+  "headline": "PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets",
+  "summary": "IRCTC, RVNL, and IRCON have announced upcoming dividend payouts for shareholders.",
+  "why": "Upcoming dividends directly impact the short-term returns for retail and institutional investors holding these stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/psu-dividend-battle-irctc-vs-ircon-vs-rvnl-which-railway-psu-stock-to-buy-ahead-of-upcoming-record-date-check-techni-11798538996206.html",
+  "date": "2026-12-29",
+  "time": 1798542284,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "Dividend",
+   "company": "IRCTC",
+   "detail": "IRCTC dividend of ₹6, IRCON dividend of ₹2, and RVNL dividend of ₹1 per share."
+  },
+  "terms": [
+   {
+    "term": "Dividend",
+    "meaning": "A portion of a company's profit paid out to its shareholders."
+   },
+   {
+    "term": "Record Date",
+    "meaning": "The cutoff date set by a company to determine which shareholders are eligible to receive a dividend."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "ASK Private Wealth urges greater selectivity in 2027",
+  "summary": "ASK Private Wealth released a report advising investors to focus on quality midcaps and select smallcaps.",
+  "why": "Wealth management reports influence investment strategies and capital allocation trends in equity markets.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/ask-private-wealth-urges-greater-selectivity-in-2027/article71868408.ece",
+  "date": "2026-12-29",
+  "time": 1798541857,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Midcaps",
+    "meaning": "Medium-sized companies in terms of market capitalization."
+   },
+   {
+    "term": "Smallcaps",
+    "meaning": "Companies with a relatively small market capitalization."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
+  "summary": "The Reserve Bank of India updated and consolidated rules regarding digital banking channels for various banks.",
+  "why": "It establishes updated compliance standards for digital banking services across different types of banks.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
+  "date": "2026-12-29",
+  "time": 1798541700,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Small Finance Banks",
+    "meaning": "Banks that provide basic financial services to sections of the economy that are not adequately served."
+   },
+   {
+    "term": "Payments Banks",
+    "meaning": "A type of bank that can accept restricted deposits but cannot issue loans or credit cards."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "El Nino | Telangana bets on mulching sheets to retain soil moisture; drip, sprinklers to conserve water",
+  "summary": "The Telangana government approved a special financial package for crop diversification and water conservation measures.",
+  "why": "State agricultural expenditure directly impacts rural incomes, farming productivity, and regional economic stability.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/el-nino-telangana-bets-on-mulching-sheets-to-retain-soil-moisture-drip-sprinklers-to-conserve-water/article71868272.ece",
+  "date": "2026-12-29",
+  "time": 1798541241,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Diversification",
+    "meaning": "The process of allocating capital in a way that reduces exposure to any one particular asset or risk."
+   },
+   {
+    "term": "Subsidy",
+    "meaning": "A sum of money granted by the government to assist an industry or business so that the price of a commodity or service may remain low."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee slides 2 paise to settle at 93.60 against US dollar",
+  "summary": "The Indian rupee declined slightly against the US dollar amid rising crude oil prices and global pressures.",
+  "why": "A weaker rupee increases the cost of imports like crude oil, impacting domestic inflation and macroeconomic stability.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms",
+  "date": "2026-12-29",
+  "time": 1798541212,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "FII",
+    "meaning": "Foreign Institutional Investors who invest in assets of other countries."
+   },
+   {
+    "term": "Dollar Index",
+    "meaning": "An index measuring the value of the United States dollar relative to a basket of foreign currencies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tailwinds return to Dalal Street",
+  "summary": "Foreign investors poured a record amount of money into Indian equities according to exchange data.",
+  "why": "Massive foreign capital inflows drive up stock market indices and strengthen domestic liquidity.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/tailwinds-return-to-dalal-street/article71868390.ece",
+  "date": "2026-12-29",
+  "time": 1798540835,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Equities",
+    "meaning": "Shares representing ownership interest in a corporation."
+   },
+   {
+    "term": "Inflow",
+    "meaning": "Money coming into a country or financial market from external sources."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "US markets today: Meta shares fall continues in pre-market session; Facebook parent doubles AI investment opting layoffs",
   "summary": "Meta shares continue to fall in pre-market trading as the company increases its artificial intelligence investments and implements layoffs. Analysts point out that rising capital expenditure on AI and falling free cash flow make the stock sensitive to earnings guidance and interest rates.",
   "why": "It reflects broader investor concerns about the high capital costs of artificial intelligence investments relative to their short-term financial returns.",
@@ -99,6 +259,32 @@
    {
     "term": "Immigration policies",
     "meaning": "Government rules and laws governing the entry and employment of foreign nationals in a country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "FIIs favourite! IT among 10 sectors that attracted foreign money in CY26",
+  "summary": "Foreign institutional investors directed capital across nearly ten sectors in CY26, led heavily by consumer services.",
+  "why": "Sectoral investment trends highlight which industries are gaining foreign confidence and capital support.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-favourite-it-among-10-sectors-that-attracted-foreign-money-in-cy26/slideshow/137137159.cms",
+  "date": "2026-12-29",
+  "time": 1798540234,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Capital Goods",
+    "meaning": "Physical assets that a company uses in the production process to manufacture products."
+   },
+   {
+    "term": "Consumer Durables",
+    "meaning": "Goods that do not quickly wear out and yield utility over time, such as appliances."
    }
   ],
   "check_figures": false
@@ -13129,149 +13315,6 @@
     "meaning": "The benchmark stock market index for the National Stock Exchange of India."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "4 penny stocks plunge up to 71% in six months. Do you own any?",
-  "summary": "Four penny stocks from the BSE Smallcap index dropped significantly over the past six months.",
-  "why": "Highlights the extreme downside risks associated with low-cap speculative stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms",
-  "date": "2026-12-27",
-  "time": 1798345235,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Penny stocks",
-    "meaning": "Low-priced shares of small companies that often carry high risk and volatility."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SASCI may see higher allocation sans relaxed conditions in FY 28 budget",
-  "summary": "State authorities recommended continuing special assistance schemes with enhanced allocations during budget consultations.",
-  "why": "Reflects fiscal demands by state governments from the central administration ahead of the Union Budget.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/sasci-may-see-higher-allocation-sans-relaxed-conditions-in-fy-28-budget/article71861231.ece",
-  "date": "2026-12-27",
-  "time": 1798345219,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
-  "summary": "Several large-cap stocks delivered multibagger returns despite an overall weak market performance.",
-  "why": "Demonstrates that fundamentally strong large-cap companies can outperform even in bearish market phases.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
-  "date": "2026-12-27",
-  "time": 1798344740,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Multibagger",
-    "meaning": "A stock that gives returns multiple times its initial investment cost."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SpaceX's AI expansion faces a $1 trillion hurdle | Can Elon Musk pull it off? Key challenges and potential payoffs",
-  "summary": "SpaceX's planned expansion of AI computing capacity will require substantial financing and capital expenditure.",
-  "why": "Highlights the massive capital requirements needed for private infrastructure supporting artificial intelligence.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/people/spacexs-ai-expansion-faces-a-1-trillion-hurdle-can-elon-musk-pull-it-off-key-challenges-and-potential-payoffs-11798341102814.html",
-  "date": "2026-12-27",
-  "time": 1798343447,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "CII seeks time-bound disposal of tax appeals, rule-based refunds, two TDS rates in budget",
-  "summary": "Industry bodies have requested faster tax appeal resolutions and procedural changes in the upcoming budget.",
-  "why": "Tax administration reforms affect business cash flows and legal dispute timelines.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/cii-seeks-time-bound-disposal-of-tax-appeals-rule-based-refunds-two-tds-rates-in-budget/article71861223.ece",
-  "date": "2026-12-27",
-  "time": 1798342043,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "TDS",
-    "meaning": "Tax Deducted at Source, a mechanism where tax is collected by the government directly from the payer of an income."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Merger News: Tata Steel receives NCLT order copy approving Neelachal Ispat merger with itself",
-  "summary": "Tata Steel has received NCLT approval to merge its wholly owned subsidiary Neelachal Ispat Nigam Limited into itself.",
-  "why": "Consolidates corporate structure and operational efficiencies for major manufacturing conglomerates.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/merger-news-tata-steel-receives-nclt-order-copy-approving-neelachal-ispat-merger-with-itself-11798341247023.html",
-  "date": "2026-12-27",
-  "time": 1798341809,
-  "weight": 3,
-  "sector": "Metals & Mining",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "Tata Steel",
-   "detail": "Merger of Neelachal Ispat Nigam Limited into Tata Steel approved by NCLT"
-  },
-  "terms": [
-   {
-    "term": "NCLT",
-    "meaning": "National Company Law Tribunal, a quasi-judicial body in India that handles corporate civil disputes."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028",
-  "summary": "Memory stocks face potential growth challenges in 2028 due to rising supply and high expectations.",
-  "why": "Global technology hardware trends influence investor sentiment in tech sectors worldwide.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html",
-  "date": "2026-12-27",
-  "time": 1798340778,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
