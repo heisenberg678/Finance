@@ -1,5 +1,309 @@
 [
  {
+  "headline": "Sensex sinks 509 points as selling deepens",
+  "summary": "Indian benchmark indices fell significantly due to heavy selling in major stocks like Reliance and HDFC Bank. Meanwhile, the rupee weakened against the dollar as crude oil prices rose, and precious metals gained.",
+  "why": "A falling stock market and weaker rupee impact overall investor wealth and macroeconomic stability in India.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-sinks-509-points-as-selling-deepens/article71867865.ece",
+  "date": "2026-12-29",
+  "time": 1798529762,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "A stock market index that tracks the performance of thirty large and financially sound companies listed on the Bombay Stock Exchange."
+   },
+   {
+    "term": "MCX",
+    "meaning": "Multi Commodity Exchange, an Indian commodity derivatives exchange where contracts for goods like gold and silver are traded."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "PC Jeweller share price jumps after the announcement of floor price for QIP issue; check relevant date, other details",
+  "summary": "PC Jeweller's share price increased after the company announced a floor price for its upcoming Qualified Institutional Placement. The stock traded within a specific price band on the National Stock Exchange.",
+  "why": "Capital-raising actions directly affect share supply and corporate funding for business growth.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/pc-jeweller-share-price-jumps-after-the-announcement-of-floor-price-for-qip-issue-check-relevant-date-other-details-11798526649177.html",
+  "date": "2026-12-29",
+  "time": 1798529662,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "Fund raise",
+   "company": "PC Jeweller",
+   "detail": "Dec 29 intraday high of ₹13.22"
+  },
+  "terms": [
+   {
+    "term": "QIP",
+    "meaning": "Qualified Institutional Placement, a method for listed companies to raise capital by issuing securities to institutional buyers."
+   },
+   {
+    "term": "Floor price",
+    "meaning": "The minimum price set by a company below which shares cannot be issued during a capital-raising event."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Vedanta Aluminium Metal shares down nearly 20% in Dec quarter despite Sept being best-ever quarter - Know why it crashed",
+  "summary": "Vedanta Aluminium Metal experienced a sharp decline in its share price during the December quarter amid rising risk concerns. Key factors include supply disputes, market pressures, management uncertainty, and pledged shares tied to parent company debt.",
+  "why": "Investor sentiment and parent company debt issues can significantly erode a subsidiary's market valuation.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-metal-shares-down-nearly-20-in-dec-quarter-despite-sept-being-best-ever-quarter-know-why-it-crashed-11798528368942.html",
+  "date": "2026-12-29",
+  "time": 1798529643,
+  "weight": 3,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Pledged shares",
+    "meaning": "Shares held by promoters that are given as collateral to lenders to secure loans."
+   },
+   {
+    "term": "Backward integration",
+    "meaning": "A business strategy where a company acquires or builds operations related to its supply chain inputs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Trump’s Cuba strikes: A dangerous violation of sovereignty | The Hindu Editorial",
+  "summary": "An editorial criticizes United States airstrikes in Cuba as a violation of international law and sovereignty. It suggests the military action stems from a broader strategy of economic pressure rather than an immediate security threat.",
+  "why": "Geopolitical conflicts can influence global economic stability and market sentiment.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/videos/trumps-cuba-strikes-a-dangerous-violation-of-sovereignty-the-hindu-editorial/article71867881.ece",
+  "date": "2026-12-29",
+  "time": 1798529610,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sovereignty",
+    "meaning": "The authority of a state to govern itself without external interference."
+   },
+   {
+    "term": "Escalation",
+    "meaning": "An increase in the intensity or seriousness of a conflict or military action."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Coromandel looks beyond subsidies to drive earnings growth",
+  "summary": "Coromandel is shifting focus away from government subsidies by investing in backward integration and expanding its crop protection segment. The financial benefits of this strategic transition will take time to reflect.",
+  "why": "Reducing reliance on subsidies can improve a company's long-term earnings quality and independence from government policy changes.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/mark-to-market/coromandel-international-earnings-growth-backward-integration-11798525269844.html",
+  "date": "2026-12-29",
+  "time": 1798529594,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Subsidy",
+    "meaning": "Financial assistance paid by the government to a business to help keep prices low."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IndiGo shares edge up amid weather disruption, tax order",
+  "summary": "IndiGo shares saw a slight increase despite operational challenges caused by winter weather conditions in Delhi, Dharamshala, and Leh. The airline also noted an ongoing tax order.",
+  "why": "Weather disruptions can temporarily impact a transportation company's daily operations and earnings.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/indigo-shares-edge-up-amid-weather-disruption-tax-order/article71867848.ece",
+  "date": "2026-12-29",
+  "time": 1798529504,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Operational disruption",
+    "meaning": "An interruption in normal business activities, such as flight delays caused by bad weather."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Small-cap IT stock under ₹50 jumps after this acquisition update; do you own?",
+  "summary": "A small-cap information technology stock trading below fifty rupees rose after announcing an acquisition update. The stock registered a seven percent increase compared to its previous close.",
+  "why": "Corporate acquisitions frequently trigger short-term speculative buying and price volatility in small-cap stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/smallcap-it-stock-under-rs-50-jumps-after-this-acquisition-update-do-you-own-11798527733036.html",
+  "date": "2026-12-29",
+  "time": 1798529264,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Small-cap stock",
+    "meaning": "Shares of a company with a relatively small total market capitalization."
+   },
+   {
+    "term": "Acquisition",
+    "meaning": "An action in which one company takes over most or all of another company's ownership stakes."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai",
+  "summary": "Government disaster preparedness measures resulted in a notable drop in fatalities from natural calamities. Parliament was informed that cyclone-related deaths fell significantly, and heatwave deaths also declined between 2015 and 2025.",
+  "why": "Effective public infrastructure and disaster management reduce economic losses and human capital damage.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/disaster-preparedness-measures-led-to-sharp-decline-in-deaths-nityanand-rai/article71867735.ece",
+  "date": "2026-12-29",
+  "time": 1798529034,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Fatalities",
+    "meaning": "Deaths resulting from an event or disaster."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Auto Industry braces for cost surge as new regulations kick in",
+  "summary": "Automotive manufacturers face rising costs due to new regulatory interventions regarding fuel efficiency, emissions, and safety technologies. These policies threaten to increase vehicle prices and compress profit margins.",
+  "why": "Regulatory compliance costs directly squeeze profitability and raise end-consumer prices in the automotive sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/auto-industry-braces-for-cost-surge-as-new-regulations-kick-in/article71850353.ece",
+  "date": "2026-12-29",
+  "time": 1798528972,
+  "weight": 3,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "Emission norms",
+    "meaning": "Government regulations that limit the amount of pollutants vehicles are allowed to release into the atmosphere."
+   },
+   {
+    "term": "Margins",
+    "meaning": "The difference between the revenue a company generates and the costs associated with producing its goods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tata Trusts to meet on January 4 after Maharashtra Charity Commissioner sets deadline to resolve disputes",
+  "summary": "Tata Trusts is scheduled to hold a meeting following a directive from the Maharashtra Charity Commissioner to resolve internal disputes. The ongoing governance conflict has delayed Tata Sons' annual general meeting and added uncertainty around key leadership decisions.",
+  "why": "Leadership disputes in major philanthropic trusts holding controlling stakes can create governance risks for premier corporate houses.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/tata-trusts-to-meet-on-january-4-after-maharashtra-charity-commissioner-sets-deadline-to-resolve-disputes-11798527920984.html",
+  "date": "2026-12-29",
+  "time": 1798528706,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Charity Commissioner",
+    "meaning": "A statutory authority that regulates public trusts and charitable institutions within a state."
+   },
+   {
+    "term": "Annual General Meeting",
+    "meaning": "A yearly gathering of a company's executives, directors, and shareholders to discuss business performance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SBI digital services restored after overnight outage; shares slip over 1%",
+  "summary": "State Bank of India restored its digital banking services following a technical outage that occurred overnight. Following the incident, the bank's shares slipped by over one percent.",
+  "why": "Technical disruptions at large commercial banks can temporarily hurt investor confidence and customer transactions.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/sbi-digital-services-restored-after-overnight-outage-shares-slip-over-1/article71867774.ece",
+  "date": "2026-12-29",
+  "time": 1798528436,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Outage",
+    "meaning": "A period when a service or system, such as online banking, is temporarily unavailable."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "PSU stock dividend alert: Last chance to buy stock today to qualify for ₹3/share; record date, dividend history, yield",
+  "summary": "Indian Oil Corporation declared an interim dividend for eligible shareholders. The company established a record date for the payout, with funds scheduled to be distributed within thirty days.",
+  "why": "Dividend announcements provide direct cash returns to shareholders and influence stock price movements around the record date.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/psu-stock-dividend-alert-last-chance-to-buy-stock-today-to-qualify-for-rs-3-share-record-date-dividend-history-yield-11798526825902.html",
+  "date": "2026-12-29",
+  "time": 1798528152,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": {
+   "type": "Dividend",
+   "company": "Indian Oil Corporation",
+   "detail": "Interim dividend of ₹3 per share for FY2026-27; record date December 30; payment within 30 days"
+  },
+  "terms": [
+   {
+    "term": "Interim dividend",
+    "meaning": "A dividend payment distributed to shareholders before the company's annual financial statements are finalized."
+   },
+   {
+    "term": "Record date",
+    "meaning": "The cut-off date established by a company to determine which shareholders are eligible to receive a dividend."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Kirloskar Ferrous share price surges 11%, but remains down 27% in 2026; Relief rally or trend reversal? Experts decode",
   "summary": "Kirloskar Ferrous shares jumped significantly after reaching a low for the year, though they remain lower overall for the period. Analysts are watching a specific price resistance level and a prolonged plant shutdown.",
   "why": "It helps investors assess whether a stock's short-term price rebound signals a lasting market recovery.",
