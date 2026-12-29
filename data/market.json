@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:41:08+05:30",
+ "updated": "2026-12-29T23:42:05+05:30",
  "items": {
   "SENSEX": {
    "value": 81906.22,
@@ -52,21 +52,21 @@
    "decimals": 2
   },
   "CRUDE": {
-   "value": 87.49,
-   "asof": 1798567248,
+   "value": 87.5,
+   "asof": 1798567305,
    "source": "Yahoo Finance",
-   "change": -0.5,
-   "pct": -0.5682,
+   "change": -0.49,
+   "pct": -0.5569,
    "label": "BRENT CRUDE",
    "prefix": "$",
    "decimals": 2
   },
   "BTC": {
-   "value": 48031.81,
-   "asof": 1798567863,
+   "value": 48081.21,
+   "asof": 1798567921,
    "source": "Yahoo Finance",
-   "change": -933.7,
-   "pct": -1.9069,
+   "change": -884.3,
+   "pct": -1.806,
    "label": "BITCOIN",
    "prefix": "$",
    "decimals": 0

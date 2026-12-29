@@ -1,22 +1,22 @@
 {
  "date": "2026-12-29",
- "time": 1798555348,
+ "time": 1798567916,
  "themes": [
   {
-   "title": "Indian Stock Markets and Financial Sector Developments",
-   "text": "Indian benchmark indices fell due to heavy selling, rising crude oil prices, and geopolitical tensions, while the rupee weakened against the US dollar. At the same time, the Reserve Bank of India managed liquidity through Variable Rate Repo auctions and updated various digital banking and non-banking financial regulations."
+   "title": "Indian Stock Markets and Bond Pressures",
+   "text": "Indian stock indices declined during derivatives expiry amid bank sell-offs, rising crude prices, and currency depreciation. Additionally, Indian government bonds declined as rising US Treasury yields and additional domestic spending plans exerted pressure on yields."
   },
   {
-   "title": "Macroeconomic Trends, Banking, and Inflation Outlook",
-   "text": "Rating agency Crisil projected India's FY27 GDP growth at 7.3% while warning that elevated interest rates, inflation, and muted rural demand will slow industrial activity. The Reserve Bank of India noted that households account for the majority of deposits and raised concerns over inflation risks driven by food prices and global tensions."
+   "title": "Corporate and Regulatory Developments in the Financial Sector",
+   "text": "Jio Financial Services received approval from the insurance regulator to start a general insurance business. Meanwhile, SEBI introduced stricter advertising rules for online bond platforms to warn investors that fixed returns are not guaranteed."
   },
   {
-   "title": "Corporate Earnings, Business Updates, and Sector Performance",
-   "text": "Tata Group experienced a market capitalization loss driven by its IT services firm, while Jio Allianz General Insurance received approval to enter India's non-life insurance market. Other firms faced specific pressures, such as Cyient DLM shares dropping following a lowered business outlook due to supply constraints."
+   "title": "Macroeconomic Growth and Banking Resilience",
+   "text": "Reserve Bank of India data shows that households accounted for the majority of deposits while banks maintained resilience amid global uncertainties. Economists also predict India's economic expansion will stay strong in 2027, driven by capital spending and exports."
   },
   {
-   "title": "Agriculture, Commodities, and Environmental Challenges",
-   "text": "Drought conditions and monsoon deficits impacted states like Tamil Nadu and Karnataka, prompting relief packages and restrictions on drilling new borewells. Meanwhile, global crude oil prices climbed past ninety-one dollars following attacks in the Strait of Hormuz, affecting domestic energy and import costs."
+   "title": "Cybersecurity and Digital Finance Risks",
+   "text": "A cybersecurity report revealed that organizations in the Indian financial sector experience thousands of weekly digital attacks. Following recent cybersecurity incidents, state-owned lenders were directed by the Ministry of Finance to strengthen digital security measures."
   }
  ]
 }
