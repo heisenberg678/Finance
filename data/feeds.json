@@ -1,5 +1,101 @@
 [
  {
+  "headline": "Sugar stock limits relaxed until March 31, 2027",
+  "summary": "The Department relaxed the sugar stockholding limit for bulk consumers to 30 days, provided the extra stock comes entirely from imported sugar.",
+  "why": "Relaxing limits with import conditions helps manage domestic availability and balance international trade in agricultural commodities.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/sugar-stock-limits-relaxed-until-march-31-2027/article71869633.ece",
+  "date": "2026-12-29",
+  "time": 1798562090,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "stockholding limit",
+    "meaning": "A regulatory cap on how much inventory of a specific good can be held at one time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bengaluru suburban rail: ICF invites tenders for coach design consultancy",
+  "summary": "ICF invited tenders for coach design consultancy for the Bengaluru suburban rail project.",
+  "why": "Infrastructure tenders signal project progress and create commercial contracts for engineering firms.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-suburban-rail-icf-invites-tenders-for-coach-design-consultancy/article71869577.ece",
+  "date": "2026-12-29",
+  "time": 1798561531,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "tenders",
+    "meaning": "Inviting formal bids from contractors to execute a project or supply services."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US Markets Today: Nvidia shares struggle to stage year-end rebound, down 24% in 2026; what's weighing on the chip stock?",
+  "summary": "Nvidia's stock is struggling with a 24% drop in 2026 due to higher Treasury yields, trade restrictions, and artificial intelligence spending concerns.",
+  "why": "Movements in major technology stocks and US yields affect global investor sentiment and tech sector valuations.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-shares-struggle-to-stage-year-end-rebound-down-24-in-2026-whats-weighing-on-the-chip-stock-11798556064935.html",
+  "date": "2026-12-29",
+  "time": 1798561167,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Treasury yields",
+    "meaning": "The return an investor gets on government debt securities."
+   },
+   {
+    "term": "chip stock",
+    "meaning": "Shares of companies that manufacture semiconductor microchips."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India extends sugar stockholding limits for bulk consumers till March 2027, eases norms for imports",
+  "summary": "The government extended sugar stockholding limits for bulk consumers until March 2027 while easing norms for imports.",
+  "why": "These supply regulations directly impact commodity prices, sugar industry revenues, and food inflation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/india-extends-sugar-stockholding-limits-for-bulk-consumers-till-march-2027-eases-norms-for-imports/article71869304.ece",
+  "date": "2026-12-29",
+  "time": 1798560613,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "stockholding limits",
+    "meaning": "Government restrictions on the maximum quantity of a commodity a business can store."
+   },
+   {
+    "term": "bulk consumers",
+    "meaning": "Large-scale industrial buyers who use commodities as raw materials in production."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Telangana to establish separate commissions for SCs and STs",
   "summary": "The Telangana government introduced two bills in the Assembly to establish dedicated commissions for Scheduled Castes and Scheduled Tribes.",
   "why": "Changes in state administrative frameworks can affect policy implementation and public welfare distribution.",
@@ -13356,88 +13452,6 @@
   "sector": "None",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "China completes U.S. trade barrier probes, holds back findings",
-  "summary": "China has finished its investigations into American trade barriers but has chosen not to publish the results yet. This development occurs while both nations maintain a temporary truce on tariffs and technology disputes until July.",
-  "why": "Trade relations between the world's two largest economies heavily influence global financial markets and supply chains.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/china-completes-us-trade-barrier-probes-holds-back-findings/article71862736.ece",
-  "date": "2026-12-27",
-  "time": 1798390488,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Tariff",
-    "meaning": "A tax imposed by a government on imported goods from other countries."
-   },
-   {
-    "term": "Trade barrier",
-    "meaning": "A government-imposed restriction on the free international exchange of goods or services."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Weaving clusters seek government support to overcome labour shortage",
-  "summary": "Traditional textile weaving groups are asking the government for assistance to deal with a severe lack of workers. They require official intervention to help sustain their operations.",
-  "why": "Labor shortages in traditional manufacturing sectors can reduce output and affect local employment economies.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/Coimbatore/weaving-clusters-seek-government-support-to-overcome-labour-shortage/article71862783.ece",
-  "date": "2026-12-27",
-  "time": 1798390188,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Israeli shelling damages water pumping station in southern Syria",
-  "summary": "Israeli shelling caused damage to a water pumping station situated in southern Syria.",
-  "why": "Geopolitical conflicts in regions like the Middle East can impact global supply chains and commodity prices.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/israeli-shelling-damages-water-pumping-station-in-southern-syria/article71862734.ece",
-  "date": "2026-12-27",
-  "time": 1798389416,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "7 preferred paddy varieties fetch farmers ₹3,183 crore additional income: Tummala",
-  "summary": "According to a minister, seven specific paddy varieties generated an extra income of thousands of crores for farmers.",
-  "why": "Increases in farm incomes can boost rural demand and consumption in the domestic economy.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/7-preferred-paddy-varieties-fetch-farmers-3183-crore-additional-income-tummala/article71862721.ece",
-  "date": "2026-12-27",
-  "time": 1798389343,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Paddy",
-    "meaning": "Unmilled rice grown in flooded fields."
-   }
-  ],
   "check_figures": false
  }
 ]
