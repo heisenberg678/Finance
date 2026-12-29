@@ -1,5 +1,44 @@
 [
  {
+  "headline": "Korea’s World-Beating Stock Rally Turns Into AI Cautionary Tale",
+  "summary": "South Korean shares experienced extreme price swings after a massive surge driven by artificial intelligence. The high volatility creates a difficult outlook for the upcoming year.",
+  "why": "It serves as a warning for global tech investors about the risks of sudden trends in artificial intelligence stocks.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/koreas-world-beating-stock-rally-turns-into-ai-cautionary-tale-11798502849994.html",
+  "date": "2026-12-29",
+  "time": 1798502849,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "volatility",
+    "meaning": "The rapid and unpredictable price changes of an asset or market over time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Flight disruptions ripple across the Americas after U.S. attack on Cuba",
+  "summary": "Air travel was heavily disrupted in Cuba and the United States following a military strike on Cuba. Many flights were delayed or cancelled at major hubs like Miami.",
+  "why": "Geopolitical conflicts and military actions can immediately disrupt international transport and affect travel-related businesses.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/article71866558.ece",
+  "date": "2026-12-29",
+  "time": 1798502500,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
   "summary": "Cuba has severed its diplomatic relations with the United States following a military strike. The Cuban president described the attack as limited and encouraged citizens to continue their daily routines.",
   "why": "Major geopolitical tensions between countries can impact global stability and international markets.",
