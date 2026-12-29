@@ -1,5 +1,215 @@
 [
  {
+  "headline": "A profitability test awaits: Can private banks sustain momentum?",
+  "summary": "Private banks face profitability tests due to tighter monetary policy, rising borrowing costs, and new regulatory requirements. These factors are expected to weigh heavily on their operating margins.",
+  "why": "It affects bank profitability and borrowing costs across the economy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/mark-to-market/private-banks-profitability-test-credit-growth-fy27-11798516938927.html",
+  "date": "2026-12-29",
+  "time": 1798520739,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Monetary policy tightening",
+    "meaning": "Actions taken by a central bank to raise interest rates and slow down economic growth to control inflation."
+   },
+   {
+    "term": "Credit risk",
+    "meaning": "The probability that a borrower will fail to repay a loan and default on their debt obligations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Who is Anup Agarwal? Vedanta Aluminium’s former CFO who stepped down effective immediately: Here’s why",
+  "summary": "Vedanta Aluminium Metal CFO Anup Agarwal resigned, effective December 28, 2026, to pursue outside career opportunities. Rahul Arora was appointed as the interim CFO.",
+  "why": "Leadership changes in major corporate roles can influence investor confidence and financial strategy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/who-is-anup-agarwal-vedanta-aluminium-s-former-cfo-who-stepped-down-effective-immediately-here-s-why-11798520028395.html",
+  "date": "2026-12-29",
+  "time": 1798520724,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "CFO",
+    "meaning": "The senior executive responsible for managing the financial actions of a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ola Electric Mobility shares jump over 8% on F&O inclusion: What changes for investors? Technical levels to watch",
+  "summary": "Ola Electric Mobility shares rose after the National Stock Exchange announced the stock will enter the futures and options segment. The inclusion provides traders with new hedging instruments despite a weak broader technical trend.",
+  "why": "Derivatives inclusion typically alters trading volumes and liquidity for a stock.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/ola-electric-mobility-shares-jump-over-8-on-f-o-inclusion-what-changes-for-investors-technical-levels-to-watch-11798517303921.html",
+  "date": "2026-12-29",
+  "time": 1798520379,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "Hedging",
+    "meaning": "An investment position taken to offset potential losses in another asset."
+   },
+   {
+    "term": "Futures and options",
+    "meaning": "Derivative contracts that allow investors to buy or sell an asset at a predetermined future date and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cupid shares: 304% returns in 1 yr, stock price jumps 5% ahead of F&O entry; what's next for this multibagger stock",
+  "summary": "Cupid Limited shares rebounded ahead of their upcoming entry into the futures and options segment. The stock is among several companies joining the segment from the January 2027 series.",
+  "why": "Inclusion in the F&O segment can change trading dynamics and market participation for small-cap equities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-304-returns-in-1-year-stock-price-jumps-5-ahead-of-f-o-entry-whats-next-for-this-multibagger-stoc-11798519567253.html",
+  "date": "2026-12-29",
+  "time": 1798519913,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Multibagger",
+    "meaning": "A stock that gives several times its initial investment as a return."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Olectra Greentech among 4 stocks showing RSI Trending Up. Do you own any?",
+  "summary": "Four Nifty500 stocks gained over 4.5% as their Relative Strength Index crossed above 50. Olectra Greentech was among these selected securities.",
+  "why": "It highlights shifting momentum in specific listed equities for market participants.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/olectra-greentech-among-4-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/137127965.cms",
+  "date": "2026-12-29",
+  "time": 1798519680,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Relative Strength Index",
+    "meaning": "A momentum indicator used in technical analysis that measures the speed and change of price movements."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India's sugar mills find a sweeter deal overseas as crop outlook sours",
+  "summary": "Indian buyers booked significant amounts of raw sugar under a duty-free quota as domestic crop output is projected to decline. New Delhi extended the quota through July amid weather disruptions and lower prices.",
+  "why": "It impacts agricultural commodity supplies and domestic pricing trends.",
+  "category": "India",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-sugar-mills-find-a-sweeter-deal-overseas-as-crop-outlook-sours-import-global-prices/articleshow/137127549.cms",
+  "date": "2026-12-29",
+  "time": 1798519524,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Quota",
+    "meaning": "A government-imposed limit on the quantity of a specific good that can be imported."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Dr. Reddy's Laboratories among 3 stocks showing White Marubozu Pattern. Do you own any?",
+  "summary": "Endurance Technologies, UNO Minda, and Dr. Reddy's Laboratories appeared on a bullish candlestick scan for the Nifty500. The pattern indicated strong buying momentum through the trading session.",
+  "why": "Technical patterns help traders identify ongoing buying or selling momentum in listed companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/dr-reddys-laboratories-among-3-stocks-showing-white-marubozu-pattern-do-you-own-any/slideshow/137127930.cms",
+  "date": "2026-12-29",
+  "time": 1798519436,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "Bullish",
+    "meaning": "Market conditions or indicators that signal rising asset prices."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Northeast monsoon deficit: Tamil Nadu govt. declares entire State drought-affected",
+  "summary": "The Tamil Nadu government declared the entire state drought-affected due to a northeast monsoon deficit. The Chief Minister ordered a relief package and allocated funds for rural employment generation.",
+  "why": "It directs substantial fiscal resources toward rural relief and impacts agricultural output.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece",
+  "date": "2026-12-29",
+  "time": 1798519337,
+  "weight": 3,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Drought",
+    "meaning": "A prolonged period of abnormally low rainfall leading to a shortage of water."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cyient DLM shares crash 42% in 3 days; ₹1,790 crore m-cap gone; what went wrong? Should you buy or sell or hold?",
+  "summary": "Cyient DLM shares crashed significantly over three days, wiping out a substantial portion of its market capitalization. The sharp sell-off was triggered by the company cutting its revenue guidance.",
+  "why": "Downward revisions in revenue forecasts severely impact investor sentiment and stock valuations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-crash-42-in-3-days-rs-1-790-crore-m-cap-gone-what-went-wrong-should-you-buy-or-sell-or-hold-11798518938567.html",
+  "date": "2026-12-29",
+  "time": 1798519157,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Guidance",
+    "meaning": "An informal statement issued by a company regarding its expected future earnings and revenue."
+   },
+   {
+    "term": "Market capitalization",
+    "meaning": "The total dollar market value of a company's outstanding shares of stock."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
   "summary": "China's foreign minister described relations with the United States as historic after more than a year of stability following earlier trade conflicts.",
   "why": "Stable relations between the world's largest economies can reduce global market uncertainty.",
