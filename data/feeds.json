@@ -1,5 +1,224 @@
 [
  {
+  "headline": "30 districts in T.N. severely drought-affected, eight moderately affected",
+  "summary": "Tamil Nadu has declared numerous districts severely or moderately affected by drought following a monsoon deficit.",
+  "why": "Severe agricultural droughts can depress rural incomes, increase food inflation, and impact the broader economy.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/30-districts-in-tn-severely-drought-affected-eight-moderately-affected/article71871697.ece",
+  "date": "2026-12-30",
+  "time": 1798615307,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Monsoon deficit",
+    "meaning": "A shortfall in rainfall compared to the historical average during the monsoon season."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "PM Modi describes 2026 as ‘year India delivered’, sets tone for new year",
+  "summary": "Prime Minister Narendra Modi highlighted India's economic and policy delivery during the past year and called for greater ambition.",
+  "why": "It signals government priorities and economic momentum for the upcoming fiscal period.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/pm-modi-describes-2026-as-year-india-delivered-sets-tone-for-new-year/article71871564.ece",
+  "date": "2026-12-30",
+  "time": 1798615155,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "IIFL Finance gets interim tax relief, but re-rating triggers remain scarce",
+  "summary": "IIFL Finance received temporary tax relief, though ongoing tax disputes and lower gold prices continue to weigh on its business recovery.",
+  "why": "It affects investor confidence and stock valuation for a prominent non-banking financial company.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/mark-to-market/iifl-finance-share-price-tax-dispute-blackstone-investment-11798610835342.html",
+  "date": "2026-12-30",
+  "time": 1798614996,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Re-rating",
+    "meaning": "An upward or downward adjustment in the valuation of a company by the market based on its future prospects."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Parliament Winter Session: Lok Sabha adjourned sine die, records over 141% productivity",
+  "summary": "The Lok Sabha concluded its winter session with high productivity, passing several key legislative amendments including GST and railway bills.",
+  "why": "The passage of major tax and infrastructure legislation directly impacts business compliance and economic regulation.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/lok-sabha-winter-session-parliament-adjourned-sine-die-productivity/article71871729.ece",
+  "date": "2026-12-30",
+  "time": 1798614991,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sine die",
+    "meaning": "An adjournment of a legislative assembly without setting a day for reconvening."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Supreet Chemicals shares list at 9.15% premium on BSE after strong IPO subscription",
+  "summary": "Supreet Chemicals successfully listed its shares on the BSE at a premium following a heavily subscribed public issue.",
+  "why": "Strong public issue listings reflect healthy investor appetite for new equity offerings in the market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/supreet-chemicals-shares-list-at-915-premium-on-bse-after-strong-ipo-subscription/article71871680.ece",
+  "date": "2026-12-30",
+  "time": 1798614966,
+  "weight": 2,
+  "sector": "None",
+  "action": {
+   "type": "IPO",
+   "company": "Supreet Chemicals",
+   "detail": "₹400-crore public issue subscribed 42.69 times."
+  },
+  "terms": [
+   {
+    "term": "Subscription",
+    "meaning": "The total demand or number of shares applied for by investors during a public offering."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "DMart…the nation's largest supermarket chain is facing stiff competition from the emerging e-commerce players…",
+  "summary": "DMart is facing increased pressure from quick-commerce competitors, leading to slower profit growth and rising borrowing costs.",
+  "why": "It highlights how emerging e-commerce models are challenging traditional retail giants and affecting their market valuations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/dmartthe-nations-largest-supermarket-chain-is-facing-stiff-competition-from-the-emerging-e-commerce-players-11798609406875.html",
+  "date": "2026-12-30",
+  "time": 1798614739,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Quick-commerce",
+    "meaning": "A retail model focused on extremely fast delivery of goods, typically within minutes."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RoDTEP, RoSCTL export benefits set to expire on December 31, government yet to decide",
+  "summary": "Government export benefit schemes are nearing expiration without a decision on extension, raising concerns from trade groups.",
+  "why": "Uncertainty over export incentives can negatively impact the competitiveness and order books of Indian exporters.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/rodtep-rosctl-export-benefits-set-to-expire-on-december-31-government-yet-to-decide/article71871720.ece",
+  "date": "2026-12-30",
+  "time": 1798614682,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Export benefits",
+    "meaning": "Government financial incentives or tax remissions provided to companies that sell goods abroad."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bird flu confirmed in Kochi after crow carcasses found",
+  "summary": "Bird flu has been detected in Kochi following laboratory tests on dead crows found in the area.",
+  "why": "Outbreaks of avian flu can severely disrupt the poultry industry and affect local agricultural markets.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/bird-flu-confirmed-in-kochi-after-crow-carcasses-found/article71871632.ece",
+  "date": "2026-12-30",
+  "time": 1798614649,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Avian influenza",
+    "meaning": "A contagious viral disease primarily affecting birds that can sometimes spread to humans."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s tech workforce net additions fall 13.5% to 2.57 lakh in 2026",
+  "summary": "Net additions to India's technology workforce declined as traditional IT services hiring dropped while GCCs continued to expand.",
+  "why": "Shifts in tech hiring trends indicate structural changes in employment demand within India's vital IT sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/indias-tech-workforce-net-additions-fall-135-to-257-lakh-in-2026/article71871677.ece",
+  "date": "2026-12-30",
+  "time": 1798614499,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "GCC",
+    "meaning": "Global Capability Centers established by multinational corporations to handle operations overseas."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Dixon shares trim sharp losses after HKC venture ends",
+  "summary": "Dixon Technologies shares recovered from initial heavy losses after the termination of a joint venture.",
+  "why": "Business partnership changes in major electronics manufacturers can cause immediate volatility in their share prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/dixon-shares-trim-sharp-losses-after-hkc-venture-ends/article71871685.ece",
+  "date": "2026-12-30",
+  "time": 1798614456,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Intraday",
+    "meaning": "Refers to price movements and trading activity that occur during a single trading day."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Krishna Buildspace shares list at nearly 3% premium over IPO price on BSE",
   "summary": "Krishna Buildspace shares made their market debut with a nearly three percent gain above the issue price. The public issue saw healthy demand from investors, getting subscribed over six times.",
   "why": "It shows current investor appetite for new equity offerings in the market.",
@@ -53,6 +272,23 @@
     "meaning": "A special economic zone is an area with business and trade laws different from the rest of the country to promote investments."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Srisailam temple gets record hundi collection of more than ₹8.44 crore in 33 days",
+  "summary": "The Srisailam temple registered a record amount in its donation box over a 33-day period.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-temple-gets-record-hundi-collection-of-more-than-844-crore-in-33-days/article71871248.ece",
+  "date": "2026-12-30",
+  "time": 1798613905,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13211,275 +13447,6 @@
     "meaning": "The first official round of financing used to start a new business."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "RBI measures on debt to draw foreign money, lower borrowing costs for firms: Report",
-  "summary": "The Reserve Bank of India introduced a flexible route for foreign investment in corporate debt by removing limits and maturity requirements. Overseas investors can now buy eligible bonds without portfolio-investor registration.",
-  "why": "Easier foreign access to corporate debt can increase capital inflows and lower borrowing costs for Indian firms.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/bonds/rbi-measures-on-debt-to-draw-foreign-money-lower-borrowing-costs-for-firms-report/articleshow/137104017.cms",
-  "date": "2026-12-28",
-  "time": 1798448423,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Corporate debt",
-    "meaning": "Bonds issued by companies to raise capital from investors."
-   },
-   {
-    "term": "Maturity",
-    "meaning": "The date when the final payment of a loan or bond is due."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "HYDRAA protected 3,750 acres Telangana govt properties worth ₹1.8 lakh crore: Legislative Affairs Minister",
-  "summary": "The Hyderabad Disaster Response and Asset Protection Agency protected government properties and reclaimed parks, roads, and footpaths worth nearly two lakh crore rupees. The details were shared by the Telangana Legislative Affairs Minister.",
-  "why": "Government recovery of valuable urban land can affect municipal development and real estate dynamics.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/hydraa-protected-3750-acres-telangana-govt-properties-legislative-affairs-minister/article71864507.ece",
-  "date": "2026-12-28",
-  "time": 1798448331,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Asset Protection",
-    "meaning": "Measures taken to safeguard property and resources from loss or seizure."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SpiceJet in talks with multiple investors, Ajay Singh assures staff airline will not shut down",
-  "summary": "SpiceJet is in talks with multiple investors and received funds under a government-backed scheme while awaiting further financial support. Ajay Singh assured staff that the airline will not shut down.",
-  "why": "Airline fundraising and liquidity updates are critical for assessing operational continuity and solvency in the aviation sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-in-talks-with-multiple-investors-ajay-singh-assures-staff-airline-will-not-shut-down/article71864448.ece",
-  "date": "2026-12-28",
-  "time": 1798447523,
-  "weight": 2,
-  "sector": "Telecom & Media",
-  "action": {
-   "type": "Fund raise",
-   "company": "SpiceJet",
-   "detail": "Received Rs 150 crore under ECLGS"
-  },
-  "terms": [
-   {
-    "term": "Investor",
-    "meaning": "A person or entity that commits capital with the expectation of financial returns."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Park Medi World shares rise despite muted trends on Dalal Street; Equirus Securities sees 37% more gains | Target, SL",
-  "summary": "Park Medi World shares rose during the trading session despite muted market trends. Equirus Securities has given a positive target for potential gains on the stock.",
-  "why": "Brokerage reports and target prices can influence retail investor buying interest in small-cap stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/park-medi-world-shares-rise-despite-muted-trends-on-dalal-street-equirus-securities-sees-37-more-gains-target-sl-11798445427488.html",
-  "date": "2026-12-28",
-  "time": 1798447446,
-  "weight": 1,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "Intraday high",
-    "meaning": "The highest price a security reaches during a single trading day."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Suzlon Energy share price jumps 7%; renewable energy stock down 40% in 2026: Should you buy or sell? Outlook for 2027",
-  "summary": "Suzlon Energy share price jumped seven percent despite being down for the year. Market experts maintain a positive outlook due to the company's strong order book.",
-  "why": "A robust order book gives investors visibility into future revenues for capital-intensive renewable energy firms.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/suzlon-energy-share-price-jumps-7-renewable-energy-stock-down-40-in-2026-should-you-buy-or-sell-outlook-for-2027-11798446835953.html",
-  "date": "2026-12-28",
-  "time": 1798447378,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Order book",
-    "meaning": "The total value of orders a company has received but not yet fulfilled."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "AJAX Engineering Share Price: Stock gains 37% in 6 months; What is fuelling the rally? Check brokerage target price",
-  "summary": "Shares of AJAX Engineering increased by about 37 percent over six months, though they dropped slightly recently due to investors booking profits. A brokerage firm maintained a positive rating and increased its target price based on industry growth and a recent acquisition.",
-  "why": "It shows how market trends and business acquisitions can influence a specific company's stock valuation.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/ajax-engineering-share-price-stock-gains-37-in-6-months-what-is-fuelling-the-rally-check-brokerage-target-price-11798441508766.html",
-  "date": "2026-12-28",
-  "time": 1798446838,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "AJAX Engineering",
-   "detail": "Target price raised to ₹930 by Nuvama"
-  },
-  "terms": [
-   {
-    "term": "Profit booking",
-    "meaning": "Selling an investment to lock in gains after its price has risen."
-   },
-   {
-    "term": "Target price",
-    "meaning": "An analyst's prediction of the future price of a stock."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "RBI's SACHET portal gets 8,936 complaints between April-Nov against digital lending apps: Sitharaman",
-  "summary": "The government reported an increase in complaints regarding digital lending apps through the SACHET portal. The Reserve Bank of India has also revoked licences of several non-banking financial companies for guideline violations.",
-  "why": "Stricter regulatory oversight on digital lenders protects consumers and impacts the operations of fintech firms.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/finance/rbis-sachet-portal-gets-8936-complaints-between-april-nov-against-digital-lending-apps-sitharaman/articleshow/137103287.cms",
-  "date": "2026-12-28",
-  "time": 1798446707,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "NBFC",
-    "meaning": "A company that provides financial services without holding a full banking license."
-   },
-   {
-    "term": "Whitelist",
-    "meaning": "A list of approved entities permitted to provide specific services."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Deendayal Port Authority in Gujarat signs 30 year concession pact with Essar",
-  "summary": "Deendayal Port Authority signed a thirty-year agreement with Essar to develop a port project using a public-private partnership model. The facility will be able to handle very large vessels.",
-  "why": "Public-private infrastructure projects are key drivers of capital expenditure and economic growth in the logistics sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/deendayal-port-authority-in-gujarat-signs-30-year-concession-pact-with-essar/article71864451.ece",
-  "date": "2026-12-28",
-  "time": 1798446699,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "PPP model",
-    "meaning": "A partnership between government and private sector for public infrastructure projects."
-   },
-   {
-    "term": "Concession pact",
-    "meaning": "An agreement granting a private entity the right to operate a specific business within government property."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers",
-  "summary": "A new Bill was introduced in the Lok Sabha to amend the Tobacco Board Act in order to reduce compliance difficulties for farmers. The proposed legislation changes minor offences from criminal to civil penalties.",
-  "why": "Regulatory reforms affecting agricultural boards can impact business operating costs and ease of doing business for farmers.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tobacco-board-amendment-bill-introduced-in-lok-sabha-to-ease-regulatory-burden-on-farmers/article71864468.ece",
-  "date": "2026-12-28",
-  "time": 1798446698,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Compliance requirements",
-    "meaning": "Rules and regulations that businesses or individuals must follow."
-   },
-   {
-    "term": "Civil penalties",
-    "meaning": "Financial fines or non-criminal punishments for breaking regulations instead of imprisonment."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors",
-  "summary": "Axis Mutual Fund suggests that a drop in crude oil prices to seventy dollars could spark a stock market rally. The firm recommends investing in capital goods, auto ancillaries, and electronics manufacturing.",
-  "why": "Lower oil prices reduce costs for many businesses and can boost overall market sentiment.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html",
-  "date": "2026-12-28",
-  "time": 1798446377,
-  "weight": 3,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Crude oil",
-    "meaning": "Unprocessed petroleum extracted from the ground before it is refined into usable fuels like petrol and diesel."
-   },
-   {
-    "term": "Auto ancillaries",
-    "meaning": "Companies that manufacture parts and components used in automobiles."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "2026 dealt India a tough hand: The year's biggest numbers in five cards",
-  "summary": "A financial media publication summarized major national economic data and statistics for the year.",
-  "why": "Year-end financial summaries help investors understand macroeconomic trends and overall national performance.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/indicators/2026-dealt-india-a-tough-hand-the-years-biggest-numbers-in-five-cards/freeform/137102736/",
-  "date": "2026-12-28",
-  "time": 1798446158,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
