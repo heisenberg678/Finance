@@ -1,5 +1,183 @@
 [
  {
+  "headline": "RBI releases the Financial Stability Report, December 2026",
+  "summary": "The RBI published its December 2026 Financial Stability Report assessing risks across the financial system. It highlighted strong Indian fundamentals and well-capitalised banks, alongside potential risks from global debt, geopolitical tensions, and artificial intelligence.",
+  "why": "The report gives the central bank's authoritative health check on the domestic banking sector and highlights key economic risks.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+  "date": "2026-12-30",
+  "time": 1798626600,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "financial stability",
+    "meaning": "A condition where the financial system is able to withstand economic shocks and function smoothly without major disruptions."
+   },
+   {
+    "term": "public debt",
+    "meaning": "The total amount of money that a country's government has borrowed."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
+  "summary": "The Indian rupee fell close to a one-month low because of dollar strength and heavy buying by state-run oil companies. With the central bank cutting back direct market interventions, the currency faced sustained pressure amid rising expectations of a US rate hike.",
+  "why": "A weaker rupee raises the cost of imported goods like crude oil and can fuel domestic inflation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
+  "date": "2026-12-30",
+  "time": 1798626408,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Fed hike",
+    "meaning": "An increase in benchmark interest rates by the US Federal Reserve."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Corporate bond with 9.80% interest rate: Get ₹25,000 on ₹1 lakh investment; minimum investment ₹10,000",
+  "summary": "Muthoot Capital Services is offering non-convertible debentures on the NSE with an annual interest rate of 9.80%. Investors can purchase these AA- rated bonds with an initial deposit as low as 10,000 rupees.",
+  "why": "It presents retail investors with high-yield fixed-income opportunities while showing corporate debt borrowing rates.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/bonds/corporate-bond-with-9-80-interest-rate-get-rs-25-000-on-rs-1-lakh-investment-minimum-investment-rs-10000-11798625872122.html",
+  "date": "2026-12-30",
+  "time": 1798626402,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Fund raise",
+   "company": "Muthoot Capital Services",
+   "detail": "Offering bonds/NCDs with a 9.80% interest rate and a minimum investment of ₹10,000"
+  },
+  "terms": [
+   {
+    "term": "credit rating",
+    "meaning": "An assessment of a borrower's ability to pay back debt on time."
+   },
+   {
+    "term": "NCD",
+    "meaning": "A fixed-income corporate debt instrument that cannot be converted into equity shares."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IPO Lock-in Expiry: NSE, SBI Funds, Shiprocket, Oravel among 149 cos set to unlock $100 bn firms by Mar 2027 | Full list",
+  "summary": "According to Nuvama, roughly 100 billion dollars in shares from 149 companies will become freely tradable as pre-listing lock-ins expire by March 2027. Prominent firms facing upcoming unlock dates include SBI Funds Management and Shiprocket.",
+  "why": "Expiring lock-in windows can significantly increase share supply in the market, often exerting downward pressure on stock prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/ipo/ipo-lock-in-expiry-nse-sbi-funds-shiprocket-oravel-among-149-cos-set-to-unlock-100-bn-firms-by-mar-2027-full-list-11798621044379.html",
+  "date": "2026-12-30",
+  "time": 1798625690,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Lock-in",
+    "meaning": "A predetermined period during which investors are not allowed to sell their shares."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "T.N. Minister N. Anand asks Collectors to expedite rural employment generation amid drought",
+  "summary": "A Tamil Nadu minister has directed district collectors to speed up rural jobs programmes to counter local drought conditions.",
+  "why": "Expanding rural employment supports household incomes and sustains consumer demand during agricultural stress.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-minister-n-anand-asks-collectors-to-expedite-rural-employment-generation-amid-drought/article71872120.ece",
+  "date": "2026-12-30",
+  "time": 1798625650,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Aluminium makers' body says zero duty on primary metal to cut input costs",
+  "summary": "An aluminium manufacturers' body has asked for the removal of the 7.5% import duty on primary metal. The group states that the current tariff increases manufacturing costs and disadvantages domestic value addition.",
+  "why": "Changes to metal import tariffs affect raw material expenses and operating margins for downstream manufacturers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/aluminium-makers-body-says-zero-duty-on-primary-metal-to-cut-input-costs/article71872295.ece",
+  "date": "2026-12-30",
+  "time": 1798625397,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "customs duty",
+    "meaning": "A tax imposed on goods when they are transported across international borders."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Kitex to shut down fabric processing unit in Keralam’s Kizhakkambalam as part of phased relocation to Telangana",
+  "summary": "Kitex is shutting down its fabric processing facility in Kizhakkambalam, Kerala, as it begins shifting production to Telangana. The company plans to consolidate operations within the Kakatiya Mega Textile Park in Warangal.",
+  "why": "Operational relocations between states highlight shifting regional business climates and industrial incentives in India.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/kitex-to-shut-down-fabric-processing-unit-in-keralams-kizhakkambalam-as-part-of-phased-relocation-to-telangana/article71872166.ece",
+  "date": "2026-12-30",
+  "time": 1798624812,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Corp affairs ministry extends deadline for cos to submit annual financial statements till Jan 31",
+  "summary": "The Ministry of Corporate Affairs has postponed the filing deadline for companies to submit their annual financial statements to January 31. The extension follows representations from industry stakeholders seeking additional compliance time.",
+  "why": "The extension gives companies more time to comply with statutory corporate reporting requirements without penalties.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/corp-affairs-ministry-extends-deadline-for-cos-to-submit-annual-financial-statements-till-jan-31/article71872244.ece",
+  "date": "2026-12-30",
+  "time": 1798624646,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "financial statements",
+    "meaning": "Formal written records that summarize the financial activities and position of a business."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "SEBI's new advertisement code for online bond platforms explained - What it means for retail investors; key takeaways",
   "summary": "SEBI has announced that online bond platforms must include mandatory risk warnings in their advertisements starting April 8, 2027.",
   "why": "It helps retail investors understand fixed-income risks better before investing.",
@@ -73,6 +251,23 @@
   "time": 1798624370,
   "weight": 2,
   "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Govt bars sensitive data uploads to unapproved AI platforms, permits indigenous models on secure networks: MeitY",
+  "summary": "The IT ministry has prohibited departments from feeding sensitive state data into unapproved artificial intelligence services. Instead, officials are permitted to use approved domestic models developed under the IndiaAI Mission on secured networks.",
+  "why": "It establishes official boundaries for government technology adoption and bolsters home-grown artificial intelligence initiatives.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/policy/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/articleshow/137165988.cms",
+  "date": "2026-12-30",
+  "time": 1798624366,
+  "weight": 2,
+  "sector": "IT & Technology",
   "action": null,
   "terms": [],
   "check_figures": false
@@ -13160,209 +13355,6 @@
    {
     "term": "record date",
     "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a dividend."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Southern Railway to speed up 74 trains from January 1",
-  "summary": "The railway zone is speeding up a large number of train services along with timing adjustments and new stoppages.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/southern-railway-to-speed-up-74-trains-from-january-1/article71864802.ece",
-  "date": "2026-12-28",
-  "time": 1798463077,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "India’s rabi sowing tops 90% of normal area, even as wheat acreage trails by 10%",
-  "summary": "India's rabi crop sowing has progressed past the majority of its normal area, with oilseeds performing strongly despite a minor lag in wheat acreage.",
-  "why": "Crop sowing progress is a critical indicator of future agricultural output and food inflation trends.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-rabi-sowing-tops-90-of-normal-area-even-as-wheat-acreage-trails-by-10/article71865043.ece",
-  "date": "2026-12-28",
-  "time": 1798463064,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "rabi",
-    "meaning": "Agricultural crops sown in winter and harvested in the spring in India."
-   },
-   {
-    "term": "acreage",
-    "meaning": "The total area of land sown or cultivated with crops."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "House panel flags 74% surge in FCI godown rent",
-  "summary": "A parliamentary panel has highlighted a major jump in godown rental costs and recommended various digital and structural storage reforms.",
-  "why": "Rising storage and rental costs for public food stocks can burden government expenditures and fiscal management.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/house-panel-flags-74-surge-in-fci-godown-rent/article71864983.ece",
-  "date": "2026-12-28",
-  "time": 1798462103,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Anjali LabTech gives 55% return on Day 1 of listing itself",
-  "summary": "Anjali LabTech generated a 55 percent return for investors on its first day of trading after being listed.",
-  "why": "Strong stock market debuts reflect high investor appetite for newly listed equities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/anjali-labtech-gives-55-return-on-day-1-of-listing-itself/article71865093.ece",
-  "date": "2026-12-28",
-  "time": 1798461857,
-  "weight": 3,
-  "sector": "None",
-  "action": {
-   "type": "IPO",
-   "company": "Anjali LabTech",
-   "detail": "Listed at ₹837.35 against the IPO price of ₹539 on Day 1."
-  },
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "Initial Public Offering, the process by which a private company offers shares to the public for the first time."
-   },
-   {
-    "term": "Listing",
-    "meaning": "The official introduction of a company's shares on a stock exchange for public trading."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SpiceJet co-founder Singh offers to exit embattled airline he once rescued",
-  "summary": "The co-founder of SpiceJet has offered to step down from the struggling airline to help facilitate new investments.",
-  "why": "Management restructuring in distressed companies is often crucial for attracting capital injections.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-co-founder-singh-offers-to-exit-embattled-airline-he-once-rescued/article71864930.ece",
-  "date": "2026-12-28",
-  "time": 1798461647,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Co-founder",
-    "meaning": "One of the individuals who helped start a business enterprise."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US Markets Today: Nvidia, Intel, Broadcom shares fall up to 4% on chip concerns, Cuba strikes rattle Wall Street",
-  "summary": "Major American technology and chip companies saw their share prices drop due to stricter export restrictions to China and geopolitical tensions.",
-  "why": "Global technology stock movements often set the risk sentiment for domestic IT equities.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-intel-broadcom-shares-fall-up-to-4-on-chip-concerns-cuba-strikes-rattle-wall-street-11798459983001.html",
-  "date": "2026-12-28",
-  "time": 1798461568,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Pre-market trading",
-    "meaning": "Trading that takes place before the regular stock exchange opening hours."
-   },
-   {
-    "term": "Treasury yields",
-    "meaning": "The return an investor receives on holding US government debt securities."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cuban President rejects U.S. justification for strike, says military ready to respond",
-  "summary": "The Cuban President stated that the country's armed forces are ready to respond following a limited US strike that left one person injured.",
-  "why": "Geopolitical conflicts can disrupt global supply chains and influence commodity prices.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/cuban-president-rejects-us-justification-for-strike-says-military-ready-to-respond/article71865035.ece",
-  "date": "2026-12-28",
-  "time": 1798461269,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Aggression",
-    "meaning": "Hostile or destructive behavior or action by one country against another."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "From misty hills to global stages: How Meghalaya is turning live music into livelihoods",
-  "summary": "Meghalaya is successfully boosting local livelihoods and tourism through various music and cultural events, backed by significant economic activity and future planning.",
-  "why": "Event-driven tourism contributes to regional economic growth and local income generation.",
-  "category": "India",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/from-misty-hills-to-global-stages-how-meghalaya-is-turning-live-music-into-livelihoods/articleshow/137109463.cms",
-  "date": "2026-12-28",
-  "time": 1798461235,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates",
-  "summary": "Gold and silver prices declined due to a stronger US dollar and expectations of interest rate hikes by the Federal Reserve.",
-  "why": "Precious metal price trends directly impact domestic bullion import costs and domestic inflation expectations.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/gold-silver-prices-forecast-2027-dollar-strength-fed-rate-hike-bets-cloud-recovery-prospects-experts-shares-rates-11798457493852.html",
-  "date": "2026-12-28",
-  "time": 1798460964,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Monetary policy",
-    "meaning": "Actions taken by a central bank to influence the availability and cost of money and credit."
-   },
-   {
-    "term": "Rate hike",
-    "meaning": "An increase in the benchmark interest rate by a central bank."
    }
   ],
   "check_figures": false
