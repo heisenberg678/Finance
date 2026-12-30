@@ -1,5 +1,196 @@
 [
  {
+  "headline": "Lodha, Bharat Dynamics shares: Top 2 stocks to buy or sell in near term; check target price, stop loss by Nagaraj Shetti",
+  "summary": "Indian benchmark indices declined due to weakness in financial shares and cautious market sentiment. Analysts provided near-term trading strategies and target levels for specific equities.",
+  "why": "It shows current market trends and technical levels that guide short-term investor decisions.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/lodha-bharat-dynamics-shares-top-2-stocks-to-buy-or-sell-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11798628814712.html",
+  "date": "2026-12-30",
+  "time": 1798631947,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Nifty 50",
+    "meaning": "An index representing the fifty largest and most liquid stocks listed on the National Stock Exchange of India."
+   },
+   {
+    "term": "Stop loss",
+    "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit an investor's loss."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Govt extends textile PLI application deadline by 2 months till Feb 28",
+  "summary": "The government extended the deadline to submit applications for the fourth round of the textile PLI scheme by two months. Companies now have until February 28 to apply.",
+  "why": "It gives textile manufacturers more time to avail government manufacturing incentives.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/govt-extends-textile-pli-application-deadline-by-2-months-till-feb-28/article71872614.ece",
+  "date": "2026-12-30",
+  "time": 1798631879,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "PLI",
+    "meaning": "Production-Linked Incentive scheme designed to boost domestic manufacturing and exports."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+  "summary": "Indian stock indices closed lower as late selling erased early gains in the session. The BSE Sensex and NSE Nifty 50 both posted notable losses.",
+  "why": "Daily market movements reflect overall investor sentiment and economic health.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece",
+  "date": "2026-12-30",
+  "time": 1798631851,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "The benchmark stock market index of the Bombay Stock Exchange comprising thirty well-established companies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Despite El Nino impacting crops, no shortage of foodgrains: Shivraj Singh Chouhan",
+  "summary": "The government stated that despite El Nino affecting crops, there is no threat of a foodgrain shortage. Authorities are implementing state-specific drought plans and export-ready agricultural strategies.",
+  "why": "Food security and agricultural output directly impact inflation and rural economic stability.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/despite-el-nino-impacting-crops-no-shortage-of-foodgrains-shivraj-singh-chouhan/article71872618.ece",
+  "date": "2026-12-30",
+  "time": 1798631736,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "El Nino",
+    "meaning": "A climate pattern that describes the unusual warming of surface waters in the eastern tropical Pacific Ocean, affecting global weather."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Minus Zero to shut down after five years: Co-founder explains what went wrong with India's self-driving car startup",
+  "summary": "Autonomous vehicle startup Minus Zero is closing down after five years of operations. The co-founder cited the difficulty of turning technological advances into a sustainable commercial business.",
+  "why": "It highlights the challenges deep-tech startups face in achieving commercial viability in India.",
+  "category": "India",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/minus-zero-to-shut-down-after-five-years-co-founder-explains-what-went-wrong-with-indias-self-driving-car-startup-11798630567670.html",
+  "date": "2026-12-30",
+  "time": 1798631593,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Startup",
+    "meaning": "A newly emerged business enterprise designed to rapidly grow and scale."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "ED moves against assets worth ₹4,248.63 crore in 48 crypto-related PMLA cases",
+  "summary": "The Enforcement Directorate took action against assets linked to various cryptocurrency cases under the PMLA. Authorities have arrested multiple individuals and filed several prosecution complaints.",
+  "why": "It indicates tighter regulatory scrutiny on digital asset transactions and illicit financial flows.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/ed-moves-against-assets-worth-424863-crore-in-48-crypto-related-pmla-cases/article71872182.ece",
+  "date": "2026-12-30",
+  "time": 1798631422,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "PMLA",
+    "meaning": "Prevention of Money Laundering Act, a law enacted to prevent money laundering and confiscate proceeds of crime."
+   },
+   {
+    "term": "ED",
+    "meaning": "Enforcement Directorate, an Indian law enforcement agency investigating economic offences."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Judges have bounden duty to ensure accuracy and accountability while using AI tools: Delhi HC",
+  "summary": "The Delhi High Court emphasized that judges must ensure accuracy and accountability when utilizing artificial intelligence tools. The court recommended a supervised and verified approach for using such technology.",
+  "why": "It sets legal standards for the adoption of artificial intelligence in sensitive institutional processes.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Delhi/judges-have-bounden-duty-to-ensure-accuracy-and-accountability-while-using-ai-tools-delhi-hc/article71872573.ece",
+  "date": "2026-12-30",
+  "time": 1798631337,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Arrow Greentech share price ends 1.4% higher despite market sell-off; 453% return in 5 years | Check technical targets",
+  "summary": "Arrow Greentech shares closed higher despite a broader market downturn. The stock traded above its weekly average volume.",
+  "why": "It shows selective stock outperformance during overall bearish market trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/arrow-greentech-share-price-ends-higher-despite-market-sell-off-453-return-in-5-years-check-technical-targets-11798619291670.html",
+  "date": "2026-12-30",
+  "time": 1798631303,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "China to proceed with Brahmaputra mega dam despite new concerns",
+  "summary": "China intends to proceed with its major dam project on the Brahmaputra River under its renewable energy plan. The project has raised environmental and downstream water flow concerns for India.",
+  "why": "Cross-border water management projects can impact regional geopolitical stability and downstream water availability in India.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/china-to-proceed-with-brahmaputra-mega-dam-despite-new-concerns/article71432282.ece",
+  "date": "2026-12-30",
+  "time": 1798631026,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
   "summary": "A minister stated in Parliament that India's space economy has reached $9 billion and the space agency plans 14 launches in 2027.",
   "why": "It highlights the growth of India's space sector and its economic contribution.",
@@ -150,6 +341,23 @@
     "meaning": "Non-Banking Financial Company providing banking services without holding a banking license."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex today | Stock Market Highlights: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most",
+  "summary": "Domestic equity benchmarks ended lower following a volatile trading session. Financial and exchange-related stocks experienced some of the steepest losses.",
+  "why": "Tracking sectoral drops helps investors understand where capital is flowing out of the market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-30th-december-2026/article71869139.ece",
+  "date": "2026-12-30",
+  "time": 1798628355,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -670,6 +878,28 @@
   "sector": "Infrastructure & Realty",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Jio Financial Services reports cyber incident at payments bank unit",
+  "summary": "Jio Financial Services reported a cyber incident affecting its payments bank division. The company stated that the issue was identified quickly and the compromised system was shut down.",
+  "why": "Operational and cybersecurity risks in fintech companies can affect customer trust and regulatory compliance.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/sci-tech/technology/jio-financial-services-reports-cyber-incident-at-payments-bank-unit/article71871925.ece",
+  "date": "2026-12-30",
+  "time": 1798623517,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cyber incident",
+    "meaning": "An unauthorized attempt to access, disrupt, or compromise computer systems or digital data."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -13144,222 +13374,6 @@
    {
     "term": "Capital expenditure",
     "meaning": "Money spent by a company to acquire or upgrade physical assets."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Centre approves semicon SEZ proposed by Lam Research subsidiary in Karnataka",
-  "summary": "The government approved a semiconductor special economic zone proposed by a subsidiary of Lam Research in Karnataka.",
-  "why": "Large investments in semiconductor manufacturing boost domestic electronics production and export capabilities.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/centre-approves-semicon-sez-proposed-by-lam-research-subsidiary-in-karnataka/article71865451.ece",
-  "date": "2026-12-28",
-  "time": 1798466947,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "SEZ",
-    "meaning": "An area with business and trade laws different from the rest of the country, usually to encourage exports."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Kirloskar family feud deepens as KIL opposes Sanjay Kirloskar’s reappointment",
-  "summary": "KIL has opposed the reappointment of Sanjay Kirloskar, raising concerns over corporate expenditure on personal legal disputes.",
-  "why": "Family disputes in promoter-driven companies can raise corporate governance concerns for public shareholders.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/kirloskar-family-feud-deepens-as-kil-opposes-sanjay-kirloskars-reappointment/article71865436.ece",
-  "date": "2026-12-28",
-  "time": 1798466905,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "18 airports developed under UDAN scheme have no scheduled flights: Government",
-  "summary": "The government revealed that numerous airports built under the UDAN scheme currently lack scheduled commercial flights.",
-  "why": "It highlights inefficiencies and underutilization of public capital allocated for regional connectivity infrastructure.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/18-airports-developed-under-udan-scheme-have-no-scheduled-flights-government/article71865345.ece",
-  "date": "2026-12-28",
-  "time": 1798466807,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "UDAN",
-    "meaning": "A regional airport development and RCS scheme of the Indian government."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Minister urges local youth to develop skills in construction industry",
-  "summary": "A state minister emphasized the importance of skill development in modern construction to meet growing domestic and international demand.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/minister-urges-local-youth-to-develop-skills-in-construction-industry/article71865426.ece",
-  "date": "2026-12-28",
-  "time": 1798466642,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Lufthansa increases Chennai–Frankfurt flights to daily this winter",
-  "summary": "Lufthansa announced it will operate daily flights between Chennai and Frankfurt during the upcoming winter season.",
-  "why": "",
-  "category": "World News",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/lufthansa-increases-chennaifrankfurt-flights-to-daily-this-winter/article71865383.ece",
-  "date": "2026-12-28",
-  "time": 1798466617,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "CM Joseph Vijay to lead all-party T.N. delegation to meet PM on Mekedatu dam issue",
-  "summary": "An all-party delegation from Tamil Nadu plans to meet the Prime Minister to oppose a proposed dam project by Karnataka.",
-  "why": "Inter-state water disputes impact agricultural policies, state economies, and regional infrastructure planning.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-joseph-vijay-to-lead-all-party-tn-delegation-to-meet-pm-on-mekedatu-dam-issue/article71865503.ece",
-  "date": "2026-12-28",
-  "time": 1798466346,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Vedanta Group extended its agri and rural livelihood initiatives to over 60,000 farmers in FY26",
-  "summary": "Vedanta Group expanded its agricultural and rural development programs to assist a large number of farmers in improving productivity.",
-  "why": "",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/vedanta-group-extended-its-agri-and-rural-livelihood-initiatives-to-over-60000-farmers-in-fy26/article71865542.ece",
-  "date": "2026-12-28",
-  "time": 1798466066,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "TB wards to be set up in five government hospitals in Tamil Nadu",
-  "summary": "Tamil Nadu is setting up tuberculosis wards in multiple government hospitals using state funds.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/tb-wards-to-be-set-up-in-five-government-hospitals-in-tamil-nadu/article71865367.ece",
-  "date": "2026-12-28",
-  "time": 1798465955,
-  "weight": 1,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "1,600% rally in 6 years! Multibagger small-cap defence stock to be in focus after securing ₹375-crore order",
-  "summary": "Premier Explosives secured a large defense order from the Ministry of Defence after experiencing significant stock growth over several years.",
-  "why": "Large contract wins significantly boost the order book and revenue visibility for defense manufacturing companies.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/1600-rally-in-6-years-multibagger-small-cap-defence-stock-to-be-in-focus-after-securing-rs-375-crore-order-11798465002765.html",
-  "date": "2026-12-28",
-  "time": 1798465934,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Multibagger",
-    "meaning": "A stock that gives returns manifold its initial investment."
-   },
-   {
-    "term": "Small-cap",
-    "meaning": "A company with a relatively small market capitalization."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "CM Naidu calls for comprehensive report on crop losses caused by El-Nino and cyclones in Andhra Pradesh",
-  "summary": "Andhra Pradesh has called for a comprehensive report on agricultural losses caused by extreme weather conditions to distribute financial aid.",
-  "why": "Crop damage assessments determine the scale of government fiscal relief required for affected rural populations.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/cm-naidu-calls-for-comprehensive-report-on-crop-losses-caused-by-el-nino-and-cyclones-in-andhra-pradesh/article71865158.ece",
-  "date": "2026-12-28",
-  "time": 1798465814,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Input subsidies",
-    "meaning": "Government financial assistance given to farmers to lower the cost of production inputs."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Drought, rising power consumption push Karnataka’s farm subsidy bill to record ₹33,800 crore",
-  "summary": "Drought conditions and rising energy usage caused Karnataka's agricultural power subsidy bill to reach a record high.",
-  "why": "High state-level subsidy burdens can strain public finances and restrict capital expenditure allocations.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/drought-rising-power-consumption-push-karnatakas-farm-subsidy-bill-to-record-33800-crore/article71865007.ece",
-  "date": "2026-12-28",
-  "time": 1798465758,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Subsidy",
-    "meaning": "A sum of money granted by the government to keep prices low for consumers or producers."
    }
   ],
   "check_figures": false
