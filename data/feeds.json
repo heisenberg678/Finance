@@ -1,5 +1,119 @@
 [
  {
+  "headline": "Centre forms Delimitation Commission; former SC judge ‌Satish Chandra Sharma to chair, CEC Gyanesh is Kumar ex-officio member",
+  "summary": "The central government has constituted a new Delimitation Commission headed by a former Supreme Court judge.",
+  "why": "Changes to electoral constituencies can influence political stability and national policy direction.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
+  "date": "2026-12-31",
+  "time": 1798656755,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "ex officio",
+    "meaning": "Holding a position because of the holding of another office."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Aluminum Slumps With Market Moving From Shortage to Surplus",
+  "summary": "Aluminum prices dropped to an 18-month low as expected supply increases are projected to end previous shortages.",
+  "why": "Changes in commodity prices affect manufacturing costs and inflation globally.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/aluminum-slumps-with-market-moving-from-shortage-to-surplus-11798656351584.html",
+  "date": "2026-12-31",
+  "time": 1798656351,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "shortage",
+    "meaning": "A situation where the demand for a good is greater than the available supply."
+   },
+   {
+    "term": "surplus",
+    "meaning": "An amount of something left over when requirements have been met; excess supply."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Anglo American establishes $100 million fund for those directly affected by toxic spills in Chile",
+  "summary": "Anglo American has set up a financial fund to support people impacted by toxic spills in Chile.",
+  "why": "Environmental liabilities can create significant financial and legal costs for mining corporations.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/anglo-american-establishes-100-million-fund-for-those-directly-affected-by-toxic-spills-in-chile-11798655923717.html",
+  "date": "2026-12-31",
+  "time": 1798655923,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "toxic spills",
+    "meaning": "The accidental release of hazardous substances into the environment."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Anthropic Pulls Hidden Tracking Code After User Backlash",
+  "summary": "Anthropic removed a hidden tracking feature from its desktop application following negative user reactions.",
+  "why": "Data privacy issues can damage user trust and impact technology company valuations.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/anthropic-pulls-hidden-tracking-code-after-user-backlash-11798655802834.html",
+  "date": "2026-12-31",
+  "time": 1798655802,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "spyware",
+    "meaning": "Software that enables a user to obtain covert information about another's computer activities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+  "summary": "According to sources, Anthropic experienced failed cyberattack attempts around the same period as a Google AI security breach.",
+  "why": "Cybersecurity threats can compromise intellectual property and disrupt operations for tech companies.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html",
+  "date": "2026-12-31",
+  "time": 1798655746,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "cyberattack",
+    "meaning": "An attempt to damage, disrupt, or gain unauthorized access to computer systems."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia",
   "summary": "An artificial intelligence startup co-founded by a former Indian tech intern has agreed to a major buyout by a US technology giant.",
   "why": "It shows massive capital movement and growth trends within the global artificial intelligence sector.",
@@ -13253,115 +13367,6 @@
   "sector": "Banking & Finance",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Bonds to be rangebound amid thin volumes",
-  "summary": "Indian bond yields are projected to stay within a narrow band due to low trading activity, while markets watch crude oil prices and banking liquidity.",
-  "why": "Bond yields dictate borrowing costs for the government and corporate sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/bonds-to-be-rangebound-amid-thin-volumes/article71867325.ece",
-  "date": "2026-12-29",
-  "time": 1798512991,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "yield",
-    "meaning": "The return an investor gets on a bond based on its current price and coupon payment."
-   },
-   {
-    "term": "liquidity deficit",
-    "meaning": "A situation where the banking system has less cash available than needed to meet credit demand."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Strategists Downplay Intervention Threat Despite Yen Weakness",
-  "summary": "Market experts believe Japanese officials will delay defending their currency until it drops further.",
-  "why": "Currency weakness in major nations can create volatility in global financial markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/strategists-downplay-intervention-threat-despite-yen-weakness-11798512353946.html",
-  "date": "2026-12-29",
-  "time": 1798512353,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Yen",
-    "meaning": "The official currency used in Japan."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
-  "summary": "Incoming Democratic leaders in the United States Congress plan to block presidential military actions regarding Cuba and Iran.",
-  "why": "Political shifts in major economies can influence international relations and global stability.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
-  "date": "2026-12-29",
-  "time": 1798511925,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Stock Market Outlook 2027: Earnings, oil prices and FPI flows to drive next leg of rally, says expert",
-  "summary": "Analysts state that future stock market growth will depend on corporate earnings, petroleum costs, and foreign investments, noting minor declines for benchmark indices.",
-  "why": "Understanding key drivers of market trends helps investors anticipate future returns.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html",
-  "date": "2026-12-29",
-  "time": 1798511784,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "YTD",
-    "meaning": "Year-to-date, measuring the performance from the start of the current year up to the present date."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Markets likely to open flat as Hormuz tanker attacks lift crude above $91",
-  "summary": "Indian indices are expected to start the session without major changes as crude oil prices climb past ninety-one dollars following attacks in the Strait of Hormuz.",
-  "why": "Rising crude prices and institutional investment flows directly impact the direction of the domestic stock market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/markets-likely-to-open-flat-as-hormuz-tanker-attacks-lift-crude-above-91/article71867316.ece",
-  "date": "2026-12-29",
-  "time": 1798511660,
-  "weight": 3,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "FPIs",
-    "meaning": "Foreign Portfolio Investors who invest in financial assets of another country."
-   }
-  ],
   "check_figures": false
  }
 ]
