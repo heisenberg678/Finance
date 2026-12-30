@@ -1,5 +1,223 @@
 [
  {
+  "headline": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+  "summary": "A Pentagon report stated that China increased its military activities and combat readiness surrounding Taiwan.",
+  "why": "Geopolitical tensions in key regions can create global market volatility and impact investor sentiment.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/article71873582.ece",
+  "date": "2026-12-30",
+  "time": 1798644287,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "US Stock markets holiday 31st Dec 2026: Are Nasdaq, S&P 500 and Dow Jones open or closed on New Year's Eve?",
+  "summary": "US stock exchanges detailed their holiday schedules for the upcoming year while recording solid annual gains.",
+  "why": "Changes in operating schedules of major global exchanges affect international trading hours and sentiment.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-stock-markets-holiday-31st-dec-2026-are-nasdaq-s-p-500-and-dow-jones-open-or-closed-on-new-years-eve-11798640525934.html",
+  "date": "2026-12-30",
+  "time": 1798644240,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Nasdaq",
+    "meaning": "An American stock exchange heavily focused on technology companies."
+   },
+   {
+    "term": "S&P 500",
+    "meaning": "A stock market index tracking the performance of 500 large companies listed on US stock exchanges."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "West Godavari Collector submits ₹4,882-crore plan for irrigation upgrades",
+  "summary": "The district collector of West Godavari proposed a multi-billion rupee infrastructure plan for irrigation improvements.",
+  "why": "Large infrastructure allocations stimulate regional economic activity and demand for construction materials.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/west-godavari-collector-submits-4882-crore-dpr-for-irrigation-upgrades/article71872822.ece",
+  "date": "2026-12-30",
+  "time": 1798644164,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Govt. pledges support to make Sivagiri Keralam’s largest pilgrimage centre",
+  "summary": "The government promised financial support and completion of pending development projects to enhance a major pilgrimage destination.",
+  "why": "Regional tourism developments boost local economies and hospitality sectors.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/govt-pledges-support-to-make-sivagiri-keralams-largest-pilgrimage-centre/article71873457.ece",
+  "date": "2026-12-30",
+  "time": 1798643740,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Turkey says offloaded Russian air defence systems, easing U.S. tensions",
+  "summary": "Turkey removed specific defense systems to reduce diplomatic frictions with the US and revive a fighter jet procurement agreement.",
+  "why": "Shifts in international defense alliances can influence global trade relations and geopolitical stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/turkey-says-offloaded-russian-air-defence-systems-easing-us-tensions/article71873539.ece",
+  "date": "2026-12-30",
+  "time": 1798643729,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Yes Bank Board approves ₹53,180 crore investment by Japan’s SMBC",
+  "summary": "Yes Bank announced a massive equity investment by Japan’s SMBC, which will amalgamate its branches and launch an open offer to become the promoter.",
+  "why": "Massive foreign capital infusion into a major domestic lender directly impacts the banking sector landscape.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/yes-bank-board-approves-53180-crore-investment-by-japans-smbc/article71873557.ece",
+  "date": "2026-12-30",
+  "time": 1798643688,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Fund raise",
+   "company": "Yes Bank",
+   "detail": "₹53,180 crore investment at ₹22.10 a share"
+  },
+  "terms": [
+   {
+    "term": "Open offer",
+    "meaning": "An invitation sent by an investor to shareholders to buy their shares at a specified price."
+   },
+   {
+    "term": "Promoter",
+    "meaning": "The person or entity that has control over a company's management and policy decisions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "District Stadium in Kalaburagi to get a ₹63-crore facelift",
+  "summary": "Kalaburagi announced a substantial financial outlay to modernize its district stadium to national standards.",
+  "why": "Government spending on public sports infrastructure contributes to local construction activity.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/district-stadium-in-kalaburagi-to-get-a-63-crore-facelift/article71873179.ece",
+  "date": "2026-12-30",
+  "time": 1798643686,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
+  "summary": "Pakistan's central bank warned financial institutions about potential online service disruptions due to heightened cybersecurity updates.",
+  "why": "Systemic cybersecurity upgrades in the banking sector highlight operational risks in financial infrastructure.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/pakistan-central-bank-says-financial-firms-may-suspend-online-services-due-to-cyberrisks/article71872300.ece",
+  "date": "2026-12-30",
+  "time": 1798643223,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cybersecurity",
+    "meaning": "The practice of protecting systems and programs from digital attacks."
+   },
+   {
+    "term": "Central bank",
+    "meaning": "The primary financial institution that manages a country's currency and monetary policy."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre likely to release ₹4,000 crore drought relief to Karnataka in two days, says H.D. Kumaraswamy",
+  "summary": "The central government is expected to disburse billions in drought relief funds to Karnataka amid political disagreements.",
+  "why": "Disaster relief disbursements directly impact state fiscal health and rural purchasing power.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/centre-likely-to-release-4000-crore-drought-relief-to-karnataka-in-two-days-says-hd-kumaraswamy/article71873126.ece",
+  "date": "2026-12-30",
+  "time": 1798643194,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting",
+  "summary": "Ethiopia accused neighboring Sudan's military of escalating regional conflict as citizens flee ongoing internal combat.",
+  "why": "Regional conflicts in key international transit zones can disrupt supply chains and commodity flows.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece",
+  "date": "2026-12-30",
+  "time": 1798643086,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "NMC to stop registering doctors’ additional qualifications from January 1",
+  "summary": "The National Medical Commission announced that state councils will handle additional medical qualifications ahead of a digital portal launch.",
+  "why": "Regulatory shifts in professional registrations impact healthcare administration and compliance norms.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/nmc-to-stop-registering-doctors-additional-qualifications-from-january-1/article71873017.ece",
+  "date": "2026-12-30",
+  "time": 1798642731,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "27 debt mutual fund schemes with ₹4.18 lakh crore AUM breach risk thresholds: RBI",
   "summary": "According to the Reserve Bank of India, numerous debt mutual fund schemes holding large assets have breached risk thresholds, and mid-cap and small-cap equity schemes face liquidity risks.",
   "why": "It highlights potential systemic vulnerabilities in mutual funds that could impact investor safety and market stability.",
@@ -13165,250 +13383,6 @@
    {
     "term": "municipal bond",
     "meaning": "A debt security issued by local governments to fund public projects."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IIT-Madras gets ₹50 crore as donation from 1986 batch alumni",
-  "summary": "An educational institution received a financial contribution from its alumni who graduated in a specific year.",
-  "why": "Large philanthropic donations help fund institutional development and research infrastructure.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/iit-madras-gets-50-crore-as-donation-from-1986-batch-alumni/article71866103.ece",
-  "date": "2026-12-29",
-  "time": 1798482793,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "alumni",
-    "meaning": "Former students of a school, college, or university."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-  "summary": "The regulator updated its rules concerning foreign portfolio investors.",
-  "why": "Changes in FPI rules can influence foreign capital flows into the Indian market.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html",
-  "date": "2026-12-29",
-  "time": 1798482600,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Foreign Portfolio Investors",
-    "meaning": "Investors who buy securities and other financial assets abroad."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Securities and Exchange Board of India (Employees' Service) Regulations, 2001 [Last amended on December 29, 2026]",
-  "summary": "The regulator published its updated employee service regulations document.",
-  "why": "It serves as an administrative record of internal regulatory guidelines.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-regulations-2001-last-amended-on-december-29-2026-_106530.html",
-  "date": "2026-12-29",
-  "time": 1798482600,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
-  "summary": "SEBI introduced a new advertisement code for Online Bond Platform Providers.",
-  "why": "New advertising norms can affect how online platforms market fixed-income products to retail investors.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html",
-  "date": "2026-12-29",
-  "time": 1798482600,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "SEBI",
-    "meaning": "The regulatory body for securities and commodity market in India."
-   },
-   {
-    "term": "Bond",
-    "meaning": "A fixed income instrument that represents a loan made by an investor to a borrower."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "FM Sitharaman hosts women MPs across party lines at official residence; PM Modi attends gathering",
-  "summary": "Finance Minister Nirmala Sitharaman invited female members of parliament to her official residence in an event joined by Prime Minister Narendra Modi. The meeting celebrated the recent legislative clearance for the Nari Shakti Vandan Adhiniyam.",
-  "why": "It marks progress toward implementing legislative quotas that could boost female political representation in India.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/fm-sitharaman-hosts-women-mps-across-party-lines-at-official-residence-pm-modi-attends-gathering/article71866472.ece",
-  "date": "2026-12-28",
-  "time": 1798482569,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Venu Srinivasan, Vijay Singh exit two Tata trusts, vice-chairman roles under scrutiny",
-  "summary": "Two members left their positions at certain Tata trusts after their terms ended and their reappointments faced opposition from other trustees.",
-  "why": "Leadership changes at major philanthropic trusts can influence corporate governance and strategic direction.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/venu-srinivasan-vijay-singh-exit-two-tata-trusts-vice-chairman-roles-under-scrutiny-11798479794059.html",
-  "date": "2026-12-28",
-  "time": 1798482411,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "trustee",
-    "meaning": "A person responsible for administering property or assets for the benefit of others."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
-  "summary": "Russia stated that its missile accidentally entered Finland, where it was intercepted by jets.",
-  "why": "Geopolitical tensions in Europe can impact global markets and commodity prices.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece",
-  "date": "2026-12-28",
-  "time": 1798482406,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "missile",
-    "meaning": "A self-propelled weapon system designed to deliver an explosive warhead."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "A year when rising living costs hit Keralam’s working class hard",
-  "summary": "Working-class households in Kerala experienced severe financial strain due to escalating prices for everyday goods throughout the year.",
-  "why": "Widespread inflation erodes household savings and affects domestic consumption patterns.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/a-year-when-rising-living-costs-hit-keralams-working-class-hard/article71865639.ece",
-  "date": "2026-12-28",
-  "time": 1798482104,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Cost-of-living crisis",
-    "meaning": "A situation where the cost of basic necessities rises much faster than personal incomes."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "From euphoria to rout: Gold and silver suffer a spectacular reversal in 2026",
-  "summary": "Precious metals like gold and silver experienced a major downward price shift after a prior period of high market excitement. Industry outlook reports indicate that future price movements will depend heavily on broader global economic conditions.",
-  "why": "Shifts in precious metal prices affect safe-haven investing trends and investor portfolio allocations worldwide.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/from-euphoria-to-rout-gold-and-silver-suffer-a-spectacular-reversal-in-2026/article71859314.ece",
-  "date": "2026-12-28",
-  "time": 1798480916,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "macroeconomic environment",
-    "meaning": "The big-picture economic factors affecting an entire country or the global economy, such as inflation and growth rates."
-   },
-   {
-    "term": "WGC",
-    "meaning": "An international market development organization for the gold industry."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Kandla port signs 30-year pact with Essar for ₹2,276-crore cargo terminal",
-  "summary": "Kandla port partnered with Essar to build a new cargo terminal through a public-private arrangement.",
-  "why": "Large infrastructure investments boost trade capacity and private sector involvement in public assets.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/kandla-port-signs-30-year-pact-with-essar-for-2276-crore-cargo-terminal/article71865771.ece",
-  "date": "2026-12-28",
-  "time": 1798480786,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Public-Private Partnership",
-    "meaning": "An arrangement between a government body and a private company to jointly develop a project."
-   },
-   {
-    "term": "Build-Operate-Transfer",
-    "meaning": "A model where a private entity builds and runs a facility for a period before handing it back to the government."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Amaravati Quantum Valley to host online meet on testbed for start-ups",
-  "summary": "An upcoming online meeting will discuss testing facilities for new startup companies.",
-  "why": "Support systems for startups help foster innovation and entrepreneurial growth.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valley-to-host-online-meet-on-testbed-for-start-ups/article71866116.ece",
-  "date": "2026-12-28",
-  "time": 1798480611,
-  "weight": 1,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "testbed",
-    "meaning": "A platform used for conducting rigorous experimentation and testing of new products or technologies."
    }
   ],
   "check_figures": false
