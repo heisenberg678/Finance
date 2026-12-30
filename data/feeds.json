@@ -91,6 +91,28 @@
   "check_figures": false
  },
  {
+  "headline": "Bihar Cabinet gives nod for Licchavi University in Vaishali",
+  "summary": "The Bihar cabinet approved the establishment of a new university, two luxury hotels, a resort, and significant funding for an industrial area.",
+  "why": "Large state-level investments in land and industrial infrastructure can boost regional economic growth and business activity.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/bihar/bihar-cabinet-gives-nod-for-licchavi-university-in-vaishali/article71872696.ece",
+  "date": "2026-12-31",
+  "time": 1798663250,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cabinet",
+    "meaning": "A group of senior ministers responsible for government policy and major administrative decisions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
   "summary": "Gold prices fell slightly because the Federal Reserve indicated that it might raise interest rates further in future years.",
   "why": "Expectations of higher interest rates make gold less attractive to investors, impacting commodity markets.",
@@ -13343,23 +13365,6 @@
   "time": 1798517126,
   "weight": 1,
   "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Thanjavur civil enclave deferred over Tiruchi airport proximity; AAI seeks 441 acres for Vellore",
-  "summary": "Civil enclave development at Thanjavur is delayed due to its proximity to Tiruchi airport while Vellore awaits extra land and a licence.",
-  "why": "Airport infrastructure developments impact regional connectivity and commercial growth.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/news/national/thanjavur-civil-enclave-deferred-over-tiruchi-airport-proximity-aai-seeks-441-acres-for-vellore/article71867346.ece",
-  "date": "2026-12-29",
-  "time": 1798517020,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
   "action": null,
   "terms": [],
   "check_figures": false
