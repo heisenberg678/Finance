@@ -1,5 +1,100 @@
 [
  {
+  "headline": "Corn and soybean futures dip as dollar firms, crude sags",
+  "summary": "Futures prices for corn and soybean decreased because the US dollar strengthened and crude oil prices dropped.",
+  "why": "It affects global agricultural commodity prices and inflation trends.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
+  "date": "2026-12-31",
+  "time": 1798658444,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Futures",
+    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Quarry and crusher plant owners’ meet with Karnataka Chief Minister remains inconclusive, strike to continue",
+  "summary": "Talks between quarry and crusher owners and the Karnataka Chief Minister failed, meaning their ongoing strike will continue.",
+  "why": "The continued strike could disrupt construction material supply and impact real estate projects.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/quarry-and-crusher-plant-owners-meet-with-karnataka-chief-minister-remains-inconclusive-strike-to-continue/article71873917.ece",
+  "date": "2026-12-31",
+  "time": 1798658215,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka Chief Minister D.K. Shivakumar chairs meeting on Harohalli as fourth site for Bengaluru’s second airport",
+  "summary": "The Karnataka Chief Minister led a meeting to discuss Harohalli as a potential fourth location for Bengaluru's new airport.",
+  "why": "Major infrastructure projects like airports influence regional economic development and real estate values.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-dk-shivakumar-chairs-meeting-on-harohalli-as-fourth-site-for-bengalurus-second-airport/article71873984.ece",
+  "date": "2026-12-31",
+  "time": 1798658206,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders",
+  "summary": "The Tamil Nadu government announced a cash handout and gift hampers for rice ration card holders for Pongal 2027.",
+  "why": "Welfare spending affects state fiscal deficits and consumer purchasing power.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-announces-1000-cash-gift-hampers-for-pongal-2027-to-rice-ration-card-holders/article71872879.ece",
+  "date": "2026-12-31",
+  "time": 1798657871,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "T.N. govt. may not favour another crop loan waiver despite State-wide drought",
+  "summary": "The Tamil Nadu government may resist issuing another crop loan waiver despite prevailing drought conditions.",
+  "why": "Decisions on loan waivers impact the fiscal health of state governments and the repayment discipline of agricultural borrowers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-may-not-favour-another-crop-loan-waiver-despite-state-wide-drought/article71873237.ece",
+  "date": "2026-12-31",
+  "time": 1798657834,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Loan waiver",
+    "meaning": "Forgiving or cancelling the repayment obligation of a borrower."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Centre forms Delimitation Commission; former SC judge ‌Satish Chandra Sharma to chair, CEC Gyanesh is Kumar ex-officio member",
   "summary": "The central government has constituted a new Delimitation Commission headed by a former Supreme Court judge.",
   "why": "Changes to electoral constituencies can influence political stability and national policy direction.",
@@ -13267,106 +13362,6 @@
     "meaning": "A company buying back its own shares from the market to reduce the number of shares available."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "In 2026, India’s space economy fell out of step with the space programme",
-  "summary": "India's space economy has grown even as its overall space programme diverged from historical socioeconomic goals.",
-  "why": "Growth in the commercial space sector offers new avenues for investments and high-technology industries.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-  "date": "2026-12-29",
-  "time": 1798514089,
-  "weight": 1,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained",
-  "summary": "Major American semiconductor and artificial intelligence stocks declined during pre-market trading sessions.",
-  "why": "Movements in global tech giants often influence broader global investor sentiment and domestic tech stocks.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-how-nvidia-broadcom-amd-and-other-ai-stocks-performed-amid-fall-in-wall-street-futures-explained-11798511715238.html",
-  "date": "2026-12-29",
-  "time": 1798513774,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "pre-market trading",
-    "meaning": "Buying and selling of stocks that happens before the official opening of the main stock exchange hours."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Standard Chartered faces another online banking outage in December: What happened and which services were affected?",
-  "summary": "Standard Chartered suffered its second digital banking system failure of the month, affecting customers in multiple international regions.",
-  "why": "Technical failures at major global banks highlight operational risks in digital finance.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/standard-chartered-faces-another-online-banking-outage-in-december-what-happened-and-which-services-were-affected-11798513321683.html",
-  "date": "2026-12-29",
-  "time": 1798513645,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "banking outage",
-    "meaning": "A temporary disruption where customers cannot access digital or physical banking services."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bandhan Bank says detected a cyber security incident, banking services unaffected - what we know so far",
-  "summary": "Bandhan Bank experienced a cybersecurity breach, though core operations and digital payments remained operational.",
-  "why": "Cyber threats are crucial operational risks for financial institutions and customer data.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/bandhan-bank-says-detected-a-cyber-security-incident-banking-services-unaffected-what-we-know-so-far-11798512894958.html",
-  "date": "2026-12-29",
-  "time": 1798513247,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "cybersecurity incident",
-    "meaning": "An unauthorized attempt to access or disrupt a computer network or digital system."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bandhan Bank stock in focus today after lender reports cyber security incident; read full statement",
-  "summary": "Bandhan Bank shares will be actively monitored by investors following the disclosure of a cyber attack.",
-  "why": "Security breaches can temporarily impact investor confidence and stock valuation.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/bandhan-bank-stock-in-focus-today-after-lender-reports-cyber-security-incident-read-full-statement-11798512781731.html",
-  "date": "2026-12-29",
-  "time": 1798513091,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
