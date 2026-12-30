@@ -1,5 +1,49 @@
 [
  {
+  "headline": "China’s push to bring robots into everyday life",
+  "summary": "Beijing is creating a large ecosystem to integrate automated and driverless technologies into daily public life. This includes large retail spaces for robots and autonomous vehicles operating on public roads.",
+  "why": "It shows how technological advancements in robotics are moving into mainstream consumer markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece",
+  "date": "2026-12-30",
+  "time": 1798649589,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "automation",
+    "meaning": "The use of machines and computers to do tasks without needing human workers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Helping citizens resolve grievances is at core of online safety consultation: Ashwini Vaishnaw",
+  "summary": "The IT Minister stated that an online safety consultation paper aims to make digital platforms accountable without direct government intervention. Additionally, virtual private network providers are required to store user data and provide it to law enforcement when asked.",
+  "why": "It sets compliance standards and data retention rules for technology and internet service providers in India.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/helping-citizens-resolve-grievances-is-at-core-of-online-safety-consultation-ashwini-vaishnaw/article71873123.ece",
+  "date": "2026-12-30",
+  "time": 1798648247,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "VPN",
+    "meaning": "A service that encrypts internet traffic and hides online identity."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "From severance to sudden exits: How Meta and Oracle told employees ‘today is your last working day’",
   "summary": "Tech companies like Meta and Oracle laid off workers by sending sudden termination emails without prior warning. This reflects a harsh trend of abrupt layoffs in the technology sector.",
   "why": "It shows ongoing employment instability and cost-cutting measures within major global technology firms.",
@@ -356,6 +400,28 @@
    {
     "term": "Proprietary technology",
     "meaning": "Technology owned exclusively by a company that others are not legally allowed to use without permission."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Health & pharma: Resilience, in an action-packed year",
+  "summary": "The Indian pharmaceutical industry managed to overcome international uncertainties and local difficulties over the past year. These challenges involved regulatory pricing limits and drug patent expirations.",
+  "why": "It highlights the overall strength and adaptability of India's key pharmaceutical sector amidst global challenges.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/year-ender-health-amp-pharma-resilience-in-an-action-packed-year/article71872217.ece",
+  "date": "2026-12-30",
+  "time": 1798644977,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "patent",
+    "meaning": "A government license giving an inventor the exclusive right to make or sell an invention for a set period."
    }
   ],
   "check_figures": false
@@ -13279,67 +13345,6 @@
     "meaning": "Shares or ownership units in a company."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "U.S. attack on Cuba LIVE updates: Cuban leaders vow no surrender after U.S. airstrikes, thousands protest in Havana",
-  "summary": "Following American airstrikes, Cuban officials promised not to surrender while the UN Security Council scheduled an emergency session.",
-  "why": "Geopolitical conflicts between nations can cause sudden volatility in global financial and commodity markets.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
-  "date": "2026-12-29",
-  "time": 1798508648,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Airstrikes",
-    "meaning": "Attacks carried out by military aircraft using bombs or missiles."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Health and education as job creators",
-  "summary": "The health and education sectors improve workforce skills while simultaneously generating employment demand in the economy.",
-  "why": "Understanding employment drivers in key sectors helps in analyzing overall economic growth and labor trends.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Economy/health-and-education-as-job-creators/article71865097.ece",
-  "date": "2026-12-29",
-  "time": 1798508358,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Labour market",
-    "meaning": "The market where workers compete for jobs and employers search for workers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
-  "summary": "Indian stock market benchmarks were indicated to open higher based on positive trends in GIFT Nifty and broader Asian markets.",
-  "why": "Market sentiment and regional cues dictate the initial trading momentum for domestic investors.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
-  "date": "2026-12-29",
-  "time": 1798507986,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
