@@ -1,5 +1,203 @@
 [
  {
+  "headline": "Indian economy, financial system remain exposed to geopolitical shocks, emerging cyber, AI-related risks: RBI’s Financial Stability Report",
+  "summary": "The Reserve Bank of India reported that the national economy remains vulnerable to global geopolitical tensions and digital security threats.",
+  "why": "It highlights key macro risks that could impact the entire banking and economic ecosystem.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/indian-economy-financial-system-remain-exposed-to-geopolitical-shocks-emerging-cyber-ai-related-risks-rbis-financial-stability-report/article71873781.ece",
+  "date": "2026-12-30",
+  "time": 1798646330,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Financial Stability Report",
+    "meaning": "A periodic publication by the central bank assessing the health and resilience of the financial system."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Maoist incidents reported from only 16 police stations in 2026: MHA",
+  "summary": "The Ministry of Home Affairs reported a significant drop in Maoist-related violent incidents across police stations over the decade.",
+  "why": "Improved internal security can enhance regional economic development and investor confidence.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/maoist-incidents-reported-from-only-16-police-stations-in-2026-mha/article71873144.ece",
+  "date": "2026-12-30",
+  "time": 1798645766,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Oswal Cables, Shriram Food, Transline IPOs get good response",
+  "summary": "Multiple initial public offerings saw strong demand from investors, with several issues heavily oversubscribed.",
+  "why": "Strong subscription numbers show high investor appetite for new stock market listings.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/oswal-cables-shriram-food-transline-ipos-get-good-response/article71873553.ece",
+  "date": "2026-12-30",
+  "time": 1798645687,
+  "weight": 2,
+  "sector": "None",
+  "action": {
+   "type": "IPO",
+   "company": "Shriram Food Industry",
+   "detail": "Shriram Food subscribed 12.5 times, Transline Tech 12.2 times, and Oswal Cable 5.9 times."
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "When a private company sells shares to the public for the first time to raise capital."
+   },
+   {
+    "term": "Oversubscribed",
+    "meaning": "When investors apply for more shares than the company has offered in an initial public offering."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Academia must reinvent itself to harness AI revolution, says Cyient chief",
+  "summary": "The head of Cyient stated that educational institutions need to adapt to take advantage of the artificial intelligence revolution.",
+  "why": "It highlights industry expectations for workforce readiness in emerging technology sectors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/academia-must-reinvent-itself-to-harness-ai-revolution-says-cyient-chief/article71869375.ece",
+  "date": "2026-12-30",
+  "time": 1798645496,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Drone-related drug seizures in Punjab fell sharply in 2026, says goverment",
+  "summary": "Drug seizures involving drones decreased in Punjab during 2026, amid political debates over drug availability ahead of assembly polls.",
+  "why": "State-level security issues can influence political stability and regional governance outcomes.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/drone-related-drug-seizures-in-punjab-fell-sharply-in-2026-says-goverment/article71873018.ece",
+  "date": "2026-12-30",
+  "time": 1798645392,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Broker’s Call: Solar Industries (Add)",
+  "summary": "Brokerage firms are positive on Solar Industries due to its ongoing expansion of explosives manufacturing to meet growing demand.",
+  "why": "Analyst recommendations can influence investor sentiment and trading volume in a stock.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/brokers-call-solar-industries-add/article71872842.ece",
+  "date": "2026-12-30",
+  "time": 1798645189,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Broker’s Call: Jio Platforms (Buy)",
+  "summary": "Analysts issued a buy call on Jio Platforms as the company expands its market reach using proprietary technology.",
+  "why": "It indicates growth potential for a major player in the telecom and digital services sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/brokers-call-jio-platforms-buy/article71872875.ece",
+  "date": "2026-12-30",
+  "time": 1798645124,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Proprietary technology",
+    "meaning": "Technology owned exclusively by a company that others are not legally allowed to use without permission."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Govt. expenditure on solar energy development rises while wind and hydro spends fall",
+  "summary": "Government capital allocation for solar energy development grew while expenditures for wind and hydro energy decreased during the fiscal year.",
+  "why": "Shifts in government clean energy spending directly impact project pipelines for different renewable sectors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/govt-expenditure-on-solar-energy-development-rises-while-wind-and-hydro-spends-fall/article71872752.ece",
+  "date": "2026-12-30",
+  "time": 1798644926,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Fiscal year",
+    "meaning": "A one-year period that companies and governments use for financial reporting and budgeting."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Israel to advance settlement expansion plans in the occupied West Bank",
+  "summary": "The Israeli government plans to expand settlements in the occupied West Bank under its new leadership.",
+  "why": "Geopolitical tensions in the Middle East can influence global energy prices and international trade.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/israel-to-advance-settlement-expansion-plans-in-the-occupied-west-bank/article71873617.ece",
+  "date": "2026-12-30",
+  "time": 1798644813,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Probe sought into misuse of ₹12 crore in Health Dept in Kalaburagi",
+  "summary": "A political party official has demanded an independent high-level investigation into alleged financial irregularities within the Health Department.",
+  "why": "Allegations of public fund misuse highlight potential corruption risks in state-level fiscal management.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/probe-sought-into-misuse-of-12-crore-in-health-dept-in-kalaburagi/article71873086.ece",
+  "date": "2026-12-30",
+  "time": 1798644451,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
   "summary": "A Pentagon report stated that China increased its military activities and combat readiness surrounding Taiwan.",
   "why": "Geopolitical tensions in key regions can create global market volatility and impact investor sentiment.",
@@ -138,6 +336,28 @@
   "sector": "Infrastructure & Realty",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Adani Ports hits the high notes as ITC, TCS drag in Nifty 50’s 2026 scorecard",
+  "summary": "Adani Ports led the Nifty 50 index with strong gains over the year, while major firms like ITC and TCS saw declines.",
+  "why": "It summarizes the yearly performance of key benchmark stocks for market participants.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-hits-the-high-notes-as-itc-tcs-drag-in-nifty-50s-2026-scorecard/slideshow/137175528.cms",
+  "date": "2026-12-30",
+  "time": 1798643600,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Nifty 50",
+    "meaning": "The benchmark stock market index of the National Stock Exchange of India representing fifty major companies."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -13140,251 +13360,6 @@
   "sector": "None",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
-  "summary": "Cuba has severed its diplomatic relations with the United States following a military strike. The Cuban president described the attack as limited and encouraged citizens to continue their daily routines.",
-  "why": "Major geopolitical tensions between countries can impact global stability and international markets.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece",
-  "date": "2026-12-29",
-  "time": 1798501995,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "diplomatic ties",
-    "meaning": "Official political relations and communication maintained between two different countries."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "UN Security Council to hold emergency meeting on Cuba on December 29",
-  "summary": "The United Nations Security Council scheduled an emergency meeting to address the recent United States attack on a naval shipyard in Havana. International bodies have largely criticized the military action.",
-  "why": "Emergency international meetings on military conflicts signal heightened geopolitical risks that can sway global markets.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
-  "date": "2026-12-29",
-  "time": 1798501719,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Security Council",
-    "meaning": "A principal organ of the United Nations responsible for maintaining international peace and security."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Japan’s AI Trade Shifts Toward Small-Cap Software, Cyber Firms",
-  "summary": "Investors in the Japanese stock market are shifting their focus toward smaller software and cybersecurity companies. They believe the broader adoption of artificial intelligence will increase profits for these smaller tech firms.",
-  "why": "Shifts in investor interest highlight emerging sectors that could offer strong growth opportunities.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/japans-ai-trade-shifts-toward-small-cap-software-cyber-firms-11798501621682.html",
-  "date": "2026-12-29",
-  "time": 1798501621,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "small-cap",
-    "meaning": "Companies with a relatively small total stock market value."
-   },
-   {
-    "term": "cybersecurity",
-    "meaning": "The practice of protecting systems and programs from digital attacks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
-  "summary": "The Chief Minister of Andhra Pradesh has directed officials to plan for the wider reach of state-run transport cargo services into rural areas. The initiative also focuses on managing passenger rush efficiently during festival and holiday periods.",
-  "why": "It impacts logistics and state-level public transport infrastructure in rural regions.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-bats-for-expansion-of-apsrtc-cargo-services-to-villages/article71865045.ece",
-  "date": "2026-12-29",
-  "time": 1798499831,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "cargo services",
-    "meaning": "Transport services used specifically for carrying goods and freight rather than passengers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "ICJ 2026: verdicts, opinions and pending disputes",
-  "summary": "The International Court of Justice issued rulings on Myanmar and labor rights, with numerous international disputes remaining active.",
-  "why": "International legal rulings can influence geopolitical stability and cross-border trade relations.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/icj-2026-verdicts-opinions-and-pending-disputes/article71865563.ece",
-  "date": "2026-12-29",
-  "time": 1798497823,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets",
-  "summary": "The US dollar increased in value following an airstrike against Cuba, which caused investors to move away from emerging-market assets in favor of safer options.",
-  "why": "Global currency movements and shifts in investor risk appetite can impact foreign capital flows into Indian markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/dollar-jumps-em-assets-dip-as-cuba-strike-boosts-haven-bets-11798494927048.html",
-  "date": "2026-12-29",
-  "time": 1798494926,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "haven",
-    "meaning": "An investment that is expected to retain or increase in value during times of market uncertainty."
-   },
-   {
-    "term": "emerging-market",
-    "meaning": "An economy of a developing nation that is becoming more engaged with global markets."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SpiceJet CMD rules out shutdown",
-  "summary": "The airline's head denied that operations will stop and asked staff to demand delayed government funds.",
-  "why": "It affects the financial stability and operational continuity of a listed airline company.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/spicejet-cmd-rules-out-shutdown/article71865806.ece",
-  "date": "2026-12-29",
-  "time": 1798491879,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "CMD",
-    "meaning": "Chairman and Managing Director, the top executive position in a company."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Illegal coal mining in Meghalaya will continue unless accountability fixed: High Court panel",
-  "summary": "A judicial committee stated that illegal coal mining in Meghalaya is still happening, contradicting government claims.",
-  "why": "It highlights resource mismanagement and regulatory challenges in the mining sector.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/meghalaya/illegal-coal-mining-in-meghalaya-will-continue-unless-accountability-fixed-high-court-panel/article71865850.ece",
-  "date": "2026-12-29",
-  "time": 1798490289,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Accountability",
-    "meaning": "The obligation of an organization or government to take responsibility for its activities."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gates Expands Philanthropic Reach With New $10 Billion Nonprofit",
-  "summary": "Bill Gates established a new charitable organization named Gates Global Philanthropy Inc. Tax documents show he provided over $10 billion to launch it last year.",
-  "why": "Massive charitable endowments can deploy large sums of capital into global development and healthcare initiatives.",
-  "category": "World News",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/gates-expands-philanthropic-reach-with-new-10-billion-nonprofit-11798490057489.html",
-  "date": "2026-12-29",
-  "time": 1798490057,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "nonprofit",
-    "meaning": "An organization set up for public benefit or social causes rather than to earn profits for owners."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US Treasury yields rise after weak auctions revive supply worries",
-  "summary": "United States government bond yields increased following weak debt auctions that brought back concerns over bond supply.",
-  "why": "Changes in United States bond yields can influence global financial markets and capital flows.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/us-treasury-yields-rise-after-weak-auctions-revive-supply-worries-11798488358408.html",
-  "date": "2026-12-29",
-  "time": 1798488357,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Treasury yields",
-    "meaning": "The return an investor gets on government debt securities."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Worst December Since 1981 Hits Munis as Investors Yank Cash",
-  "summary": "The American municipal bond sector faced its worst December performance since 1981 as investors withdrew their funds.",
-  "why": "It shows significant investor withdrawal from local government debt instruments in the United States.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/worst-december-since-1981-hits-munis-as-investors-yank-cash-11798483159075.html",
-  "date": "2026-12-29",
-  "time": 1798483158,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "municipal bond",
-    "meaning": "A debt security issued by local governments to fund public projects."
-   }
-  ],
   "check_figures": false
  }
 ]
