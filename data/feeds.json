@@ -1,5 +1,145 @@
 [
  {
+  "headline": "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
+  "summary": "Several companies have been added to the National Stock Exchange futures and options segment.",
+  "why": "It expands the derivative trading options available to investors for these specific stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/nse-f-o-stocks-list-with-lot-size-groww-cupid-lenskart-and-others-join-nses-futures-and-options-segment-from-tod-11798598327403.html",
+  "date": "2026-12-30",
+  "time": 1798598942,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Futures and Options",
+    "meaning": "Financial contracts that allow investors to buy or sell an asset at a predetermined future date and price."
+   },
+   {
+    "term": "Lot size",
+    "meaning": "The standard number of units of a financial security that you must buy or sell in a single transaction."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian shares seen opening higher on easing crude",
+  "summary": "Indian stock indices were expected to open higher due to a decline in international crude oil prices.",
+  "why": "Lower oil prices help reduce India's import bill and support domestic market sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/indian-shares-seen-opening-higher-on-easing-crude-11798598759295.html",
+  "date": "2026-12-30",
+  "time": 1798598883,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Brent crude",
+    "meaning": "A major trading classification of sweet light crude oil that serves as a benchmark price for purchases worldwide."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "FBI to investigate as Google says hacker stole software code from recently released AI models",
+  "summary": "The FBI is investigating a security breach where a hacker stole software code from artificial intelligence models belonging to Google.",
+  "why": "It highlights growing cybersecurity threats and intellectual property risks within the technology sector.",
+  "category": "World News",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html",
+  "date": "2026-12-30",
+  "time": 1798598685,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cloud testing environment",
+    "meaning": "A remote, server-based workspace used by developers to test software before public release."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US markets today: Coinbase, Strategy, MARA Holdings and other crypto stocks fall up to 4% | What's behind the sell-off?",
+  "summary": "Several cryptocurrency-related stocks in the US markets traded lower, continuing a downward trend for the sector.",
+  "why": "Declines in crypto equities reflect shifting risk appetite among global investors.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-coinbase-strategy-mara-holdings-and-other-crypto-stocks-fall-up-to-4-whats-behind-the-selloff-11798596832301.html",
+  "date": "2026-12-30",
+  "time": 1798598152,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sell-off",
+    "meaning": "A rapid and heavy selling of assets, leading to a significant drop in their prices."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s growth resilience faces a tougher test in 2027 as risks mount",
+  "summary": "Economists indicate that persistent inflation and a poor monsoon will challenge India's economic growth and consumer spending.",
+  "why": "Weaker consumption and elevated inflation can impact overall corporate earnings and economic expansion.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/indias-growth-resilience-faces-a-tougher-test-in-2027-as-risks-mount-11797498966690.html",
+  "date": "2026-12-30",
+  "time": 1798597800,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Discretionary spending",
+    "meaning": "Money spent on non-essential goods and services such as entertainment and dining out."
+   },
+   {
+    "term": "Inflation",
+    "meaning": "The general increase in prices and fall in the purchasing value of money over time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
+  "summary": "According to official statements from Seoul, North Korea stole a record amount of cryptocurrency.",
+  "why": "Large-scale digital asset thefts raise international regulatory concerns regarding the security of blockchain networks.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/article71871154.ece",
+  "date": "2026-12-30",
+  "time": 1798597306,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cryptocurrency",
+    "meaning": "A digital or virtual currency that uses cryptography for security and operates independently of a central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Air India's ₹60 crore CEO deal fits a Tata pattern: big pay, big losses at unlisted companies",
   "summary": "A study revealed that top executives at Tata companies received high compensation despite several of those firms reporting financial losses.",
   "why": "It raises questions about whether high executive pay at major conglomerates should be linked to financial performance.",
@@ -39,6 +179,54 @@
    {
     "term": "subsidiary",
     "meaning": "A company that is controlled by a larger parent company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Dollar perched near 22-month high ahead of Fed minutes",
+  "summary": "The US dollar remained close to a high level as currency traders awaited Federal Reserve meeting minutes and expected interest rate hikes.",
+  "why": "Global currency and yield movements affect foreign capital flows into emerging markets like India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms",
+  "date": "2026-12-30",
+  "time": 1798596595,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Treasury yields",
+    "meaning": "The return an investor expects to receive on government debt securities."
+   },
+   {
+    "term": "Rate hikes",
+    "meaning": "An increase in benchmark interest rates by a central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+  "summary": "Crude oil prices decreased following a report showing a rise in US oil inventories, despite ongoing regional supply concerns.",
+  "why": "Fluctuations in global oil prices directly influence domestic inflation and energy costs in India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+  "date": "2026-12-30",
+  "time": 1798596486,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Crude inventories",
+    "meaning": "The total amount of unprocessed crude oil held in storage by refineries and commercial operators."
    }
   ],
   "check_figures": false
@@ -527,6 +715,28 @@
   "sector": "Energy & Oil",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+  "summary": "Data from the central bank showed that payment frauds in India increased significantly in value and volume.",
+  "why": "Rising digital payment fraud underscores the need for stronger cybersecurity frameworks across Indian financial institutions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
+  "date": "2026-12-30",
+  "time": 1798587003,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Central bank",
+    "meaning": "The national financial institution that manages a country's currency, money supply, and interest rates."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -13221,211 +13431,6 @@
    {
     "term": "Record date",
     "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a declared dividend."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Money Market Operations as on December 24, 2026",
-  "summary": "The Reserve Bank of India published daily money market operations data detailing volumes and rates across various segments like call money, repos, and standing deposit facilities.",
-  "why": "It helps traders and analysts track the liquidity conditions and short-term interest rates in the banking system.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257",
-  "date": "2026-12-28",
-  "time": 1798428600,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Repo",
-    "meaning": "An agreement where banks borrow money from the central bank by selling securities with an obligation to buy them back later."
-   },
-   {
-    "term": "Call Money",
-    "meaning": "Very short-term money lent and borrowed between banks for just one day."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Winter Session of Parliament Day 5 LIVE: Lok Sabha expected to discuss on tribal developments",
-  "summary": "The Lok Sabha in the winter session of Parliament is expected to discuss tribal developments following agreement with the opposition.",
-  "why": "Parliamentary discussions can lead to policy updates or welfare spending allocations affecting various sectors.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-  "date": "2026-12-28",
-  "time": 1798428233,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Lok Sabha",
-    "meaning": "The lower house of the Parliament of India consisting of directly elected representatives."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Vedanta Aluminium Metal share buyback: Last day to buy for eligibility today; record date on December 29",
-  "summary": "December 28 is the last day to buy shares of Vedanta Aluminium Metal to be eligible for its share buyback programme, which has a record date of December 29.",
-  "why": "Share buybacks reduce equity and often signal management confidence, impacting short-term stock prices.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-metal-share-buyback-last-day-to-buy-for-eligibility-today-record-date-on-december-29-11798427329716.html",
-  "date": "2026-12-28",
-  "time": 1798428159,
-  "weight": 3,
-  "sector": "Metals & Mining",
-  "action": {
-   "type": "Buyback",
-   "company": "Vedanta Aluminium Metal",
-   "detail": "Record date is December 29, 2026, and the last date to buy is December 28, 2026."
-  },
-  "terms": [
-   {
-    "term": "Buyback",
-    "meaning": "A corporate action where a company repurchases its own shares from the open market to reduce the number of shares outstanding."
-   },
-   {
-    "term": "Record Date",
-    "meaning": "The cut-off date established by a company to determine which shareholders are eligible to receive a corporate benefit."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US markets today: Why Nvidia, AMD, Intel and other AI chip stocks will remain in focus amid AI-related cyberattacks buzz",
-  "summary": "US artificial intelligence chip stocks are expected to remain in focus due to emerging reports of AI-assisted cyberattacks across Asia.",
-  "why": "Cybersecurity threats can influence regulatory policies and valuation multiples for major global technology companies.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-nvidia-amd-intel-and-other-ai-chip-stocks-will-remain-in-focus-amid-ai-related-cyberattacks-buzz-11798426227795.html",
-  "date": "2026-12-28",
-  "time": 1798427558,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Cybersecurity",
-    "meaning": "The practice of protecting systems, networks, and programs from digital attacks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Negative Breakout: These 6 stocks closed below their 200-DMAs",
-  "summary": "Six Nifty200 stocks closed below their 200-day moving averages on December 24, according to technical analysis data.",
-  "why": "Technical indicators like the 200-DMA help investors gauge long-term market sentiment and support levels for major stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/137095728.cms",
-  "date": "2026-12-28",
-  "time": 1798427147,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "200-DMA",
-    "meaning": "The average closing price of a security over the last 200 trading days, used to determine long-term market trends."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gold Drops as Investors Track Impact of Rising Mideast Tensions",
-  "summary": "Gold prices declined as the US dollar strengthened and investors monitored ongoing clashes in the Middle East.",
-  "why": "Gold is a major safe-haven asset, and its price movements reflect shifts in global risk sentiment and currency values.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/gold-drops-as-investors-track-impact-of-rising-mideast-tensions-11798427118799.html",
-  "date": "2026-12-28",
-  "time": 1798427118,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "US Dollar",
-    "meaning": "The official currency of the United States and the world's primary reserve currency."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bengal mine blast: Rescue operations enter 15th day, 20 still feared trapped",
-  "summary": "Rescue operations at a mine blast in Bengal entered their 15th day as agencies work to install a third pump for dewatering.",
-  "why": "Accidents at major state-backed mining sites can temporarily disrupt production and draw regulatory scrutiny.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-15th-day-on-december-28-2026-rescue-operations/article71863860.ece",
-  "date": "2026-12-28",
-  "time": 1798427079,
-  "weight": 1,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Indian shares likely to open higher on steady oil",
-  "summary": "Indian shares are projected to open higher as Brent crude oil prices remained steady near ninety dollars per barrel.",
-  "why": "Crude oil prices directly affect India's import bill, inflation rates, and corporate margins.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/indian-shares-likely-to-open-higher-on-steady-oil-11798426631697.html",
-  "date": "2026-12-28",
-  "time": 1798426937,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Brent Crude",
-    "meaning": "A major trading classification of sweet light crude oil that serves as a benchmark price for purchases of oil worldwide."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "JSW enters India’s passenger vehicle market with ambitious expansion plans",
-  "summary": "JSW entered the Indian passenger vehicle market with targets to sell one million passenger vehicles annually and one hundred thousand electric commercial vehicles by 2030.",
-  "why": "New entrants in the competitive Indian passenger and electric vehicle market can disrupt existing market shares and capital expenditure plans.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/jsw-motors-india-passenger-vehicle-market-sajjan-jindal-automobile-expansion-plans-11796923219935.html",
-  "date": "2026-12-28",
-  "time": 1798426809,
-  "weight": 3,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "Electric Vehicles",
-    "meaning": "Vehicles that are powered by one or more electric motors using energy stored in rechargeable batteries."
    }
   ],
   "check_figures": false
