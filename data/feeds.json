@@ -1,5 +1,258 @@
 [
  {
+  "headline": "Indian Condom Maker Erases $1.4 Billion on Derivatives Debut",
+  "summary": "Cupid Ltd. lost over a quarter of its market value after the introduction of derivatives allowed traders to bet against the healthcare stock.",
+  "why": "It shows how new trading instruments can cause heavy selling pressure and volatility in individual company stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/indian-condom-maker-erases-1-4-billion-on-derivatives-debut-11798617170388.html",
+  "date": "2026-12-30",
+  "time": 1798617169,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "Derivatives",
+    "meaning": "Financial contracts whose value depends on an underlying asset like a stock."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "House panel flags India’s ‘absent’ capacity in key solar inputs, calls for new scheme",
+  "summary": "A parliamentary panel highlighted that India still lacks domestic manufacturing capacity for key solar components like polysilicon, ingots, and wafers.",
+  "why": "Gaps in domestic supply chains can make India reliant on imports for its renewable energy targets.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/the-specific-concern-regarding-the-absence-of-domestic-manufacturing-capacity-in-polysilicon-and-the-limited-capacity-in-ingots-and-wafers-remains-unaddressed-the-panel-stated/article71871727.ece",
+  "date": "2026-12-30",
+  "time": 1798617057,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Polysilicon",
+    "meaning": "A high-purity form of silicon used mainly in solar panels and semiconductors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "T.N. govt. coordinating with Indian Embassy to repatriate seafarer’s mortal remains: CM Vijay",
+  "summary": "The Tamil Nadu government is coordinating with the Indian Embassy to bring back the body of a seafarer killed in an attack in the Strait of Hormuz.",
+  "why": "Geopolitical conflicts can disrupt shipping lanes and endanger international workers.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-coordinating-with-indian-embassy-to-repatriate-seafarers-mortal-remains-cm-vijay/article71871615.ece",
+  "date": "2026-12-30",
+  "time": 1798616937,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "This Aditya Birla group stock jumps 6% after 5% fall in a month | Buy, sell or hold? Check target price, returns",
+  "summary": "An Aditya Birla group stock rose after experiencing a decline over the previous month.",
+  "why": "Tracking daily price movements helps traders assess short-term momentum in conglomerate stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/aditya-birla-group-stock-aditya-birla-sun-life-amc-jumps-6-after-5-fall-in-a-month-buy-sell-or-hold-11798614635006.html",
+  "date": "2026-12-30",
+  "time": 1798616869,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex falls 277 points, Nifty slips below 25,200 as markets reverse morning gains",
+  "summary": "Indian benchmark indices fell as selling pressure spread broadly across sectors and many stocks touched their 52-week lows.",
+  "why": "Widespread declines indicate weak market sentiment and broad capital outflows.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-falls-277-points-nifty-slips-below-25200-as-markets-reverse-morning-gains/article71871841.ece",
+  "date": "2026-12-30",
+  "time": 1798616658,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "A benchmark index of thirty well-established companies on the Bombay Stock Exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "BSE shares plunge 4% to one-week low, but remain on track for fourth annual gain, up 55% in 2026: What drove the rally?",
+  "summary": "BSE shares dropped to a one-week low due to profit booking but remain on course for a strong annual gain.",
+  "why": "Profit booking is a normal part of market cycles after prolonged rallies in exchange stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/bse-shares-plunge-4-to-one-week-low-but-remain-on-track-for-fourth-annual-gain-up-55-in-2026-what-drove-the-rally-11798615909006.html",
+  "date": "2026-12-30",
+  "time": 1798616628,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Profit booking",
+    "meaning": "Selling an asset that has increased in price to lock in realized gains."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Pavan Kapoor assumes charge as new Foreign Secretary",
+  "summary": "Pavan Kapoor took charge as the new Foreign Secretary, succeeding Vikram Misri.",
+  "why": "Changes in key bureaucratic positions shape India's foreign policy and diplomatic engagements.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/pavan-kapoor-assumes-charge-as-new-foreign-secretary/article71871831.ece",
+  "date": "2026-12-30",
+  "time": 1798616534,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Govt preparing guidelines for ₹2,814-crore scheme to promote critical mineral processing: Reddy",
+  "summary": "The government is preparing guidelines for a scheme to promote critical mineral processing plants through capital subsidies.",
+  "why": "State incentives can accelerate domestic processing capabilities for critical minerals essential for technology and energy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/govt-preparing-guidelines-for-2814-crore-scheme-to-promote-critical-mineral-processing-reddy/article71871804.ece",
+  "date": "2026-12-30",
+  "time": 1798616521,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Capital subsidy",
+    "meaning": "Financial assistance provided by the government to help cover the cost of setting up fixed assets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Laurus Labs shares crash 9%: What's driving pharma stock lower today after multibagger return of 135% in 2026?",
+  "summary": "Laurus Labs shares dropped after being placed under the Long-Term Additional Surveillance Measure framework by exchanges.",
+  "why": "Regulatory surveillance measures often increase caution among investors and dampen near-term stock liquidity.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/laurus-labs-shares-crash-9-whats-driving-pharma-stock-lower-today-after-multibagger-return-of-135-in-2026-11798615613659.html",
+  "date": "2026-12-30",
+  "time": 1798616377,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "Surveillance measure",
+    "meaning": "Regulatory actions taken by stock exchanges to monitor excessive volatility in specific shares."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Mamaearth parent Honasa to take control of Fang Oral with ₹85-crore stake purchase",
+  "summary": "Honasa Consumer is acquiring a controlling stake in Fang Oral to make the business its subsidiary.",
+  "why": "Corporate acquisitions allow consumer brands to expand their product portfolios into new categories.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece",
+  "date": "2026-12-30",
+  "time": 1798616253,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Honasa Consumer",
+   "detail": "₹85-crore stake purchase for 51 percent ownership"
+  },
+  "terms": [
+   {
+    "term": "Subsidiary",
+    "meaning": "A company controlled by a larger parent company that owns more than half of its shares."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Kaynes Technology share price crashes 10% to 52-week low; stock down 40% in 2026 | What's weighing on the stock?",
+  "summary": "Kaynes Technology shares hit a 52-week low amid concerns regarding business growth, slowing smart-metering activity, and rising working-capital days.",
+  "why": "Rising working-capital requirements can strain a company's cash flow and weigh on its valuation.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/kaynes-technology-share-price-crashes-10-to-52-week-low-stock-down-40-in-2026-whats-weighing-on-the-stock-11798614755967.html",
+  "date": "2026-12-30",
+  "time": 1798615920,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Working capital",
+    "meaning": "The capital available for conducting day-to-day operations, calculated as current assets minus current liabilities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cost disadvantage threatens India’s battery manufacturing ambitions",
+  "summary": "High capital expenditure requirements and upstream ecosystem gaps pose a cost disadvantage for India's battery manufacturing sector.",
+  "why": "High production costs can hinder domestic clean energy manufacturing goals against global competitors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/cost-disadvantage-threatens-indias-battery-manufacturing-ambitions/article71869546.ece",
+  "date": "2026-12-30",
+  "time": 1798615742,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Capex",
+    "meaning": "Money spent by a company to acquire or upgrade physical assets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "30 districts in T.N. severely drought-affected, eight moderately affected",
   "summary": "Tamil Nadu has declared numerous districts severely or moderately affected by drought following a monsoon deficit.",
   "why": "Severe agricultural droughts can depress rural incomes, increase food inflation, and impact the broader economy.",
@@ -13193,258 +13446,6 @@
    {
     "term": "Lower circuit limit",
     "meaning": "The lowest price a stock is allowed to reach during a single trading session, preventing further trading drops."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Telangana bags ₹1,600 cr Central incentive for AgriStack push",
-  "summary": "Telangana secured a central financial incentive for leading the nationwide implementation of AgriStack.",
-  "why": "Financial incentives for state-level digital initiatives can accelerate the adoption of technology in agriculture.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/telangana-bags-1600-cr-central-incentive-for-agristack-push/article71864626.ece",
-  "date": "2026-12-28",
-  "time": 1798451811,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Sheikh Hasina came to India legally at Bangladesh government’s request, says official",
-  "summary": "An official stated that India received Sheikh Hasina legally and noted her intention to return to Bangladesh voluntarily.",
-  "why": "It concerns international diplomatic relations and bilateral matters between India and Bangladesh.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
-  "date": "2026-12-28",
-  "time": 1798451510,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "HDFC Bank shares set to end 12-year winning streak in 2026 despite 26% rebound from year's low: What went wrong?",
-  "summary": "HDFC Bank shares are heading for their first yearly decline in twelve years despite a late recovery. Issues regarding management, governance, and future growth caused investors to pull back.",
-  "why": "It shows how major leadership and governance concerns can impact the stock performance of India's largest private bank.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-shares-set-to-end-12-year-winning-streak-in-2026-despite-26-rebound-from-years-low-what-went-wrong-11798449793341.html",
-  "date": "2026-12-28",
-  "time": 1798451245,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "rebound",
-    "meaning": "A sudden recovery in share prices after a period of decline."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Govt to fast-track e-Rupee PDS pilot, merge ration apps into unified portal: House panel report",
-  "summary": "The government plans to speed up trials of the digital rupee for the public distribution system and combine ration apps into a single platform. This follows recommendations from a parliamentary panel.",
-  "why": "It marks progress in the government's adoption of digital currency for welfare distribution.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/policy/govt-to-fast-track-e-rupee-pds-pilot-merge-ration-apps-into-unified-portal-house-panel-report/article71864536.ece",
-  "date": "2026-12-28",
-  "time": 1798451218,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "pilot",
-    "meaning": "A small-scale trial run of a new program or technology before launching it widely."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Govt proposes graded penalties, points system in New Motor Vehicles Bill",
-  "summary": "The government has suggested new tiered fines and a license point system for repeat traffic offenders. These changes are part of proposed amendments to existing motor vehicle laws.",
-  "why": "It affects public policy and compliance regulations for vehicle owners.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/govt-proposes-graded-penalties-points-system-in-new-motor-vehicles-bill/article71864460.ece",
-  "date": "2026-12-28",
-  "time": 1798451133,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Top 10 stocks to buy in 2027: Motilal Oswal sees up to 37% upside in these shares; check target prices",
-  "summary": "A brokerage firm has released a list of ten stocks for the upcoming year with expected gains of up to 37 percent. The recommended shares include companies like Titan and Tech Mahindra.",
-  "why": "Brokerage picks often influence retail investor buying decisions in the stock market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/top-10-stocks-to-buy-in-2027-motilal-oswal-sees-up-to-37-upside-in-these-shares-check-target-prices-11798447041062.html",
-  "date": "2026-12-28",
-  "time": 1798451052,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "target price",
-    "meaning": "An analyst's prediction of a future stock price that a company should reach."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US markets today: Will Santa rally continue in Xerox, Kodak shares amid AI-powered cyberattacks? Experts' views, targets",
-  "summary": "American markets saw share prices rise amid year-end trends and concerns over digital security threats. Specific stocks like Xerox experienced notable gains over consecutive sessions.",
-  "why": "Global market trends often influence investor sentiment in domestic markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-will-santa-rally-continue-in-xerox-kodak-shares-amid-ai-powered-cyberattacks-experts-views-targets-11798446562583.html",
-  "date": "2026-12-28",
-  "time": 1798449799,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Santa rally",
-    "meaning": "A tendency for stock prices to rise during the last week of the year and the first few days of the next."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Iran says it received ‘message’ from U.S. on direct talks",
-  "summary": "Tehran stated it received a message from the United States regarding direct talks, which it views as psychological warfare. Reports had suggested American officials wanted negotiations to prevent further escalation.",
-  "why": "Geopolitical tensions in the Middle East can influence global oil prices and market stability.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece",
-  "date": "2026-12-28",
-  "time": 1798449691,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Gujarat unveils new tourism policy; rolls out sops for concerts, gaming & creative industries",
-  "summary": "A new state tourism policy introduces financial support for small businesses, events, and creative industries. The initiative provides capital subsidies and custom packages for high-investment projects.",
-  "why": "State-level policy changes impact regional economic growth and business investments.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/policy/gujarat-unveils-new-tourism-policy-rolls-out-sops-for-concerts-gaming-creative-industries/article71864532.ece",
-  "date": "2026-12-28",
-  "time": 1798449534,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "subsidy",
-    "meaning": "Financial support given by the government to help an industry or business keep prices low or encourage growth."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "13 dead in Bolivia in El Nino-linked heat wave",
-  "summary": "A heat wave linked to El Nino has caused thirteen deaths in Bolivia. The weather phenomenon has also caused droughts in Central America and heavy rains in Andean countries.",
-  "why": "Extreme weather events can impact global agriculture and commodity prices.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/13-dead-in-bolivia-in-el-nino-linked-heat-wave/article71864318.ece",
-  "date": "2026-12-28",
-  "time": 1798449353,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "El Nino",
-    "meaning": "A climate cycle in the Pacific Ocean that changes global weather patterns and temperatures."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Small-cap stock under ₹50 with 1:10 stock split history jumps 10% following Sensex, Nifty rebound; do you own?",
-  "summary": "Hazoor Multi Projects shares rose after the firm secured a one-year National Highways Authority of India contract worth over one hundred thirty crores. The company will collect tolls and maintain facilities at a Tamil Nadu plaza.",
-  "why": "New infrastructure contracts provide revenue visibility and can drive short-term stock price movements.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-rs-50-with-1-10-stock-split-history-jumps-10-following-sensex-nifty-rebound-do-you-own-11798445844385.html",
-  "date": "2026-12-28",
-  "time": 1798449157,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Small-cap",
-    "meaning": "A company with a relatively small total market capitalization."
-   },
-   {
-    "term": "Toll",
-    "meaning": "A fee charged for using a bridge or road."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "DefenceTech Startup UNMANND raises $5 million in seed funding led by Accel and Speciale Invest",
-  "summary": "Defence technology startup UNMANND raised five million dollars in seed funding led by Accel and Speciale Invest. The company previously raised two million dollars in a pre-seed round.",
-  "why": "Venture capital funding helps early-stage startups scale their operations and technology development.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece",
-  "date": "2026-12-28",
-  "time": 1798449010,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": {
-   "type": "Fund raise",
-   "company": "UNMANND",
-   "detail": "$5 million raised in seed funding"
-  },
-  "terms": [
-   {
-    "term": "Seed funding",
-    "meaning": "The first official round of financing used to start a new business."
    }
   ],
   "check_figures": false
