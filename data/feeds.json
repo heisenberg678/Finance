@@ -1,5 +1,165 @@
 [
  {
+  "headline": "Google, Microsoft and Meta turn away from Nvidia? How Jensen Huang's chip empire is losing its grip",
+  "summary": "Major tech companies like Google, Microsoft, and Meta are reducing their reliance on Nvidia by developing their own artificial intelligence chips. This shift is starting to challenge Nvidia's strong market dominance in AI hardware.",
+  "why": "Changes in chip demand can significantly impact the stock prices and market value of major technology giants.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/google-microsoft-and-meta-turn-away-from-nvidia-how-jensen-huangs-chip-empire-is-losing-its-grip-11798636694473.html",
+  "date": "2026-12-30",
+  "time": 1798638881,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "AI chip",
+    "meaning": "A specialized computer processor designed to efficiently run artificial intelligence and machine learning tasks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Kollam Corporation council takes up drinking water projects, public space upgrades",
+  "summary": "The Kollam Corporation council has approved drinking water projects and public space upgrades. As part of this, the division development fund was increased from ₹30 lakh to ₹50 lakh.",
+  "why": "Local civic body budget increases highlight regional public spending priorities.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/kollam-corporation-council-takes-up-drinking-water-projects-public-space-upgrades/article71872306.ece",
+  "date": "2026-12-30",
+  "time": 1798638787,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "High Malaysian stocks will likely rein in palm oil prices in 2027",
+  "summary": "Analysts predict that high Malaysian stock levels will help control palm oil prices in 2027. Meanwhile, potential El Niño risks and steady underlying demand are expected to prevent prices from falling too low.",
+  "why": "Edible oil price trends affect consumer inflation and agricultural commodity trading.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/high-malaysian-stocks-will-likely-rein-in-palm-oil-prices-in-2027/article71872935.ece",
+  "date": "2026-12-30",
+  "time": 1798638448,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "El Niño",
+    "meaning": "A climate pattern involving warming surface waters in the Pacific Ocean that often disrupts global weather and agricultural yields."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Financial irregularities: Kitex Group files appeal before Kerala HC to set aside Single Bench order",
+  "summary": "Kitex Group has filed an appeal in the Kerala High Court against a Single Bench order regarding financial irregularities. A shareholder had previously asked the court to direct SEBI to review complaints about financial reporting and related-party transactions.",
+  "why": "Corporate governance and regulatory scrutiny of listed companies are vital for protecting investor interests.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/financial-irregularities-kitex-group-files-appeal-before-kerala-hc-to-set-aside-single-bench-order/article71871947.ece",
+  "date": "2026-12-30",
+  "time": 1798638340,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "related-party transactions",
+    "meaning": "Business deals or arrangements between two parties who share a preexisting commercial or personal relationship."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka Tourism Department plans premium dining cruises on Gurupura and Netravathi rivers",
+  "summary": "The Karnataka Tourism Department is planning premium dining cruises along the Gurupura and Netravathi rivers. The project will feature daily high-tea and dinner cruises alongside private rentals for events.",
+  "why": "Regional tourism infrastructure developments can boost local service sector activity.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-tourism-department-plans-premium-dining-cruises-on-gurupura-and-netravathi-rivers/article71872762.ece",
+  "date": "2026-12-30",
+  "time": 1798637935,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Ballari MP urges Centre to expedite Krishna-Pennar river-linking project",
+  "summary": "A Member of Parliament from Ballari has urged the central government to speed up the Krishna-Pennar river-linking project. This project is part of a broader river interlinking system proposal.",
+  "why": "Large-scale infrastructure and water projects involve substantial public capital expenditure and regional economic impact.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/ballari-mp-urges-centre-to-expedite-krishna-pennar-river-linking-project/article71872734.ece",
+  "date": "2026-12-30",
+  "time": 1798637664,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "No permission to revive bauxite mining in Agency area, asserts Agriculture Minister Atchannaidu",
+  "summary": "The Agriculture Minister stated that there is no permission to revive bauxite mining in the Agency area. He accused the opposition party of raising the issue to distract from recent electoral setbacks.",
+  "why": "Decisions on raw material mining policies directly impact the metals sector and regional industrial development.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/no-permission-to-revive-bauxite-mining-in-agency-area-asserts-agriculture-minister-atchannaidu/article71872844.ece",
+  "date": "2026-12-30",
+  "time": 1798637609,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "AI boom running increasingly on debt; RBI report calls out emerging financial stability risks",
+  "summary": "The Reserve Bank of India warned in its Financial Stability Report that the boom in artificial intelligence is increasingly funded by debt. It highlighted risks from borrowing, off-balance-sheet structures, and circular deals that could spill over into credit and equity markets.",
+  "why": "Systemic debt risks identified by the central bank can affect overall credit availability and market valuations.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/ai-boom-running-increasingly-on-debt-rbi-report-calls-out-emerging-financial-stability-risks/article71873015.ece",
+  "date": "2026-12-30",
+  "time": 1798637534,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "off-balance-sheet",
+    "meaning": "Assets or liabilities that do not appear on a company's standard balance sheet, often used to keep debt levels hidden."
+   },
+   {
+    "term": "financial stability",
+    "meaning": "A state in which financial systems are resilient to economic shocks and able to efficiently allocate economic resources."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Women billionaires' wealth grew 11% annually in 5 years, beating men: Why inheritance isn't the only factor",
   "summary": "A report by UBS shows that female billionaire wealth grew faster than male billionaire wealth over a five-year period.",
   "why": "It highlights shifting trends in global wealth distribution and female entrepreneurship.",
@@ -13228,162 +13388,6 @@
   "sector": "None",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
-  "summary": "U.S. stock indices declined due to concerns over proposed restrictions on advanced chip exports to China and geopolitical strikes.",
-  "why": "Global technology share price drops can impact investor sentiment and tech sector valuations in India.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms",
-  "date": "2026-12-28",
-  "time": 1798473670,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Chipmakers",
-    "meaning": "Companies that design and manufacture semiconductor computer chips."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Can India attract more foreign capital by easing tax and regulatory hurdles? Here’s what McKinsey report said",
-  "summary": "A McKinsey report suggested that simplifying tax laws and speeding up regulatory approvals can help India attract more foreign capital.",
-  "why": "Regulatory reforms directly affect the ease of doing business and foreign direct investment inflows into the country.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/can-india-attract-more-foreign-capital-by-easing-tax-and-regulatory-hurdles-here-s-what-mckinsey-report-said-11798471355055.html",
-  "date": "2026-12-28",
-  "time": 1798473439,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Foreign Capital",
-    "meaning": "Investments from outside a country into its businesses, stocks, or infrastructure."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Andhra Pradesh seeks curbs on fish meal exports to ease aqua sector woes",
-  "summary": "A state government requested export curbs on fish meal and additional financial assistance to support its local aquaculture sector.",
-  "why": "Export restrictions on raw materials can alter domestic pricing and profitability for local fish farming industries.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-seeks-curbs-on-fish-meal-exports-to-ease-aqua-sector-woes/article71866037.ece",
-  "date": "2026-12-28",
-  "time": 1798473417,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Aquaculture",
-    "meaning": "The farming of aquatic organisms such as fish, crustaceans, and molluscs."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IRCTC to operate Bharat Gaurav train from Madurai covering five pilgrimage destinations, including Ayodhya",
-  "summary": "A state-backed tourism corporation announced a pilgrimage train tour covering multiple destinations.",
-  "why": "It reflects consumer spending trends in specialized domestic tourism and seasonal travel packages.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/irctc-to-operate-bharat-gaurav-train-from-madurai-covering-five-pilgrimage-destinations-including-ayodhya/article71865878.ece",
-  "date": "2026-12-28",
-  "time": 1798473286,
-  "weight": 1,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-  "summary": "India expressed deep concern over military strikes in Cuba and called for regional restraint.",
-  "why": "Geopolitical instability in foreign regions can create volatility in global commodity markets and trade routes.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
-  "date": "2026-12-28",
-  "time": 1798473203,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Odisha CM hails ‘productive’ meeting on Mahanadi issue; BJD claims State govt. is under pressure",
-  "summary": "Ministers and Chief Ministers held a meeting in New Delhi to discuss inter-state water sharing.",
-  "why": "Inter-state water disputes can significantly impact regional agricultural production and industrial water supplies.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/odisha/odisha-cm-hails-productive-meeting-on-mahanadi-issue-bjd-claims-state-govt-is-under-pressure/article71865506.ece",
-  "date": "2026-12-28",
-  "time": 1798472935,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Telangana government puts farmers, women at centre of welfare programmes in 2026",
-  "summary": "The state government of Telangana has focused its upcoming welfare initiatives around farmers and women.",
-  "why": "State welfare budgets and policy priorities can influence regional economic growth and resource allocation.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/telangana-government-puts-farmers-women-at-centre-of-welfare-programmes-in-2026/article71865677.ece",
-  "date": "2026-12-28",
-  "time": 1798472663,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "LPG under-recovery at ₹339 per cylinder; OMCs’ accumulated losses top ₹74,000 crore",
-  "summary": "State-run oil marketing companies are facing significant losses as the cost of LPG remains below the purchase price.",
-  "why": "Persistent under-recoveries can strain the financials of state-owned energy companies and impact government fiscal health.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Economy/lpg-under-recovery-at-339-per-cylinder-omcs-accumulated-losses-top-74000-crore/article71865270.ece",
-  "date": "2026-12-28",
-  "time": 1798472484,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Under-recovery",
-    "meaning": "The revenue loss oil companies face when they sell fuel below the cost price due to government pricing controls."
-   }
-  ],
   "check_figures": false
  }
 ]

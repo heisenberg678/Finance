@@ -1,18 +1,22 @@
 {
  "date": "2026-12-30",
- "time": 1798626909,
+ "time": 1798639363,
  "themes": [
   {
-   "title": "Indian Banking and Financial Markets Update",
-   "text": "The Reserve Bank of India released its Financial Stability Report noting strong fundamentals, while Yes Bank reported strong Q2 profits despite asset-liability pressures. Meanwhile, Indian equity markets experienced a volatile session with the Sensex and Nifty retreating from early gains."
+   "title": "Indian Stock Markets Decline Amid Bank Sell-Offs and US Fed Rate Hike Concerns",
+   "text": "Indian benchmark equity indices like the Sensex and Nifty fell for the second consecutive day due to a sell-off in banking shares and investor caution ahead of US Federal Reserve meeting minutes. Market sentiment was further weighed down by weak global cues and declining Asian equities."
   },
   {
-   "title": "IPOs and Corporate Fundraisings",
-   "text": "SEBI cautioned that IPOs should primarily fund business growth rather than just clear debt, as upcoming lock-in expiries approach for major companies. Several new listings, such as Supreet Chemicals, made positive market debuts."
+   "title": "Yes Bank Secures Major Investment from Japan's SMBC and Reports Strong Growth",
+   "text": "The board of Yes Bank approved a multi-billion rupee deal allowing Japan's SMBC to acquire a majority stake and infuse fresh capital. Additionally, Yes Bank reported a 65 percent year-on-year jump in Q2 FY27 profit to ₹1,080 crore, supported by a core operating turnaround."
   },
   {
-   "title": "Macroeconomic Pressures and Currency Movements",
-   "text": "The Indian rupee hovered near a one-month low driven by dollar strength and heavy buying by state-run oil refiners in the open market. Additionally, economists warn that inflation and poor monsoon conditions will challenge India's economic growth in 2027."
+   "title": "RBI Releases Financial Stability Report Highlighting Economic Resilience and AI Risks",
+   "text": "The Reserve Bank of India published its Financial Stability Report, noting that the Indian economy remains resilient with well-capitalized banks. However, it warned of emerging stability risks, including artificial intelligence booms funded by debt and a nearly 30 percent jump in payment frauds to ₹5,022 crore."
+  },
+  {
+   "title": "Rupee Weakens and RBI Eases Direct Currency Interventions for State-Run Refiners",
+   "text": "The Indian rupee lingered near a one-month low driven by a strong US dollar and heavy bids from state-run oil companies. Consequently, the RBI permitted state-run oil refiners to source most of their dollar requirements directly from the open market, rolling back prior direct central bank support."
   }
  ]
 }
