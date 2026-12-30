@@ -1,5 +1,170 @@
 [
  {
+  "headline": "Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge",
+  "summary": "A judge stated that Trump's social media posts shared exclusively with Wall Street might breach the Constitution.",
+  "why": "It raises legal questions about the fairness and transparency of communication from high-ranking public officials to financial markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-says-judge/article71870410.ece",
+  "date": "2026-12-30",
+  "time": 1798591540,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Constitution",
+    "meaning": "The fundamental system of laws and principles that governs a country."
+   },
+   {
+    "term": "Monopoly",
+    "meaning": "Exclusive control by one group or person of the means of producing or selling something."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "North Korean leader vows to expand nuclear arsenal and condemns U.S. over Cuba strike",
+  "summary": "The North Korean leader criticized U.S. military actions in Cuba and announced plans to grow the country's nuclear weapons program.",
+  "why": "Geopolitical tensions involving nuclear-armed states can increase global market volatility and affect investor sentiment.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike/article71871108.ece",
+  "date": "2026-12-30",
+  "time": 1798591022,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Nuclear arsenal",
+    "meaning": "A collection of nuclear weapons possessed by a country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock recommendations for 30 December from MarketSmith India",
+  "summary": "MarketSmith India published a list of recommended stocks for December 30.",
+  "why": "It provides retail investors with curated ideas for daily trading and portfolio adjustment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-30-december-from-marketsmith-india-11798553903114.html",
+  "date": "2026-12-30",
+  "time": 1798590620,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Stock recommendations",
+    "meaning": "Expert suggestions on which shares are good to buy or sell."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre revisits GST plan for jet fuel, power to ease energy shock",
+  "summary": "The Indian central government is looking again at including jet fuel and electricity under the Goods and Services Tax framework to reduce energy price shocks.",
+  "why": "Tax reforms on fuel and electricity can significantly lower operating costs for airlines and manufacturers and curb inflation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/centre-atf-electricity-gst-framework-states-inflation-global-energy-shock-11798536617879.html",
+  "date": "2026-12-30",
+  "time": 1798590620,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "GST",
+    "meaning": "An indirect tax applied across India on the supply of goods and services."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "AdaniConneX bags $65 million more in record investment year from two owners",
+  "summary": "AdaniConneX received an additional $65 million from its two owners as part of a large investment plan.",
+  "why": "Significant capital injection into data infrastructure highlights growing investments in digital and renewable energy sectors in India.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/adaniconnex600croreccdfundingadanienterprisesedgeconnex8250crore-11798532483184.html",
+  "date": "2026-12-30",
+  "time": 1798590616,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Fund raise",
+   "company": "AdaniConneX",
+   "detail": "$65 million"
+  },
+  "terms": [
+   {
+    "term": "Conglomerate",
+    "meaning": "A large corporation made up of several different unrelated businesses."
+   },
+   {
+    "term": "Data centres",
+    "meaning": "Large facilities used to house computer systems and associated components."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s 2027 export growth outlook hinges on FTA delivery",
+  "summary": "India's export growth for 2027 depends on the successful implementation of free trade agreements.",
+  "why": "Trade agreements directly influence national export revenues, foreign exchange reserves, and the growth of domestic industries.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/indias-2027-export-growth-outlook-hinges-on-fta-delivery-11796875861501.html",
+  "date": "2026-12-30",
+  "time": 1798590616,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "FTA",
+    "meaning": "A treaty between two or more countries to reduce or eliminate barriers to trade and investment."
+   },
+   {
+    "term": "Export",
+    "meaning": "Sending goods or services produced in one country to another country for sale."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Trump says he wants ‘a free Cuba’; not clear if the country has a leader who agrees with him",
+  "summary": "President Donald Trump announced a U.S. attack on Cuba during a news conference and stated his desire for a free country.",
+  "why": "Direct military actions by superpowers impact global stability and international trade relations.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-says-he-wants-a-free-cuba-not-clear-if-the-country-has-a-leader-who-agrees-with-him/article71871104.ece",
+  "date": "2026-12-30",
+  "time": 1798590159,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Yemen’s Houthis say they attacked energy facilities across Saudi Arabia",
   "summary": "Yemeni Houthis targeted energy sites in Saudi Arabia amidst escalating regional conflicts.",
   "why": "Attacks on energy facilities in major oil-producing regions can cause global crude oil prices to rise sharply.",
@@ -40,6 +205,23 @@
     "meaning": "Confirmed or supported with additional evidence."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Trump faces mounting questions over Cuba strikes as U.S. considers next moves",
+  "summary": "The U.S. faces international skepticism and questioning regarding its recent military operations in Cuba.",
+  "why": "Widespread diplomatic pushback can alter international alliances and global economic policies.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-faces-mounting-questions-over-cuba-strikes-as-us-considers-next-moves/article71870434.ece",
+  "date": "2026-12-30",
+  "time": 1798585857,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13246,181 +13428,6 @@
    {
     "term": "IIP data",
     "meaning": "Index of Industrial Production measures the growth of different sectors in the Indian economy."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "China market players seek coordinated support: Report",
-  "summary": "Chinese market participants have suggested frameworks for coordinating state stabilisation funds with central bank facilities during market stress.",
-  "why": "State interventions in major global economies can stabilise asset prices and influence international investor sentiment.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/china-market-players-seek-coordinated-support-report/articleshow/137094137.cms",
-  "date": "2026-12-28",
-  "time": 1798421068,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "collateral",
-    "meaning": "An asset pledged by a borrower to secure a loan against default."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Stock market outlook today, Dec 28: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-  "summary": "Indian benchmark indices are predicted to open lower based on muted signals from overseas futures.",
-  "why": "It gives investors an early indication of how the Indian stock market might open.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-28-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798418799869.html",
-  "date": "2026-12-28",
-  "time": 1798420871,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "GIFT Nifty",
-    "meaning": "A derivative contract based on the Nifty 50 index traded from the Gujarat International Finance Tec-City."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Four blind spots for investors in Indian stocks in 2027",
-  "summary": "Analysts warn that currency weakness, artificial intelligence disruptions, job losses, and climate factors pose risks for Indian equity investors.",
-  "why": "Identifying structural risks helps investors reallocate capital away from vulnerable sectors.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/four-blind-spots-for-investors-in-indian-stocks-in-2027/articleshow/137094161.cms",
-  "date": "2026-12-28",
-  "time": 1798420848,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "outsourcing",
-    "meaning": "Hiring external companies or individuals to perform tasks typically handled internally by company employees."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sensex today | Stock Market Live Updates: Stock to buy today: Tips Music (₹775.30)",
-  "summary": "Analysts recommend buying Tips Music shares at the current price and adding more if the price drops.",
-  "why": "It gives stock specific trading advice for retail market participants.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-28-december-2026/article71861759.ece",
-  "date": "2026-12-28",
-  "time": 1798420640,
-  "weight": 1,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "accumulate",
-    "meaning": "To gradually buy more shares of a company over time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders",
-  "summary": "Axis Bank announced a cybersecurity breach but confirmed that normal operations and customer services are working normally.",
-  "why": "Data security incidents can impact customer trust and operational stability in major financial institutions.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html",
-  "date": "2026-12-28",
-  "time": 1798420589,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "cybersecurity breach",
-    "meaning": "An unauthorized access or attack on a computer system or network."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Global stocks hesitant as US bill to curb China's chip access casts shadow",
-  "summary": "Global stock markets are trading weakly at the end of the year due to tensions surrounding new U.S. restrictions on chip exports to China.",
-  "why": "Global risk sentiment directly impacts foreign capital flows into emerging markets like India.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms",
-  "date": "2026-12-28",
-  "time": 1798420384,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Fed minutes",
-    "meaning": "A detailed record of the U.S. Federal Reserve's policy meeting discussions on interest rates."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "What to know about rising tensions between the U.S. and Cuba",
-  "summary": "The United States military is running training exercises in the Caribbean and sending extra personnel to Guantanamo Bay amid rising tensions with Cuba.",
-  "why": "Geopolitical conflicts can create uncertainty in global markets and influence international relations.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
-  "date": "2026-12-28",
-  "time": 1798420008,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Five PE-VC-backed firms join India's growing IPO pipeline",
-  "summary": "Five private equity and venture capital backed businesses have submitted draft papers to launch initial public offerings.",
-  "why": "An active IPO pipeline indicates strong capital market activity and new investment avenues for the public.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/ipo/five-pe-vc-backed-firms-join-india-growing-ipo-pipeline-11798195135011.html",
-  "date": "2026-12-28",
-  "time": 1798419604,
-  "weight": 3,
-  "sector": "None",
-  "action": {
-   "type": "IPO",
-   "company": "Vertis Infrastructure Trust, Straive, Quest Global, Acko, Scripbox",
-   "detail": "Draft IPO papers filed for expected public market entries in 2027."
-  },
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "When a private company sells shares to the public for the first time."
    }
   ],
   "check_figures": false

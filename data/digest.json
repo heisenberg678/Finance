@@ -1,22 +1,18 @@
 {
  "date": "2026-12-30",
- "time": 1798580543,
+ "time": 1798591903,
  "themes": [
   {
-   "title": "Global Markets and Currency Trends",
-   "text": "The United States 10-year Treasury note yield rose to its highest level in nearly a month following a lukewarm auction demand. Meanwhile, the US dollar reached a 22-month high as markets awaited upcoming Federal Reserve meeting minutes, and crude oil prices dipped below ninety dollars during quiet holiday trading."
+   "title": "Indian Tax, Trade, and Energy Updates",
+   "text": "The central government is reconsidering adding jet fuel and electricity to the GST framework to lower energy price shocks, while new e-invoicing reporting categories for reverse charge mechanisms raise compliance questions. Additionally, the government appointed a new head for the central direct taxes administration board, and India's export growth for 2027 depends on the successful implementation of free trade agreements."
   },
   {
-   "title": "Tax Regulation and Leadership Changes in India",
-   "text": "New reporting categories for reverse charge mechanisms have been introduced on the GST network, which raises compliance questions for businesses regarding tax credits. Additionally, the Indian government has appointed a new head for the central direct taxes administration board."
+   "title": "Global Markets, Commodities, and Corporate Finance",
+   "text": "The US 10-year Treasury note yield reached a nearly one-month high following weak demand at a 7-year note auction, and the US dollar hit a 22-month high as markets awaited Federal Reserve minutes. Crude oil prices fell below ninety dollars during slow holiday trading despite shipping attacks, and AdaniConneX received an additional $65 million from its two owners."
   },
   {
-   "title": "Corporate Legal and Security Incidents",
-   "text": "Investigative authorities filed charges against multiple individuals in a major cryptocurrency fraud scheme involving over 1.59 lakh Bitcoins. At the same time, Johnson and Johnson is proceeding with a multi-billion dollar talc settlement, and Google reported a data breach where a hacker stole source code for two artificial intelligence models."
-  },
-  {
-   "title": "Political and Regional Developments",
-   "text": "United States and Cuban diplomats sparred at the United Nations over recent airstrikes ahead of a Security Council meeting. In India, the Union Home Minister chaired a security review meeting on Manipur, and election officials directed agencies to monitor the illegal flow of money and goods during Punjab polls."
+   "title": "International Geopolitics and Regional Conflicts",
+   "text": "Yemeni Houthis attacked energy facilities across Saudi Arabia amidst escalating regional conflicts. Meanwhile, the U.S. and Cuba engaged in diplomatic arguments and military tensions regarding recent airstrikes, drawing international scrutiny. North Korea condemned U.S. actions, criticized the Cuba strikes, and announced plans to expand its nuclear weapons program."
   }
  ]
 }
