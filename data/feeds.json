@@ -1,5 +1,334 @@
 [
  {
+  "headline": "Women billionaires' wealth grew 11% annually in 5 years, beating men: Why inheritance isn't the only factor",
+  "summary": "A report by UBS shows that female billionaire wealth grew faster than male billionaire wealth over a five-year period.",
+  "why": "It highlights shifting trends in global wealth distribution and female entrepreneurship.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/women-billionaires-wealth-grew-11-per-cent-a-year-over-5-years-men-s-7-6-inheritance-is-only-part-of-it-ubs-survey-11798636847633.html",
+  "date": "2026-12-30",
+  "time": 1798637399,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Billionaire",
+    "meaning": "A person possessing assets worth at least a billion units of currency."
+   },
+   {
+    "term": "Inheritance",
+    "meaning": "Money or property gained from someone after their death."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "TIFR researchers’ study opens door to affordable treatment for rare immune disorder",
+  "summary": "Researchers at TIFR conducted a study that could lead to affordable treatments for a rare immune disorder.",
+  "why": "Scientific breakthroughs can lower long-term healthcare costs and improve public health.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/tifr-researchers-study-opens-door-to-affordable-treatment-for-rare-immune-disorder/article71872550.ece",
+  "date": "2026-12-30",
+  "time": 1798637378,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "Immune disorder",
+    "meaning": "A dysfunction of the body's immune system."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
+  "summary": "Global Capability Centres drove a large portion of tech jobs in India despite an overall decrease in hiring volumes and startup jobs.",
+  "why": "Employment trends in the technology sector reflect broader macroeconomic and corporate spending patterns.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/gccs-drive-one-third-of-tech-jobs-as-indias-workforce-grows-43/article71872644.ece",
+  "date": "2026-12-30",
+  "time": 1798637274,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Global Capability Centre",
+    "meaning": "Offshore units of multinational companies handling business operations."
+   },
+   {
+    "term": "Workforce",
+    "meaning": "The people engaged in or available for work."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SIR deleted voters must not be deprived of welfare benefits: Mamata",
+  "summary": "Mamata stated that voters whose names were deleted should not be deprived of welfare benefits.",
+  "why": "Public welfare distribution policies affect state fiscal allocations.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/west-bengal/sir-deleted-voters-must-not-be-deprived-of-welfare-benefits-mamata/article71872985.ece",
+  "date": "2026-12-30",
+  "time": 1798637222,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Regulator seeks full records of meeting that made Noel Tata's son a trustee",
+  "summary": "A regulator requested meeting records regarding the appointment of Noel Tata's son as a trustee amid ongoing disputes at Tata trusts.",
+  "why": "Governance issues at major business houses can impact shareholding stability and market confidence.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/sdtt-neville-tata-appointment-records-charity-commissioner-tata-sons-agm-11798634404747.html",
+  "date": "2026-12-30",
+  "time": 1798637082,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Trustee",
+    "meaning": "A person or firm that holds and administers property or assets for the benefit of a third party."
+   },
+   {
+    "term": "Regulator",
+    "meaning": "An official body supervising a particular industry or business activity."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bhatti refutes Opposition charges, says no delay in declaring drought-hit mandals",
+  "summary": "The Deputy Chief Minister refuted opposition claims regarding delays in declaring drought-affected mandals.",
+  "why": "Drought declarations determine the timing and release of agricultural relief funds.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/bhatti-refutes-opposition-charges-says-no-delay-in-declaring-drought-hit-mandals/article71872851.ece",
+  "date": "2026-12-30",
+  "time": 1798636971,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
+  "summary": "The Commerce Ministry clarified that a trade deal with the US carries no penalty if India fails to purchase a specific target of goods.",
+  "why": "Bilateral trade terms affect national import-export dynamics and commercial agreements.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
+  "date": "2026-12-30",
+  "time": 1798636826,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tariff",
+    "meaning": "A tax or duty to be paid on a particular class of imports or exports."
+   },
+   {
+    "term": "Concession",
+    "meaning": "A reduction in price or a special advantage granted."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Borrow from Broadcom, lease to OpenAI: Oracle’s up to $15.7 billion loop to buy the ChatGPT maker’s own chips",
+  "summary": "Oracle is planning to borrow funds to purchase custom chips from Broadcom and lease them back to OpenAI.",
+  "why": "Large infrastructure transactions in AI hardware dictate revenue growth for tech giants.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html",
+  "date": "2026-12-30",
+  "time": 1798636719,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Lease",
+    "meaning": "A contract by which one party conveys land, property, or services to another for a specified time."
+   },
+   {
+    "term": "Chip",
+    "meaning": "A small semiconductor circuit used in electronic devices."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "A billion-dollar cybersecurity business takes shape at Infosys",
+  "summary": "Infosys disclosed details about its cybersecurity business, indicating it is larger than its competitor Tata Consultancy Services.",
+  "why": "It demonstrates segment-specific growth and competitive positioning among major IT firms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/infosys-cybersecurity-revenue-nomura-tcs-wipro-hcltech-accenture-ai-deflation-11798615629181.html",
+  "date": "2026-12-30",
+  "time": 1798636610,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cybersecurity",
+    "meaning": "The state of being protected against the criminal or unauthorized use of electronic data."
+   },
+   {
+    "term": "Disclosure",
+    "meaning": "The action of making new or secret information known."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "As severe drought affects livelihoods, Maharashtra readies relief package, water conservation measures",
+  "summary": "The Maharashtra government is preparing a relief package and conservation measures following severe drought conditions.",
+  "why": "It impacts agricultural output and rural incomes in the state.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/as-severe-drought-affects-livelihoods-maharashtra-readies-relief-package-water-conservation-measures/article71872889.ece",
+  "date": "2026-12-30",
+  "time": 1798636317,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Drought",
+    "meaning": "A prolonged period of abnormally low rainfall leading to a shortage of water."
+   },
+   {
+    "term": "Taluka",
+    "meaning": "An administrative district for taxation and administrative purposes in India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "NMC proposes raising age limit for medical faculty to 75",
+  "summary": "The National Medical Commission proposed raising the age limit for medical faculty members.",
+  "why": "Regulatory changes in medical education affect workforce availability in the healthcare sector.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/sci-tech/health/nmc-proposes-raising-age-limit-for-medical-faculty-to-75/article71872741.ece",
+  "date": "2026-12-30",
+  "time": 1798636187,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "Faculty",
+    "meaning": "The teaching and administrative staff of an educational institution."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US Stock Market live: Nasdaq, S&P 500 futures edge higher as chip stocks recover; Fed minutes in focus",
+  "summary": "US stock futures rose as chip stocks recovered while market participants awaited Federal Reserve minutes.",
+  "why": "Global market movements influence investor sentiment and equity flows in India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
+  "date": "2026-12-30",
+  "time": 1798636007,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Futures",
+    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
+   },
+   {
+    "term": "Fed",
+    "meaning": "The Federal Reserve, which is the central bank of the United States."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SGOU signs MoU with MG University Innovation Foundation for skill-based courses",
+  "summary": "SGOU signed an MoU with MG University Innovation Foundation to offer skill-based vocational training and startup support.",
+  "why": "Skill development partnerships foster employment opportunities and startup ecosystems.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/sgou-signs-mou-with-mg-university-innovation-foundation-for-skill-based-courses/article71872333.ece",
+  "date": "2026-12-30",
+  "time": 1798635730,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Incubation",
+    "meaning": "Services designed to support startup companies during the early stages of business development."
+   },
+   {
+    "term": "Vocational",
+    "meaning": "Relating to an occupation or employment."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "T.N. govt. fixes ₹10,000 limit on personal cash carried by government staff; register mandatory for higher amounts",
+  "summary": "The Tamil Nadu government restricted the amount of personal cash government employees can carry without a mandatory register.",
+  "why": "State administrative guidelines regulate public servant expense transparency.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-fixes-10000-limit-on-personal-cash-carried-by-government-staff-register-mandatory-for-higher-amounts/article71872302.ece",
+  "date": "2026-12-30",
+  "time": 1798635729,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "RBL Bank shares to be in focus after Delhi tax authorities drop ₹164 crore GST demand; stock up 30% in 2026",
   "summary": "RBL Bank shares will be in focus after tax authorities dropped a large GST demand for the financial year.",
   "why": "Removing a large tax liability relieves financial pressure and is positive for the bank's stock.",
@@ -41,6 +370,23 @@
     "meaning": "A price level where a falling stock or index tends to find buying interest and stop dropping."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Earlier U.P. youth carried firearms; now they hold tablets: Adityanath",
+  "summary": "The Chief Minister noted that Uttar Pradesh has transitioned toward digital tools and manufacturing initiatives while expanding educational institutions.",
+  "why": "State-level industrial and educational developments influence regional economic growth.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/uttar-pradesh/earlier-up-youth-carried-firearms-now-they-hold-tablets-adityanath/article71872816.ece",
+  "date": "2026-12-30",
+  "time": 1798635439,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13038,320 +13384,6 @@
     "meaning": "The revenue loss oil companies face when they sell fuel below the cost price due to government pricing controls."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "Dhaka wants Hasina’s extradition but she wants to return on her own: Govt sources",
-  "summary": "Bangladesh is seeking the extradition of its former prime minister, who has returned to Delhi after being denied entry.",
-  "why": "Geopolitical developments and cross-border diplomatic relations can impact regional stability and national security.",
-  "category": "World News",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/dhaka-wants-hasinas-extradition-but-she-wants-to-return-on-her-own-govt-sources/article71865993.ece",
-  "date": "2026-12-28",
-  "time": 1798472167,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Extradition",
-    "meaning": "The formal process where one country asks another to send back a person accused of a crime."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Telangana Cyber Security Bureau alerts banks after recent cyberattacks, calls for stronger security",
-  "summary": "The Telangana Cyber Security Bureau met with bank representatives to discuss cybersecurity measures and faster fund recovery.",
-  "why": "Enhanced digital defense protocols are critical for preventing financial fraud and maintaining trust in banking systems.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/telangana-cyber-security-bureau-alerts-banks-after-recent-cyberattacks-calls-for-stronger-security/article71865474.ece",
-  "date": "2026-12-28",
-  "time": 1798471999,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Cybersecurity",
-    "meaning": "The practice of protecting systems and data from digital attacks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "No official document from Kerala on excess ethanol in petrol: Oil Ministry",
-  "summary": "The Oil Ministry stated that Kerala has not provided official documents regarding excess ethanol content in petrol samples.",
-  "why": "Fuel quality standards and blending mandates can influence costs and operations for oil marketing companies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/no-official-document-from-kerala-on-excess-ethanol-in-petrol-oil-ministry/article71865929.ece",
-  "date": "2026-12-28",
-  "time": 1798471533,
-  "weight": 1,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "‘Absolutely unwarranted’: IIFL’s Nirmal Jain slams tax notice",
-  "summary": "IIFL Finance criticized a tax notice alleging that cash repayments from borrowers were divided to bypass cash transaction limits.",
-  "why": "Tax disputes involving major financial firms can affect investor confidence and create contingent liabilities.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/absolutely-unwarranted-iifl-nirmal-jain-slams-tax-notice-11798466269397.html",
-  "date": "2026-12-28",
-  "time": 1798471156,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Provision",
-    "meaning": "An amount set aside by a company in its financial statements to cover a probable future expense or loss."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bengaluru Business Corridor: Tenders for 78% of project invited; land acquisition remains a hurdle",
-  "summary": "Tenders were invited for a large portion of a major infrastructure corridor despite land acquisition challenges.",
-  "why": "Delays in infrastructure corridors can escalate project costs and stall regional economic growth.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-business-corridor-tenders-for-78-of-project-invited-land-acquisition-remains-a-hurdle/article71865139.ece",
-  "date": "2026-12-28",
-  "time": 1798470732,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "land acquisition",
-    "meaning": "The process by which the government acquires private land for public infrastructure development."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SpiceJet crisis: FIA seeks Centre’s intervention to safeguard Indian carriers",
-  "summary": "An aviation industry body has requested government intervention to protect local airlines facing severe financial difficulties.",
-  "why": "It highlights systemic financial stress in the aviation sector, which impacts lenders and economic connectivity.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/companies/spicejet-crisis-fia-seeks-centres-intervention-to-safeguard-indian-carriers/article71865795.ece",
-  "date": "2026-12-28",
-  "time": 1798470692,
-  "weight": 2,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "financial distress",
-    "meaning": "A condition where a company struggles to meet its financial obligations and debts."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Nikhil Kamath raises ‘fake’ product concerns on Amazon, says consumers may prefer buying directly from brands",
-  "summary": "An investor highlighted fake product concerns on a major e-commerce platform and noted rising consumer preference for direct-to-consumer brands.",
-  "why": "Shifting consumer preferences toward direct brands can impact the market share and valuation of traditional retail giants.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/nikhil-kamath-raises-fake-product-concerns-on-amazon-says-consumers-may-prefer-buying-directly-from-brands-11798468925276.html",
-  "date": "2026-12-28",
-  "time": 1798470582,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "generic brands",
-    "meaning": "Products sold without a widely recognized brand name, typically competing on price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rajya Sabha member calls for a national policy to revive dying rivers",
-  "summary": "A parliament member requested a national policy to revive dying rivers.",
-  "why": "Environmental policies concerning water resources have long-term implications for agriculture and industry.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/rajya-sabha-member-calls-for-a-national-policy-to-revive-dying-rivers/article71865744.ece",
-  "date": "2026-12-28",
-  "time": 1798470568,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "BJP MP Manjunath writes to Lok Sabha speaker seeking early clearance for Mekedatu",
-  "summary": "A member of parliament urged the speaker for early clearance of a contentious water project.",
-  "why": "Clearance for inter-state water projects affects regional irrigation and municipal water supply economics.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/bjp-mp-manjunath-writes-to-lok-sabha-speaker-seeking-early-clearance-for-mekedatu/article71865712.ece",
-  "date": "2026-12-28",
-  "time": 1798470377,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
-  "summary": "A cyber-attack on a prominent public bank raised questions regarding the adequacy of banking cybersecurity implementations.",
-  "why": "Security breaches in commercial banks pose systemic risks to financial stability and customer trust.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
-  "date": "2026-12-28",
-  "time": 1798470123,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "cyber-attack",
-    "meaning": "An unauthorized attempt to access, disrupt, or damage a computer system or network."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
-  "summary": "The proliferation of private commercial satellite networks highlights vulnerabilities regarding dependence on privately controlled space infrastructure.",
-  "why": "Geopolitical and commercial reliance on private space infrastructure impacts national security and strategic telecommunications.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
-  "date": "2026-12-28",
-  "time": 1798470016,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "sovereign capabilities",
-    "meaning": "A nation's independent ability to produce and maintain vital technologies without foreign reliance."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran’s term and IPO hang in the balance",
-  "summary": "The holding trusts were given a deadline to resolve internal disputes amid upcoming leadership and public offering events.",
-  "why": "Uncertainty at a major conglomerate holding company can affect investor sentiment and upcoming capital market plans.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html",
-  "date": "2026-12-28",
-  "time": 1798469715,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "IPO",
-   "company": "Tata Sons",
-   "detail": ""
-  },
-  "terms": [
-   {
-    "term": "holding company",
-    "meaning": "A company that owns other companies' outstanding stock but typically does not produce goods itself."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Centre introduces Motor Vehicles (Amendment) Bill, 2026",
-  "summary": "The central government introduced a new bill to streamline and tighten vehicle permits and licensing rules.",
-  "why": "Regulatory changes in vehicle compliance can affect transport operating costs and the auto industry.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/news/centre-introduces-motor-vehicles-amendment-bill-2026/article71865764.ece",
-  "date": "2026-12-28",
-  "time": 1798469631,
-  "weight": 2,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "permits",
-    "meaning": "Official documents granting authorization to engage in a specific commercial activity like transport."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rupee fell the most in six months on slower FII inflow",
-  "summary": "The domestic currency recorded its largest drop in six months due to reduced foreign institutional investments and tighter liquidity.",
-  "why": "Depreciation in the currency impacts import costs, inflation, and foreign investment flows.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/rupee-fell-the-most-in-six-months-on-slower-fii-inflow/article71865755.ece",
-  "date": "2026-12-28",
-  "time": 1798469587,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "liquidity",
-    "meaning": "The availability of liquid assets or cash in a market or economy."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "CPI (ML) Mass Line condemns US military action against Cuba",
-  "summary": "A political party faction condemned foreign military action against a sovereign country.",
-  "why": "International military conflicts can influence global commodity prices and geopolitical stability.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/cpi-ml-mass-line-condemns-us-military-action-against-cuba/article71865433.ece",
-  "date": "2026-12-28",
-  "time": 1798469539,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
