@@ -1,5 +1,249 @@
 [
  {
+  "headline": "Yes Bank shares: How fundraise plan and SMFG stake hike are impacting the stock and what’s next for investors? Decoded",
+  "summary": "Yes Bank shares dropped prior to a board meeting called to evaluate raising capital through shares or other eligible securities.",
+  "why": "Capital raising can dilute existing shareholders while strengthening the bank's financial position.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/yes-bank-shares-how-fundraise-plan-and-smfg-stake-hike-are-impacting-the-stock-and-what-s-next-for-investors-decoded-11798622475657.html",
+  "date": "2026-12-30",
+  "time": 1798622766,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Fund raise",
+   "company": "Yes Bank",
+   "detail": "Capital raise consideration discussed at board meeting"
+  },
+  "terms": [
+   {
+    "term": "Capital raise",
+    "meaning": "The process of obtaining new funds from investors by issuing equity or debt."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ukraine miners trapped by blackout, rescue efforts underway",
+  "summary": "Miners in Ukraine became trapped following total power outages in Kharkiv and surrounding areas caused by attacks on nearby infrastructure.",
+  "why": "Disruptions to energy infrastructure impact industrial production and regional economic activity.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/ukraine-miners-trapped-by-blackout-rescue-efforts-underway/article71872049.ece",
+  "date": "2026-12-30",
+  "time": 1798622737,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Infrastructure",
+    "meaning": "The basic physical and organizational structures needed for the operation of a society or enterprise."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Textile PLI application deadline extended to February 28",
+  "summary": "The application deadline for the textile production-linked incentive scheme has been pushed back to February 28.",
+  "why": "Extension of policy deadlines affects corporate investment decisions in targeted manufacturing sectors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/textile-pli-application-deadline-extended-to-february-28/article71872099.ece",
+  "date": "2026-12-30",
+  "time": 1798622670,
+  "weight": 1,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Production-linked incentive",
+    "meaning": "A government scheme that offers financial rewards to companies for increasing domestic manufacturing output."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gujarat Fluorochemicals shares jump 7%, eye biggest single-day gain in 8 months: What triggered the surge?",
+  "summary": "Gujarat Fluorochemicals shares reached record highs and saw a sharp increase in a single trading session with high trading volumes.",
+  "why": "Unusual volume surges signal strong investor interest and potential price momentum in specific equities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/gujarat-fluorochemicals-shares-jump-7-eye-biggest-single-day-gain-in-8-months-what-triggered-the-surge-11798620312399.html",
+  "date": "2026-12-30",
+  "time": 1798622541,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Trading volume",
+    "meaning": "The total number of shares or contracts traded during a specified time period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Four UTs to have separate Election Commission for local body polls",
+  "summary": "New regulations provide for a single Election Commissioner to be appointed by the President across four Union Territories for local body polls.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/four-uts-to-have-separate-election-commission-for-local-body-polls/article71871712.ece",
+  "date": "2026-12-30",
+  "time": 1798622380,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold could rally 20% or tumble 15% in 2027: World Gold Council",
+  "summary": "The World Gold Council stated that interest rates, currency movements, geopolitical tensions, and central bank buying will drive gold prices in the coming year.",
+  "why": "Global commodity forecasts influence investment flows into safe-haven assets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/gold/gold-could-rally-20-or-tumble-15-in-2027-world-gold-council/article71871867.ece",
+  "date": "2026-12-30",
+  "time": 1798622252,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Geopolitical tensions",
+    "meaning": "Political friction and disputes between countries that can create uncertainty in global markets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ration distribution across Keralam hit by network glitch; services resume by noon",
+  "summary": "A network failure temporarily disrupted operations at ration shops across Kerala on the day a special rice distribution scheme was set to begin.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/ration-distribution-across-keralam-hit-by-network-glitch-services-resume-by-noon/article71871972.ece",
+  "date": "2026-12-30",
+  "time": 1798622160,
+  "weight": 1,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Treasury Bills: Full Auction Result",
+  "summary": "The central bank published the auction results for treasury bills of 91-day, 182-day, and 364-day maturities, showing notified amounts, bids received, and yields.",
+  "why": "Treasury bill auctions reflect short-term interest rates and government borrowing costs in the economy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287",
+  "date": "2026-12-30",
+  "time": 1798622100,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Treasury Bills",
+    "meaning": "Short-term debt instruments issued by the government to manage its short-term cash flow needs."
+   },
+   {
+    "term": "Yield",
+    "meaning": "The earnings generated on an investment over a certain period of time, expressed as a percentage."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Silver outlook for 2027: Why do analysts expect volatility?",
+  "summary": "Analysts expect volatility in silver prices due to central bank policy decisions, industrial demand, and supply dynamics.",
+  "why": "Precious metals volatility affects industrial manufacturing costs and investor hedging strategies.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/gold/silver-outlook-for-2027-why-do-analysts-expect-volatility/article71871896.ece",
+  "date": "2026-12-30",
+  "time": 1798622050,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Volatility",
+    "meaning": "The degree of variation of a trading price series over time, measuring market risk."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Contingency plans prepared for 263 districts across 15 states for El Nino-related drought risk, says Agriculture Minister",
+  "summary": "The agriculture ministry prepared contingency plans for hundreds of districts across multiple states to address potential drought risks related to El Nino.",
+  "why": "Drought risks and agricultural planning directly affect crop yields, food inflation, and rural incomes.",
+  "category": "India",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/agriculture/contingency-plans-prepared-for-263-districts-across-15-states-for-el-nino-related-drought-risk-says-agriculture-minister/articleshow/137164667.cms",
+  "date": "2026-12-30",
+  "time": 1798621275,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "El Nino",
+    "meaning": "A climate pattern that can cause unusual weather changes, often bringing droughts to agricultural regions in India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Softer oil, US yields buoy India bonds ahead of New Year",
+  "summary": "Indian government bond prices rose as declining crude oil prices and lower US Treasury yields improved market sentiment.",
+  "why": "Lower bond yields indicate cheaper borrowing costs for the government and broader financial markets.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/softer-oil-us-yields-buoy-india-bonds-ahead-of-new-year/articleshow/137164621.cms",
+  "date": "2026-12-30",
+  "time": 1798621208,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Benchmark yield",
+    "meaning": "The standard interest rate of a government security used to price other bonds and loans."
+   },
+   {
+    "term": "Basis points",
+    "meaning": "A unit of measure for interest rates, where one basis point equals 0.01 percent."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "YSRCP warns Andhra government against reviving bauxite mining in Agency areas",
   "summary": "The YSRCP warned the Andhra Pradesh government against reviving bauxite mining in Agency areas, stating it will harm tribal populations.",
   "why": "It highlights regional policy debates surrounding resource extraction and tribal welfare.",
@@ -44,6 +288,28 @@
   "check_figures": false
  },
  {
+  "headline": "China issues $6 billion in special bonds for goods trade-in funds",
+  "summary": "China issued special bonds to fund consumer goods replacement programs, equipment upgrades, and public projects.",
+  "why": "Fiscal stimulus in major economies influences global commodity demand and international trade.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/china-issues-6-billion-in-special-bonds-for-goods-trade-in-funds/articleshow/137164410.cms",
+  "date": "2026-12-30",
+  "time": 1798620923,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Special bonds",
+    "meaning": "Government debt instruments issued to finance specific public projects or economic stimulus measures."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Gujarat, Uttar Pradesh, Maharashtra account for almost half of installations under PM Surya Ghar",
   "summary": "Gujarat, Uttar Pradesh, and Maharashtra accounted for nearly half of all installations, capacity, and benefiting households under the PM Surya Ghar scheme.",
   "why": "Shows the geographic concentration of adoption for a major national renewable energy initiative.",
@@ -78,6 +344,36 @@
    {
     "term": "CMD",
     "meaning": "Chairman and Managing Director of a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
+  "summary": "South Korea's antitrust regulator blocked Naver Financial's acquisition of crypto exchange operator Dunamu over competition concerns.",
+  "why": "Regulatory blocks on large technology acquisitions shape competitive landscapes in digital finance.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
+  "date": "2026-12-30",
+  "time": 1798620653,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Naver Financial",
+   "detail": "Announced at 15.1 trillion won ($11.34 billion)"
+  },
+  "terms": [
+   {
+    "term": "Antitrust regulator",
+    "meaning": "A government agency that enforces laws to prevent anti-competitive business practices and monopolies."
+   },
+   {
+    "term": "Stablecoin",
+    "meaning": "A type of cryptocurrency whose value is pegged to another asset, such as a fiat currency."
    }
   ],
   "check_figures": false
@@ -543,6 +839,28 @@
    {
     "term": "Issue price",
     "meaning": "The price at which shares are first offered to investors during an IPO."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tata Motors PV and TCS among 6 Tata group stocks that fell over 20% in 2026. How many do you own?",
+  "summary": "Several Tata group stocks experienced significant declines in 2026, contributing to a drop in the conglomerate's combined market capitalization.",
+  "why": "Declines in major index heavyweights affect broader stock market benchmarks and investor wealth.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-pv-and-tcs-among-6-tata-group-stocks-that-fell-over-20-in-2026-how-many-do-you-own/slideshow/137164791.cms",
+  "date": "2026-12-30",
+  "time": 1798617328,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Market capitalization",
+    "meaning": "The total dollar market value of a company's outstanding shares of stock."
    }
   ],
   "check_figures": false
@@ -13078,345 +13396,6 @@
    {
     "term": "Union Budget",
     "meaning": "The annual financial statement presented by the government detailing revenues and expenditures."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Govt says 18 airports under UDAN do not have scheduled flights now",
-  "summary": "The government stated that a number of airports under the UDAN scheme currently lack scheduled flights, and numerous routes have been discontinued after funding completion.",
-  "why": "It reflects on the operational challenges and long-term sustainability of regional connectivity initiatives.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/govt-says-18-airports-under-udan-do-not-have-scheduled-flights-now/article71864735.ece",
-  "date": "2026-12-28",
-  "time": 1798458629,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Viability Gap Funding",
-    "meaning": "Financial support given by the government to make infrastructure projects economically feasible."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "How YourNest is building an anti-hype deeptech portfolio around chips, energy and factories",
-  "summary": "YourNest is planning to allocate the majority of its fourth fund into chips, clean energy, advanced computing, and factory technology. The firm focuses on startups that may take years to begin generating revenue.",
-  "why": "It indicates where venture capital is placing long-term bets within emerging technology sectors in India.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/how-yournest-is-building-an-anti-hype-deeptech-portfolio-around-chips-energy-and-factories-11798447880315.html",
-  "date": "2026-12-28",
-  "time": 1798458470,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": {
-   "type": "Fund raise",
-   "company": "YourNest",
-   "detail": "₹1,500 crore fourth fund"
-  },
-  "terms": [
-   {
-    "term": "deeptech",
-    "meaning": "Startups founded on significant scientific advances or engineering innovation."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Finance ministry think tank bats for wholesale-stage alcohol tax collection",
-  "summary": "A finance ministry think tank has recommended that state governments collect all taxes on alcoholic beverages at the wholesale stage.",
-  "why": "This tax collection method can streamline state revenues and affect pricing structures for alcoholic beverages.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/nipfp-bats-for-wholesale-stage-alcohol-tax-collection-state-excise-duty-sales-tax-retail-distribution-11798441730943.html",
-  "date": "2026-12-28",
-  "time": 1798458469,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Excise Duty",
-    "meaning": "A tax levied on goods manufactured or produced within the country."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
-  "summary": "The central bank published annual statistical data covering liabilities, assets, and financial ratios for the Indian banking sector. This comprehensive dataset details bank performance, employee counts, and priority sector advances.",
-  "why": "It provides crucial baseline data for tracking the financial health and credit deployment of Indian banks.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
-  "date": "2026-12-28",
-  "time": 1798458300,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "non-performing assets",
-    "meaning": "Loans or advances that are in default or in arrears because the borrower has not made scheduled payments for a specified period."
-   },
-   {
-    "term": "contingent liabilities",
-    "meaning": "Potential obligations that may arise depending on the outcome of a future uncertain event."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Kirloskar family dispute: Brothers move to oust Sanjay as KBL managing director",
-  "summary": "A family dispute within the Kirloskar group escalated as family members moved to block the reappointment and remuneration of Sanjay Kirloskar as managing director of Kirloskar Brothers. Their combined shareholding is sufficient to potentially defeat the resolution.",
-  "why": "Management disputes and promoter friction can introduce corporate governance concerns and impact stock volatility.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/kirloskar-brothers-sanjay-kirloskar-md-reappointment-atul-rahul-kil-vote-11798453715270.html",
-  "date": "2026-12-28",
-  "time": 1798457866,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "resolution",
-    "meaning": "A formal motion voted on by shareholders at a corporate meeting."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Japan's SMFG plans to raise stake in Yes Bank; open offer, fresh equity issue likely: Report. Shares up 18% in December",
-  "summary": "Sumitomo Mitsui Financial Group is reportedly considering increasing its stake in Yes Bank to a controlling majority. This potential move could turn the Indian private lender into a subsidiary of the Japanese group.",
-  "why": "A major foreign financial institution taking a controlling stake in a domestic bank marks a significant shift in ownership and capital injection.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/japans-smfg-plans-to-raise-stake-in-yes-bank-open-offer-fresh-equity-issue-likely-report-shares-up-18-in-december-11798452941983.html",
-  "date": "2026-12-28",
-  "time": 1798457409,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "Yes Bank",
-   "detail": "Raising stake from about 25% to 60-62%"
-  },
-  "terms": [
-   {
-    "term": "subsidiary",
-    "meaning": "A company controlled by a parent company that owns a majority of its voting stock."
-   },
-   {
-    "term": "open offer",
-    "meaning": "A public invitation by an acquirer to shareholders to buy shares at a specified price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Report on Trend and Progress of Banking in India 2025-26",
-  "summary": "The Reserve Bank of India released its report detailing the performance of commercial banks, co-operative banks, and non-banking financial institutions. The data shows strong capital buffers and a multi-decadal low in gross non-performing assets.",
-  "why": "It offers a comprehensive health check on the Indian banking sector's asset quality and profitability.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
-  "date": "2026-12-28",
-  "time": 1798457400,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "capital to risk-weighted assets ratio",
-    "meaning": "A measure of a bank's capital expressed as a percentage of its risk-weighted credit exposures."
-   },
-   {
-    "term": "return on assets",
-    "meaning": "An indicator showing how profitable a company is relative to its total assets."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "The deeper data points behind PhonePe's first profit",
-  "summary": "PhonePe reported its first half-year profit, driven by a 25% rise in revenue and increased contribution from its lending business. Expense growth for staffing, infrastructure, and promotions simultaneously slowed down or declined.",
-  "why": "Reaching profitability demonstrates the financial viability and scaling success of major fintech platforms in India.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/the-deeper-data-points-behind-phonepes-first-profit-11798455411558.html",
-  "date": "2026-12-28",
-  "time": 1798457002,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": {
-   "type": "Results",
-   "company": "PhonePe",
-   "detail": "Revenue rose 25%"
-  },
-  "terms": [
-   {
-    "term": "treasury income",
-    "meaning": "Earnings generated from managing an organization's cash and financial assets."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "GRSE vs Mazagon Dock vs Adani Ports vs Shipping Corporation of India: Best shipping and maritime defence stocks to buy?",
-  "summary": "Market analysts are evaluating shipping and maritime defence stocks like GRSE, Mazagon Dock, Adani Ports, and Shipping Corporation of India amidst growing investor interest on Dalal Street.",
-  "why": "Sectoral buzz drives retail and institutional capital inflows into niche segments like defence and shipping equities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/grse-vs-mazagon-dock-vs-adani-ports-vs-shipping-corporation-of-india-best-shipping-and-maritime-defence-stocks-to-buy-11798453349543.html",
-  "date": "2026-12-28",
-  "time": 1798456910,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Dalal Street",
-    "meaning": "A metonym for the financial district of Mumbai where the major Indian stock exchanges are located."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Fine Organic Industries among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
-  "summary": "Four stocks in the BSE 500 index reached new 52-week highs following strong recent monthly gains. Fine Organic Industries, Engineers India, and Honasa Consumer were among the companies hitting these peaks.",
-  "why": "It highlights market momentum and investor demand for specific mid-to-large-cap equities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/fine-organic-industries-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/137108343.cms",
-  "date": "2026-12-28",
-  "time": 1798456847,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "52-week high",
-    "meaning": "The highest price at which a stock has traded during the past year."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Nellore Corporation wins National Water Award for best urban local body in South Zone",
-  "summary": "The Nellore Corporation received a national award recognizing it as the top urban local body in the southern region. Andhra Pradesh secured a higher number of these accolades compared to the previous year.",
-  "why": "It highlights local governance standards and public administration efficiency.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/nellore-corporation-wins-national-water-award-for-best-urban-local-body-in-south-zone/article71864804.ece",
-  "date": "2026-12-28",
-  "time": 1798456716,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Over 50 farmers ‘seek euthanasia’ in Maharashtra, cite drought and mounting debt",
-  "summary": "Numerous agriculturalists in Maharashtra requested euthanasia due to severe drought conditions and high debt levels. They blamed delayed crop insurance payouts and water shortages for worsening their financial crisis.",
-  "why": "It highlights systemic rural distress and the critical need for timely financial relief and risk management in agriculture.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/maharashtra/over-50-farmers-seek-euthanasia-in-maharashtra-cite-drought-and-mounting-debt/article71864841.ece",
-  "date": "2026-12-28",
-  "time": 1798456631,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Crop insurance",
-    "meaning": "A policy purchased by agricultural producers to protect against the loss of crops due to natural disasters."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tenneco Clean Air India share price jumps 14%: What's driving the surge? Check growth triggers and key levels to watch",
-  "summary": "Tenneco Clean Air India shares rose significantly following strong sales growth and new business pipelines. Market experts noted positive technical indicators alongside concerns regarding shrinking profit margins.",
-  "why": "It demonstrates how revenue expansion and growth strategies can heavily influence short-term stock performance.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/tenneco-clean-air-india-share-price-jumps-14-whats-driving-the-surge-check-growth-triggers-and-key-levels-to-watch-11798455731472.html",
-  "date": "2026-12-28",
-  "time": 1798456454,
-  "weight": 2,
-  "sector": "Auto",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "Tenneco Clean Air India",
-   "detail": "Share price surged over 14%, with price targets mentioned between ₹540 and ₹580."
-  },
-  "terms": [
-   {
-    "term": "Technical breakout",
-    "meaning": "A stock price moving above a defined resistance level, often signaling further upward price movement."
-   },
-   {
-    "term": "Margin",
-    "meaning": "The difference between the cost of making a product and the price it sells for, expressed as a percentage."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Stock markets rebound on value buying; Sensex climbs 340 points, Nifty ends near 25,400",
-  "summary": "Domestic equity benchmarks recovered from intraday lows as investors engaged in bargain hunting. The Sensex and Nifty both registered solid gains by the end of the trading session.",
-  "why": "Market rebounds driven by value buying show that investors step in to acquire quality stocks after sharp corrections.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/markets/stock-markets-rebound-on-value-buying-sensex-climbs-340-points-nifty-ends-near-25400/article71864812.ece",
-  "date": "2026-12-28",
-  "time": 1798456415,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Value buying",
-    "meaning": "Purchasing assets that appear to be trading for less than their intrinsic or fair worth."
-   },
-   {
-    "term": "Benchmark",
-    "meaning": "A standard index used as a reference to measure the performance of the overall stock market."
    }
   ],
   "check_figures": false
