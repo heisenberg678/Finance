@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-30T15:41:10+05:30",
+ "updated": "2026-12-30T15:51:06+05:30",
  "items": {
   "SENSEX": {
-   "value": 82181.98,
-   "asof": 1798624561,
+   "value": 81360.09,
+   "asof": 1798625157,
    "source": "Yahoo Finance",
-   "change": -337.12,
-   "pct": -0.4085,
+   "change": -1159.01,
+   "pct": -1.4045,
    "label": "SENSEX",
    "prefix": "",
    "decimals": 0
   },
   "NIFTY": {
    "value": 25078.65,
-   "asof": 1798625463,
+   "asof": 1798625483,
    "source": "Yahoo Finance",
    "change": -312.05,
    "pct": -1.229,
@@ -23,7 +23,7 @@
   },
   "BANKNIFTY": {
    "value": 62653.45,
-   "asof": 1798625463,
+   "asof": 1798625483,
    "source": "Yahoo Finance",
    "change": -738.35,
    "pct": -1.1647,
@@ -33,7 +33,7 @@
   },
   "NIFTYIT": {
    "value": 31749.55,
-   "asof": 1798625465,
+   "asof": 1798625484,
    "source": "Yahoo Finance",
    "change": -122.05,
    "pct": -0.3829,
@@ -52,21 +52,21 @@
    "decimals": 2
   },
   "CRUDE": {
-   "value": 85.17,
-   "asof": 1798624864,
+   "value": 85.38,
+   "asof": 1798625402,
    "source": "Yahoo Finance",
-   "change": -2.01,
-   "pct": -2.3056,
+   "change": -1.8,
+   "pct": -2.0647,
    "label": "BRENT CRUDE",
    "prefix": "$",
    "decimals": 2
   },
   "BTC": {
-   "value": 48640.79,
-   "asof": 1798625454,
+   "value": 48620.7,
+   "asof": 1798626060,
    "source": "Yahoo Finance",
-   "change": 607.067,
-   "pct": 1.2638,
+   "change": 586.977,
+   "pct": 1.222,
    "label": "BITCOIN",
    "prefix": "$",
    "decimals": 0
