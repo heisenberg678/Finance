@@ -1,5 +1,22 @@
 [
  {
+  "headline": "Tejashwi Yadav accuses Samrat Choudhary govt of abolishing women reservation in Bihar",
+  "summary": "A political leader criticized a state government cabinet decision allowing vacant posts under women's reservation to be filled by male candidates if eligible women are not found.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/bihar/tejashwi-yadav-accuses-samrat-choudhary-govt-of-abolishing-women-reservation-in-bihar/article71873313.ece",
+  "date": "2026-12-31",
+  "time": 1798665330,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
   "summary": "Gold prices fell slightly because the Federal Reserve indicated that it might raise interest rates further in future years.",
   "why": "Expectations of higher interest rates make gold less attractive to investors, impacting commodity markets.",
@@ -49,6 +66,23 @@
     "meaning": "The decisions made by a central bank regarding the cost of borrowing money."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cuban government seeks to intimidate opposition figures in wake of U.S. strike",
+  "summary": "Following a U.S. strike, the Cuban government faced public protests and simultaneously tried to silence opposition figures and independent journalists.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/cuban-government-seeks-to-intimidate-opposition-figures-in-wake-of-us-strike/article71874140.ece",
+  "date": "2026-12-31",
+  "time": 1798660353,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13310,58 +13344,6 @@
   "sector": "None",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "NSE F&O stocks list: Tata Motors, Meesho, Ola among 7 stocks to enter futures and options segment from Jan 27 - List",
-  "summary": "The NSE is adding multiple companies to its futures and options segment while removing another.",
-  "why": "Inclusion in the derivatives segment often impacts trading volumes and liquidity of a stock.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/nse-f-o-stocks-list-tata-motors-meesho-ola-electric-among-7-stocks-to-enter-futures-and-options-segment-from-jan-11798514742366.html",
-  "date": "2026-12-29",
-  "time": 1798516464,
-  "weight": 2,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "derivatives",
-    "meaning": "Financial contracts whose value depends on an underlying asset like a stock or index."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Union Bank of India eyes $1 billion infrastructure bond sale, bankers say",
-  "summary": "Union Bank of India is planning to raise funds through infrastructure bonds following previous successful issuances.",
-  "why": "Large bond issuances by public sector banks affect banking liquidity and long-term project financing.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms",
-  "date": "2026-12-29",
-  "time": 1798516261,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Fund raise",
-   "company": "Union Bank of India",
-   "detail": "100 billion rupees next month through infrastructure bonds."
-  },
-  "terms": [
-   {
-    "term": "infrastructure bonds",
-    "meaning": "Long-term debt instruments issued to finance large infrastructure projects."
-   },
-   {
-    "term": "coupon",
-    "meaning": "The annual interest rate paid by a bond issuer to the bondholder."
-   }
-  ],
   "check_figures": false
  }
 ]
