@@ -1,5 +1,109 @@
 [
  {
+  "headline": "Trent share price: Tata group stock jumps 3%; trades above all key moving averages, signals fresh breakout, says analyst",
+  "summary": "The stock price of Trent increased by three percent and broke out of its previous trading range.",
+  "why": "It signals potential upward momentum for a major retail stock, which investors closely monitor for trading opportunities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/trent-share-price-tata-group-stock-jumps-3-trades-above-all-key-moving-averages-signals-fresh-breakout-says-analyst-11798607911909.html",
+  "date": "2026-12-30",
+  "time": 1798610286,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "moving average",
+    "meaning": "A financial indicator that calculates the average price of a security over a specific number of past periods to smooth out price data."
+   },
+   {
+    "term": "breakout",
+    "meaning": "A situation where a stock price moves above a resistance level or outside a consolidation range, often indicating a continuation of the trend."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cupid shares: Multibagger stock hits 20% lower circuit despite Sensex, Nifty rally | What should investors do?",
+  "summary": "Shares of Cupid hit the lower circuit limit after entering the derivatives segment.",
+  "why": "A sharp drop in a widely held stock can impact investor portfolios and trigger risk management limits.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-multibagger-stock-hits-20-lower-circuit-despite-sensex-nifty-rally-what-should-investors-do-11798608580009.html",
+  "date": "2026-12-30",
+  "time": 1798610211,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "lower circuit",
+    "meaning": "The lowest price a stock or index is allowed to trade at during a single trading session, set by the exchange to prevent excessive declines."
+   },
+   {
+    "term": "F&O",
+    "meaning": "Futures and Options, which are financial derivatives that derive their value from an underlying asset."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Expiring IPO Lockups Trigger 40% Drops for Three HK Stocks",
+  "summary": "Three technology companies listed in Hong Kong experienced steep stock price drops as initial investor lockup periods expired.",
+  "why": "It demonstrates how the release of restricted shares can create heavy selling pressure and impact technology valuations in global markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/expiring-ipo-lockups-trigger-40-drops-for-three-hk-stocks-11798609783919.html",
+  "date": "2026-12-30",
+  "time": 1798609783,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "lockup period",
+    "meaning": "A contractual restriction preventing insiders or early investors from selling their shares for a specified period after an IPO."
+   },
+   {
+    "term": "IPO",
+    "meaning": "Initial Public Offering, the process by which a private company offers its shares to the public for the first time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tata Trusts dispute: Charity Commissioner asks SRTT to expand board to six, drop two perpetual members",
+  "summary": "The Charity Commissioner directed SRTT to expand its board and remove two perpetual trustees following a dispute.",
+  "why": "Changes in governance at major philanthropic trusts can have significant ramifications for the corporate groups and entities they control.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/tata-trusts-dispute-charity-commissioner-asks-srtt-to-expand-board-to-six-drop-two-perpetual-members/article71871403.ece",
+  "date": "2026-12-30",
+  "time": 1798609696,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "trustee",
+    "meaning": "A person or organization that holds and manages property or assets for the benefit of a third party."
+   },
+   {
+    "term": "board",
+    "meaning": "A group of individuals elected to oversee the management and governance of an organization."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Tanker at Saudi refinery hit by projectile: maritime agency",
   "summary": "A maritime agency reported that a projectile struck a tanker at a Saudi Arabian refinery. Houthi rebels claimed responsibility for multiple attacks targeting Saudi energy facilities and an airport.",
   "why": "Attacks on oil facilities in the Middle East can disrupt global crude supplies and push up oil prices.",
@@ -139,6 +243,32 @@
    {
     "term": "Viaduct",
     "meaning": "A long bridge-like structure carrying a road or railway across a valley or other low ground."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Want to ride the 2027 market rally? Axis Direct names 9 stocks with up to 54% upside",
+  "summary": "Brokerage firm Axis Direct recommends nine stocks across various sectors for a potential market rally in 2027.",
+  "why": "Analyst stock picks can influence retail investor sentiment and capital allocation in the specified sectors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/want-to-ride-the-2027-market-rally-axis-direct-names-9-stocks-with-up-to-54-upside/slideshow/137159876.cms",
+  "date": "2026-12-30",
+  "time": 1798607426,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "upside",
+    "meaning": "The expected increase in the price of a security or market index from its current level."
+   },
+   {
+    "term": "benchmark",
+    "meaning": "A standard against which the performance of securities or markets can be measured, such as an index like Nifty or Sensex."
    }
   ],
   "check_figures": false
@@ -13324,128 +13454,6 @@
    {
     "term": "Managing Director",
     "meaning": "A board member responsible for the daily operations and management of a company."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bank of India shares fall 10% in 10 days after 3rd cyber attack disclosure this month; should you buy, sell or hold?",
-  "summary": "A public sector bank saw its stock drop following multiple digital security incidents. The lender temporarily halted online money transfers and beneficiary additions.",
-  "why": "Technology disruptions and security breaches erode investor confidence and impact bank stock prices.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/bank-of-india-share-price-fall-10-in-10-days-after-3rd-cyber-attack-disclosure-this-month-should-you-buy-sell-or-hold-11798440075203.html",
-  "date": "2026-12-28",
-  "time": 1798441836,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "PSU lender",
-    "meaning": "A bank owned majorly by the government."
-   },
-   {
-    "term": "Cyber attack",
-    "meaning": "An unauthorized attempt to access or damage computer systems and digital networks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Multibagger stock Sterlite Technologies shares jumps 4%, rallies 469% in 2026 —Can the rally continue? What's next?",
-  "summary": "Sterlite Technologies shares rose significantly after securing large international orders for optical connectivity. The win builds on positive financial results and rising demand for digital infrastructure.",
-  "why": "Large international orders can boost revenues and market confidence for tech hardware companies.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-sterlite-technologies-shares-jumps-4-rallies-469-in-2026-can-the-rally-continue-whats-next-11798438872548.html",
-  "date": "2026-12-28",
-  "time": 1798441160,
-  "weight": 2,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "Multibagger",
-    "meaning": "A stock whose price multiplies manifold over a period, delivering massive returns to investors."
-   },
-   {
-    "term": "Hyperscale",
-    "meaning": "Large-scale computing and data infrastructure used by major technology providers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Vizianagaram to spend ₹200 crore on irrigation works under Jala Dhara-Jala Harathi",
-  "summary": "A local administration announced a substantial financial outlay for water infrastructure projects. Work including clearing encroachments is scheduled to finish by a specified spring date.",
-  "why": "Local infrastructure spending boosts regional economic activity and agricultural productivity.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/vizianagaram-to-spend-200-crore-on-irrigation-works-under-jala-dhara-jala-harathi/article71863803.ece",
-  "date": "2026-12-28",
-  "time": 1798441153,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Desilted",
-    "meaning": "The process of removing silt and sediment from the bottom of a water body to increase its capacity."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cyient DLM share price falls for 2nd day, hits 20% lower circuit; why is defence company's stock falling today?",
-  "summary": "Cyient DLM's share price dropped sharply after the aerospace and defence manufacturer lowered its revenue projections for the fiscal year.",
-  "why": "Downward revisions in company guidance often trigger sharp sell-offs as investors adjust future earnings expectations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-share-price-falls-for-2nd-day-hits-20-lower-circuit-why-is-defence-companys-stock-falling-today-11798439501421.html",
-  "date": "2026-12-28",
-  "time": 1798441053,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Lower circuit",
-    "meaning": "The lowest limit a stock's price is allowed to fall to in a single trading session as per exchange rules."
-   },
-   {
-    "term": "Revenue guidance",
-    "meaning": "An official forecast provided by a company regarding its expected sales or revenue for future periods."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Small-cap stock rises 9% today despite Sensex, Nifty 50 fall | Should you add in your portfolio? Experts' views",
-  "summary": "A small-cap company's stock advanced notably despite a broader market decline, opening higher on the National Stock Exchange.",
-  "why": "Tracking individual stock movements helps investors understand market sentiment across different market capitalizations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-greenply-industries-rises-9-today-despite-sensex-nifty-50-fall-should-you-add-in-your-portfolio-11798438522074.html",
-  "date": "2026-12-28",
-  "time": 1798440922,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Small-cap",
-    "meaning": "Companies with a relatively small market capitalization, typically characterized by higher growth potential and volatility."
    }
   ],
   "check_figures": false
