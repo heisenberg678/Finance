@@ -1,5 +1,75 @@
 [
  {
+  "headline": "US markets today: Why Nvidia, AMD, Broadcom and other AI-chip stocks fell amid broader tech pullback? Explained",
+  "summary": "Share prices of major artificial intelligence chip makers fell during a general drop in technology stocks.",
+  "why": "It shows shifting investor sentiment in major global technology shares.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-nvidia-amd-broadcom-and-other-ai-chip-stocks-fell-amid-broader-tech-pullback-explained-11798598424845.html",
+  "date": "2026-12-30",
+  "time": 1798600382,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "tech pullback",
+    "meaning": "A temporary decline or downward movement in the prices of technology stocks after a period of gains."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IPO market outlook 2027: Domestic investors to drive India's next fundraising boom, says Equirus Capital MD Ajay Garg",
+  "summary": "An advisory firm executive predicts that local investors will power the upcoming wave of public share offerings in India.",
+  "why": "It indicates strong domestic capital availability for companies entering the stock market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/ipo-market-outlook-2027-domestic-investors-to-drive-indias-next-fundraising-boom-says-equirus-capital-md-ajay-garg-11798599123832.html",
+  "date": "2026-12-30",
+  "time": 1798599834,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "IPO",
+   "company": "Equirus Capital",
+   "detail": "141 companies raised ₹1.97 lakh crore"
+  },
+  "terms": [
+   {
+    "term": "fundraising boom",
+    "meaning": "A period when companies raise large amounts of capital from the public or investors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Government eyes bigger disinvestment deals in 2027",
+  "summary": "The government is planning new public sector stake sales and strategic share divestments, led by the proposed sale of IDBI Bank.",
+  "why": "It affects government revenues and the supply of public sector shares in the market.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/disinvestment-a-policy-framework-born-under-vajpayee-govt-gains-momentum-under-modi-centre-eyes-bigger-deals-in-2027-11796402842242.html",
+  "date": "2026-12-30",
+  "time": 1798599600,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "disinvestment",
+    "meaning": "The process by which a government sells its stake in public sector companies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
   "summary": "Several companies have been added to the National Stock Exchange futures and options segment.",
   "why": "It expands the derivative trading options available to investors for these specific stocks.",
@@ -3314,6 +3384,28 @@
   "sector": "Banking & Finance",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Rethinking the MBA: the growing case for specialised wealth management education",
+  "summary": "Experts argue that business schools need to offer more specialized courses in wealth management to meet rising investor demand.",
+  "why": "It highlights the growing need for professional guidance as more people start investing.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/education/rethinking-the-mba-the-growing-case-for-specialised-wealth-management-education/article71868884.ece",
+  "date": "2026-12-29",
+  "time": 1798550661,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "wealth management",
+    "meaning": "An advisory service that combines financial and investment advice, accounting, and retirement planning."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -13319,118 +13411,6 @@
    {
     "term": "resistance",
     "meaning": "A price level where a rising asset's price tends to face selling pressure and stop climbing."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SK Hynix announces production of eight-layer HBM4E chips, pushes against growing competition from Samsung, Micron",
-  "summary": "SK Hynix started mass production of new memory chips to compete in the expanding artificial intelligence market.",
-  "why": "Developments in semiconductor manufacturing influence global technology supply chains and competitive positioning.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/sk-hynix-announces-production-of-eight-layer-hbm4e-chips-pushes-against-growing-competition-from-samsung-micron-11798428382293.html",
-  "date": "2026-12-28",
-  "time": 1798430543,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "mass production",
-    "meaning": "The manufacturing of large quantities of standardized products quickly."
-   },
-   {
-    "term": "AI memory market",
-    "meaning": "The sector providing specialized semiconductor chips used to store data for artificial intelligence applications."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Russian LNG tankers rushe to make it to EU before looming ban",
-  "summary": "Two ships carrying liquefied natural gas from Russia are rushing to deliver their cargo to Europe before new European Union restrictions begin on January 1.",
-  "why": "It shows how shifting trade rules and sanctions continue to alter global energy supply routes.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/commodities/russian-lng-tankers-rushe-to-make-it-to-eu-before-looming-ban/article71863848.ece",
-  "date": "2026-12-28",
-  "time": 1798429880,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "LNG",
-    "meaning": "Liquefied natural gas, which is gas cooled to a liquid state so it can be easily shipped across the ocean."
-   },
-   {
-    "term": "FDI",
-    "meaning": "Foreign direct investment, when a company or investor from one country buys a stake in a business located in another country."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders",
-  "summary": "Sumitomo Mitsui Banking Corporation intends to increase its ownership in Yes Bank from 24.99 percent to a majority stake of 51 percent.",
-  "why": "A major foreign bank taking majority control of an Indian lender highlights growing international confidence in India's banking sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-banks-are-eyeing-indian-lenders-11798427881498.html",
-  "date": "2026-12-28",
-  "time": 1798429091,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "Yes Bank",
-   "detail": "Over 1.3 trillion yen, expected announcement on December 30"
-  },
-  "terms": [
-   {
-    "term": "Open offer",
-    "meaning": "An offer made by an acquiring company to buy shares directly from existing minority shareholders."
-   },
-   {
-    "term": "Subsidiary",
-    "meaning": "A company that is controlled by another larger company which owns more than half of its shares."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IRCTC dividend 2026: Board to meet today to announce cash reward for shareholders; record date this week",
-  "summary": "The board of IRCTC is meeting to decide on an interim cash payout for shareholders, with a tentative record date set for early January.",
-  "why": "Dividend announcements directly affect the returns realized by stock investors holding the company's shares.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-board-to-meet-today-to-announce-cash-reward-for-shareholders-record-date-this-week-11798427169302.html",
-  "date": "2026-12-28",
-  "time": 1798428960,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": {
-   "type": "Dividend",
-   "company": "IRCTC",
-   "detail": "Record date January 1"
-  },
-  "terms": [
-   {
-    "term": "Interim dividend",
-    "meaning": "A reward payout distributed to shareholders by a company before its financial year has ended."
-   },
-   {
-    "term": "Record date",
-    "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a declared dividend."
    }
   ],
   "check_figures": false
