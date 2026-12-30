@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T15:31:44+05:30",
+ "updated": "2026-12-30T15:32:18+05:30",
  "items": {
   "SENSEX": {
    "value": 82181.98,
-   "asof": 1798623995,
+   "asof": 1798624029,
    "source": "Yahoo Finance",
    "change": -337.12,
    "pct": -0.4085,
@@ -13,7 +13,7 @@
   },
   "NIFTY": {
    "value": 25148.0,
-   "asof": 1798624897,
+   "asof": 1798624931,
    "source": "Yahoo Finance",
    "change": -242.7,
    "pct": -0.9559,
@@ -23,7 +23,7 @@
   },
   "BANKNIFTY": {
    "value": 62719.95,
-   "asof": 1798624898,
+   "asof": 1798624926,
    "source": "Yahoo Finance",
    "change": -671.85,
    "pct": -1.0598,
@@ -33,7 +33,7 @@
   },
   "NIFTYIT": {
    "value": 31977.65,
-   "asof": 1798624899,
+   "asof": 1798624932,
    "source": "Yahoo Finance",
    "change": 106.05,
    "pct": 0.3327,
@@ -42,31 +42,31 @@
    "decimals": 2
   },
   "USDINR": {
-   "value": 93.675,
-   "asof": 1798624863,
+   "value": 93.68,
+   "asof": 1798624926,
    "source": "Yahoo Finance",
-   "change": 0.108,
-   "pct": 0.1154,
+   "change": 0.113,
+   "pct": 0.1208,
    "label": "USD / INR",
    "prefix": "₹",
    "decimals": 2
   },
   "CRUDE": {
-   "value": 85.5,
-   "asof": 1798624285,
+   "value": 85.51,
+   "asof": 1798624323,
    "source": "Yahoo Finance",
-   "change": -1.68,
-   "pct": -1.927,
+   "change": -1.67,
+   "pct": -1.9156,
    "label": "BRENT CRUDE",
    "prefix": "$",
    "decimals": 2
   },
   "BTC": {
-   "value": 48610.41,
-   "asof": 1798624897,
+   "value": 48601.8,
+   "asof": 1798624930,
    "source": "Yahoo Finance",
-   "change": 576.687,
-   "pct": 1.2006,
+   "change": 568.077,
+   "pct": 1.1827,
    "label": "BITCOIN",
    "prefix": "$",
    "decimals": 0

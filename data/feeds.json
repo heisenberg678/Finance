@@ -1,5 +1,212 @@
 [
  {
+  "headline": "SEBI's new advertisement code for online bond platforms explained - What it means for retail investors; key takeaways",
+  "summary": "SEBI has announced that online bond platforms must include mandatory risk warnings in their advertisements starting April 8, 2027.",
+  "why": "It helps retail investors understand fixed-income risks better before investing.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/bonds/sebi-issues-new-advertisement-code-for-online-bond-platforms-explained-what-it-means-for-retail-investors-key-takeaways-11798620717252.html",
+  "date": "2026-12-30",
+  "time": 1798624453,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Yield",
+    "meaning": "The earnings generated from an investment, typically expressed as a percentage of the invested amount."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India proposes 1% sustainable aviation fuel blending by 2027, rising to 20% by 2040",
+  "summary": "India has proposed a mandatory sustainable aviation fuel blending target starting at 1 percent in 2027 and increasing to 20 percent by 2040.",
+  "why": "It aligns the aviation sector with national net-zero emission goals.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/india-proposes-1-sustainable-aviation-fuel-blending-by-2027-rising-to-20-by-2040/article71872205.ece",
+  "date": "2026-12-30",
+  "time": 1798624447,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Blending",
+    "meaning": "The practice of mixing biofuels or alternative fuels with conventional petroleum-based fuels."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Labour shortage hits MSMEs in Tiruppur and Coimbatore",
+  "summary": "Micro, small, and medium enterprises located in Tiruppur and Coimbatore are facing a shortage of workers.",
+  "why": "Labor shortages can reduce production and impact small business revenues.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Coimbatore/labour-shortage-hits-msmes-in-tiruppur-and-coimbatore/article71871764.ece",
+  "date": "2026-12-30",
+  "time": 1798624417,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Cyberattacks on banks: How to ensure safety while banking online?",
+  "summary": "Recent cyber attacks on banks have increased concerns regarding the security of digital banking transactions.",
+  "why": "It emphasizes the rising threat of cybercrime to financial institutions and digital payments.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/bank-fraud-cyber-attacks-how-to-be-safe-online/article71871986.ece",
+  "date": "2026-12-30",
+  "time": 1798624370,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "SEBI tightens rules on employees’ property transactions",
+  "summary": "SEBI has updated its employee conduct regulations to introduce stricter approval and reporting requirements for property transactions.",
+  "why": "It strengthens internal governance and prevents conflicts of interest for regulatory staff.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sebi-tightens-rules-on-employees-property-transactions/article71872021.ece",
+  "date": "2026-12-30",
+  "time": 1798624053,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian stocks set for muted start to New Year as earnings take focus",
+  "summary": "Indian stock markets are expected to begin the new year cautiously as corporate earnings remain the primary focus.",
+  "why": "It sets investor expectations for upcoming market movements based on company results.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/indian-stocks-set-for-muted-start-to-new-year-as-earnings-take-focus/article71871851.ece",
+  "date": "2026-12-30",
+  "time": 1798623950,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Muted start",
+    "meaning": "A slow or flat beginning to trading activity without major price movements."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Curbs on borewell drilling relaxed in ₹6,000-crore rural development scheme in Karnataka",
+  "summary": "Karnataka has relaxed borewell drilling restrictions within a rural development scheme worth 6,000 crore rupees to address drought conditions.",
+  "why": "It directs public capital into critical rural water supply infrastructure during dry spells.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/borewell-drilling-permitted-under-6000-crore-rural-development-scheme-in-karnataka/article71872110.ece",
+  "date": "2026-12-30",
+  "time": 1798623797,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "How IIT Madras is turning atomic defects in diamonds into quantum technology opportunities",
+  "summary": "Researchers at IIT Madras are studying atomic defects in diamonds to develop specialized materials for quantum technology.",
+  "why": "It represents early-stage scientific research that could eventually influence high-tech manufacturing.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/gold/how-iit-madras-is-turning-atomic-defects-in-diamonds-into-quantum-technology-opportunities/article71872064.ece",
+  "date": "2026-12-30",
+  "time": 1798623495,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "44% down in a year! Small-cap IT stock skyrockets 17% amid huge trading volume | Do you own? Check stock returns",
+  "summary": "A small-cap IT stock surged 17 percent during Wednesday's trading session despite having fallen 44 percent over the past year.",
+  "why": "It highlights high volatility in smaller technology stocks during market rallies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/smallcap-it-stock-genesys-international-skyrockets-17-amid-huge-trading-volume-do-you-own-check-stock-returns-11798620982740.html",
+  "date": "2026-12-30",
+  "time": 1798623213,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Small-cap",
+    "meaning": "Companies with a relatively small total market capitalization compared to larger firms."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India opens path to Tata listing vote by easing curbs on trusts",
+  "summary": "The Maharashtra Charity Commissioner has allowed the Sir Ratan Tata Trust to appoint three new trustees by January 15, easing curbs on Tata listings.",
+  "why": "It clears governance hurdles for major trusts holding controlling stakes in the Tata group.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/india-opens-path-to-tata-listing-vote-by-easing-curbs-on-trusts/article71871929.ece",
+  "date": "2026-12-30",
+  "time": 1798623200,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Brent softens, but OMCs are not out of the woods",
+  "summary": "Lower crude oil prices could improve earnings for oil marketing companies, though various risks continue to threaten their outlook.",
+  "why": "Crude prices directly impact the profit margins and stock valuations of fuel retailers.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/mark-to-market/crude-oil-price-outlook-india-omc-earnings-11798617061444.html",
+  "date": "2026-12-30",
+  "time": 1798623132,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Yes Bank shares: How fundraise plan and SMFG stake hike are impacting the stock and what’s next for investors? Decoded",
   "summary": "Yes Bank shares dropped prior to a board meeting called to evaluate raising capital through shares or other eligible securities.",
   "why": "Capital raising can dilute existing shareholders while strengthening the bank's financial position.",
@@ -13156,246 +13363,6 @@
    {
     "term": "Rate hike",
     "meaning": "An increase in the benchmark interest rate by a central bank."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Nifty 50 prediction for tomorrow, Tuesday, December 29: Can Nifty reclaim 25,500 on F&O expiry? Check expert view",
-  "summary": "The Nifty 50 benchmark index rebounded to close above 25,300, driven by buying activity in banking, IT, and realty sectors.",
-  "why": "Tracking index movement and technical support levels helps traders navigate derivative contract expiries.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-tuesday-december-29-can-nifty-50-reclaim-25500-on-f-and-o-expiry-check-expert-view-11798458342568.html",
-  "date": "2026-12-28",
-  "time": 1798460728,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Benchmark index",
-    "meaning": "A standard portfolio of securities used to measure the performance of a stock market."
-   },
-   {
-    "term": "F&O expiry",
-    "meaning": "The date on which futures and options derivative contracts expire and must be settled."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Railway employees to observe nationwide protest week from January 4",
-  "summary": "Railway employees will hold a nationwide protest week to demand the restoration of the Old Pension Scheme and an end to outsourcing.",
-  "why": "Public sector employee protests can highlight ongoing labor policy disputes affecting large national workforces.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/railway-employees-to-observe-nationwide-protest-week-from-january-4/article71864801.ece",
-  "date": "2026-12-28",
-  "time": 1798460703,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Outsourcing",
-    "meaning": "Hiring external parties to perform services or create goods instead of internal employees."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Auction of Government of India Dated Securities",
-  "summary": "The central bank announced a government security auction to raise a total notified amount of ₹36,000 crore through two different dated securities.",
-  "why": "Government bond auctions influence domestic interest rates and yield curves, which are vital for overall market liquidity.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
-  "date": "2026-12-28",
-  "time": 1798460400,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Dated securities",
-    "meaning": "Long-term financial instruments issued by the government that promise to pay a fixed rate of interest."
-   },
-   {
-    "term": "Non-competitive bids",
-    "meaning": "Bids where an investor agrees to accept the yield determined at the auction without specifying a price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Conversion/Switch of State Government Securities",
-  "summary": "The Reserve Bank of India announced a conversion or switch of state government securities.",
-  "why": "It helps state governments manage their debt profile and impacts liquidity in the bond market.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
-  "date": "2026-12-28",
-  "time": 1798459800,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "State Government Securities",
-    "meaning": "Bonds issued by state governments to borrow money from the market."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "U.S.-Cuba tensions escalate: Timeline of key events from 1950s revolution to 2026 strikes",
-  "summary": "Tensions between the United States and Cuba have escalated, viewed through a timeline of key events from the 1950s revolution to recent strikes.",
-  "why": "Geopolitical tensions can impact global trade, diplomatic relations, and regional stability.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/us-cuba-relations-timeline-from-1950s-revolution-to-2026-strikes/article71864685.ece",
-  "date": "2026-12-28",
-  "time": 1798459639,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
-  "summary": "The Reserve Bank of India has imposed a monetary penalty on a district co-operative bank in Uttar Pradesh for non-compliance with statutory provisions and directions.",
-  "why": "It highlights regulatory enforcement and the importance of compliance for cooperative banking institutions.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269",
-  "date": "2026-12-28",
-  "time": 1798459500,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Monetary Penalty",
-    "meaning": "A financial fine imposed by a regulatory authority for violating rules or laws."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Reserve Bank of India imposes monetary penalty on Udhamsinghnagar District Cooperative Bank Ltd., Rudrapur, Uttarakhand",
-  "summary": "The central bank penalized a cooperative bank in Uttarakhand for failing to comply with Know Your Customer directions.",
-  "why": "It reinforces the strict regulatory focus on anti-money laundering and customer verification protocols.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64268",
-  "date": "2026-12-28",
-  "time": 1798459500,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Know Your Customer",
-    "meaning": "Mandatory process for financial institutions to verify the identity of their clients."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Reserve Bank of India imposes monetary penalty on Wardha District Central Co-operative Bank Ltd., Maharashtra",
-  "summary": "The Reserve Bank of India penalized a cooperative bank in Maharashtra due to non-compliance with KYC regulations.",
-  "why": "Strict penalties signal zero tolerance for lapses in basic banking compliance standards.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64267",
-  "date": "2026-12-28",
-  "time": 1798459500,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Reserve Bank of India imposes monetary penalty on UP Money Limited",
-  "summary": "A monetary penalty was levied by the central bank on UP Money Limited for contravening the RBI Act and failing to comply with balance sheet and supervisory return guidelines.",
-  "why": "It shows that regulatory reporting obligations apply strictly to non-bank financial companies as well.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64266",
-  "date": "2026-12-28",
-  "time": 1798459500,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Supervisory Returns",
-    "meaning": "Periodic reports submitted by financial entities to regulators to assess their financial health."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "RBI imposes monetary penalty on Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka",
-  "summary": "The Reserve Bank of India fined a Karnataka-based cooperative bank for failing to submit its accounts, balance sheet, and auditor's report within the prescribed timeframe.",
-  "why": "Timely financial disclosures are critical for maintaining transparency and regulatory oversight in the banking sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265",
-  "date": "2026-12-28",
-  "time": 1798459500,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Auditor's Report",
-    "meaning": "A formal opinion by an independent auditor on the financial statements of a company."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IEEMA seeks ₹25,000-crore national mission for electrical equipment sector in Union Budget",
-  "summary": "An industry association has asked the government in its pre-budget submission to create a dedicated national mission for the electrical equipment sector with a financial outlay.",
-  "why": "It could lead to increased government support and policy thrust for domestic electrical equipment manufacturers.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/ieema-seeks-25000-crore-national-mission-for-electrical-equipment-sector-in-union-budget/article71864911.ece",
-  "date": "2026-12-28",
-  "time": 1798459270,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Union Budget",
-    "meaning": "The annual financial statement presented by the government detailing revenues and expenditures."
    }
   ],
   "check_figures": false
