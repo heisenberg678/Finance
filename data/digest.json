@@ -1,22 +1,22 @@
 {
  "date": "2026-12-31",
- "time": 1798657371,
+ "time": 1798668699,
  "themes": [
   {
-   "title": "Aluminum Market Shift",
-   "text": "Aluminum prices dropped to an 18-month low as expected supply increases are projected to end previous shortages. This market movement is significant for commodities trading and industrial costs."
+   "title": "Global Markets and Commodities React to US Economic Signals",
+   "text": "Gold prices dipped and wavered as the Federal Reserve signaled potential interest rate hikes and traders awaited meeting notes. International shares stayed down, oil dropped due to higher US inventories, and corn and soybean futures decreased as the dollar strengthened."
   },
   {
-   "title": "Corporate Financial Support",
-   "text": "Anglo American has set up a $100 million financial fund to support people impacted by toxic spills in Chile. This corporate action addresses liabilities and community impacts resulting from the environmental incident."
+   "title": "Government Financial Aid and State Support in India",
+   "text": "The central government approved drought assistance for Karnataka while deducting a disaster response fund amount. Meanwhile, the Uttarakhand government distributed funds to over five lakh women under a self-reliance scheme, and Tamil Nadu announced cash and gift hampers for Pongal."
   },
   {
-   "title": "Tech Security and Privacy Actions",
-   "text": "Anthropic removed a hidden tracking feature from its desktop application following negative user reactions. Additionally, sources stated that the company experienced failed cyberattack attempts around the same period as a Google AI security breach."
+   "title": "Metals and Corporate Actions",
+   "text": "Aluminum prices dropped to an 18-month low as the market shifted from shortage to surplus. Additionally, Anglo American established a financial fund to support people affected by toxic spills in Chile."
   },
   {
-   "title": "Government Commission Formation",
-   "text": "The central government has constituted a new Delimitation Commission headed by a former Supreme Court judge. This administrative body includes the Chief Election Commissioner as an ex-officio member."
+   "title": "Technology Sector and Cybersecurity Updates",
+   "text": "Anthropic removed a hidden tracking feature from its desktop application following negative user reactions. Sources also reported that the company experienced failed cyberattack attempts around the same time as a Google AI security breach."
   }
  ]
 }

@@ -1,5 +1,27 @@
 [
  {
+  "headline": "Over 5.2 Lakh women receive ₹10,000 each, under Uttarakhand self-reliance scheme",
+  "summary": "The Uttarakhand government distributed ten thousand rupees each to over five lakh women under a self-reliance program.",
+  "why": "Direct benefit transfers like this affect regional economic activity and government welfare spending.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/uttarakhand/over-52-lakh-women-receive-10000-each-under-uttarakhand-self-reliance-scheme/article71873928.ece",
+  "date": "2026-12-31",
+  "time": 1798668529,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "self-help groups",
+    "meaning": "Small financial cooperatives formed by local people to help each other save money and get loans."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Tejashwi Yadav accuses Samrat Choudhary govt of abolishing women reservation in Bihar",
   "summary": "A political leader criticized a state government cabinet decision allowing vacant posts under women's reservation to be filled by male candidates if eligible women are not found.",
   "why": "",
@@ -13325,23 +13347,6 @@
   "time": 1798516909,
   "weight": 2,
   "sector": "Metals & Mining",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
-  "summary": "Malaysia's Prime Minister dropped his deputy and offered a new role following political coalition tensions.",
-  "why": "",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role/article71867380.ece",
-  "date": "2026-12-29",
-  "time": 1798516748,
-  "weight": 1,
-  "sector": "None",
   "action": null,
   "terms": [],
   "check_figures": false
