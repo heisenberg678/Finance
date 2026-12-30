@@ -1,5 +1,225 @@
 [
  {
+  "headline": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
+  "summary": "Ashok Leyland has finished combining its subsidiary Hinduja Leyland Finance into NDL Ventures Limited. As a result, the subsidiary has been dissolved without formal winding up.",
+  "why": "Corporate restructuring events like mergers impact company structure and shareholder value.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html",
+  "date": "2026-12-30",
+  "time": 1798613295,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Ashok Leyland",
+   "detail": ""
+  },
+  "terms": [
+   {
+    "term": "amalgamation",
+    "meaning": "The combining of two or more companies into a single new entity."
+   },
+   {
+    "term": "dissolved",
+    "meaning": "The official closure or termination of a company's legal existence."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Last stock split of 2026! This small-cap multibagger stock hits 5% lower circuit on record date | Check ratio, returns",
+  "summary": "A small-cap stock hit its lower circuit on its stock split record date after opening higher on the BSE.",
+  "why": "Stock splits alter share prices and liquidity, directly affecting retail investor trading.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-split-alert-small-cap-multibagger-stock-hypersoft-technologies-hits-5-lower-circuit-today-check-record-date-11798610453282.html",
+  "date": "2026-12-30",
+  "time": 1798613214,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "lower circuit",
+    "meaning": "A limit set by stock exchanges on how much a stock's price can fall in a single day."
+   },
+   {
+    "term": "multibagger",
+    "meaning": "A stock that generates multiple times its initial investment."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sun TV Network share price surges 7%; stock still down 15% in a month | Can bulls regain control? What lies ahead?",
+  "summary": "Sun TV Network shares increased over seven percent during a trading session amid a broader small-cap recovery despite recent quarterly revenue declines.",
+  "why": "Share price fluctuations reflect investor sentiment and market expectations for media companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/sun-tv-network-share-price-surges-7-stock-still-down-15-in-a-month-can-bulls-regain-control-what-lies-ahead-11798610462505.html",
+  "date": "2026-12-30",
+  "time": 1798612872,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "resistance",
+    "meaning": "A price level where a stock faces selling pressure that stops it from rising further."
+   },
+   {
+    "term": "support",
+    "meaning": "A price level where a stock tends to find buyer interest, preventing further decline."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "What awaits India’s aviation sector in 2027? New norms, airline launches give hope amid headwinds",
+  "summary": "India's aviation sector faces new regulations and airline launches amidst passenger traffic that remained lower than the previous year.",
+  "why": "Changes in passenger traffic and regulations affect the financial performance of aviation companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/what-awaits-indias-aviation-sector-in-2027-new-norms-airline-launches-give-hope-amid-headwinds/article71871435.ece",
+  "date": "2026-12-30",
+  "time": 1798612734,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "headwinds",
+    "meaning": "Situations that make progress or growth more difficult."
+   },
+   {
+    "term": "domestic passenger traffic",
+    "meaning": "The total number of people traveling on flights within the country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IPOs must fund business growth, not merely pare debt: SEBI chief",
+  "summary": "The SEBI chief stated that initial public offerings should be used to fund business growth rather than just paying off debt. He also called for better governance and financial reporting.",
+  "why": "Regulatory guidance on IPOs shapes how companies raise funds and protects investor interests.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/ipos-must-fund-business-growth-not-merely-pare-debt-sebi-chief/article71871284.ece",
+  "date": "2026-12-30",
+  "time": 1798612671,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "governance",
+    "meaning": "The system of rules and practices by which a company is directed and controlled."
+   },
+   {
+    "term": "capital markets",
+    "meaning": "Financial markets where buyers and sellers trade debt and equity securities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Avenue Supermarts share price rebounds 2% after 20% fall in 6 months: Is Radhakishan Damani's DMart set for comeback?",
+  "summary": "Avenue Supermarts shares recovered slightly after a sharp six-month fall, though analysts advise waiting for a sustained breakout above certain levels.",
+  "why": "Retail stock movements signal consumer spending trends and investor appetite for retail chains.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/avenue-supermarts-share-price-rebounds-2-after-20-fall-in-6-months-is-radhakishan-damanis-dmart-set-for-comeback-11798610466587.html",
+  "date": "2026-12-30",
+  "time": 1798612545,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "moving averages",
+    "meaning": "An indicator used to analyze price trends by smoothing out short-term price fluctuations."
+   },
+   {
+    "term": "breakout",
+    "meaning": "When a stock price moves above a resistance level with increased volume."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "At least 1.12 crore names added to U.P. voter list during claims and objections period: CEO",
+  "summary": "Millions of names were added to the Uttar Pradesh voter list during the revision period.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/uttar-pradesh/at-least-112-crore-names-added-to-up-voter-list-during-claims-and-objections-period-ceo/article71871612.ece",
+  "date": "2026-12-30",
+  "time": 1798612322,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold prices crash over 36% from Jan 2026 record high: Can rates bounce back in 2027? Forecast by expert",
+  "summary": "Gold prices fell significantly from their record high due to rising interest rates, while traders watch for clues regarding future monetary policy.",
+  "why": "Global gold price movements influence domestic commodity markets and safe-haven investment flows.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/commodities/gold-prices-crash-over-36-from-jan-2026-record-high-can-rates-bounce-back-in-2027-forecast-by-expert-11798608474255.html",
+  "date": "2026-12-30",
+  "time": 1798611910,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "interest rates",
+    "meaning": "The amount charged by lenders for borrowing money."
+   },
+   {
+    "term": "Federal Reserve",
+    "meaning": "The central bank of the United States that sets monetary policy."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "U.S. envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
+  "summary": "A U.S. envoy stated that no date has been set for future Syria-Israel talks while pushing for constructive dialogue following territorial changes.",
+  "why": "Geopolitical developments in the Middle East can impact global crude oil prices and international trade.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-envoy-says-theres-no-date-yet-for-next-syria-israel-talks-as-he-pushes-for-constructive-dialogue/article71871531.ece",
+  "date": "2026-12-30",
+  "time": 1798611490,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Trent share price: Tata group stock jumps 3%; trades above all key moving averages, signals fresh breakout, says analyst",
   "summary": "The stock price of Trent increased by three percent and broke out of its previous trading range.",
   "why": "It signals potential upward momentum for a major retail stock, which investors closely monitor for trading opportunities.",
@@ -13246,214 +13466,6 @@
    {
     "term": "Net worth",
     "meaning": "The total value of all assets minus liabilities owned by an individual or company."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Why this newly listed stock fell over 6% after hitting 52-week high today amid weak market | Do you own?",
-  "summary": "A newly listed stock fell over six percent after reaching its fifty-two week high amid a weak market. The stock opened higher on the NSE before dropping to an intraday low.",
-  "why": "Sharp pullbacks in newly listed stocks reflect sudden shifts in investor sentiment during weak market conditions.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/newly-listed-stock-appl-containers-fell-over-6-after-hitting-52-week-high-today-amid-weak-market-do-you-own-11798441991066.html",
-  "date": "2026-12-28",
-  "time": 1798444906,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "52-week high",
-    "meaning": "The highest price at which a stock has traded during the past year."
-   },
-   {
-    "term": "Intraday low",
-    "meaning": "The lowest price a security reaches during a single trading day."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Natural rubber sector faces production challenges despite price gains in 2026",
-  "summary": "The domestic natural rubber sector faced production hurdles during the year despite rising prices. These challenges came from climate uncertainties, high input costs, and structural issues.",
-  "why": "Supply constraints and high production costs can impact profitability for rubber-dependent industries.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/natural-rubber-sector-faces-production-challenges-despite-price-gains-in-2026/article71864131.ece",
-  "date": "2026-12-28",
-  "time": 1798444672,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Input costs",
-    "meaning": "The expenses incurred by businesses to create goods or services, such as raw materials and labor."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "From Eternal, Titan to SBI: Which Nifty stock delivered the highest returns for Indian stock market investors in 2026?",
-  "summary": "Despite a tough start, certain Indian stocks generated positive returns as oil prices fell and foreign funds returned, though overall the main index remained negative due to late-year declines.",
-  "why": "It shows how macroeconomic factors and foreign investments influence overall market returns.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/from-eternal-titan-to-sbi-which-nifty-stock-delivered-the-highest-returns-for-indian-stock-market-investors-in-2026-11798442233205.html",
-  "date": "2026-12-28",
-  "time": 1798444157,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Equities",
-    "meaning": "Shares or ownership interests in companies traded on a stock exchange."
-   },
-   {
-    "term": "Constituents",
-    "meaning": "The individual companies that make up a stock market index."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Equitas Small Finance Bank secures $80 million from IFC, private financers",
-  "summary": "A small finance bank has raised a total of eighty million dollars from an international finance corporation and private lenders, alongside an equivalent amount in local currency.",
-  "why": "External capital infusions strengthen the lending capacity and financial position of small finance banks.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/money-and-banking/equitas-small-finance-bank-secures-80-million-from-ifc-private-financers/article71864360.ece",
-  "date": "2026-12-28",
-  "time": 1798443782,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Fund raise",
-   "company": "Equitas Small Finance Bank",
-   "detail": "Raised $80 million plus INR equivalent to $30 million"
-  },
-  "terms": [
-   {
-    "term": "Private financing",
-    "meaning": "Capital raised directly from private investors or institutions rather than through public markets."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "U.S. hit military targets in Cuba, says Trump",
-  "summary": "The U.S. president reported that military strikes successfully destroyed a foreign naval and military facility, removing offensive weapons.",
-  "why": "Geopolitical conflicts and military actions can heavily impact global markets, oil prices, and investor sentiment.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece",
-  "date": "2026-12-28",
-  "time": 1798443627,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
-  "summary": "The Upper House of Parliament approved a spending bill while the Finance Minister defended a previous tax reduction for businesses. The administration asked for extra funds to cover expenses like agricultural subsidies.",
-  "why": "Government spending and subsidies directly impact the fiscal deficit and economic policy.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece",
-  "date": "2026-12-28",
-  "time": 1798442899,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Appropriation Bill",
-    "meaning": "A legislative motion that allows the government to withdraw funds from the Consolidated Fund of India for expenses."
-   },
-   {
-    "term": "Subsidy",
-    "meaning": "Financial support given by the government to help reduce the cost of essential goods like fertilizers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gold price prediction 2027: MCX rate 8% down in 2026! ₹1 lakh or ₹1.50 lakh? Where will it go next year? Explained",
-  "summary": "Domestic gold futures dropped in value over the course of the year. Reports highlighted the price decline compared to the previous year-end close.",
-  "why": "Gold price trends affect domestic inflation expectations and retail investment demand.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-mcx-rate-8-down-in-2026-rs-1-lakh-or-rs-1-50-lakh-where-will-it-go-next-year-explained-11798435730941.html",
-  "date": "2026-12-28",
-  "time": 1798442705,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "MCX",
-    "meaning": "Multi Commodity Exchange where commodities like gold are traded in India."
-   },
-   {
-    "term": "Futures",
-    "meaning": "Contracts to buy or sell an asset at a predetermined price on a future date."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
-  "summary": "A regional government dismissed foreign reports regarding a foreign leader's comments on a potential military conflict. The territory is claimed by a neighboring global power.",
-  "why": "Geopolitical tensions between major global powers affect international trade and market sentiment.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/article71864302.ece",
-  "date": "2026-12-28",
-  "time": 1798442388,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "SpiceJet to prioritise salary payments, MD Ajay Singh says ‘willing to leave if necessary’: Report",
-  "summary": "The head of an airline told staff that paying employee wages and keeping the brand alive are his primary focuses. He also mentioned willingness to step down if needed.",
-  "why": "Internal leadership statements signal potential financial distress or turnaround efforts at listed firms.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/spicejet-to-prioritise-salary-payments-md-ajay-singh-says-willing-to-leave-if-necessary-report-11798441766873.html",
-  "date": "2026-12-28",
-  "time": 1798442035,
-  "weight": 2,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "Managing Director",
-    "meaning": "A board member responsible for the daily operations and management of a company."
    }
   ],
   "check_figures": false
