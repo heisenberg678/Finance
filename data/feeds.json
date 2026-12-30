@@ -1,5 +1,292 @@
 [
  {
+  "headline": "Shares of Sagar Defence, Supreet Chem, Krishna Buildspace end flat on listing day",
+  "summary": "Several companies finished their first day of trading flat or slightly lower than their issue prices. Some had initially shown positive gains during the trading session.",
+  "why": "It reflects investor sentiment and initial listing performance for newly public companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/shares-of-sagar-defence-supreet-chem-krishna-buildspace-end-flat-on-listing-day/article71873212.ece",
+  "date": "2026-12-30",
+  "time": 1798640791,
+  "weight": 2,
+  "sector": "None",
+  "action": {
+   "type": "IPO",
+   "company": "Sagar Defence",
+   "detail": "Issue price ₹98, closed at ₹97.11 on BSE."
+  },
+  "terms": [
+   {
+    "term": "Listing day",
+    "meaning": "The first day a company's shares are publicly traded on a stock exchange after an initial public offering."
+   },
+   {
+    "term": "Issue price",
+    "meaning": "The price at which shares are offered to investors during an initial public offering."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Russia, Ukraine swap 350 prisoners of war each in U.S.-brokered exchange: Moscow",
+  "summary": "Russia and Ukraine exchanged hundreds of prisoners of war in a major deal mediated by the United States. The large swap took place following talks in Abu Dhabi.",
+  "why": "It is a significant geopolitical development involving major nations currently in conflict.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/russia-ukraine-final-stage-prisoner-of-war-swap/article71873195.ece",
+  "date": "2026-12-30",
+  "time": 1798640711,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Prisoners of war",
+    "meaning": "Combatants captured by enemy forces during an armed conflict."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka Power Corporation Limited partners with JSW to establish 1,600 MW thermal power plant in Chhattisgarh’s Godhna",
+  "summary": "A state power corporation partnered with a private company to build a large thermal power plant in Chhattisgarh. The massive project involves multiple power generation units.",
+  "why": "Large infrastructure investments boost capital expenditure and impact sectoral growth.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-power-corporation-limited-partners-with-jsw-to-establish-1600-mw-thermal-power-plant-in-chhattisgarhs-godhna/article71873090.ece",
+  "date": "2026-12-30",
+  "time": 1798640702,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Thermal power plant",
+    "meaning": "A power station that generates electricity by burning fossil fuels to convert water into steam."
+   },
+   {
+    "term": "Supercritical technology",
+    "meaning": "Advanced power plant design that operates at very high pressures and temperatures to burn less coal and reduce emissions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Yaduveer seeks crash barriers on Bengaluru-Mysuru highway",
+  "summary": "A political representative urged a union minister to install crash barriers and expedite a highway ring road project. The request aims to improve infrastructure connectivity and safety.",
+  "why": "Infrastructure development projects directly impact regional economic growth and connectivity.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/yaduveer-seeks-crash-barriers-on-bengaluru-mysuru-highway/article71873165.ece",
+  "date": "2026-12-30",
+  "time": 1798640689,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Caste-wise data of officers appointed through lateral entry not maintained, government tells Lok Sabha",
+  "summary": "The government informed the Lok Sabha that caste-wise data for officers appointed through lateral entry is not maintained. The statement was given in response to queries about reservation categories among these entrants.",
+  "why": "It touches upon public policy and administrative appointments within government machinery.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/caste-wise-data-of-officers-appointed-through-lateral-entry-not-maintained-government-tells-lok-sabha/article71873117.ece",
+  "date": "2026-12-30",
+  "time": 1798640528,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Lateral entry",
+    "meaning": "The appointment of specialists and experts from the private sector into government civil services positions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Vedanta Aluminium, Vedanta, Tata Steel, SAIL, Jindal Steel: Best metal socks to buy for long term; check targets",
+  "summary": "A brokerage firm has recommended buying stocks of several major metal companies in India for the long term. These recommendations include prominent steel and aluminium producers.",
+  "why": "Analyst recommendations can influence investor decisions and sway sector stock prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vedanta-tata-steel-sail-jindal-steel-best-metal-socks-to-buy-for-long-term-check-targets-11798639797770.html",
+  "date": "2026-12-30",
+  "time": 1798640428,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Brokerage",
+    "meaning": "A financial firm that buys and sells securities on behalf of clients and provides investment research."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tejas Networks: Tata Group stock to be in focus after signing $77 million international 4G equipment deal",
+  "summary": "A Tata Group network company secured a large international deal to supply 4G equipment and services. The multi-year supply agreement will be executed over several financial years starting in the future.",
+  "why": "International order wins provide revenue visibility and impact corporate valuations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/tejas-networks-tata-group-stock-to-be-in-focus-after-signing-77-million-international-4g-equipment-deal-11798637443783.html",
+  "date": "2026-12-30",
+  "time": 1798640368,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Base station",
+    "meaning": "Fixed communication equipment that connects wireless devices to a cellular network."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Infra push, conservation and early summer preparedness in focus for Hyderabad water board",
+  "summary": "A municipal water board prioritized infrastructure enhancement, environmental conservation, and seasonal preparedness. These measures focus on improving urban resource management.",
+  "why": "Urban utility governance affects municipal service delivery and civic infrastructure costs.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/infra-push-conservation-and-early-summer-preparedness-in-focus-for-hyderabad-water-board/article71872834.ece",
+  "date": "2026-12-30",
+  "time": 1798640367,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "12 units of lower Sileru hydro electric project to become operational in phases in two years",
+  "summary": "Units of a hydroelectric project are scheduled to become operational in phases over two years. Meanwhile, the energy department reduced distribution losses and lowered power procurement costs.",
+  "why": "Lower power procurement costs improve the financial health of state utilities.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/12-units-of-lower-sileru-hydro-electric-project-to-become-operational-in-phases-in-two-years/article71873113.ece",
+  "date": "2026-12-30",
+  "time": 1798640354,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Distribution losses",
+    "meaning": "Electrical energy lost in the distribution network before it reaches end consumers, often due to technical issues or theft."
+   },
+   {
+    "term": "Power procurement",
+    "meaning": "The process by which electricity distribution companies buy power from generators to supply customers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Mysuru hotels opt out of New Year celebrations over excise fees",
+  "summary": "Hotel owners in a city decided not to participate in New Year celebrations due to heavy excise fees. They stated that these restrictions negatively impact local tourism and business operations.",
+  "why": "Hospitality sector revenues are sensitive to local taxation and regulatory restrictions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/mysuru-hotels-opt-out-of-new-year-celebrations-over-excise-fees/article71873012.ece",
+  "date": "2026-12-30",
+  "time": 1798639500,
+  "weight": 1,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Excise fees",
+    "meaning": "Taxes levied by the government on the manufacture, sale, or consumption of specific goods like alcohol."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Environmental Audit Committee assesses effluent units in Vellore, Ranipet, Tirupattur",
+  "summary": "An environmental audit committee inspected pollution control units in specific districts. The inspection followed the previous closure of numerous leather tanneries that caused river pollution.",
+  "why": "Environmental compliance impacts industrial operations and regulatory penalties for manufacturing sectors.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/environmental-audit-committee-assesses-effluent-units-in-vellore-ranipet-tirupattur/article71872908.ece",
+  "date": "2026-12-30",
+  "time": 1798639379,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Effluent",
+    "meaning": "Liquid waste or sewage discharged into a river or the sea from an industrial or manufacturing facility."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sikkim to launch integrated online permit system for tourists from January 1",
+  "summary": "A state government is launching an integrated online permit system for tourists to streamline approvals. Designated authorities will handle processing under this digital governance initiative.",
+  "why": "Digital platforms improve administrative efficiency and boost regional tourism management.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/sikkim/sikkim-to-launch-integrated-online-permit-system-for-tourists-from-january-1/article71873164.ece",
+  "date": "2026-12-30",
+  "time": 1798639342,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Andhra Pradesh govt. launches sale of toor dal at ₹100 per kg through fair-price shops",
+  "summary": "A state government initiated subsidized sales of essential food items and cooking oil through fair-price shops. The welfare scheme aims to cover millions of families across the state.",
+  "why": "Subsidized food distribution affects public expenditure and impacts inflation management for households.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-govt-launches-sale-of-toor-dal-at-100-per-kg-through-fair-price-shops/article71872157.ece",
+  "date": "2026-12-30",
+  "time": 1798639337,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Fair-price shops",
+    "meaning": "Government-regulated ration shops that distribute essential commodities at subsidized prices to the public."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Google, Microsoft and Meta turn away from Nvidia? How Jensen Huang's chip empire is losing its grip",
   "summary": "Major tech companies like Google, Microsoft, and Meta are reducing their reliance on Nvidia by developing their own artificial intelligence chips. This shift is starting to challenge Nvidia's strong market dominance in AI hardware.",
   "why": "Changes in chip demand can significantly impact the stock prices and market value of major technology giants.",
@@ -5989,6 +6276,32 @@
    {
     "term": "Yield",
     "meaning": "The earnings generated on an investment over a certain period of time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SEBI Order for Compliance - Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+  "summary": "SEBI issued a completion order for a recovery certificate against a private company regarding illiquid stock options. This marks the closing of a specific regulatory recovery case.",
+  "why": "It shows regulatory enforcement actions taken against entities misusing derivatives markets.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106549.html",
+  "date": "2026-12-30",
+  "time": 1798569000,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Recovery Certificate",
+    "meaning": "An official order issued to recover dues or penalties levied by a regulator from a defaulter."
+   },
+   {
+    "term": "Illiquid Stock Options",
+    "meaning": "Derivatives contracts that have very low trading volume and few buyers or sellers."
    }
   ],
   "check_figures": false
@@ -13093,301 +13406,6 @@
     "meaning": "The distortion in growth rates caused by comparing current figures to unusually high or low figures from the same period a year ago."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "CERT-In warns of Apple vulnerability for second time in a week",
-  "summary": "India's cyber agency issued a security warning regarding vulnerabilities in older Apple operating systems, advising users to update their devices.",
-  "why": "Cybersecurity alerts for major technology products impact consumer safety and software update adoption rates.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/sci-tech/technology/cert-in-warns-of-apple-vulnerability-for-second-time-in-a-week/article71865753.ece",
-  "date": "2026-12-28",
-  "time": 1798478038,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Vulnerability",
-    "meaning": "A weakness in software or hardware that can be exploited by cyber attackers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
-  "summary": "The death toll in the Israel-Hamas conflict reached 75,000 according to Gaza's Health Ministry, while Israeli officials commented on the humanitarian crisis.",
-  "why": "Geopolitical conflicts in key regions can affect global trade, supply chains, and commodity prices.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
-  "date": "2026-12-28",
-  "time": 1798477527,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "India’s chemical import-substitution push needs infrastructure first, says Epigral chief",
-  "summary": "The head of Epigral stated that India's push to replace chemical imports requires better infrastructure development first.",
-  "why": "Infrastructure bottlenecks directly impact manufacturing costs and the success of domestic industrial policies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/indias-chemical-import-substitution-push-needs-infrastructure-first-says-epigral-chief/article71865680.ece",
-  "date": "2026-12-28",
-  "time": 1798477469,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Import-substitution",
-    "meaning": "An economic policy of replacing foreign imports with domestic production."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "As critics blame Collegium, a judge’s opinion flagged executive ‘control’ over appointments",
-  "summary": "A Supreme Court judge highlighted that the executive branch holds significant control over judicial appointments rather than judges themselves.",
-  "why": "Governance and institutional frameworks form the foundation of country risk assessments and economic stability.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/as-critics-blame-collegium-a-judges-opinion-flagged-executive-control-over-appointments/article71865614.ece",
-  "date": "2026-12-28",
-  "time": 1798477264,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Collegium",
-    "meaning": "The system by which judges are appointed and transferred in the higher judiciary in India."
-   },
-   {
-    "term": "Executive",
-    "meaning": "The branch of government responsible for implementing and administering laws."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Political parties criticise India for facilitating Hasina's attempt to enter Bangladesh: BNP",
-  "summary": "Bangladesh's BNP criticized India for allegedly facilitating Sheikh Hasina's entry attempt, while Dhaka's extradition request remains under processing.",
-  "why": "Bilateral diplomatic relations influence regional stability and cross-border trade agreements.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/political-parties-criticise-india-for-facilitating-hasinas-attempt-to-enter-bangladesh-bnp/article71866237.ece",
-  "date": "2026-12-28",
-  "time": 1798477009,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Extradition",
-    "meaning": "The official process where one country surrenders a suspect or convicted criminal to another country."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Left parties condemn U.S. attack on Cuba, urge India to press Washington to halt aggression",
-  "summary": "Left parties in India have strongly criticized the United States for an attack on Cuba and called on the Indian government to intervene.",
-  "why": "",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/left-parties-condemn-us-attack-on-cuba-urge-india-to-press-washington-to-halt-aggression/article71866101.ece",
-  "date": "2026-12-28",
-  "time": 1798476402,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting",
-  "summary": "Sudan has officially declared Ethiopia an aggressor state following border clashes that caused widespread displacement.",
-  "why": "",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece",
-  "date": "2026-12-28",
-  "time": 1798476216,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "India’s commodity exporters brace for EU’s deforestation rules",
-  "summary": "Indian commodity exporters are preparing for new European Union deforestation regulations that threaten billions in trade.",
-  "why": "It threatens a significant portion of Indian exports by imposing stricter environmental standards for entering the European market.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/indias-commodity-exporters-brace-for-eus-deforestation-rules/article71865846.ece",
-  "date": "2026-12-28",
-  "time": 1798475238,
-  "weight": 3,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "deforestation rules",
-    "meaning": "Regulations that restrict imports of goods produced on land obtained by clearing forests."
-   },
-   {
-    "term": "commodity exporters",
-    "meaning": "Businesses that sell raw materials or primary agricultural products to other countries."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "CPI(M) accuses Centre, State of holding back funds for Madurai Corporation",
-  "summary": "A political party in Tamil Nadu criticized the central and state governments for withholding funds from a municipal corporation.",
-  "why": "It highlights fiscal federalism issues and fund allocations for local government bodies.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/Madurai/cpim-accuses-centre-state-of-holding-back-funds-for-madurai-corporation/article71866126.ece",
-  "date": "2026-12-28",
-  "time": 1798474692,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Thermal power plants’ coal stocks rise to 27.2 MT; critical units decline to 55",
-  "summary": "Coal inventories at domestic thermal power plants increased, though several units still faced low stock levels.",
-  "why": "Adequate fuel reserves are crucial for maintaining uninterrupted electricity generation for industrial and domestic use.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Economy/thermal-power-plants-coal-stocks-rise-to-272-mt-critical-units-decline-to-55/article71865661.ece",
-  "date": "2026-12-28",
-  "time": 1798474594,
-  "weight": 1,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Thermal Power Plants",
-    "meaning": "Power stations that generate electricity by burning fossil fuels such as coal."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SBI Funds International to manage $200 million Social Impact Fund",
-  "summary": "A subsidiary of an Indian public sector bank received a letter of intent to manage a social impact fund.",
-  "why": "It marks institutional involvement in managing large-scale capital aimed at social development projects.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sbi-funds-international-to-manage-200-million-social-impact-fund/article71865387.ece",
-  "date": "2026-12-28",
-  "time": 1798474231,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Fund raise",
-   "company": "SBI Funds International",
-   "detail": "200 million dollars"
-  },
-  "terms": [
-   {
-    "term": "Social Impact Fund",
-    "meaning": "An investment fund created to generate measurable social or environmental benefit alongside a financial return."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "NABARD pegs credit potential for Cuddalore district at ₹38,686.06 crore for 2027-28",
-  "summary": "A national agricultural bank estimated the potential credit requirement for a specific district.",
-  "why": "Credit projections guide banks and policymakers in allocating funds to priority sectors in rural and semi-urban regions.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/nabard-pegs-credit-potential-for-cuddalore-district-at-3868606-crore-for-2027-28/article71864421.ece",
-  "date": "2026-12-28",
-  "time": 1798473865,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Credit Potential",
-    "meaning": "The estimated maximum limit of bank loans that can be absorbed by various economic sectors in an area."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Karnataka scraps nearly 18,000 vehicles; over 13,000 privately owned and 4,821 government vehicles",
-  "summary": "A state government scrapped thousands of older vehicles, though the region has a limited number of authorized scrapping facilities.",
-  "why": "Vehicle scrappage policies impact the automobile replacement market and environmental standards.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-scraps-nearly-18000-vehicles-over-13000-privately-owned-and-4821-government-vehicles/article71865810.ece",
-  "date": "2026-12-28",
-  "time": 1798473763,
-  "weight": 1,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "Scrapping Facilities",
-    "meaning": "Authorized centers designed to safely dismantle and recycle end-of-life vehicles."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India-Bangladesh trade through Petrapole likely to resume on Tuesday",
-  "summary": "Trade activity between India and Bangladesh through a specific border crossing was halted, leaving numerous export trucks stranded.",
-  "why": "Border closures temporarily disrupt international trade flows and affect export businesses.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/india-bangladesh-trade-through-petrapole-likely-to-resume-on-tuesday/article71866017.ece",
-  "date": "2026-12-28",
-  "time": 1798473700,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
