@@ -1,5 +1,71 @@
 [
  {
+  "headline": "Winter Session Day 7 updates: Parliament to reconvene for final day of shortest session",
+  "summary": "The government informed Parliament that wheat, mustard, and lentil crops may be hit by strong El Nino conditions.",
+  "why": "Crop damage from adverse weather can lead to higher food inflation and affect rural incomes.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece",
+  "date": "2026-12-30",
+  "time": 1798603204,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "El Nino",
+    "meaning": "A climate pattern involving warming surface waters in the eastern Pacific ocean that can disrupt global weather."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee records steepest weekly fall since mid-September",
+  "summary": "The Indian rupee recorded its steepest weekly fall since mid-September due to year-end dollar demand and high oil prices.",
+  "why": "A weakening rupee makes imports more expensive, which can increase domestic inflation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/forex/rupee-records-steepest-weekly-fall-since-mid-september/article71871218.ece",
+  "date": "2026-12-30",
+  "time": 1798602598,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Depreciation",
+    "meaning": "A decrease in the value of a currency relative to other currencies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?",
+  "summary": "HEG Advanced Materials was among five Nifty500 stocks that closed more than 2 percent below their VWAP.",
+  "why": "Trading below the VWAP at the close often signals selling pressure from market participants.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/heg-advanced-materials-among-5-stocks-closing-below-vwap-do-you-own-any/slideshow/137157698.cms",
+  "date": "2026-12-30",
+  "time": 1798602451,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "VWAP",
+    "meaning": "Volume Weighted Average Price is the average price a stock has traded at throughout the day, based on both volume and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Dividend, stock split, rights issue record date today: Indian Oil, Hypersoft Technologies, Avio Smart Market - Details",
   "summary": "Several companies including Indian Oil, Hypersoft Technologies, and Avio Smart Market have corporate actions such as dividends, stock splits, or rights issues reaching their record dates. Investors monitor these dates to determine eligibility for the announced benefits.",
   "why": "It affects share prices and yields direct returns or structural changes for existing shareholders.",
@@ -25,6 +91,50 @@
    {
     "term": "Rights Issue",
     "meaning": "An invitation by a company to existing shareholders to purchase additional new shares in the company at a discounted price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "​Stocks to buy in 2027: Motilal Oswal raises earnings estimates for BSE, NSE, 2 other capital market stocks. Check target prices",
+  "summary": "Motilal Oswal raised earnings estimates and target prices for four capital-market stocks following higher trading activity.",
+  "why": "Analyst target price revisions can influence investor sentiment and trading volumes in listed stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-motilal-oswal-raises-earnings-estimates-for-bse-nse-2-other-capital-market-stocks-check-target-prices/slideshow/137157584.cms",
+  "date": "2026-12-30",
+  "time": 1798601928,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Brokerage",
+    "meaning": "A firm that buys and sells securities on behalf of clients."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "HUDCO among 6 stocks showing RSI Trending Up",
+  "summary": "HUDCO was among six Nifty500 stocks whose RSI crossed above 50, showing strengthening price momentum.",
+  "why": "Technical indicators help traders identify potential shifts in stock price momentum.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/hudco-among-6-stocks-showing-rsi-trending-up/slideshow/137157556.cms",
+  "date": "2026-12-30",
+  "time": 1798601919,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "RSI",
+    "meaning": "Relative Strength Index is a momentum indicator that measures the speed and change of price movements."
    }
   ],
   "check_figures": false
@@ -217,6 +327,28 @@
    {
     "term": "Open Market",
     "meaning": "A free market where economic forces of supply and demand determine prices without centralized intervention."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "ET Markets Poll: How high can Nifty go in 2027? Here's what 16 experts expect",
+  "summary": "A survey of 16 experts showed mostly positive expectations for Nifty50 returns in 2027, with domestic equities preferred.",
+  "why": "Market surveys provide insight into institutional sentiment and expected capital allocation trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/et-markets-poll-how-high-can-nifty-go-in-2027-heres-what-16-experts-expect/slideshow/137157268.cms",
+  "date": "2026-12-30",
+  "time": 1798600625,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Large-cap",
+    "meaning": "Companies with a very large market capitalization, typically the most established firms."
    }
   ],
   "check_figures": false
@@ -647,6 +779,28 @@
   "action": null,
   "terms": [],
   "check_figures": false
+ },
+ {
+  "headline": "Stock Market Live Updates: Sensex surges over 550 pts, Nifty above 25,400; auto, bank stocks rally",
+  "summary": "The Sensex surged over 550 points and the Nifty crossed 24,400 as auto and bank stocks rallied.",
+  "why": "Broad market rallies reflect general economic confidence and investor capital deployment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
+  "date": "2026-12-30",
+  "time": 1798594438,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "A stock market index representing 30 well-established companies on the Bombay Stock Exchange."
+   }
+  ],
+  "check_figures": true
  },
  {
   "headline": "Johnson & Johnson moves ahead with $5.5 billion talc settlement: What it means for cancer claimants | Explained",
@@ -6732,6 +6886,23 @@
     "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit losses."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee falls 5 paise to 93.63 against US dollar in early trade",
+  "summary": "The rupee fell 5 paise against the US dollar in early trade due to a weak opening in domestic equity markets.",
+  "why": "Exchange rate fluctuations impact foreign investments and the cost of imported goods.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-5-paise-to-9363-against-us-dollar-in-early-trade/article71867442.ece",
+  "date": "2026-12-29",
+  "time": 1798521926,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13191,198 +13362,6 @@
   "sector": "None",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Yes Bank rises as Japan's SMFG aims to increase stake",
-  "summary": "A private sector lender's stock price advanced following reports of a foreign financial institution's plan to raise its shareholding. The potential transaction would rank among the largest cross-border investments of the year.",
-  "why": "Large foreign investments boost confidence in the Indian banking sector and bring in foreign capital.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/money-and-banking/yes-bank-rises-as-japans-smfg-aims-to-increase-stake/article71864027.ece",
-  "date": "2026-12-28",
-  "time": 1798434608,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "cross-border investment",
-    "meaning": "Capital flow from one country into a business based in another country."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "European Gas Set for Longest Run of Weekly Declines Since 2023",
-  "summary": "Natural gas prices in Europe headed toward their longest weekly downward trend in years. Warm winter weather and high inventory levels helped drive the drop.",
-  "why": "Lower energy prices help ease inflationary pressures on European industries and consumers.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/european-gas-set-for-longest-run-of-weekly-declines-since-2023-11798434582659.html",
-  "date": "2026-12-28",
-  "time": 1798434582,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "inventory",
-    "meaning": "The stock of goods held by a business or region."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Svatantra Microfin shares fall 10% to crack below IPO price, hit 52-week low; is this a buy opportunity or exit?",
-  "summary": "Svatantra Microfin's share price dropped by 10%, falling below its initial public offering price.",
-  "why": "It shows weak investor demand after listing, which can impact retail investor sentiment.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/svatantra-microfin-shares-fall-10-to-crack-below-ipo-price-hit-52-week-low-is-this-a-buy-opportunity-or-exit-11798433555288.html",
-  "date": "2026-12-28",
-  "time": 1798434059,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "IPO",
-   "company": "Svatantra Microfin",
-   "detail": "IPO price of ₹100"
-  },
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "Initial Public Offering is when a private company sells shares to the public for the first time."
-   },
-   {
-    "term": "52-week low",
-    "meaning": "The lowest price a stock has traded at over the past year."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cyberattacks impact on bank shares: Axis vs Bank of India vs Maharashtra vs SBI — Best stock to buy amid incidents",
-  "summary": "Banking and financial stocks faced selling pressure following cyberattack incidents.",
-  "why": "Cybersecurity threats can erode investor confidence and impact financial stock valuations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/cyberattacks-impact-on-bank-shares-axis-vs-bank-of-india-vs-maharashtra-vs-sbi-best-stock-to-buy-amid-incidents-11798431046745.html",
-  "date": "2026-12-28",
-  "time": 1798434005,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "NBFC",
-    "meaning": "Non-Banking Financial Company provides financial services without holding a full banking license."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Hotel Polo Towers share price ends 10% below IPO price on debut day",
-  "summary": "A newly listed hospitality company closed its first trading day below its issue price. The public offering experienced lower demand from retail investors compared to institutional buyers.",
-  "why": "Weak listing performance reflects investor caution toward new stock market floats.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/hotel-polo-towers-share-price-ends-10-below-ipo-price-on-debut-day/article71852484.ece",
-  "date": "2026-12-28",
-  "time": 1798433874,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": {
-   "type": "IPO",
-   "company": "Hotel Polo Towers",
-   "detail": "₹418 crore IPO with 1.09 times subscription"
-  },
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "When a private company sells shares to the public for the first time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Ultraviolette Automotive in talks with Fundamentum, Catamaran to raise ₹300 crore",
-  "summary": "Ultraviolette Automotive is in talks with investors to raise funds.",
-  "why": "Fundraising reflects capital availability and growth appetite in the electric vehicle sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/ultraviolette-fundamentum-catamaran-rs-300-crore-fundraise-11798378306582.html",
-  "date": "2026-12-28",
-  "time": 1798433587,
-  "weight": 2,
-  "sector": "Auto",
-  "action": {
-   "type": "Fund raise",
-   "company": "Ultraviolette Automotive",
-   "detail": "Raising ₹300 crore"
-  },
-  "terms": [
-   {
-    "term": "Capital",
-    "meaning": "Financial wealth used by a company to start or run its business."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "South Korea shares slip on chip export curbs",
-  "summary": "South Korean stock indices dropped as new export rules on microchips impacted market sentiment. Foreign investors sold equities while bond yields saw mixed movements.",
-  "why": "Technology export curbs in major Asian markets can ripple across global technology supply chains.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/south-korea-shares-slip-on-chip-export-curbs/articleshow/137096454.cms",
-  "date": "2026-12-28",
-  "time": 1798433564,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "bond yields",
-    "meaning": "The return an investor gets on a fixed-income security."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Stock markets down in early trade, dragged by banks, foreign fund outflows",
-  "summary": "Indian stock market indices declined in early trade due to selling in banks and foreign fund outflows.",
-  "why": "Foreign fund outflows and banking sector weakness can lead to broader market downturns.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/stock-markets-down-in-early-trade-dragged-by-banks-foreign-fund-outflows/article71863952.ece",
-  "date": "2026-12-28",
-  "time": 1798433479,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Sensex",
-    "meaning": "The benchmark stock market index of the Bombay Stock Exchange."
-   }
-  ],
   "check_figures": false
  }
 ]
