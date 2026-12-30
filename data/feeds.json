@@ -1,5 +1,227 @@
 [
  {
+  "headline": "Dividend, stock split, rights issue record date today: Indian Oil, Hypersoft Technologies, Avio Smart Market - Details",
+  "summary": "Several companies including Indian Oil, Hypersoft Technologies, and Avio Smart Market have corporate actions such as dividends, stock splits, or rights issues reaching their record dates. Investors monitor these dates to determine eligibility for the announced benefits.",
+  "why": "It affects share prices and yields direct returns or structural changes for existing shareholders.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/dividend-stock-split-rights-issue-record-date-today-indian-oil-hypersoft-technologies-avio-smart-market-details-11798599948967.html",
+  "date": "2026-12-30",
+  "time": 1798601970,
+  "weight": 2,
+  "sector": "None",
+  "action": {
+   "type": "Dividend",
+   "company": "Indian Oil",
+   "detail": "Record date is today"
+  },
+  "terms": [
+   {
+    "term": "Record Date",
+    "meaning": "The cutoff date established by a company to determine which shareholders are eligible to receive a dividend or corporate action."
+   },
+   {
+    "term": "Rights Issue",
+    "meaning": "An invitation by a company to existing shareholders to purchase additional new shares in the company at a discounted price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Telangana’s water crisis forces govt to prioritise drinking needs, alternative crops",
+  "summary": "Telangana is prioritizing drinking water and alternative crops due to a water crisis and plans an awareness campaign regarding El Nino. This highlights resource management and agricultural adjustments under changing weather patterns.",
+  "why": "Changes in agricultural practices and water scarcity can impact regional crop yields and food inflation.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/telanganas-water-crisis-forces-govt-to-prioritise-drinking-needs-alternative-crops/article71869197.ece",
+  "date": "2026-12-30",
+  "time": 1798601889,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "El Nino",
+    "meaning": "A climate pattern involving the warming of surface waters in the eastern tropical Pacific Ocean, which can severely disrupt global weather."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bengaluru-based deeptech startup Minus Zero to wind down operations after five years, announces co-founder: Here’s why",
+  "summary": "Bengaluru-based deeptech startup Minus Zero is shutting down after five years of developing autonomous vehicle technology. The co-founder cited difficulties bridging technological feasibility, commercial viability, and ecosystem readiness.",
+  "why": "It reflects the commercialization and funding challenges faced by early-stage advanced technology startups in India.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/bengalurubased-deeptech-startup-minus-zero-to-wind-down-operations-after-five-years-announces-co-founder-here-s-why-11798601067784.html",
+  "date": "2026-12-30",
+  "time": 1798601635,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Deeptech",
+    "meaning": "Startups founded on substantial scientific advances or high-engineering innovation rather than a new business model."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
+  "summary": "Samsung Electronics shares are heading toward their worst quarterly performance since 2000 due to growing doubts regarding artificial intelligence. This sentiment has negatively clouded profit outlooks for the company's memory-chip business.",
+  "why": "As a major global tech bellwether, Samsung's performance reflects broader demand trends in technology and memory chips.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts-11798601418939.html",
+  "date": "2026-12-30",
+  "time": 1798601418,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sentiment",
+    "meaning": "The overall attitude of investors toward a particular security or financial market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Oil Declines as Stockpile Surge Helps Counter Mideast Tensions",
+  "summary": "Oil prices declined as a surge in US stockpiles helped offset ongoing tensions and ship attacks in the Middle East. Traders largely looked past geopolitical disruptions in favor of domestic supply inventory data.",
+  "why": "Fluctuations in crude oil prices influence global energy costs, inflation, and import bills for countries like India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/oil-declines-as-stockpile-surge-helps-counter-mideast-tensions-11798601419309.html",
+  "date": "2026-12-30",
+  "time": 1798601418,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Stockpile",
+    "meaning": "An accumulated reserve of goods or commodities held in reserve for future use."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Four growth themes to watch in 2027",
+  "summary": "An analysis highlights four primary growth themes that investors should monitor throughout the year 2027.",
+  "why": "It offers strategic focus areas for investors planning long-term equity allocations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/four-growth-themes-to-watch-in-2027-11798547846039.html",
+  "date": "2026-12-30",
+  "time": 1798601401,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Funding pressures, protection gap to test banks and insurers in 2027",
+  "summary": "Banks and insurers face distinct challenges in 2027, with banks needing stable funding as credit demand outpaces deposits. Meanwhile, insurers must focus on translating regulatory reforms and fresh capital into wider protection and distribution.",
+  "why": "Funding pressures directly constrain lending growth and profitability across the financial sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/funding-pressures-protection-gap-to-test-banks-and-insurers-in-2027-11797442335528.html",
+  "date": "2026-12-30",
+  "time": 1798601401,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Mobilisation",
+    "meaning": "The process of gathering or pooling resources, such as deposits or capital, for productive use."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Money Market Operations as on December 29, 2026",
+  "summary": "The Reserve Bank of India published data detailing money market volumes, weighted average rates, and liquidity adjustment operations. It shows the daily borrowing and lending activities across various segments like call money and triparty repos.",
+  "why": "It helps traders and analysts track daily liquidity conditions and borrowing costs in the financial system.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284",
+  "date": "2026-12-30",
+  "time": 1798601400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Repo",
+    "meaning": "An agreement where banks borrow money from the central bank by selling securities with an obligation to buy them back later."
+   },
+   {
+    "term": "Liquidity",
+    "meaning": "The ease with which an asset, security, or company can be converted into ready cash without affecting its market price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stocks to buy today for short term: Sudeep Shah recommends 360 ONE WAM, Phoenix Mills; check targets",
+  "summary": "Analyst Sudeep Shah has recommended short-term purchases in two specific equities, providing target prices for investors. The recommended companies are 360 ONE WAM and Phoenix Mills.",
+  "why": "It provides short-term trading ideas based on technical and fundamental evaluations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-today-for-short-term-sudeep-shah-recommends-360-one-wam-phoenix-mills-check-targets-11798600755400.html",
+  "date": "2026-12-30",
+  "time": 1798601302,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI allows state-run oil refiners to source most dollars from open market",
+  "summary": "The Reserve Bank of India has permitted state-run oil refiners to source most of their dollar requirements directly from the open market. This follows the stabilization of the rupee and rolls back prior full central bank currency support.",
+  "why": "It shifts foreign exchange demand from the central bank directly to the open market, impacting rupee liquidity and forex flows.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/forex/rbi-allows-state-run-oil-refiners-to-source-most-dollars-from-open-market/article71871201.ece",
+  "date": "2026-12-30",
+  "time": 1798601081,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Open Market",
+    "meaning": "A free market where economic forces of supply and demand determine prices without centralized intervention."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "US markets today: Why Nvidia, AMD, Broadcom and other AI-chip stocks fell amid broader tech pullback? Explained",
   "summary": "Share prices of major artificial intelligence chip makers fell during a general drop in technology stocks.",
   "why": "It shows shifting investor sentiment in major global technology shares.",
@@ -17,6 +239,28 @@
    {
     "term": "tech pullback",
     "meaning": "A temporary decline or downward movement in the prices of technology stocks after a period of gains."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Negative Breakout: These 7 stocks closed below their 200-DMAs",
+  "summary": "Seven Nifty200 stocks closed below their 200-day moving averages, which is identified as a negative technical signal by analysts. Trading below this benchmark indicates potential long-term price weakness for these equities.",
+  "why": "Technical indicators like the 200-DMA are widely watched by investors to assess momentum and market trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/137157033.cms",
+  "date": "2026-12-30",
+  "time": 1798600033,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Moving Average",
+    "meaning": "A stock's average closing price over a specified number of days, used to smooth out price data and identify trends."
    }
   ],
   "check_figures": false
@@ -13137,280 +13381,6 @@
    {
     "term": "Sensex",
     "meaning": "The benchmark stock market index of the Bombay Stock Exchange."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "OYO share price jumps 11% to a fresh high, gains 47% from IPO price | Can the rally continue? What investors should know",
-  "summary": "OYO's parent company's share price rose, extending gains above its initial public offering price.",
-  "why": "Debt reduction using IPO proceeds can improve a company's financial health and investor appeal.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/oyo-share-price-jumps-11-to-a-fresh-high-gains-47-from-ipo-price-can-the-rally-continue-what-investors-should-know-11798430973087.html",
-  "date": "2026-12-28",
-  "time": 1798433162,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Borrowings",
-    "meaning": "Money that a company has borrowed and owes to lenders."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Swan Defence bags order for 4 tugs from Denmark-based Svitzer; doubles contract to 8 vessels",
-  "summary": "A defense company secured a contract to build marine vessels for a foreign firm and expanded its total order size. Deliveries for the additional vessels are scheduled to begin late in the decade.",
-  "why": "Export orders enhance the order book and long-term revenue visibility for manufacturing firms.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/swan-defence-bags-order-for-4-tugs-from-denmark-based-svitzer-doubles-contract-to-8-vessels/article71863956.ece",
-  "date": "2026-12-28",
-  "time": 1798433079,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "regulatory filing",
-    "meaning": "Official documents submitted by a company to stock exchanges for public transparency."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rupee falls 9 paise to 93.10 against US dollar in early trade",
-  "summary": "The Indian rupee weakened against the US dollar in early trading sessions.",
-  "why": "A weaker rupee makes imports more expensive and can increase domestic inflationary pressures.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-9-paise-to-9310-against-us-dollar-in-early-trade/article71863945.ece",
-  "date": "2026-12-28",
-  "time": 1798432949,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Forex",
-    "meaning": "Foreign exchange market where different currencies are traded."
-   },
-   {
-    "term": "US Dollar Index",
-    "meaning": "A measure of the value of the US dollar relative to a basket of foreign currencies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "GMDC among 4 stocks showing RSI Trending Up. Own any?",
-  "summary": "Four stocks showed an upward trend in their Relative Strength Index according to market data.",
-  "why": "Technical indicators help traders identify potential momentum shifts in stock prices.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/gmdc-among-4-stocks-showing-rsi-trending-up-own-any/slideshow/137097206.cms",
-  "date": "2026-12-28",
-  "time": 1798432905,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "RSI",
-    "meaning": "Relative Strength Index is a momentum indicator that measures recent price changes to evaluate overbought or oversold conditions."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tight supply, surge in events augur well for hospitality sector",
-  "summary": "Tight supply and a strong calendar of events are expected to benefit the hospitality sector.",
-  "why": "Favorable demand dynamics can improve revenue and earnings for hotel and hospitality companies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/mark-to-market/hotel-stocks-outlook-2027-demand-revival-new-room-supply-hospitality-sector-11798428211036.html",
-  "date": "2026-12-28",
-  "time": 1798432294,
-  "weight": 1,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Occupancy",
-    "meaning": "The proportion of rooms or space that are filled at a given time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Yes Bank shares jump 5% today on fundraise plan, Japan's SMFG stake hike | Is it time to book profits? Target, returns",
-  "summary": "Yes Bank shares rose after the company announced plans to raise funds and a Japanese firm increased its stake.",
-  "why": "Changes in ownership and fundraising plans can significantly impact a bank's stock valuation and investor confidence.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/yes-bank-shares-jump-5-today-on-fundraise-plan-japans-smfg-stake-hike-is-it-time-to-book-profits-target-returns-11798430444613.html",
-  "date": "2026-12-28",
-  "time": 1798432170,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Fund raise",
-   "company": "Yes Bank",
-   "detail": "Share price opened at Rs 20.60 on December 28."
-  },
-  "terms": [
-   {
-    "term": "intraday high",
-    "meaning": "The highest price a stock reaches during a single trading day."
-   },
-   {
-    "term": "stake hike",
-    "meaning": "An increase in the percentage of ownership a person or company holds in another business."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Anjali Labtech share price & IPO listing live: Stock market debut, listing price and more",
-  "summary": "Anjali Labtech debuted on the stock market after its initial public offering was heavily oversubscribed.",
-  "why": "Strong subscription numbers and listing performance show investor demand for new market offerings.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/anjali-labtech-share-price-anjali-labtech-ipo-listing-live-updates-dec-28/article71852762.ece",
-  "date": "2026-12-28",
-  "time": 1798431973,
-  "weight": 2,
-  "sector": "None",
-  "action": {
-   "type": "IPO",
-   "company": "Anjali Labtech Limited",
-   "detail": "IPO size of Rs 1,100 crore listed on December 28 after 103.27 times subscription."
-  },
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "When a private company offers its shares to the public for the first time to raise money."
-   },
-   {
-    "term": "subscription",
-    "meaning": "The number of applications or shares requested by investors compared to the shares actually offered."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tech picks: Eternal among 4 stocks to buy for healthy returns in short term",
-  "summary": "Analysts highlighted four short-term stock picks amidst market concerns over rising crude prices and bond yields.",
-  "why": "Macroeconomic factors like crude prices and bond yields heavily influence overall equity valuations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-eternal-among-4-stocks-to-buy-for-healthy-returns-in-short-term/slideshow/137097054.cms",
-  "date": "2026-12-28",
-  "time": 1798431577,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Stop-loss",
-    "meaning": "An order to a broker to sell a security when it reaches a certain price to limit losses."
-   },
-   {
-    "term": "Bond yields",
-    "meaning": "The return an investor realizes on a bond."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Hexaware’s new CEO Vivek Jetley to get $2.4 million in first-year cash pay",
-  "summary": "Hexaware appointed Vivek Jetley as its new CEO with a substantial compensation package for his first year.",
-  "why": "Executive compensation packages highlight leadership costs and performance targets in major technology firms.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/hexaware-new-ceo-vivek-jetley-salary-compensation-package-11798381477464.html",
-  "date": "2026-12-28",
-  "time": 1798431342,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "operating margin",
-    "meaning": "The percentage of revenue left after paying for variable costs of production."
-   },
-   {
-    "term": "signing bonus",
-    "meaning": "A financial incentive given to a new employee upon accepting a job offer."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bosch among 4 stocks close crossing below VWAP. Do you own any?",
-  "summary": "Four stocks showed closing prices near or below their volume-weighted average price.",
-  "why": "VWAP helps traders gauge the true intraday direction and value of a stock.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-close-crossing-below-vwap-do-you-own-any/slideshow/137096882.cms",
-  "date": "2026-12-28",
-  "time": 1798431066,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "VWAP",
-    "meaning": "Volume-Weighted Average Price is the average price a security has traded at throughout the day, based on both volume and price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "MCX gold rate today falls 1% to ₹1.24 lakh/10 grams, silver price at ₹1.48 lakh/kg; check support, resistance levels",
-  "summary": "Precious metals saw a decline in prices, with gold and silver dropping on the commodity exchange.",
-  "why": "Commodity price movements affect inflation expectations and safe-haven investment trends.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/commodities/mcx-gold-rate-today-falls-1-to-rs-1-24-lakh-10-grams-silver-price-at-rs-1-48-lakh-kg-check-support-resistance-levels-11798430169358.html",
-  "date": "2026-12-28",
-  "time": 1798430797,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "support",
-    "meaning": "A price level where a falling asset's price tends to stop dropping due to buying interest."
-   },
-   {
-    "term": "resistance",
-    "meaning": "A price level where a rising asset's price tends to face selling pressure and stop climbing."
    }
   ],
   "check_figures": false

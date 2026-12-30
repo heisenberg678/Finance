@@ -1,18 +1,18 @@
 {
  "date": "2026-12-30",
- "time": 1798591903,
+ "time": 1798602739,
  "themes": [
   {
-   "title": "Indian Tax, Trade, and Energy Updates",
-   "text": "The central government is reconsidering adding jet fuel and electricity to the GST framework to lower energy price shocks, while new e-invoicing reporting categories for reverse charge mechanisms raise compliance questions. Additionally, the government appointed a new head for the central direct taxes administration board, and India's export growth for 2027 depends on the successful implementation of free trade agreements."
+   "title": "RBI and Currency Policy Updates",
+   "text": "The Reserve Bank of India allowed state-run oil refiners to source most of their dollar requirements directly from the open market following rupee stabilization. Meanwhile, the central bank reported that payment frauds in India increased significantly in both value and volume."
   },
   {
-   "title": "Global Markets, Commodities, and Corporate Finance",
-   "text": "The US 10-year Treasury note yield reached a nearly one-month high following weak demand at a 7-year note auction, and the US dollar hit a 22-month high as markets awaited Federal Reserve minutes. Crude oil prices fell below ninety dollars during slow holiday trading despite shipping attacks, and AdaniConneX received an additional $65 million from its two owners."
+   "title": "Indian Stock Market Movements and Recommendations",
+   "text": "Indian indices are expected to open on a positive note due to easing crude oil prices and net buying by foreign investors. Analysts and market firms have released various stock recommendations and technical targets for short-term trading."
   },
   {
-   "title": "International Geopolitics and Regional Conflicts",
-   "text": "Yemeni Houthis attacked energy facilities across Saudi Arabia amidst escalating regional conflicts. Meanwhile, the U.S. and Cuba engaged in diplomatic arguments and military tensions regarding recent airstrikes, drawing international scrutiny. North Korea condemned U.S. actions, criticized the Cuba strikes, and announced plans to expand its nuclear weapons program."
+   "title": "Global Oil and Commodity Markets",
+   "text": "Crude oil prices declined as a surge in US stockpiles helped offset ongoing tensions and shipping attacks in the Middle East. Additionally, gold prices remained stable as investors waited for central bank meeting notes to gauge future interest rate directions."
   }
  ]
 }
