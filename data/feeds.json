@@ -1,5 +1,144 @@
 [
  {
+  "headline": "Stock market today: Sensex falls 635 points, Nifty slips 0.78%; Dalal Street stares at first annual loss in a decade",
+  "summary": "Indian benchmark indices declined as investors remained cautious ahead of the release of the US central bank meeting minutes.",
+  "why": "Market drops reflect changing investor sentiment and can impact overall portfolio values.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-today-sensex-falls-635-points-nifty-slips-0-78-dalal-street-stares-at-first-annual-loss-in-a-decade-11798625199955.html",
+  "date": "2026-12-30",
+  "time": 1798628023,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "A stock market index representing thirty well-established companies listed on the Bombay Stock Exchange."
+   },
+   {
+    "term": "Nifty",
+    "meaning": "An index that tracks the fifty largest stocks listed on the National Stock Exchange of India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre sets up panel to review National Mineral Policy",
+  "summary": "The central government established a committee to examine and update the rules governing the mining sector.",
+  "why": "Policy reviews can change operational rules and future growth prospects for mining companies.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/centre-sets-up-panel-to-review-national-mineral-policy/article71872364.ece",
+  "date": "2026-12-30",
+  "time": 1798627790,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Cyber fraud network busted in Delhi, 23 arrested; ₹8,000-crore cryptocurrency trail exposed",
+  "summary": "Law enforcement uncovered a major financial fraud operation involving cryptocurrency transactions worth billions of rupees.",
+  "why": "Large cyber frauds highlight regulatory and security challenges within digital asset networks.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/cyber-fraud-network-busted-in-delhi-23-arrested-8000-crore-cryptocurrency-trail-exposed/article71872233.ece",
+  "date": "2026-12-30",
+  "time": 1798627288,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cryptocurrency",
+    "meaning": "A digital currency secured by cryptography, making it nearly impossible to counterfeit."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Chinese share in India's 4.9-MT finished steel imports rises 10% in Apr-Oct",
+  "summary": "China's portion of finished steel imported into India increased significantly over a several-month period.",
+  "why": "Rising imports from a single country can affect domestic metal producers and trade balances.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/chinese-share-in-indias-49-mt-finished-steel-imports-rises-10-in-apr-oct/article71872322.ece",
+  "date": "2026-12-30",
+  "time": 1798627183,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Finished steel",
+    "meaning": "Steel products that have completed all manufacturing processes and are ready for end-use."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Yes Bank clears Sumitomo investment; Japanese lender to own 62% stake",
+  "summary": "A Japanese financial institution received approval to invest billions in fresh equity and combine its local branches with an Indian bank.",
+  "why": "Large foreign investments can significantly alter the ownership structure and capital health of major domestic lenders.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/yes-bank-smfg-smbc-sumitomo-investment-deal-majority-stake-open-offer-india-11798548416883.html",
+  "date": "2026-12-30",
+  "time": 1798627163,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Yes Bank",
+   "detail": "Up to $5.7 billion investment for a 62% stake"
+  },
+  "terms": [
+   {
+    "term": "Equity capital",
+    "meaning": "Money invested in a company by its shareholders in exchange for a share of ownership."
+   },
+   {
+    "term": "Amalgamate",
+    "meaning": "To combine or merge two or more organizations into one."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "War and oil bruise markets; 2027 hinges on earnings",
+  "summary": "Despite geopolitical pressures and commodity price issues, domestic indexes rose earlier driven by substantial foreign institutional buying.",
+  "why": "Inflows from overseas institutional investors heavily influence liquidity and direction in Indian stock markets.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/war-and-oil-bruise-markets-2027-hinges-on-earnings/article71872376.ece",
+  "date": "2026-12-30",
+  "time": 1798627013,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Foreign investors",
+    "meaning": "Individuals or institutions from outside a country that invest in its financial assets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "RBI releases the Financial Stability Report, December 2026",
   "summary": "The RBI published its December 2026 Financial Stability Report assessing risks across the financial system. It highlighted strong Indian fundamentals and well-capitalised banks, alongside potential risks from global debt, geopolitical tensions, and artificial intelligence.",
   "why": "The report gives the central bank's authoritative health check on the domestic banking sector and highlights key economic risks.",
@@ -21,6 +160,58 @@
    {
     "term": "public debt",
     "meaning": "The total amount of money that a country's government has borrowed."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Yes Bank-SMBC deal gets board nod: Japanese lender to acquire majority stake, infuse up to ₹53,180 cr - Stock up 2.4%",
+  "summary": "The board of Yes Bank cleared a merger with SMBC, allowing the Japanese firm to take a majority stake and infuse capital.",
+  "why": "This multibillion-rupee transaction reshapes control of a major private lender.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html",
+  "date": "2026-12-30",
+  "time": 1798626580,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Yes Bank",
+   "detail": "Up to ₹53,180 crore investment for a 62% stake"
+  },
+  "terms": [
+   {
+    "term": "Regulatory approvals",
+    "meaning": "Official permissions required from government bodies before a corporate transaction can proceed."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cupid sinks 28% on F&O debut, drags linked stocks",
+  "summary": "Cupid experienced a steep market value drop on its derivatives debut, impacting related equities.",
+  "why": "Sharp single-day losses in prominent stocks can trigger downward pressure across linked assets.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/cupid-sinks-28-on-fo-debut-drags-linked-stocks/article71872362.ece",
+  "date": "2026-12-30",
+  "time": 1798626451,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "F&O",
+    "meaning": "Futures and options, which are derivative financial contracts tied to an underlying asset."
+   },
+   {
+    "term": "Market value",
+    "meaning": "The total dollar or rupee value of a company's outstanding shares of stock."
    }
   ],
   "check_figures": false
@@ -13172,189 +13363,6 @@
    {
     "term": "Irrigation",
     "meaning": "The supply of water to land or crops to assist growth."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India bonds hemmed in by oil risks, cash crunch",
-  "summary": "Indian government bond yields remained steady as high crude oil prices and banking liquidity deficits kept cautious investors on edge.",
-  "why": "Tight liquidity and high oil prices directly influence borrowing costs and government bond yields.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms",
-  "date": "2026-12-28",
-  "time": 1798464284,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Liquidity",
-    "meaning": "The availability of liquid assets or cash in the banking system."
-   },
-   {
-    "term": "Basis point",
-    "meaning": "A unit of measure for interest rates equal to one hundredth of a percentage point."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "'Time to bet on local again': Zerodha's Nikhil Kamath on why buyers may ditch Amazon, Flipkart for independent brands",
-  "summary": "A well-known brokerage leader believes independent domestic brands might attract more shoppers than major online retailers like Amazon and Flipkart.",
-  "why": "Shifts in consumer preferences can significantly impact the market share and valuations of e-commerce giants.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/time-to-bet-on-local-again-zerodhas-nikhil-kamath-on-why-buyers-may-ditch-amazon-flipkart-for-independent-brands-11798460578492.html",
-  "date": "2026-12-28",
-  "time": 1798463758,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "independent brands",
-    "meaning": "Stand-alone companies that sell their own products rather than relying on massive third-party marketplaces."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "From Apple to Nvidia: How MagSeven companies fared in 2026",
-  "summary": "Apple outperformed other Magnificent Seven stocks with a notable gain, while Nvidia experienced a decline due to changing spending trends.",
-  "why": "It provides insight into the performance of major global technology stocks that influence international markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-apple-to-nvidia-how-magseven-companies-fared-in-2026/slideshow/137111954.cms",
-  "date": "2026-12-28",
-  "time": 1798463756,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Laggard",
-    "meaning": "A company whose stock performs worse than its peers or the broader market."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Dalal Street bets big on cybersecurity. But is the rally running ahead of reality?",
-  "summary": "Stock market investors are heavily investing in cybersecurity shares, prompting questions about whether valuations are rising too quickly.",
-  "why": "It warns investors about potential overvaluation in high-demand market sectors.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/dalal-street-bets-big-on-cybersecurity-but-is-the-rally-running-ahead-of-reality/videoshow/137111732.cms",
-  "date": "2026-12-28",
-  "time": 1798463640,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Rally",
-    "meaning": "A rapid increase in the general price level of the market or of a stock."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "CPI(M) urges Karnataka government to hold public consultation before developing two islands on Phalguni river for tourism purposes",
-  "summary": "A political party is asking the state government to conduct public consultations before pushing forward with a river tourism project.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/Mangalore/cpim-urges-karnataka-government-to-hold-public-consultation-before-developing-two-islands-on-phalguni-river-for-tourism-purposes/article71864860.ece",
-  "date": "2026-12-28",
-  "time": 1798463572,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "US Stock Market Live Updates: US stock futures slide as Cuba strikes, China chip curbs revive AI trade worries",
-  "summary": "US stock futures declined due to fresh concerns surrounding artificial intelligence trade rules and geopolitical events.",
-  "why": "Global market sentiment heavily influences trading directions in domestic equity markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-trade-nvidia-china-chip-curbs-cuba-strike-december-28-2026/liveblog/137112103.cms",
-  "date": "2026-12-28",
-  "time": 1798463435,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Futures",
-    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Parliament approves 3 GST amendment bills",
-  "summary": "Parliament has given its approval to three amendments related to the Goods and Services Tax.",
-  "why": "Changes to tax laws alter compliance requirements and affect costs for small businesses and consumers.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/parliament-approves-3-gst-amendment-bills/article71865179.ece",
-  "date": "2026-12-28",
-  "time": 1798463230,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "GST",
-    "meaning": "An indirect tax applied across India on the supply of goods and services."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IRCTC dividend 2026: Railway PSU declares highest-ever payout of ₹6 since stock split; record date, payment date fixed",
-  "summary": "A public sector railway company has declared its largest dividend payout per share following a previous stock split.",
-  "why": "Higher dividend payouts directly increase cash returns for retail and institutional investors holding the stock.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-railway-psu-declares-highest-ever-payout-of-rs-6-since-stock-split-record-date-payment-date-fixed-11798462345464.html",
-  "date": "2026-12-28",
-  "time": 1798463164,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Dividend",
-   "company": "IRCTC",
-   "detail": "Dividend of ₹6 per share with a record date of January 1, 2027."
-  },
-  "terms": [
-   {
-    "term": "dividend",
-    "meaning": "A portion of a company's profit paid out to its shareholders."
-   },
-   {
-    "term": "record date",
-    "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a dividend."
    }
   ],
   "check_figures": false
