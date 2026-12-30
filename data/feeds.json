@@ -1,5 +1,171 @@
 [
  {
+  "headline": "Quick Heal shares hit 5% lower circuit after 131% rally: What's triggering the latest sell-off in cybersecurity stock?",
+  "summary": "The cybersecurity company's stock dropped after a period of strong gains.",
+  "why": "It shows how sharp rallies in small stocks can lead to sudden sell-offs.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/quick-heal-shares-hit-5-lower-circuit-after-131-rally-whats-triggering-the-latest-sell-off-in-cybersecurity-stock-11798616646597.html",
+  "date": "2026-12-30",
+  "time": 1798619074,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Lower circuit",
+    "meaning": "A limit set by the stock exchange on how much a stock price can fall in a single day."
+   },
+   {
+    "term": "Profit booking",
+    "meaning": "Selling an investment after it has gone up in price to lock in gains."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India plans ₹2,814-crore push to boost critical mineral processing and recycling",
+  "summary": "The government announced a financial push to improve the processing and recycling of critical minerals.",
+  "why": "It aims to reduce heavy import dependence for key industrial materials.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/policy/india-plans-2814-crore-push-to-boost-critical-mineral-processing-and-recycling/article71871783.ece",
+  "date": "2026-12-30",
+  "time": 1798618908,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Recycling",
+    "meaning": "Converting waste materials into reusable objects and materials."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rubber, coffee exporters brace for EU deforestation rules",
+  "summary": "Exporters are preparing for new European Union regulations regarding commodity deforestation standards.",
+  "why": "It imposes stricter compliance requirements on Indian agricultural and commodity exports to Europe.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/rubber-coffee-exporters-brace-for-eu-deforestation-rules/article71871856.ece",
+  "date": "2026-12-30",
+  "time": 1798618693,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Deforestation",
+    "meaning": "The clearing or thinning of forests by humans."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Smallcap realty stock tanks 24% in 6 days despite 55-60% revenue, PAT growth outlook in FY27, ₹20K cr project pipeline",
+  "summary": "A small real estate company's stock price dropped significantly despite positive earnings outlooks.",
+  "why": "It highlights volatility in smallcap real estate stocks despite optimistic future projections.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/smallcap-realty-stock-down-24-in-6-days-despite-55-60-revenue-pat-growth-outlook-in-fy27-rs-20000-crore-project-pipeline-11798613969496.html",
+  "date": "2026-12-30",
+  "time": 1798618592,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "PAT",
+    "meaning": "Profit after tax, which is a company's net income."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Three trade deals: What they mean on India's factory floors",
+  "summary": "New trade agreements are expected to give Indian exporters more confidence and predictability.",
+  "why": "Trade deals can boost manufacturing activity and exports for the country.",
+  "category": "World News",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/three-trade-deals-what-they-mean-on-indias-factory-floors/freeform/137162978/",
+  "date": "2026-12-30",
+  "time": 1798618503,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tariffs",
+    "meaning": "Taxes imposed by a government on imported goods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Nexus Ventures, Qualcomm-backed MoveInSync Technology Solutions files IPO papers",
+  "summary": "The technology company filed initial papers with regulators to launch an initial public offering.",
+  "why": "It provides new investment opportunities in the tech sector and offers an exit for early backers.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/nexus-ventures-qualcomm-backed-moveinsync-technology-solutions-files-ipo-papers/article71871770.ece",
+  "date": "2026-12-30",
+  "time": 1798618165,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "IPO",
+   "company": "MoveInSync Technology Solutions",
+   "detail": "Fresh issue worth Rs 320 crore and an Offer For Sale of up to 2.85 crore shares"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "When a private company sells stock to the public for the first time."
+   },
+   {
+    "term": "Offer For Sale",
+    "meaning": "An arrangement allowing existing shareholders to sell their shares to the public."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Jio Platforms shares up 22.6% from IPO price - HDFC Sec sees 18% upside in Reliance Industries arm | Should you buy?",
+  "summary": "The shares of the Reliance Industries subsidiary traded below their recent highs but remained above their issue price.",
+  "why": "Tracking major subsidiary performance helps investors gauge the value of the parent company.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/jio-platforms-shares-up-22-6-from-ipo-price-hdfc-sec-sees-18-upside-in-reliance-industries-arm-should-you-buy-11798614815879.html",
+  "date": "2026-12-30",
+  "time": 1798617986,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Issue price",
+    "meaning": "The price at which shares are first offered to investors during an IPO."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Indian Condom Maker Erases $1.4 Billion on Derivatives Debut",
   "summary": "Cupid Ltd. lost over a quarter of its market value after the introduction of derivatives allowed traders to bet against the healthcare stock.",
   "why": "It shows how new trading instruments can cause heavy selling pressure and volatility in individual company stocks.",
@@ -3241,6 +3407,28 @@
    {
     "term": "Yield",
     "meaning": "The earnings generated on an investment over a certain period of time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
+  "summary": "The market regulator issued an amendment to its employee service regulations.",
+  "why": "It helps keep track of regulatory updates affecting the market watchdog.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html",
+  "date": "2026-12-30",
+  "time": 1798569000,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Regulations",
+    "meaning": "Official rules made by an authority to govern how things are done."
    }
   ],
   "check_figures": false
@@ -10027,6 +10215,45 @@
   "check_figures": false
  },
  {
+  "headline": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
+  "summary": "The regulator updated its rules concerning foreign portfolio investors.",
+  "why": "Changes in FPI rules can influence foreign capital flows into the Indian market.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html",
+  "date": "2026-12-29",
+  "time": 1798482600,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Foreign Portfolio Investors",
+    "meaning": "Investors who buy securities and other financial assets abroad."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Securities and Exchange Board of India (Employees' Service) Regulations, 2001 [Last amended on December 29, 2026]",
+  "summary": "The regulator published its updated employee service regulations document.",
+  "why": "It serves as an administrative record of internal regulatory guidelines.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-regulations-2001-last-amended-on-december-29-2026-_106530.html",
+  "date": "2026-12-29",
+  "time": 1798482600,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
   "summary": "SEBI introduced a new advertisement code for Online Bond Platform Providers.",
   "why": "New advertising norms can affect how online platforms market fixed-income products to retail investors.",
@@ -13216,236 +13443,6 @@
    {
     "term": "Depreciation",
     "meaning": "A decrease in the value of a country's currency relative to other foreign currencies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Three arrested in Meghalaya coal mine blast case; toll may rise to 18",
-  "summary": "Three individuals were arrested following a coal mine blast in Meghalaya, with rescue operations continuing.",
-  "why": "Mine safety incidents can lead to stringent regulatory crackdowns on regional mining operations.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/other-states/reports-from-assam-put-the-death-toll-at-18-as-rescue-workers-continue-search-operation-for-the-third-successive-day-pressure-groups-and-activists-demand-independent-probe/article71864518.ece",
-  "date": "2026-12-28",
-  "time": 1798453381,
-  "weight": 1,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Rescue operation",
-    "meaning": "Efforts to save people from dangerous situations such as accidents or disasters."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cupid shares crash 8%, multibagger stock still up 260% in 2026; Key support, resistance levels to watch | Outlook ahead",
-  "summary": "Cupid shares fell despite receiving approval for futures and options trading and a proposed increase in promoter holding.",
-  "why": "Sharp price corrections in high-performing stocks signal changing momentum and short-term volatility.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-crash-8-multibagger-stock-still-up-260-in-2026-key-support-resistance-levels-to-watch-outlook-ahead-11798450835991.html",
-  "date": "2026-12-28",
-  "time": 1798453347,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Multibagger",
-    "meaning": "A stock that gives returns manifold of its initial investment cost."
-   },
-   {
-    "term": "Profit-taking",
-    "meaning": "Selling shares to lock in accumulated gains after a price rise."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Oil companies' LPG under-recovery rises for third straight month to ₹339 per cylinder in November: Govt",
-  "summary": "Government data showed that oil companies' under-recovery on LPG cylinders increased for the third consecutive month.",
-  "why": "Higher under-recovery impacts the profitability and fiscal health of state-owned oil marketing companies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/oil-companies-lpg-under-recovery-rises-for-third-straight-month-to-339-per-cylinder-in-november-govt/article71864519.ece",
-  "date": "2026-12-28",
-  "time": 1798453298,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Under-recovery",
-    "meaning": "The financial shortfall oil companies experience when selling products below cost."
-   },
-   {
-    "term": "Retail price",
-    "meaning": "The final price paid by consumers for a product."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Housing sales rise 1% to 3.99 lakh units in 2026; value up 2% to Rs 6.13 lakh cr: Anarock",
-  "summary": "Housing sales volume across major Indian cities increased slightly while total sales value and average prices grew.",
-  "why": "Housing sales data reflects consumer demand and the health of the real estate and banking sectors.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms",
-  "date": "2026-12-28",
-  "time": 1798452721,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Fresh supply",
-    "meaning": "New residential real estate properties introduced into the market by developers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "European shares muted as energy gains offset tech losses",
-  "summary": "European shares remained mostly unchanged as gains in energy stocks balanced losses in technology companies.",
-  "why": "Global geopolitical developments impact crude oil prices and international equity sentiment.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-muted-as-energy-gains-offset-tech-losses/articleshow/137105985.cms",
-  "date": "2026-12-28",
-  "time": 1798452509,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "STOXX 600",
-    "meaning": "A stock index tracking large, mid and small cap companies across European countries."
-   },
-   {
-    "term": "Under-recovery",
-    "meaning": "The loss incurred by oil marketing companies when selling fuel below market-determined prices."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Land disputes, poor monitoring, inter-agency coordination delays stall MPLADS works: Centre",
-  "summary": "The Centre stated that issues such as land disputes and poor coordination are delaying projects under the MPLADS scheme.",
-  "why": "It highlights administrative bottlenecks in government-funded local development projects.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/news/land-disputes-poor-monitoring-inter-agency-coordination-delays-stall-mplads-works-centre/article71864668.ece",
-  "date": "2026-12-28",
-  "time": 1798452504,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Jal Shakti Ministry identifies Adilabad’s 26.4% fall in fertilizer sales as a ‘replicable model’",
-  "summary": "The Jal Shakti Ministry recognized Adilabad's significant drop in fertilizer sales as a model that can be replicated elsewhere.",
-  "why": "Efficient agricultural resource management can improve rural productivity and reduce subsidy burdens.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/jal-shakti-ministry-identifies-adilabads-264-fall-in-fertilizer-sales-as-a-replicable-model/article71864508.ece",
-  "date": "2026-12-28",
-  "time": 1798452458,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Japan's Nikkei ends lower on chip industry worries",
-  "summary": "Japanese stock indices closed lower due to uncertainties in the chip industry and geopolitical cues.",
-  "why": "Asian market trends often dictate early trading sentiment in global financial markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-ends-lower-on-chip-industry-worries/articleshow/137105944.cms",
-  "date": "2026-12-28",
-  "time": 1798452238,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Nikkei",
-    "meaning": "A stock market index for the Tokyo Stock Exchange."
-   },
-   {
-    "term": "Takeover speculation",
-    "meaning": "Market rumors that a company might be acquired by another firm."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India's GDP growth to slow to 7% in Q4 FY27, inflation seen at 5.9%: FICCI Survey",
-  "summary": "A FICCI survey projects India's GDP growth to slow down to 7 percent in the fourth quarter of fiscal year 2027.",
-  "why": "Macroeconomic forecasts guide investors and policymakers in understanding future economic momentum.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/indias-gdp-growth-to-slow-to-7-in-q4-fy27-inflation-seen-at-59-ficci-survey/article71864439.ece",
-  "date": "2026-12-28",
-  "time": 1798452148,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "GDP growth",
-    "meaning": "The rate at which a country's total economic output increases over a specific period."
-   },
-   {
-    "term": "Inflation",
-    "meaning": "The general increase in prices and fall in the purchasing value of money over time."
-   }
-  ],
-  "check_figures": true
- },
- {
-  "headline": "Cyient DLM shares tumble 20%; hit lower circuit limit on Q3 FY27 revenue growth guidance cut",
-  "summary": "Cyient DLM shares dropped by 20 percent and hit the lower circuit after the company lowered its revenue growth guidance.",
-  "why": "Downgraded revenue projections directly impact investor sentiment and stock valuations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/cyient-dlm-shares-tumble-20-hit-lower-circuit-limit-on-q3-fy27-revenue-growth-guidance-cut/article71864522.ece",
-  "date": "2026-12-28",
-  "time": 1798451901,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Lower circuit limit",
-    "meaning": "The lowest price a stock is allowed to reach during a single trading session, preventing further trading drops."
    }
   ],
   "check_figures": false
