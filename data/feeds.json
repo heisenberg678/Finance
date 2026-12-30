@@ -1,5 +1,31 @@
 [
  {
+  "headline": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+  "summary": "Gold prices fell slightly because the Federal Reserve indicated that it might raise interest rates further in future years.",
+  "why": "Expectations of higher interest rates make gold less attractive to investors, impacting commodity markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/gold-dips-as-fed-minutes-signal-more-interest-rate-hikes-in-2027-11798663102077.html",
+  "date": "2026-12-31",
+  "time": 1798663101,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Federal Reserve",
+    "meaning": "The central bank of the United States that manages monetary policy and interest rates."
+   },
+   {
+    "term": "interest-rate hikes",
+    "meaning": "Increases in the cost of borrowing money set by a central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
   "summary": "Gold prices remained unstable as investors awaited the release of the United States central bank meeting notes to understand future borrowing costs.",
   "why": "It matters because US interest rate expectations heavily influence global asset prices and currency flows.",
@@ -123,6 +149,28 @@
   "sector": "Infrastructure & Realty",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "U.S. working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+  "summary": "The Kremlin announced that the United States is preparing a new set of peace talks between Russia and Ukraine for January.",
+  "why": "Geopolitical peace talks can significantly influence global commodity prices and market sentiment.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says/article71874046.ece",
+  "date": "2026-12-31",
+  "time": 1798657982,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Kremlin",
+    "meaning": "The official office and government center of the Russian president."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -13312,45 +13360,6 @@
    {
     "term": "coupon",
     "meaning": "The annual interest rate paid by a bond issuer to the bondholder."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "U.S. hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
-  "summary": "The US targeted a Cuban military facility that officials previously said manufactured stoves and boats, though allegations claim it built drones.",
-  "why": "",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/us-hits-cuban-military-plant-that-officials-said-in-april-made-fuel-saving-stoves-repaired-fishing-boats/article71867367.ece",
-  "date": "2026-12-29",
-  "time": 1798515835,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "SBI restores digital banking services including YONO, UPI after hours-long outage amid cybersecurity incidents | Details",
-  "summary": "SBI restored digital banking services following a temporary outage amidst a series of recent cybersecurity incidents at Indian lenders.",
-  "why": "Digital banking outages and cybersecurity threats pose significant operational and reputational risks to financial institutions.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/sbi-restores-digital-banking-services-including-yono-upi-after-hours-long-outage-amid-cybersecurity-incidents-details-11798514806291.html",
-  "date": "2026-12-29",
-  "time": 1798515628,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "cybersecurity",
-    "meaning": "The practice of protecting systems and programs from digital attacks."
    }
   ],
   "check_figures": false
