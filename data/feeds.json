@@ -1,5 +1,123 @@
 [
  {
+  "headline": "Tanker at Saudi refinery hit by projectile: maritime agency",
+  "summary": "A maritime agency reported that a projectile struck a tanker at a Saudi Arabian refinery. Houthi rebels claimed responsibility for multiple attacks targeting Saudi energy facilities and an airport.",
+  "why": "Attacks on oil facilities in the Middle East can disrupt global crude supplies and push up oil prices.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency/article71871453.ece",
+  "date": "2026-12-30",
+  "time": 1798609531,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "refinery",
+    "meaning": "An industrial plant where crude oil is processed into useful petroleum products."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Telangana Assembly adopts resolution against Centre's delimitation legislation",
+  "summary": "The Telangana Assembly passed a resolution opposing central legislation on constituency delimitation. The Chief Minister stated that this move harms the rights and representation of southern states.",
+  "why": "Political friction between states and the central government over governance and representation affects national policy stability.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation/article71871452.ece",
+  "date": "2026-12-30",
+  "time": 1798609064,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "delimitation",
+    "meaning": "The process of redrawing boundaries of electoral constituencies based on population changes."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cement makers eye January price hikes of up to ₹30 per bag",
+  "summary": "Cement manufacturers are planning to raise prices by up to thirty rupees per bag in January. This comes despite weak demand in certain market segments.",
+  "why": "Price increases can help cement companies improve their profit margins despite weak demand.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/cement-makers-eye-january-price-hikes-of-up-to-30-per-bag/article71871287.ece",
+  "date": "2026-12-30",
+  "time": 1798608519,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "non-trade segment",
+    "meaning": "Direct sales of cement to large builders or infrastructure projects rather than retail buyers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ambuja Cement shares jump 4% today after 40% fall in 2026 | Experts remain bullish; check target, returns",
+  "summary": "Ambuja Cement shares rose four percent after experiencing a significant decline. Market experts continue to maintain a positive outlook on the stock.",
+  "why": "Tracking stock price movements and expert targets helps investors make informed decisions about cement sector stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/ambuja-cement-shares-jump-4-today-after-40-fall-in-2026-experts-remain-bullish-check-target-returns-11798605177799.html",
+  "date": "2026-12-30",
+  "time": 1798608243,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "bullish",
+    "meaning": "Expecting share prices to rise in the future."
+   },
+   {
+    "term": "intraday high",
+    "meaning": "The highest price a stock reached during a single trading day."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "China blames Taiwan for betraying its own interests over U.S. chip bill",
+  "summary": "China criticized Taiwan regarding a United States semiconductor bill that is set to become law. Beijing warned that the legislation will harm the global chip industry and promised retaliatory measures.",
+  "why": "Geopolitical tensions over technology supply chains can disrupt global trade and impact tech sector investments.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/article71871361.ece",
+  "date": "2026-12-30",
+  "time": 1798608027,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "semiconductor",
+    "meaning": "A material used to make computer chips that power electronic devices."
+   },
+   {
+    "term": "countermeasures",
+    "meaning": "Actions taken in response to another action, typically by a rival government."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Ashoka Buildcon share price jumps 9% on ₹2,758 crore order win, but stock down 37% in 2026 | experts decode key levels",
   "summary": "Ashoka Buildcon shares increased significantly after its joint venture secured two metro construction contracts in Jaipur. These projects have a total value of over two thousand seven hundred crore rupees and a completion window of three years.",
   "why": "Large infrastructure orders can boost a company's future revenue and impact its stock price.",
@@ -13330,115 +13448,6 @@
     "meaning": "Companies with a relatively small market capitalization, typically characterized by higher growth potential and volatility."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "Saraswat Bank’s digital banking services likely to be restored by Monday evening",
-  "summary": "Saraswat Bank temporarily disabled its online and mobile platforms following the detection of a cyber incident. The lender reported that customer accounts remain unaffected and services should normalize soon.",
-  "why": "Operational resilience and cybersecurity breaches in financial institutions affect consumer trust and regulatory compliance.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/saraswat-banks-digital-banking-services-likely-to-be-restored-by-monday-evening/article71864217.ece",
-  "date": "2026-12-28",
-  "time": 1798440829,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Cyber incident",
-    "meaning": "An unauthorized breach, attack, or technical disruption affecting digital systems and computer networks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Centre proposes risk-based inspections of port facilities; stevedores seek clarity on safety accountability",
-  "summary": "The government proposed a risk-based inspection scheme for port facilities using technology to select targets. Meanwhile, stevedores expressed concerns regarding ambiguous safety responsibilities.",
-  "why": "Changes in port inspection rules affect logistics efficiency and maritime trade compliance costs.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/centre-proposes-risk-based-inspections-of-port-facilities-stevedores-seek-clarity-on-safety-accountability/article71864201.ece",
-  "date": "2026-12-28",
-  "time": 1798440664,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Stevedores",
-    "meaning": "Workers or companies engaged in loading and unloading ships at a port."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal",
-  "summary": "Following trade tensions and tariff disputes, India and the US progressed toward an interim trade agreement. Both nations aim to significantly increase annual bilateral trade in the coming years.",
-  "why": "Trade deals between major economies directly impact cross-border commerce, export earnings, and macroeconomic growth.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/donald-trump-threw-tariffs-visa-hurdles-and-tantrums-at-india-then-came-the-trade-deal/articleshow/137099655.cms",
-  "date": "2026-12-28",
-  "time": 1798439952,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Tariff",
-    "meaning": "A tax imposed by a government on imported goods and services from other countries."
-   },
-   {
-    "term": "Bilateral",
-    "meaning": "Relating to or involving two countries."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Government shifts focus to highway upkeep, shipbuilding capacity expansion in 2027",
-  "summary": "The Indian government is pivoting its national road network strategy toward maintenance and quality, alongside expanding domestic shipbuilding clusters. These initiatives aim to improve infrastructure longevity and provide demand visibility for maritime yards.",
-  "why": "Government capital expenditure plans and policy shifts dictate growth opportunities for engineering, construction, and manufacturing sectors.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/government-shifts-focus-to-highway-upkeep-shipbuilding-capacity-expansion-in-2027/articleshow/137099755.cms",
-  "date": "2026-12-28",
-  "time": 1798439511,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Demand visibility",
-    "meaning": "Clarity and predictability regarding future orders and customer demand for a business or sector."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tamil Nadu all-party meeting on Mekedatu gets under way in Chennai",
-  "summary": "Tamil Nadu held an all-party meeting led by the Chief Minister to discuss opposition to a dam construction.",
-  "why": "Inter-state resource disputes can impact regional infrastructure and agricultural policies.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-all-party-meeting-mekedatu-dam-cm-vijay-chennai/article71864177.ece",
-  "date": "2026-12-28",
-  "time": 1798439030,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
