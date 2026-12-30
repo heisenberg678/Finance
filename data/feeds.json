@@ -1,5 +1,232 @@
 [
  {
+  "headline": "Meta AI chief Alexandr Wang apologises after facing backlash over ‘We are such retards, humans are stupid’ remark",
+  "summary": "A senior technology executive issued an apology after making controversial remarks about artificial intelligence and human intelligence. The comments have reignited discussions concerning job displacement and economic restructuring caused by automation.",
+  "why": "It highlights growing concerns about how AI integration could impact the workforce and broader economy.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/meta-ai-chief-alexandr-wang-apologises-after-facing-backlash-over-we-are-such-retards-humans-are-stupid-remark-11798605538428.html",
+  "date": "2026-12-30",
+  "time": 1798605971,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "ableist slur",
+    "meaning": "Offensive language that discriminates against people with disabilities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IRCTC dividend 2026 record date: When to buy railway share to get highest-ever payout post stock split; Amount, deadline",
+  "summary": "A state-owned railway enterprise announced a record date for its interim dividend payout following a previous stock split. Investors must purchase shares by the designated date to qualify for the distribution.",
+  "why": "Directly impacts cash returns for retail and institutional investors holding the stock.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-record-date-when-to-buy-railway-share-to-get-highest-ever-payout-post-stock-split-amount-deadline-11798603869568.html",
+  "date": "2026-12-30",
+  "time": 1798605915,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "Dividend",
+   "company": "IRCTC",
+   "detail": "Record date is January 1."
+  },
+  "terms": [
+   {
+    "term": "interim dividend",
+    "meaning": "A dividend payment distributed to shareholders before the company's annual financial statements are completed."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sandisk shares have crashed 70% from their peak | Is it time to buy the dip?",
+  "summary": "Shares of a hardware maker experienced a sharp decline from annual highs due to falling component prices and shifting market demand. Investors are evaluating whether the correction presents a buying opportunity.",
+  "why": "Demonstrates cyclical volatility in technology hardware and semiconductor valuations.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/sandisk-shares-have-crashed-70-from-their-peak-is-it-time-to-buy-the-dip-11798603410314.html",
+  "date": "2026-12-30",
+  "time": 1798605425,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "oversupply",
+    "meaning": "A situation in which the quantity of a good supplied exceeds the quantity demanded in the market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IRFC GST notice tax demand cut to ₹50,000 from ₹397 crore; stock rises 3%: Buy, sell or hold before Budget 2027?",
+  "summary": "A railway corporation saw its stock price rise after a substantial reduction in its pending tax demand. Market participants are cautious regarding rail sector valuations ahead of the national budget.",
+  "why": "Removing large contingent liabilities significantly improves a company's financial health and market valuation.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/irfc-gst-notice-tax-demand-cut-to-rs-50-000-from-rs-397-crore-stock-rises-3-buy-sell-or-hold-before-budget-2027-11798604684174.html",
+  "date": "2026-12-30",
+  "time": 1798605163,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "GST notice",
+    "meaning": "An official communication from tax authorities regarding discrepancies or unpaid Goods and Services Tax."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Twitter India to get unutilised ITC refunds for providing marketing support to Singapore entity, rules GSTAT",
+  "summary": "The tax tribunal ruled that a social media company's Indian unit is eligible for unutilised tax refunds on marketing support provided to a Singapore entity. The decision resolves disputes spanning multiple tax periods from 2018 to 2023.",
+  "why": "It affects corporate tax liabilities and interpretations of cross-border service taxation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/twitter-india-to-get-unutilised-itc-refunds-for-providing-marketing-support-to-singapore-entity-rules-gstat/article71871278.ece",
+  "date": "2026-12-30",
+  "time": 1798605157,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "ITC",
+    "meaning": "Input Tax Credit allows businesses to reduce the tax they pay on purchases from the tax they owe on sales."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Why are Physicswallah shares rising today? Edutech stock jumps 4% after key acquisition | Check details, stock returns",
+  "summary": "An educational technology firm's shares advanced following an agreement to acquire a majority stake in a digital learning provider. The transaction aims to integrate artificial intelligence tools and expand market reach into schools.",
+  "why": "Corporate consolidations in the edtech sector alter competitive landscapes and growth trajectories.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/why-are-physicswallah-shares-rising-today-edutech-stock-jumps-4-after-key-acquisition-check-details-stock-returns-11798603732568.html",
+  "date": "2026-12-30",
+  "time": 1798604965,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Physicswallah",
+   "detail": "Acquiring up to a 65.86% stake in SmartSchool Education."
+  },
+  "terms": [
+   {
+    "term": "acquisition",
+    "meaning": "The process by which one company takes over controlling ownership stake in another firm."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Jio Financial Services shares: 10% dip in one month! Reliance Group stock jumps after this IRDAI approval; buy or wait?",
+  "summary": "A financial services firm's stock gained following regulatory approval from the insurance sector authority. The move comes after a period of recent price correction.",
+  "why": "Regulatory clearances unlock new revenue streams for diversified financial conglomerates.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/jio-financial-services-shares-10-dip-in-one-month-reliance-group-stock-jumps-after-this-irdai-approval-buy-or-wait-11798602703763.html",
+  "date": "2026-12-30",
+  "time": 1798604809,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "regulatory approval",
+    "meaning": "Official permission granted by a government body to operate or offer specific products and services."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Dixon Tech share price crashes to lower circuit after scrapping HKC JV; shares down 12% in a week | Is more pain ahead?",
+  "summary": "An electronics manufacturer terminated a joint venture agreement after failing to meet conditions prior to the deadline. The firm intends to pursue display and assembly operations independently through a subsidiary.",
+  "why": "Partnership terminations can alter a company's strategic manufacturing roadmap and near-term stock performance.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/dixon-tech-share-price-crashes-to-lower-circuit-after-scrapping-hkc-jv-shares-down-12-in-a-week-is-more-pain-ahead-11798603100701.html",
+  "date": "2026-12-30",
+  "time": 1798604711,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Dixon Technologies",
+   "detail": "Terminated JV with HKC Overseas with a deadline of Dec 2026; shares down 10%."
+  },
+  "terms": [
+   {
+    "term": "joint venture",
+    "meaning": "A business arrangement in which two or more parties agree to pool their resources for a specific task."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "China holds naval, air patrols around disputed Scarborough Shoal",
+  "summary": "Military forces conducted patrols around a disputed shoal to reinforce control and counter perceived provocations. The actions were announced through official communication channels.",
+  "why": "Geopolitical tensions in trade routes can disrupt global supply chains and financial markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/china-holds-naval-air-patrols-around-disputed-scarborough-shoal/article71871271.ece",
+  "date": "2026-12-30",
+  "time": 1798604406,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex up 533 points as Trent leads gains",
+  "summary": "Domestic benchmark indices opened higher in morning trade, driven by gains in specific large-cap stocks. The market recovery followed previous closing levels.",
+  "why": "Reflects investor sentiment and daily capital flows within the domestic stock exchange.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-up-533-points-as-trent-leads-gains/article71871262.ece",
+  "date": "2026-12-30",
+  "time": 1798604387,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "benchmark indices",
+    "meaning": "Standard portfolios of securities used to measure the overall performance of a stock market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Winter Session Day 7 updates: Parliament to reconvene for final day of shortest session",
   "summary": "The government informed Parliament that wheat, mustard, and lentil crops may be hit by strong El Nino conditions.",
   "why": "Crop damage from adverse weather can lead to higher food inflation and affect rural incomes.",
@@ -13147,219 +13374,6 @@
   "time": 1798437242,
   "weight": 1,
   "sector": "Telecom & Media",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Weak demand, rise in imports to keep pulses price under check despite dip in rabi sowing",
-  "summary": "According to the IPGA, pulse prices remained weak due to increased selling pressure and higher imports.",
-  "why": "It gives insight into agricultural commodity prices and supply trends.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/weak-demand-rise-in-imports-to-keep-pulses-price-under-check-despite-dip-in-rabi-sowing/article71864108.ece",
-  "date": "2026-12-28",
-  "time": 1798437083,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "rabi sowing",
-    "meaning": "The planting of winter crops in India."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Healthtech firms are hiring at the top. Growth plans drive leadership changes.",
-  "summary": "Healthtech companies are making top-level leadership changes to focus on profitability.",
-  "why": "It reflects strategic shifts in management priorities within the healthcare technology sector.",
-  "category": "India",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/start-ups/healthtech-startups-leadership-reshuffle-profitability-growth-11798426339270.html",
-  "date": "2026-12-28",
-  "time": 1798436945,
-  "weight": 1,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
-  "summary": "India's primary market reached a record high by raising Rs 1.97 lakh crore through IPOs in 2026.",
-  "why": "It demonstrates robust capital raising activity and investor participation in the stock market.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
-  "date": "2026-12-28",
-  "time": 1798436855,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "primary market",
-    "meaning": "The market where companies issue new securities to the public for the first time."
-   },
-   {
-    "term": "mainboard",
-    "meaning": "The main segment of a stock exchange for larger companies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Ramky Infrastructure share price jumps 14% on project win buzz | What technical charts signal now, check key levels",
-  "summary": "Ramky Infrastructure shares rose after its subsidiary secured an agreement to develop UP Textile City.",
-  "why": "It shows how large infrastructure contract wins can drive a company's stock price higher.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/ramky-infrastructure-share-price-jumps-14-on-project-win-buzz-what-technical-charts-signal-now-check-key-levels-11798435148303.html",
-  "date": "2026-12-28",
-  "time": 1798436822,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "PPP project",
-    "meaning": "A cooperative arrangement between government and private sector businesses."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Strong market debut for Anjali LabTech; shares surge nearly 50%",
-  "summary": "Anjali LabTech experienced a strong market debut on the NSE with a significant share price surge.",
-  "why": "It shows strong initial investor demand for newly listed equities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/strong-market-debut-for-anjali-labtech-shares-surge-nearly-50/article71864076.ece",
-  "date": "2026-12-28",
-  "time": 1798436315,
-  "weight": 1,
-  "sector": "None",
-  "action": {
-   "type": "IPO",
-   "company": "Anjali LabTech",
-   "detail": "Listed at ₹807.40, up by 49.79%"
-  },
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Overseas Direct Investment for October 2026",
-  "summary": "The Reserve Bank of India has published the data for Overseas Direct Investment for November 2026.",
-  "why": "It tracks how much Indian capital is flowing into foreign investments.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258",
-  "date": "2026-12-28",
-  "time": 1798435800,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Overseas Direct Investment",
-    "meaning": "Investment made by domestic investors in foreign business entities."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Domestic demand cushions hospitality sector against global headwinds",
-  "summary": "Strong local demand helped the hospitality industry despite challenges abroad. Cruise tourism and easier travel rules also supported the sector.",
-  "why": "It shows how domestic consumption sustains the service industry when global conditions are weak.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/domestic-demand-cushions-hospitality-sector-against-global-headwinds/article71864042.ece",
-  "date": "2026-12-28",
-  "time": 1798435652,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "headwinds",
-    "meaning": "Economic challenges or forces that make growth harder."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Year-end lull, oil risks curb India bond moves",
-  "summary": "Indian government bond prices showed little movement due to year-end quietness and concerns over petroleum prices. The benchmark yield dropped slightly compared to the previous session.",
-  "why": "Bond yields dictate borrowing costs for the government and influence broader interest rates in the economy.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/year-end-lull-oil-risks-curb-india-bond-moves/article71864040.ece",
-  "date": "2026-12-28",
-  "time": 1798435568,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "benchmark",
-    "meaning": "A standard against which the performance of other similar securities is measured."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Olectra Greentech shares surge over 8% after bagging ₹800 cr order win - Buy, sell, or hold? Key levels for investors",
-  "summary": "An electric vehicle maker's stock rose sharply after winning a large contract for buses. The share price has faced declines earlier in the year.",
-  "why": "Large contract wins directly impact a company's revenue and influence its stock market valuation.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/olectra-greentech-share-price-surges-over-8-after-bagging-rs-800-cr-order-win-buy-sell-or-hold-key-levels-for-investors-11798430452612.html",
-  "date": "2026-12-28",
-  "time": 1798434733,
-  "weight": 2,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "order win",
-    "meaning": "Securing a new commercial contract to supply goods or services."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Parliamentary panel calls for shorter sentences for Tamil Nadu fishermen in Sri Lankan courts",
-  "summary": "A parliamentary committee asked the Ministry of External Affairs to negotiate lighter penalties for fishermen from Tamil Nadu detained abroad. The panel highlighted the humanitarian and livelihood aspects of the dispute.",
-  "why": "Diplomatic interventions protect the livelihoods of local communities and affect bilateral relations.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/parliamentary-panel-calls-for-shorter-sentences-for-tamil-nadu-fishermen-in-sri-lankan-courts/article71863795.ece",
-  "date": "2026-12-28",
-  "time": 1798434703,
-  "weight": 2,
-  "sector": "None",
   "action": null,
   "terms": [],
   "check_figures": false
