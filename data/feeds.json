@@ -1,5 +1,61 @@
 [
  {
+  "headline": "From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia",
+  "summary": "An artificial intelligence startup co-founded by a former Indian tech intern has agreed to a major buyout by a US technology giant.",
+  "why": "It shows massive capital movement and growth trends within the global artificial intelligence sector.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html",
+  "date": "2026-12-30",
+  "time": 1798653217,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Nvidia",
+   "detail": "$12.9 billion buyout"
+  },
+  "terms": [
+   {
+    "term": "buyout",
+    "meaning": "The purchase of a controlling interest in a company."
+   },
+   {
+    "term": "startup",
+    "meaning": "A newly established business, typically one with high growth potential."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Infosys new salary structure: How FY27 hikes, 50% basic pay rule may affect employees' salaries – what we know",
+  "summary": "A major Indian technology company is modifying its employee compensation framework and appraisal processes for upcoming financial years to comply with regulatory standards.",
+  "why": "It highlights how regulatory labour changes impact the cost structures and employee benefits of major listed firms.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/infosys-new-salary-structure-how-fy27-hikes-50-basic-pay-rule-may-affect-employees-salaries-what-we-know-11798650170989.html",
+  "date": "2026-12-30",
+  "time": 1798652678,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "gratuity",
+    "meaning": "A lump sum amount paid by an employer to an employee for services rendered upon retirement or resignation."
+   },
+   {
+    "term": "provident fund",
+    "meaning": "A government-managed retirement savings scheme funded by contributions from both employer and employee."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
   "summary": "Cuba stated it will not surrender to the United States following an airstrike, while Donald Trump warned of potential future attacks unless the communist regime ends.",
   "why": "Geopolitical tensions involving the U.S. can impact global oil prices, trade flows, and market sentiment.",
@@ -13304,45 +13360,6 @@
    {
     "term": "FPIs",
     "meaning": "Foreign Portfolio Investors who invest in financial assets of another country."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-  "summary": "Shares of several rare earth mining companies in the United States rose significantly following increased trade tensions between the US and China.",
-  "why": "Trade disputes can quickly alter stock valuations within affected commodity sectors.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-usa-rare-earth-mp-materials-and-other-rare-earth-stocks-jump-after-escalation-in-us-china-trade-war-11798510455088.html",
-  "date": "2026-12-29",
-  "time": 1798511519,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Indian shares likely to see muted start as Hormuz attacks lift oil prices",
-  "summary": "Domestic equity markets are expected to open flat after military attacks in the Strait of Hormuz drove global crude oil prices higher.",
-  "why": "Higher oil prices can increase import costs for India and negatively impact corporate margins.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/indian-shares-likely-to-see-muted-start-as-hormuz-attacks-lift-oil-prices-11798511102960.html",
-  "date": "2026-12-29",
-  "time": 1798511258,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "GIFT Nifty",
-    "meaning": "An index that tracks Indian stock market futures trading from Gujarat International Finance Tec-City."
    }
   ],
   "check_figures": false
