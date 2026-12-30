@@ -1,5 +1,57 @@
 [
  {
+  "headline": "Odisha Cabinet approves agreement reached between Odisha, Chhattisgarh CMs on Mahanadi water sharing",
+  "summary": "The state government approved a pact regarding water sharing with a neighboring state and set a deadline for an official legal filing.",
+  "why": "Inter-state resource agreements can impact regional infrastructure and agricultural economies.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/odisha/odisha-cabinet-approves-agreement-reached-between-odisha-chhattisgarh-cms-on-mahanadi-water-sharing/article71873993.ece",
+  "date": "2026-12-31",
+  "time": 1798669128,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tribunal",
+    "meaning": "An official body set up to settle legal disputes."
+   },
+   {
+    "term": "Affidavit",
+    "meaning": "A written statement confirmed by oath for use in a court."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Naveen Patnaik again warns against compromising Odisha interest in Mahanadi water sharing",
+  "summary": "A political leader raised concerns about a water-sharing agreement and demanded specific flow volumes and a halt to upstream construction.",
+  "why": "Disputes over water resources can affect regional planning and agricultural investments.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/odisha/naveen-patnaik-again-warns-against-compromising-odisha-interest-in-mahanadi-water-sharing/article71873631.ece",
+  "date": "2026-12-31",
+  "time": 1798668704,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Barrages",
+    "meaning": "Low dams built across rivers to control water flow."
+   },
+   {
+    "term": "Non-monsoon flow",
+    "meaning": "The volume of water moving through a river during drier months."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Over 5.2 Lakh women receive ₹10,000 each, under Uttarakhand self-reliance scheme",
   "summary": "The Uttarakhand government distributed ten thousand rupees each to over five lakh women under a self-reliance program.",
   "why": "Direct benefit transfers like this affect regional economic activity and government welfare spending.",
@@ -13308,45 +13360,6 @@
   "time": 1798517020,
   "weight": 1,
   "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "US stock market today: Xerox share price jumps 35% despite Wall Street sell-off; rises 220% in 7 sessions",
-  "summary": "Xerox shares saw a significant surge despite an overall sell-off in the broader Wall Street market.",
-  "why": "Tracking major international stock movements provides insight into global market trends.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-today-xerox-share-price-jumps-35-despite-wall-street-sell-off-rises-220-in-7-sessions-11798514908415.html",
-  "date": "2026-12-29",
-  "time": 1798516949,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "sell-off",
-    "meaning": "A rapid and heavy selling of securities that causes prices to drop."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Two CFO resignations in a single day at 2 Vedanta Group companies – Vedanta Aluminium Metal and Vedanta Oil & Gas",
-  "summary": "Chief Financial Officers at two Vedanta Group companies resigned on the same day according to exchange filings.",
-  "why": "Senior management departures at major corporate groups can influence investor sentiment and stock performance.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/two-cfo-resignations-in-single-day-at-2-vedanta-group-companies-vedanta-aluminium-metal-and-vedanta-oil-gas-11798515926938.html",
-  "date": "2026-12-29",
-  "time": 1798516909,
-  "weight": 2,
-  "sector": "Metals & Mining",
   "action": null,
   "terms": [],
   "check_figures": false
