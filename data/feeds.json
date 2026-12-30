@@ -1,5 +1,92 @@
 [
  {
+  "headline": "What is PhysicsWallah building in Noida on a 19 acre plot? Inside its ₹330 crore UP government-backed expansion",
+  "summary": "An education company received a state government subsidy worth over three billion rupees to construct a large technology and artificial intelligence campus.",
+  "why": "It highlights large-scale investments and government backing in the educational technology sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/what-is-physicswallah-building-in-noida-on-a-19-acre-plot-inside-its-330-crore-up-government-backed-expansion-11798631677947.html",
+  "date": "2026-12-30",
+  "time": 1798633723,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Subsidy",
+    "meaning": "Financial support given by the government to help an organization or industry."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cupid shares plunge 23% to a 3-month low, down 39% from recent peak. What led to the sell-off in multibagger stock?",
+  "summary": "A company's share price dropped significantly over a short period following regulatory framework changes and its addition to the derivatives segment.",
+  "why": "It demonstrates how regulatory surveillance and derivatives entry can impact stock volatility.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-plunge-23-to-a-3-month-low-down-39-from-recent-peak-what-led-to-the-sell-off-in-multibagger-stock-11798631873441.html",
+  "date": "2026-12-30",
+  "time": 1798632904,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Multibagger",
+    "meaning": "A stock that generates multiple times its initial investment."
+   },
+   {
+    "term": "F&O",
+    "meaning": "Futures and Options, a type of derivative financial contract."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tainted Public Services Commissions sully faith in the Civil Services, Supreme Court says",
+  "summary": "The Supreme Court ruled that inquiries into misconduct by public service commission members must continue despite retirement or resignation.",
+  "why": "It impacts governance standards and accountability in key public institutions.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tainted-public-services-commissions-sully-faith-in-the-civil-services-supreme-court-says/article71872517.ece",
+  "date": "2026-12-30",
+  "time": 1798632684,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "NLCIL signs MoU with Paradip Port for captive coal berth",
+  "summary": "A state-owned corporation signed an agreement to develop a dedicated coal berth for transporting fuel across states.",
+  "why": "It improves logistics and fuel supply chains for power and industrial sectors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/nlcil-signs-mou-with-paradip-port-for-captive-coal-berth/article71871513.ece",
+  "date": "2026-12-30",
+  "time": 1798632473,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "MoU",
+    "meaning": "Memorandum of Understanding, a formal agreement between two or more parties."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Lodha, Bharat Dynamics shares: Top 2 stocks to buy or sell in near term; check target price, stop loss by Nagaraj Shetti",
   "summary": "Indian benchmark indices declined due to weakness in financial shares and cautious market sentiment. Analysts provided near-term trading strategies and target levels for specific equities.",
   "why": "It shows current market trends and technical levels that guide short-term investor decisions.",
@@ -5107,6 +5194,23 @@
     "meaning": "The earnings generated on an investment over a certain period of time."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Order in Respect of Wealth Factor Proprietor Mr. Snehil Sharma",
+  "summary": "SEBI issued an order regarding an individual operating under the name Wealth Factor.",
+  "why": "It shows regulatory actions taken against unregistered or problematic financial entities.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-wealth-factor-proprietor-mr-snehil-sharma_106538.html",
+  "date": "2026-12-30",
+  "time": 1798569000,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13270,110 +13374,6 @@
    {
     "term": "Cost economics",
     "meaning": "The study of factors affecting the expenses and profitability of producing goods."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Contra funds: Smart contrarian bet or value trap? 6 things to know",
-  "summary": "An overview was published discussing the strategy, risks, and suitability of contra mutual funds.",
-  "why": "Helps investors understand alternative mutual fund strategies for portfolio diversification.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/contra-funds-smart-contrarian-bet-or-value-trap-6-things-to-know/slideshow/137113921.cms",
-  "date": "2026-12-28",
-  "time": 1798467985,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Contra funds",
-    "meaning": "Mutual funds that take a contrarian investment strategy by buying assets that are currently out of favor."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "At booking, airlines ensure families are seated together: Government",
-  "summary": "The government stated that airlines ensure families are seated together during booking with available free seat options.",
-  "why": "Affects passenger regulations and consumer experiences in civil aviation.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/at-booking-airlines-ensure-families-are-seated-together-government/article71865448.ece",
-  "date": "2026-12-28",
-  "time": 1798467740,
-  "weight": 1,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Telangana Assembly passes Fire Service Amendment Bill amid Opposition concerns",
-  "summary": "The Telangana Assembly approved a fire service amendment bill introducing new safety audits and premise sealing provisions.",
-  "why": "Imposes regulatory changes on building safety and real estate development standards.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/telangana-assembly-passes-fire-service-amendment-bill-amid-opposition-concerns/article71865029.ece",
-  "date": "2026-12-28",
-  "time": 1798467594,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Third-party audit",
-    "meaning": "An independent evaluation conducted by an outside organization to verify compliance."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Dedicated land acquisition unit sanctioned for Vizhinjam Port",
-  "summary": "A dedicated land acquisition unit was approved to speed up the land-buying process for the Vizhinjam Port project.",
-  "why": "Faster land acquisition helps prevent project delays and cost overruns in major infrastructure developments.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/dedicated-land-acquisition-unit-sanctioned-for-vizhinjam-port/article71865159.ece",
-  "date": "2026-12-28",
-  "time": 1798467298,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Debt repayment takes lion’s share of fresh IPO capital in 2026",
-  "summary": "A large portion of capital raised through initial public offerings is being used to repay debt rather than for capital expenditure.",
-  "why": "It shows companies are prioritizing debt reduction over business expansion when raising public money.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/debt-repayment-takes-lions-share-of-fresh-ipo-capital-in-2026/article71865324.ece",
-  "date": "2026-12-28",
-  "time": 1798467019,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "When a private company sells shares to the public for the first time."
-   },
-   {
-    "term": "Capital expenditure",
-    "meaning": "Money spent by a company to acquire or upgrade physical assets."
    }
   ],
   "check_figures": false
