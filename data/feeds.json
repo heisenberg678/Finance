@@ -1,5 +1,224 @@
 [
  {
+  "headline": "From severance to sudden exits: How Meta and Oracle told employees ‘today is your last working day’",
+  "summary": "Tech companies like Meta and Oracle laid off workers by sending sudden termination emails without prior warning. This reflects a harsh trend of abrupt layoffs in the technology sector.",
+  "why": "It shows ongoing employment instability and cost-cutting measures within major global technology firms.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/from-severance-to-sudden-exits-how-meta-and-oracle-told-employees-today-is-your-last-working-day-11798645554717.html",
+  "date": "2026-12-30",
+  "time": 1798648153,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Severance",
+    "meaning": "Compensation given to an employee when they lose their job through no fault of their own."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Preventive measures stepped up after bird flu hits Kozhikode again",
+  "summary": "Authorities in Kozhikode stepped up preventive measures after a bird flu outbreak. Over twelve thousand birds will be culled starting January first.",
+  "why": "Disease outbreaks in poultry impact local agricultural livelihoods and food supply safety.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/preventive-measures-stepped-up-after-bird-flu-hits-kozhikode-again/article71872719.ece",
+  "date": "2026-12-30",
+  "time": 1798647584,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Culling",
+    "meaning": "The process of killing selected animals from a group, often to prevent disease spread."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "2026: SEBI loosens the reins for easier business",
+  "summary": "SEBI focused its 2026 agenda on making it easier to do business, though enforcement and implementation remained concerns. The regulator worked on loosening rules to simplify processes.",
+  "why": "Regulatory changes by SEBI directly impact how companies operate and comply with market rules in India.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/2026-sebi-loosens-the-reins-for-easier-business/article71873304.ece",
+  "date": "2026-12-30",
+  "time": 1798647488,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Regulatory agenda",
+    "meaning": "A plan or list of rules and policies that a regulatory body intends to work on or implement."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bird flu: Health department issues alert in Kozhikode",
+  "summary": "The health department issued an alert in Kozhikode due to bird flu. Officials noted that the infection could potentially transmit to humans.",
+  "why": "Health alerts regarding zoonotic diseases can affect public health readiness and regional economic activity.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/bird-flu-health-department-issues-alert-in-kozhikode/article71873112.ece",
+  "date": "2026-12-30",
+  "time": 1798647271,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Infosys stock to be in focus as company may announce 4-6% salary hikes in January 2027: Report. Stock down 33% in 2026",
+  "summary": "Infosys is reportedly planning to give salary hikes between four and six percent in January 2027. Employees might also receive nine months of arrears.",
+  "why": "Employee wage revisions affect operational costs and profit margins for major IT firms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/infosys-stock-to-be-in-focus-as-company-may-announce-4-6-salary-hikes-in-january-2027-report-stock-down-33-in-2026-11798643251017.html",
+  "date": "2026-12-30",
+  "time": 1798647236,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Arrears",
+    "meaning": "Money that is owed and should have been paid earlier."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "BSNL pensioners’ body holds protest in Thiruvananthapuram",
+  "summary": "A BSNL pensioners' association held a protest in Thiruvananthapuram. They accused the Union government of ignoring their demands for a fair pension revision.",
+  "why": "Retirement benefit disputes involving public sector undertakings highlight fiscal obligations of the government.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/bsnl-pensioners-body-holds-protest-in-thiruvananthapuram/article71873509.ece",
+  "date": "2026-12-30",
+  "time": 1798647152,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Pension revision",
+    "meaning": "An adjustment made to the regular retirement payments received by former employees."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock market outlook, 2027: Motilal Oswal's Sandipan Roy on top sectors, contrarian opportunity and top commodity pick",
+  "summary": "An analyst from Motilal Oswal shared his outlook for Indian stocks in 2027 following a difficult previous year. He favors sectors like financial services, healthcare, and infrastructure while preferring gold for diversification.",
+  "why": "Market forecasts from major brokerages help investors identify potential growth sectors for the coming year.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-motilal-oswals-sandipan-roy-on-top-sectors-contrarian-opportunity-and-top-commodity-pick-11798633926687.html",
+  "date": "2026-12-30",
+  "time": 1798647024,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Diversification",
+    "meaning": "Spreading investments across various assets to reduce overall risk."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bengal mine explosion | Coal mine accidents went up as safety inspections dropped",
+  "summary": "Coal mine accidents increased alongside a drop in safety inspections, as highlighted by an explosion at the Chinakauri mine in Asansol. This raises concerns over enforcement and risks to workers.",
+  "why": "Lapses in regulatory safety enforcement in heavy industries can lead to tragic accidents and operational shutdowns.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/data/bengal-mine-explosion-coal-mine-accidents-went-up-as-safety-inspections-dropped/article71824495.ece",
+  "date": "2026-12-30",
+  "time": 1798646643,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Safety inspections",
+    "meaning": "Official examinations to ensure that a workplace follows safety rules and regulations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Who is Krishna Kumar Chaudhary? PESB recommends SAIL executive for Director (Finance) at Cement Corporation of India",
+  "summary": "The PESB recommended a SAIL executive for the role of Director of Finance at Cement Corporation of India. The decision followed interviews held with six candidates in New Delhi.",
+  "why": "Top-level executive appointments influence the financial management and strategic direction of public sector companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/who-is-krishna-kumar-chaudhary-pesb-recommends-sail-executive-for-director-finance-at-cement-corporation-of-india-11798640942119.html",
+  "date": "2026-12-30",
+  "time": 1798646446,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Public sector enterprise",
+    "meaning": "A business corporation owned and operated by the government."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SpiceJet revival: Now, Centre engages with prospective investors, say sources",
+  "summary": "The Central government is talking with potential investors to revive SpiceJet. Discussions involve a possible fund infusion of at least three thousand crore rupees.",
+  "why": "A major capital infusion could determine whether the airline survives and stabilizes its operations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-revival-now-centre-engages-with-prospective-investors-say-sources/article71873116.ece",
+  "date": "2026-12-30",
+  "time": 1798646420,
+  "weight": 2,
+  "sector": "None",
+  "action": {
+   "type": "Fund raise",
+   "company": "SpiceJet",
+   "detail": "At least ₹3,000 crore"
+  },
+  "terms": [
+   {
+    "term": "Fund infusion",
+    "meaning": "The injection of new capital or money into a business to improve its financial health."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Indian economy, financial system remain exposed to geopolitical shocks, emerging cyber, AI-related risks: RBI’s Financial Stability Report",
   "summary": "The Reserve Bank of India reported that the national economy remains vulnerable to global geopolitical tensions and digital security threats.",
   "why": "It highlights key macro risks that could impact the entire banking and economic ecosystem.",
@@ -13117,245 +13336,6 @@
   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
   "date": "2026-12-29",
   "time": 1798507986,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Chip smuggling scandal: Singapore charges Megaspeed over illegal transfer of AI servers worth $160 million to China",
-  "summary": "Singaporean authorities have filed charges against Megaspeed for smuggling restricted artificial intelligence servers to China. The illegal shipment included hundreds of units containing advanced Nvidia processors.",
-  "why": "It highlights strict global enforcement of technology trade restrictions targeting advanced artificial intelligence hardware.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/chip-smuggling-scandal-singapore-charges-megaspeed-over-illegal-transfer-of-ai-servers-worth-160-million-to-china-11798507008605.html",
-  "date": "2026-12-29",
-  "time": 1798507840,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "AI servers",
-    "meaning": "Powerful computers built specifically to handle complex artificial intelligence and machine learning tasks."
-   },
-   {
-    "term": "export-control violations",
-    "meaning": "Breaking laws that restrict selling certain sensitive technologies or goods to specific foreign countries."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sensex today | Stock Market Live: Stock to buy today: Allied Blenders and Distillers (₹835.80)",
-  "summary": "A financial publication has recommended purchasing shares of Allied Blenders and Distillers at the current market price. Traders are advised to add more shares if the price drops to a specific lower level.",
-  "why": "It provides retail traders with specific stock picking and entry strategy recommendations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-29th-december-2026/article71865352.ece",
-  "date": "2026-12-29",
-  "time": 1798506511,
-  "weight": 1,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Sensex",
-    "meaning": "A benchmark stock market index made up of thirty well-established companies listed on the Bombay Stock Exchange."
-   },
-   {
-    "term": "Nifty",
-    "meaning": "A major stock index representing the top fifty companies traded on the National Stock Exchange of India."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Global Market Today: Asian shares gain on hopes Cuba tensions will be brief",
-  "summary": "Asian stock markets increased slightly as immediate concerns over US-Cuba tensions eased. Meanwhile, technology shares remained careful due to potential new legislative limits on artificial intelligence chip exports to China.",
-  "why": "Changes in international market sentiment and commodity prices directly influence global investment flows and domestic asset valuations.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-on-hopes-cuba-tensions-will-be-brief/articleshow/137124973.cms",
-  "date": "2026-12-29",
-  "time": 1798505436,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Treasury yields",
-    "meaning": "The return an investor receives on government debt securities issued by the United States."
-   },
-   {
-    "term": "Fed minutes",
-    "meaning": "Official detailed records of the United States central bank's policy meetings regarding interest rates and economic outlook."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
-  "summary": "The Ministry of Finance directed state-owned lenders to strengthen their digital security measures and evaluate their emergency response strategies. Institutions must follow existing directives from the government and the central bank to protect financial operations.",
-  "why": "Enhanced cybersecurity protocols are vital to prevent large-scale financial fraud and maintain stability in the banking system.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Economy/finmin-asks-public-sector-banks-to-step-up-cyber-vigilance-review-response-plans/article71866481.ece",
-  "date": "2026-12-29",
-  "time": 1798504864,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "public sector banks",
-    "meaning": "Banks where the central government holds a major stake and majority ownership."
-   },
-   {
-    "term": "cyber vigilance",
-    "meaning": "The practice of closely monitoring computer systems to prevent unauthorized digital access and attacks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Hog futures sag on larger-than-expected US supplies",
-  "summary": "Prices of pork livestock contracts fell in the United States because available inventory turned out to be higher than anticipated.",
-  "why": "It reflects commodity price trends and agricultural supply dynamics in international markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/hog-futures-sag-on-larger-than-expected-us-supplies-11798504669998.html",
-  "date": "2026-12-29",
-  "time": 1798504669,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Futures",
-    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gold inches higher as investors await Fed minutes for rate clues",
-  "summary": "Bullion prices increased slightly as market participants awaited the release of central bank meeting notes for indications regarding future borrowing costs.",
-  "why": "Global interest rate expectations directly influence capital flows and asset prices worldwide, including in India.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/gold-inches-higher-as-investors-await-fed-minutes-for-rate-clues-11798504488032.html",
-  "date": "2026-12-29",
-  "time": 1798504487,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Fed minutes",
-    "meaning": "Detailed records of the US Federal Reserve's policy meetings that provide clues about future interest rate decisions."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Year of layoffs, stagnant pay for Keralam’s salaried class",
-  "summary": "Salaried employees in Kerala faced job cuts and unchanged salaries over the past year, with retaining employment proving difficult in the technology industry.",
-  "why": "Employment and wage trends in key sectors impact consumer spending and broader economic growth.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/year-of-layoffs-stagnant-pay-for-keralams-salaried-class/article71865905.ece",
-  "date": "2026-12-29",
-  "time": 1798504253,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Layoffs",
-    "meaning": "The termination of employees by a company, usually for economic reasons rather than poor performance."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "More Retail turns to quick commerce for growth, delays IPO plans",
-  "summary": "A supermarket chain backed by Amazon decided to postpone its stock market listing in order to focus on growing its rapid delivery services.",
-  "why": "Shifts in public listing plans affect primary market activity and investor participation in retail sector growth.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/more-retail-turns-to-quick-commerce-for-growth-11798451862274.html",
-  "date": "2026-12-29",
-  "time": 1798504212,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": {
-   "type": "IPO",
-   "company": "More Retail",
-   "detail": ""
-  },
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "Initial Public Offering, the process by which a private company offers its shares to the public for the first time."
-   },
-   {
-    "term": "Quick commerce",
-    "meaning": "A retail model focused on extremely fast delivery of goods, typically within minutes."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Korea’s World-Beating Stock Rally Turns Into AI Cautionary Tale",
-  "summary": "South Korean shares experienced extreme price swings after a massive surge driven by artificial intelligence. The high volatility creates a difficult outlook for the upcoming year.",
-  "why": "It serves as a warning for global tech investors about the risks of sudden trends in artificial intelligence stocks.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/koreas-world-beating-stock-rally-turns-into-ai-cautionary-tale-11798502849994.html",
-  "date": "2026-12-29",
-  "time": 1798502849,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "volatility",
-    "meaning": "The rapid and unpredictable price changes of an asset or market over time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Flight disruptions ripple across the Americas after U.S. attack on Cuba",
-  "summary": "Air travel was heavily disrupted in Cuba and the United States following a military strike on Cuba. Many flights were delayed or cancelled at major hubs like Miami.",
-  "why": "Geopolitical conflicts and military actions can immediately disrupt international transport and affect travel-related businesses.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/article71866558.ece",
-  "date": "2026-12-29",
-  "time": 1798502500,
   "weight": 2,
   "sector": "None",
   "action": null,
