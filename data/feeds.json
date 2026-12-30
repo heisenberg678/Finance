@@ -1,5 +1,139 @@
 [
  {
+  "headline": "Top stocks to watch today: Jio Financial, IndiGo, LIC, IRFC, shares in focus on Wednesday, Dec 30 | Full list here",
+  "summary": "Several prominent equities including Jio Financial, IndiGo, and LIC are highlighted for trader attention on Wednesday.",
+  "why": "It helps investors identify active equities that may see higher trading volumes during the session.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-jio-financial-indigo-lic-irfc-shares-in-focus-on-wednesday-dec-30-full-list-here-11798593817075.html",
+  "date": "2026-12-30",
+  "time": 1798594973,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Elon Musk, Mark Zuckerberg, Sam Altman among tech CEOs to testify before Democrat-controlled Congress on AI",
+  "summary": "Several technology leaders are scheduled to testify before a congressional committee regarding industry accountability and oversight.",
+  "why": "Legislative scrutiny can lead to new compliance rules that affect tech business models.",
+  "category": "World News",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/elon-musk-mark-zuckerberg-sam-altman-among-tech-ceos-to-testify-before-democrat-controlled-congress-on-ai-11798593810361.html",
+  "date": "2026-12-30",
+  "time": 1798594497,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
+  "summary": "Flight disruptions continue in Cuba and key U.S. gateways following recent military strikes on a naval shipyard.",
+  "why": "Transport delays can impact regional commerce and tourism revenues.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-eases-some-restrictions-on-flights-over-cuba-but-flight-disruptions-persist/article71871125.ece",
+  "date": "2026-12-30",
+  "time": 1798594469,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Johnson & Johnson moves ahead with $5.5 billion talc settlement: What it means for cancer claimants | Explained",
+  "summary": "Johnson & Johnson is proceeding with a multi-billion dollar settlement to resolve cancer lawsuits linked to its talc products.",
+  "why": "Massive legal payouts can significantly impact a corporation's cash flow and financial health.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/johnson-johnson-moves-ahead-with-5-5-billion-talc-settlement-what-it-means-for-cancer-claimants-explained-11798593149296.html",
+  "date": "2026-12-30",
+  "time": 1798594350,
+  "weight": 3,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "settlement",
+    "meaning": "An official agreement to resolve a legal dispute without a court trial."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "AI trade faces tougher test as Street seeks winners beyond tech",
+  "summary": "Investors are shifting their focus from technology providers to companies adopting artificial intelligence to improve earnings.",
+  "why": "Changes in investor focus can shift capital allocations across different sectors of the stock market.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/ai-trade-faces-tougher-test-as-street-seeks-winners-beyond-tech/articleshow/137155400.cms",
+  "date": "2026-12-30",
+  "time": 1798593695,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "hyperscaler",
+    "meaning": "A large provider of cloud computing and data center infrastructure."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
+  "summary": "The U.S. President stated that bilateral talks involving regional diplomats are progressing well.",
+  "why": "Diplomatic developments can influence international trade agreements and geopolitical stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece",
+  "date": "2026-12-30",
+  "time": 1798593559,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock market outlook today, Dec 30: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+  "summary": "Domestic indices are expected to open higher following positive signals from international futures and regional markets.",
+  "why": "Global market cues often dictate the opening direction of domestic stock exchanges.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-30-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798591612239.html",
+  "date": "2026-12-30",
+  "time": 1798593514,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "GIFT Nifty",
+    "meaning": "An index derivative traded at the GIFT City international financial center that tracks the Nifty 50."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Sensex today | Stock Market Live: Stock to buy today: Tata Capital (₹343.15)",
   "summary": "A market analyst recommends buying shares of Tata Capital at the current price of 343.15 rupees.",
   "why": "It provides stock recommendations for traders looking to invest in the market.",
@@ -13288,163 +13422,6 @@
    {
     "term": "audit rotation",
     "meaning": "Regulatory rules that require companies to periodically change their independent auditing firms."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "One year in, New York Mayor Mamdani fights for affordability",
-  "summary": "New York Mayor Mamdani is working on affordability issues after one year in office. He has also surprisingly found common ground with Donald Trump.",
-  "why": "It reflects shifts in American political leadership and policy approaches.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/one-year-in-new-york-mayor-mamdani-fights-for-affordability/article71863812.ece",
-  "date": "2026-12-28",
-  "time": 1798424389,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Euro set for worst year since 2015; yen on intervention watch",
-  "summary": "The euro is heading toward its worst annual decline against the dollar since 2015 while the yen remains monitored for potential currency intervention. Traders are anticipating further interest rate changes from the Federal Reserve and the European Central Bank.",
-  "why": "Currency fluctuations impact global trade, import costs, and international investment returns.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms",
-  "date": "2026-12-28",
-  "time": 1798424175,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Federal Reserve",
-    "meaning": "The central bank of the United States that manages monetary policy and interest rates."
-   },
-   {
-    "term": "Intervention",
-    "meaning": "When a government or central bank buys or sells its own currency to influence its exchange rate."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rupee, bonds eye quiet end to tumultuous year; oil in focus",
-  "summary": "The Indian rupee and government bonds are expected to finish the year quietly with low trading activity. Crude oil prices and the strength of the US dollar remain key risks for inflation and currency movement.",
-  "why": "Exchange rate stability and bond yields affect borrowing costs and foreign investments in India.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/forex/rupee-bonds-eye-quiet-end-to-tumultuous-year-oil-in-focus/articleshow/137094760.cms",
-  "date": "2026-12-28",
-  "time": 1798423959,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Fiscal deficit",
-    "meaning": "The amount by which a government's total spending exceeds its total income."
-   },
-   {
-    "term": "Range-bound",
-    "meaning": "When an asset trades within a specific upper and lower price limit over a period of time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
-  "summary": "U.S. political leaders have cautioned against any potential military action targeting Cuba.",
-  "why": "Geopolitical tensions can impact global trade routes, commodity prices, and investor sentiment worldwide.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece",
-  "date": "2026-12-28",
-  "time": 1798422745,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "war of aggression",
-    "meaning": "An unprovoked military attack or invasion by one country against another."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Top stocks to watch today: Yes Bank, RVNL, IREDA shares in focus on Monday, Dec 28 | Full list here",
-  "summary": "Several companies including Yes Bank, RVNL, and IREDA are highlighted as stocks to watch in trading sessions.",
-  "why": "Helps investors identify active securities that may experience higher trading volumes and price movement.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-rvnl-ireda-shares-in-focus-on-monday-dec-28-full-list-here-11798421352980.html",
-  "date": "2026-12-28",
-  "time": 1798422699,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "shares",
-    "meaning": "Units of ownership in a corporation."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
-  "summary": "Indian equities are facing challenges that threaten their long-standing annual winning streak amid a fading artificial intelligence boost.",
-  "why": "Broad market corrections alter portfolio valuations and affect investor confidence in domestic growth.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/indias-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades-11798422615070.html",
-  "date": "2026-12-28",
-  "time": 1798422614,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "equities",
-    "meaning": "Shares or ownership interests representing a stake in a company."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sensex Today | Nifty 50 | Stock Market Live Updates: Gift Nifty drops marginally; Asian stocks slip",
-  "summary": "Gift Nifty experienced a slight drop during live market updates while Asian stock markets generally declined.",
-  "why": "Pre-market indicators help investors gauge early sentiment for the Indian stock market open.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
-  "date": "2026-12-28",
-  "time": 1798422499,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Gift Nifty",
-    "meaning": "An index derivative traded on the NSE International Exchange that reflects the potential opening direction of the Nifty 50."
    }
   ],
   "check_figures": false
