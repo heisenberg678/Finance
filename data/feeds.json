@@ -1,5 +1,22 @@
 [
  {
+  "headline": "Yemen’s Houthis say they attacked energy facilities across Saudi Arabia",
+  "summary": "Yemeni Houthis targeted energy sites in Saudi Arabia amidst escalating regional conflicts.",
+  "why": "Attacks on energy facilities in major oil-producing regions can cause global crude oil prices to rise sharply.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/article71871095.ece",
+  "date": "2026-12-30",
+  "time": 1798588329,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
   "summary": "Intelligence officials briefed Donald Trump regarding Israeli claims that drones in Cuba posed a threat, though U.S. reporting has not confirmed this.",
   "why": "It highlights international security tensions and intelligence sharing between major global powers.",
@@ -786,6 +803,28 @@
    }
   ],
   "check_figures": true
+ },
+ {
+  "headline": "Tightening control, an innovation push in China’s year of contestation",
+  "summary": "China experienced a year of heightened structural competition and tighter regulatory control amidst ongoing rivalries.",
+  "why": "Shifts in the relationship between the world's largest economies heavily influence global trade patterns and market stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/tightening-control-an-innovation-push-in-chinas-year-of-contestation/article71869220.ece",
+  "date": "2026-12-29",
+  "time": 1798563264,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Structural rivalry",
+    "meaning": "Deep-rooted and long-term competition between major economic or political powers."
+   }
+  ],
+  "check_figures": false
  },
  {
   "headline": "Reliance's new strategy leader has 21 years of Army experience: Who is Colonel Ashutosh Sharma?",
@@ -13384,45 +13423,6 @@
     "meaning": "When a private company sells shares to the public for the first time."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
-  "summary": "Donald Trump criticized the Federal Reserve while the central bank raised interest rates to 4.25 percent due to ongoing inflation.",
-  "why": "Changes in United States interest rates influence global capital flows, currency valuations, and international equity markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
-  "date": "2026-12-28",
-  "time": 1798419046,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "inflation",
-    "meaning": "The general increase in prices over time which reduces purchasing power."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Manoj Jarange ends hunger strike on ninth day after government assurances, warns of Mumbai agitation",
-  "summary": "Manoj Jarange called off his hunger strike after receiving government assurances and gave authorities a three month deadline to meet demands.",
-  "why": "Domestic political agitations and government concessions can impact regional economic stability and state policy decisions.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/maharashtra/manoj-jarange-ends-hunger-strike-on-ninth-day-after-government-assurances-warns-of-mumbai-agitation/article71862911.ece",
-  "date": "2026-12-28",
-  "time": 1798418831,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
