@@ -1,5 +1,158 @@
 [
  {
+  "headline": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
+  "summary": "A minister stated in Parliament that India's space economy has reached $9 billion and the space agency plans 14 launches in 2027.",
+  "why": "It highlights the growth of India's space sector and its economic contribution.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece",
+  "date": "2026-12-30",
+  "time": 1798629783,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "space economy",
+    "meaning": "The full range of activities and the use of resources that create value and benefits to human beings in the course of exploring, researching, understanding, managing, and utilizing space."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Air Ayodhya targets March 2027 launch; plans flights to Ayodhya, Varanasi, Gaya and other religious destinations",
+  "summary": "Megamax Group's leader announced that a new airline named Air Ayodhya aims to launch in March 2027 to connect religious destinations.",
+  "why": "New aviation entrants can increase regional connectivity and impact sector competition.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/air-ayodhya-targets-march-2027-launch-plans-flights-to-ayodhya-varanasi-gaya-and-other-religious-destinations-11798628683629.html",
+  "date": "2026-12-30",
+  "time": 1798629368,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "IPO",
+   "company": "Megamax Group",
+   "detail": "Target launch in March 2027"
+  },
+  "terms": [
+   {
+    "term": "strategic roadmap",
+    "meaning": "A plan that matches short-term and long-term goals with specific technology and business solutions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Up 155% in 2026! Multibagger defence stock jumps 5% from today's low despite weak trends on Dalal Street; buy or sell?",
+  "summary": "A defense stock gained 5% from its daily low and recorded a 155% increase despite a weak market trend.",
+  "why": "Shows pockets of strong investor interest in specific defense stocks despite overall market weakness.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/up-155-in-2026-multibagger-defence-stock-jumps-5-from-todays-low-despite-weak-trends-on-dalal-street-buy-or-sell-11798625655491.html",
+  "date": "2026-12-30",
+  "time": 1798629267,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "multibagger",
+    "meaning": "A stock that gives returns that are multiple times its initial investment cost."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Chennai Port achieves all-time record in pig iron export handling",
+  "summary": "Chennai Port handled a record shipment of pig iron, beating a previous high set in September.",
+  "why": "It reflects cargo handling efficiency and industrial export activity at domestic ports.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/chennai-port-achieves-all-time-record-in-pig-iron-export-handling/article71872405.ece",
+  "date": "2026-12-30",
+  "time": 1798629123,
+  "weight": 1,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "pig iron",
+    "meaning": "The intermediate product of smelting iron ore with a high carbon content, destined for further processing."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Markets fall for second day amid bank stock sell-off, U.S. Fed rate hike fears; Sensex down 635 points",
+  "summary": "Indian stock markets dropped for the second consecutive day due to a sell-off in bank stocks and worries over U.S. rate hikes.",
+  "why": "Broader market declines impact investor portfolio values and signal negative sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/markets-fall-for-second-day-amid-bank-stock-sell-off-us-fed-rate-hike-fears-sensex-down-635-points/article71872502.ece",
+  "date": "2026-12-30",
+  "time": 1798629064,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "benchmark",
+    "meaning": "A standard against which the performance of a security or market can be measured."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "China’s support to Pakistan, Yarlung Tsangpo dam undercut efforts to improve ties with India: U.S. report",
+  "summary": "A U.S. report stated that China's support for Pakistan and building of the Yarlung Tsangpo dam hinder efforts to improve ties with India.",
+  "why": "Geopolitical tensions can impact regional stability and economic policies.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/chinas-support-to-pakistan-yarlung-tsangpo-dam-undercut-efforts-to-improve-ties-with-india-us-report/article71872406.ece",
+  "date": "2026-12-30",
+  "time": 1798629042,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank | Here's why",
+  "summary": "An advisory firm prefers large private banks like ICICI Bank, HDFC Bank, and Kotak Mahindra Bank over NBFCs due to better growth and margins.",
+  "why": "Guidance from major brokerages can influence institutional investments in Indian banking stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/banking-stocks-to-buy-nuvama-prefers-banks-over-nbfcs-bets-on-icici-bank-hdfc-bank-and-kotak-bank-heres-why-11798625798939.html",
+  "date": "2026-12-30",
+  "time": 1798628581,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "NBFC",
+    "meaning": "Non-Banking Financial Company providing banking services without holding a banking license."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Stock market today: Sensex falls 635 points, Nifty slips 0.78%; Dalal Street stares at first annual loss in a decade",
   "summary": "Indian benchmark indices declined as investors remained cautious ahead of the release of the US central bank meeting minutes.",
   "why": "Market drops reflect changing investor sentiment and can impact overall portfolio values.",
@@ -2645,6 +2798,28 @@
    {
     "term": "Crude oil",
     "meaning": "Unrefined petroleum that is extracted from the ground and used to produce various fuels."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "U.S. regulator expands Tesla door handle probe to 3.7 million vehicles",
+  "summary": "A U.S. auto safety regulator expanded its investigation into Tesla vehicle door handles covering millions of vehicles.",
+  "why": "Regulatory probes can lead to costly vehicle recalls and affect consumer confidence in the company.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/sci-tech/technology/us-regulator-expands-tesla-door-handle-probe-to-37-million-vehicles/article71871211.ece",
+  "date": "2026-12-30",
+  "time": 1798606526,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "regulator",
+    "meaning": "An official public body assigned with supervising and regulating activities in a certain field."
    }
   ],
   "check_figures": false
@@ -13185,184 +13360,6 @@
    {
     "term": "Subsidy",
     "meaning": "A sum of money granted by the government to keep prices low for consumers or producers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Centre committed to resolve railway staff issues: Ramchander Rao",
-  "summary": "A government representative stated that authorities are committed to resolving various issues faced by railway employees.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/centre-committed-to-resolve-railway-staff-issues-ramchander-rao/article71864977.ece",
-  "date": "2026-12-28",
-  "time": 1798465756,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Loan app fraud surges; RBI cancels licences of eight NBFCs: FM informs Parliament",
-  "summary": "The Reserve Bank of India revoked the permissions of eight non-banking financial companies due to rising loan app fraud and cyber threats.",
-  "why": "It shows increased regulatory action against digital lending fraud to protect consumers.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/loan-app-fraud-surges-rbi-cancels-licences-of-eight-nbfcs-fm-informs-parliament/article71865183.ece",
-  "date": "2026-12-28",
-  "time": 1798465620,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "NBFC",
-    "meaning": "A financial company that offers banking services without holding a formal banking license."
-   },
-   {
-    "term": "Cybersecurity",
-    "meaning": "The practice of protecting systems and programs from digital attacks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "J&K circular economy policy proposes special clusters to recycle horticulture waste",
-  "summary": "Jammu and Kashmir introduced a circular economy policy focused on creating special clusters to process and recycle horticulture waste.",
-  "why": "It promotes sustainable waste management and creates value from agricultural byproducts.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/jk-circular-economy-policy-proposes-special-clusters-to-recycle-horticulture-waste/article71865456.ece",
-  "date": "2026-12-28",
-  "time": 1798465364,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Circular economy",
-    "meaning": "An economic system aimed at eliminating waste and the continual use of resources."
-   },
-   {
-    "term": "Composting",
-    "meaning": "Recycled organic matter used as a fertilizer for plants."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "GST law amendment to validate bunched SCNs will remove ambiguity due to conflicting rulings: FM",
-  "summary": "The finance minister stated that a proposed amendment to the GST law will validate bunched show cause notices to resolve legal conflicts.",
-  "why": "It clarifies tax litigation procedures and compliance rules for businesses operating in India.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852465.ece",
-  "date": "2026-12-28",
-  "time": 1798465209,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "GST",
-    "meaning": "An indirect tax applied on the supply of goods and services in India."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "How are billionaires playing the AI boom in 2027? UBS survey reveals where the super-rich are investing",
-  "summary": "A survey by UBS reveals how ultra-wealthy investors plan to allocate their funds and adjust their artificial intelligence investments.",
-  "why": "It highlights global investor sentiment and capital allocation trends in high-growth technology sectors.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/how-are-billionaires-playing-the-ai-boom-in-2027-ubs-survey-reveals-where-the-super-rich-are-investing-11798463198356.html",
-  "date": "2026-12-28",
-  "time": 1798465191,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Exposure",
-    "meaning": "The amount of money invested in a particular asset or sector."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Telangana proposes 249 additional buses; 128 for rural, remote areas",
-  "summary": "Telangana proposed the procurement of additional buses to improve public transportation in rural areas.",
-  "why": "It impacts public infrastructure development and demand for commercial vehicle manufacturers.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/telangana-proposes-249-additional-buses-128-for-rural-remote-areas/article71865231.ece",
-  "date": "2026-12-28",
-  "time": 1798464904,
-  "weight": 2,
-  "sector": "Auto",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Farmers shift to best suited crops amid water scarcity",
-  "summary": "Indian farmers are changing crop patterns in response to water shortages, though the government expects minimal impact on winter yields.",
-  "why": "It affects agricultural output, food inflation, and rural economic stability.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-shift-to-best-suited-crops-amid-water-scarcity/article71865297.ece",
-  "date": "2026-12-28",
-  "time": 1798464670,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Rabi crops",
-    "meaning": "Agricultural crops sown in winter and harvested in the spring in India."
-   },
-   {
-    "term": "Deficit",
-    "meaning": "An amount by which something is less than expected or required."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Karnataka Chief Minister rules out release of water for irrigation",
-  "summary": "The Karnataka Chief Minister decided against releasing water from reservoirs for irrigation purposes.",
-  "why": "It impacts agricultural output, farmer incomes, and regional water resource management.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-rules-out-release-of-water-for-irrigation/article71864838.ece",
-  "date": "2026-12-28",
-  "time": 1798464346,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Irrigation",
-    "meaning": "The supply of water to land or crops to assist growth."
    }
   ],
   "check_figures": false
