@@ -1,5 +1,101 @@
 [
  {
+  "headline": "Air India's ₹60 crore CEO deal fits a Tata pattern: big pay, big losses at unlisted companies",
+  "summary": "A study revealed that top executives at Tata companies received high compensation despite several of those firms reporting financial losses.",
+  "why": "It raises questions about whether high executive pay at major conglomerates should be linked to financial performance.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/tatagroupceopayfy26airindiatewoldegebremariamjlrchandrasekaran-11798533859845.html",
+  "date": "2026-12-30",
+  "time": 1798596954,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "unlisted companies",
+    "meaning": "Companies whose shares are not traded on a public stock exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others",
+  "summary": "Solar Industries India and its subsidiary secured a large international order to supply defense products over a five-year period.",
+  "why": "Large multi-year export orders can significantly boost the future revenue and market sentiment of the company.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece",
+  "date": "2026-12-30",
+  "time": 1798596661,
+  "weight": 3,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "subsidiary",
+    "meaning": "A company that is controlled by a larger parent company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian market may see positive beginning despite weak global signal",
+  "summary": "Indian indices are expected to open on a positive note despite weak international cues, while foreign investors turned net buyers.",
+  "why": "Tracking foreign fund flows and key index levels helps investors gauge short-term market direction.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/indian-market-may-see-positive-beginning-despite-weak-global-signal/article71871134.ece",
+  "date": "2026-12-30",
+  "time": 1798596296,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "FPIs",
+    "meaning": "Foreign Portfolio Investors who invest in financial assets of another country."
+   },
+   {
+    "term": "support",
+    "meaning": "A price level where a falling stock or index tends to stop dropping due to a concentration of buyers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold holds steady as markets await Fed minutes for rate clues",
+  "summary": "Gold prices remained stable as investors waited for upcoming central bank meeting notes to gauge future interest rate directions.",
+  "why": "Changes in central bank interest rates heavily impact the prices of precious metals and other commodities.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms",
+  "date": "2026-12-30",
+  "time": 1798596186,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "spot bullion",
+    "meaning": "Precious metals traded for immediate delivery and payment."
+   },
+   {
+    "term": "non-yielding",
+    "meaning": "Assets like gold that do not generate regular income such as interest or dividends."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Top stocks to watch today: Jio Financial, IndiGo, LIC, IRFC, shares in focus on Wednesday, Dec 30 | Full list here",
   "summary": "Several prominent equities including Jio Financial, IndiGo, and LIC are highlighted for trader attention on Wednesday.",
   "why": "It helps investors identify active equities that may see higher trading volumes during the session.",
@@ -13330,98 +13426,6 @@
    {
     "term": "Electric Vehicles",
     "meaning": "Vehicles that are powered by one or more electric motors using energy stored in rechargeable batteries."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Oil falls as U.S. push for direct talks with Iran reduces West Asia tensions",
-  "summary": "Global crude oil prices declined after the US pushed for direct talks with Iran, which lowered West Asian geopolitical tensions.",
-  "why": "Lower crude oil prices help reduce import costs and inflation pressures for net-importer economies like India.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-west-asia-tensions/article71863847.ece",
-  "date": "2026-12-28",
-  "time": 1798425914,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Brent futures",
-    "meaning": "Financial contracts for the future delivery of crude oil, used as a major global benchmark for oil prices."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US markets today: Lockheed Martin, Boeing, RTX Corp and other defence stocks in focus amid ease in US-Iran war",
-  "summary": "Defense stocks in the US such as Lockheed Martin and Boeing gained attention as tensions between the US and Iran eased.",
-  "why": "Changes in geopolitical tensions directly impact the valuation of defense sector equities in global markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-lockheed-martin-boeing-rtx-corp-and-other-defence-stocks-in-focus-after-trump-pauses-attack-on-iran-11798424229119.html",
-  "date": "2026-12-28",
-  "time": 1798425606,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "defense stocks",
-    "meaning": "Shares of companies that manufacture military equipment, weapons, and aerospace technology."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Nifty today: Index below 20-DMA; Sudeep Shah sees downside to 24,600 if 25,000 breaks; bullish on Pharma, Private Banks",
-  "summary": "An analyst warned that the Nifty index fell below its 20-day moving average and could drop further if it breaks the 25,000 support level.",
-  "why": "Technical levels guide short-term trading strategies and market sentiment for Indian equities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/nifty-today-index-below-20-dma-sudeep-shah-sees-downside-to-24-600-if-25-000-breaks-bullish-on-pharma-private-banks-11798424810889.html",
-  "date": "2026-12-28",
-  "time": 1798425539,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "support",
-    "meaning": "A price level where a falling stock or index tends to stop dropping due to a concentration of demand."
-   },
-   {
-    "term": "resistance",
-    "meaning": "A price level where a rising stock or index tends to face selling pressure that stops it from going higher."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Big Four brace for audit churn, AI-led consulting reset in 2027",
-  "summary": "Major audit firms are preparing for structural changes driven by mandatory rotations, artificial intelligence investments, and rising demand for restructuring services.",
-  "why": "Shifts in the professional services industry affect corporate governance standards and the competitive landscape for advisory firms.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/big-four-audit-professional-services-firms-ai-led-consulting-reset-2027-11797428373403.html",
-  "date": "2026-12-28",
-  "time": 1798425008,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "audit rotation",
-    "meaning": "Regulatory rules that require companies to periodically change their independent auditing firms."
    }
   ],
   "check_figures": false
