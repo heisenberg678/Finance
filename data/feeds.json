@@ -1,5 +1,75 @@
 [
  {
+  "headline": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+  "summary": "Cuba stated it will not surrender to the United States following an airstrike, while Donald Trump warned of potential future attacks unless the communist regime ends.",
+  "why": "Geopolitical tensions involving the U.S. can impact global oil prices, trade flows, and market sentiment.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece",
+  "date": "2026-12-30",
+  "time": 1798651191,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "airstrike",
+    "meaning": "An attack carried out by military aircraft dropping bombs or firing missiles."
+   },
+   {
+    "term": "communist",
+    "meaning": "A system where the government owns all property and controls the economy."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre to campaign on benefits of free trade pacts among farmers",
+  "summary": "Agriculture Minister Shivraj Singh Chouhan announced that the central government will run a campaign to educate farmers about the advantages of free trade agreements.",
+  "why": "Trade agreements directly impact agricultural exports, farmer incomes, and India's overall trade balance.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/centre-to-campaign-on-benefits-of-free-trade-pacts-among-farmers/article71873426.ece",
+  "date": "2026-12-30",
+  "time": 1798651009,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "free trade pacts",
+    "meaning": "Agreements between countries to reduce or remove barriers to trade and tariffs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka told to ensure flows to T.N. as per Tribunal award and SC order till January 19",
+  "summary": "The CWRC directed Karnataka to maintain water releases to Tamil Nadu according to previous orders, while Karnataka stated it lacks sufficient water for its own needs.",
+  "why": "Water sharing disputes can affect regional agricultural output, local economies, and industrial operations.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka-told-to-ensure-flows-to-tn-as-per-tribunal-award-and-sc-order-till-january-19/article71873350.ece",
+  "date": "2026-12-30",
+  "time": 1798650154,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "riparian",
+    "meaning": "Relating to or located on the banks of a natural watercourse such as a river."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "China’s push to bring robots into everyday life",
   "summary": "Beijing is creating a large ecosystem to integrate automated and driverless technologies into daily public life. This includes large retail spaces for robots and autonomous vehicles operating on public roads.",
   "why": "It shows how technological advancements in robotics are moving into mainstream consumer markets.",
@@ -13273,76 +13343,6 @@
    {
     "term": "GIFT Nifty",
     "meaning": "An index that tracks Indian stock market futures trading from Gujarat International Finance Tec-City."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
-  "summary": "The US dollar traded near a twenty-one-month high due to safe-haven demand driven by military strikes in Cuba, while traders priced in a potential Federal Reserve rate hike.",
-  "why": "A strong US dollar and changing interest rate expectations can lead to capital outflows from emerging markets like India.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/articleshow/137125621.cms",
-  "date": "2026-12-29",
-  "time": 1798510202,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "safe-haven demand",
-    "meaning": "Increased investor buying of assets considered secure during times of geopolitical uncertainty or economic turmoil."
-   },
-   {
-    "term": "rate hike",
-    "meaning": "An increase in benchmark interest rates by a central bank."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Oil edges up as Hormuz attacks stoke supply concern",
-  "summary": "Crude oil prices rose in Asian trading sessions as shipping attacks near the Strait of Hormuz renewed fears of supply disruptions.",
-  "why": "Rising crude oil prices directly affect India's import bill, inflation levels, and fiscal deficit.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
-  "date": "2026-12-29",
-  "time": 1798510077,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Brent",
-    "meaning": "A major trading classification of sweet light crude oil that serves as a benchmark for oil prices worldwide."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Top stocks to watch today: Tata Motors, Ola Electric, Nykaa, RVNL shares in focus on Tuesday, Dec 29 | Full list here",
-  "summary": "Several prominent equities including Tata Motors and Ola Electric are expected to see high trading activity today.",
-  "why": "It helps investors track which shares might experience high price movements during the trading session.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-motors-ola-electric-nykaa-rvnl-shares-in-focus-on-tuesday-dec-29-full-list-here-11798507956402.html",
-  "date": "2026-12-29",
-  "time": 1798509354,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Equities",
-    "meaning": "Shares or ownership units in a company."
    }
   ],
   "check_figures": false
