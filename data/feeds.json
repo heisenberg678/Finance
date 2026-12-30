@@ -1,5 +1,123 @@
 [
  {
+  "headline": "Sensex today | Stock Market Live: Stock to buy today: Tata Capital (₹343.15)",
+  "summary": "A market analyst recommends buying shares of Tata Capital at the current price of 343.15 rupees.",
+  "why": "It provides stock recommendations for traders looking to invest in the market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30th-december-2026/article71869139.ece",
+  "date": "2026-12-30",
+  "time": 1798593294,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Accumulate",
+    "meaning": "To gradually buy more shares of a company over time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s food security is strong, but 2027 brings climate risks",
+  "summary": "India currently maintains high foodgrain reserves, but upcoming climate risks may threaten rabi crops and cause food price swings.",
+  "why": "Food security and crop yields directly influence inflation and household budgets.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/indias-food-security-is-strong-but-2027-brings-climate-risks-11796399818984.html",
+  "date": "2026-12-30",
+  "time": 1798592417,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Rabi crops",
+    "meaning": "Agricultural crops sown in winter and harvested in the spring in India."
+   },
+   {
+    "term": "Foodgrain output",
+    "meaning": "The total quantity of grains produced by farming."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Global Market Today: Asian equities decline, Treasuries hold losses",
+  "summary": "Asian stock markets dropped following Wall Street losses and potential technology regulations, while investors awaited central bank minutes.",
+  "why": "Global market declines and potential US rate hikes affect international investor sentiment and capital flows.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-equities-decline-treasuries-hold-losses/articleshow/137155261.cms",
+  "date": "2026-12-30",
+  "time": 1798592339,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Treasuries",
+    "meaning": "Government bonds issued to borrow money."
+   },
+   {
+    "term": "Federal Reserve",
+    "meaning": "The central banking system of the United States."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Russia fires missiles on Kyiv, hours before New Year truce",
+  "summary": "Russia launched missile strikes on Kyiv shortly before a US-brokered holiday ceasefire was set to begin.",
+  "why": "Geopolitical conflicts can cause volatility in global commodity and energy markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece",
+  "date": "2026-12-30",
+  "time": 1798591829,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Ceasefire",
+    "meaning": "A temporary pause in fighting agreed upon by warring parties."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Raja Venkatraman recommends three stocks for 30 December",
+  "summary": "An expert analyst published technical outlooks and trade strategies for three selected stocks.",
+  "why": "It offers guidance for active traders navigating daily market movements.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-30-december-11798591217695.html",
+  "date": "2026-12-30",
+  "time": 1798591816,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Technical outlook",
+    "meaning": "An analysis of past price movements to predict future stock trends."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge",
   "summary": "A judge stated that Trump's social media posts shared exclusively with Wall Street might breach the Constitution.",
   "why": "It raises legal questions about the fairness and transparency of communication from high-ranking public officials to financial markets.",
@@ -1668,6 +1786,32 @@
    {
     "term": "Aquaculture",
     "meaning": "The breeding, rearing, and harvesting of fish, shellfish, and aquatic plants."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Fewer flights, costlier tickets: India’s aviation duopoly tightens as airlines battle rising costs",
+  "summary": "India experienced significant double-digit annual increases in air travel inflation over several months due to rising operating costs.",
+  "why": "Rising transportation inflation contributes to overall cost-of-living pressures in the economy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/fewer-flights-costlier-tickets-indias-aviation-duopoly-tightens-as-airlines-battle-rising-costs/article71869308.ece",
+  "date": "2026-12-29",
+  "time": 1798556279,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Consumer Price Index",
+    "meaning": "A measure of the average change over time in the prices paid by consumers for goods and services."
+   },
+   {
+    "term": "Duopoly",
+    "meaning": "A market situation where two companies dominate the entire sector."
    }
   ],
   "check_figures": false
@@ -13301,133 +13445,6 @@
    {
     "term": "Gift Nifty",
     "meaning": "An index derivative traded on the NSE International Exchange that reflects the potential opening direction of the Nifty 50."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Indian government’s move to curb FDI in tobacco sector may hurt 6 million growers: Industry sources",
-  "summary": "Industry sources warn that proposed government limits on foreign investment in the tobacco industry could negatively impact millions of farmers.",
-  "why": "Changes in foreign investment rules can directly impact agricultural livelihoods and sector growth.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-governments-move-to-curb-fdi-in-tobacco-sector-may-hurt-6-million-growers-industry-sources/article71862202.ece",
-  "date": "2026-12-28",
-  "time": 1798422180,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Rupee likely to navigate global storms with resilience in 2027",
-  "summary": "The Indian rupee recovered from a weak October and analysts expect positive momentum to continue into the upcoming year, though risks remain.",
-  "why": "Currency strength affects import costs, inflation, and foreign investment returns in domestic financial markets.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-navigate-global-storms-with-resilience-in-2027/articleshow/137094292.cms",
-  "date": "2026-12-28",
-  "time": 1798421942,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "capital flows",
-    "meaning": "The movement of money for investment, trade, or business production across national borders."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Buzzing stocks: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA, Data Patterns among others",
-  "summary": "RailTel secured a work order worth over forty crore rupees for court digitisation in specific states.",
-  "why": "New contract wins add to a company's order book and can positively influence its revenue and stock price.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/buzzing-stocks-ntpc-green-bharat-forge-beml-orcin-railtel-data-patterns-among-others/article71861760.ece",
-  "date": "2026-12-28",
-  "time": 1798421655,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "work order",
-    "meaning": "A document or contract detailing specific tasks or services to be performed for a client."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bullion braces for choppy holiday trade; focus on Fed rate outlook",
-  "summary": "Gold and silver prices are expected to remain volatile due to thin holiday trading and upcoming global economic data releases.",
-  "why": "Precious metals serve as safe-haven assets and their price movements reflect global inflation and interest rate expectations.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/commodities/bullion-braces-for-choppy-holiday-trade-focus-on-fed-rate-outlook/articleshow/137094234.cms",
-  "date": "2026-12-28",
-  "time": 1798421509,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "futures",
-    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Donald Trump won’t sign China AI chip Bill but will let it become law",
-  "summary": "The U.S. President allowed a bill restricting artificial intelligence chip exports to China to become law without his signature.",
-  "why": "It impacts international trade relations and the global supply chain for technology companies.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
-  "date": "2026-12-28",
-  "time": 1798421312,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "export-control",
-    "meaning": "Rules set by a government to manage or stop the shipping of certain goods and technologies to other countries."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cautious opening seen for Indian stocks",
-  "summary": "Indian markets are expected to open cautiously as investors await lower crude prices, renewed foreign fund inflows, and upcoming economic data.",
-  "why": "Market sentiment and upcoming earnings will dictate short-term trading directions in India.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/cautious-opening-seen-for-indian-stocks/article71863790.ece",
-  "date": "2026-12-28",
-  "time": 1798421076,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "IIP data",
-    "meaning": "Index of Industrial Production measures the growth of different sectors in the Indian economy."
    }
   ],
   "check_figures": false
