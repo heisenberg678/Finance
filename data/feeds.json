@@ -1,5 +1,75 @@
 [
  {
+  "headline": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
+  "summary": "Gold prices remained unstable as investors awaited the release of the United States central bank meeting notes to understand future borrowing costs.",
+  "why": "It matters because US interest rate expectations heavily influence global asset prices and currency flows.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/gold-wavers-as-traders-look-to-fed-minutes-for-clues-on-rates-11798660714031.html",
+  "date": "2026-12-31",
+  "time": 1798660713,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Federal Reserve",
+    "meaning": "The central banking system of the United States that sets monetary policy and interest rates."
+   },
+   {
+    "term": "interest-rate policy",
+    "meaning": "The decisions made by a central bank regarding the cost of borrowing money."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+  "summary": "International equity markets remained lower following central bank meeting disclosures, while crude petroleum prices declined due to an increase in American stockpiles.",
+  "why": "It matters because global equity trends and oil inventory levels directly impact commodity prices and investor sentiment.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/world-shares-stay-down-after-fed-minutes-oil-drops-as-us-inventories-rise-11798659797641.html",
+  "date": "2026-12-31",
+  "time": 1798659797,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "inventories",
+    "meaning": "Stocks of goods and raw materials held by a business or country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre approves drought assistance of ₹3,957.83 crore to Karnataka, but deducts SDRF of ₹1,195.55 crore",
+  "summary": "The central government sanctioned financial aid for drought relief to Karnataka while subtracting a specific disaster response fund amount, leading to state opposition.",
+  "why": "It matters because fiscal federalism and center-state financial allocations impact state budgets and regional development.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/centre-approves-drought-assistance-of-395783-crore-to-karnataka-but-deducts-sdrf-of-119555-crore/article71873937.ece",
+  "date": "2026-12-31",
+  "time": 1798659670,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "cooperative federalism",
+    "meaning": "A system of government where the national and state governments share power and work together."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Corn and soybean futures dip as dollar firms, crude sags",
   "summary": "Futures prices for corn and soybean decreased because the US dollar strengthened and crude oil prices dropped.",
   "why": "It affects global agricultural commodity prices and inflation trends.",
@@ -206,6 +276,40 @@
     "meaning": "An attempt to damage, disrupt, or gain unauthorized access to computer systems."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Medical condition of three Indians injured in Saudi missile attack improves: Embassy",
+  "summary": "The embassy reported that the health of three Indian citizens hurt in a missile incident in Saudi Arabia is getting better.",
+  "why": "It matters for bilateral relations and the safety of expatriate workers abroad.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/medical-condition-of-three-indians-injured-in-saudi-missile-attack-improves-embassy/article71874048.ece",
+  "date": "2026-12-30",
+  "time": 1798654130,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Adani rejects Congress claim of 1.5 lakh acres of Adivasi land gift, says 42,455 acres in list linked to projects it has no role in",
+  "summary": "A major corporate group denied political accusations regarding land allocation, stating that a significant portion of the listed land is connected to projects it does not handle.",
+  "why": "It matters because corporate governance and land acquisition controversies can significantly affect investor confidence and share prices.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/adani-rejects-congress-claim-of-15-lakh-acres-of-adivasi-land-gift-says-42455-acres-in-list-linked-to-projects-it-has-no-role-in/article71874049.ece",
+  "date": "2026-12-30",
+  "time": 1798653730,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13247,119 +13351,6 @@
    {
     "term": "cybersecurity",
     "meaning": "The practice of protecting systems and programs from digital attacks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Wedding-season demand, strong domestic indicators to support industrial activity in coming months: BoB",
-  "summary": "Bank of Baroda reports that domestic demand will support industrial activity while inflation is expected to peak and then ease.",
-  "why": "Macroeconomic forecasts help anticipate future monetary policy directions and industrial output.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/wedding-season-demand-strong-domestic-indicators-to-support-industrial-activity-in-coming-months-bob/article71867334.ece",
-  "date": "2026-12-29",
-  "time": 1798515546,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "inflation",
-    "meaning": "The general increase in prices and fall in the purchasing value of money over time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Copper prices may see stronger recovery from Q2 2027 as supply constraints tighten",
-  "summary": "Copper prices face near-term pressure but could recover due to supply constraints and tight inventories.",
-  "why": "Commodity price trends affect input costs for manufacturing and broader industrial sectors.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/commodities/copper-prices-may-see-stronger-recovery-from-q2-2027-as-supply-constraints-tighten/article71867330.ece",
-  "date": "2026-12-29",
-  "time": 1798515043,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "inventories",
-    "meaning": "The amount of goods or raw materials held in stock by a business or industry."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Coal supply to power plants touches single-day record high at 2.77 MT",
-  "summary": "Coal supply to power plants and coal stock accumulation reached record single-day highs.",
-  "why": "Adequate coal supply is crucial for uninterrupted thermal power generation and industrial stability.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/commodities/coal-supply-to-power-plants-touches-single-day-record-high-at-277-mt/article71867284.ece",
-  "date": "2026-12-29",
-  "time": 1798514981,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Syrma SGS Technology among 6 stocks closing above VWAP",
-  "summary": "Several stocks including Syrma SGS Technology ended the trading session above their volume-weighted average prices.",
-  "why": "Technical indicators help traders assess short-term stock momentum and price strength.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/syrma-sgs-technology-among-6-stocks-closing-above-vwap/slideshow/137126854.cms",
-  "date": "2026-12-29",
-  "time": 1798514883,
-  "weight": 1,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "VWAP",
-    "meaning": "Volume-Weighted Average Price, which is the average price a security has traded at throughout the day based on volume and price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Dividend, buyback record date today: Can Fin Homes, Vedanta Aluminium Metal - Details",
-  "summary": "Can Fin Homes and Vedanta Aluminium Metal have set today as the record date for their respective dividend and buyback payouts.",
-  "why": "These corporate actions directly affect shareholder returns and stock prices.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-can-fin-homes-vedanta-aluminium-metal-details-11798512838855.html",
-  "date": "2026-12-29",
-  "time": 1798514518,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Dividend",
-   "company": "Can Fin Homes",
-   "detail": "Can Fin Homes interim dividend ₹8.50, Vedanta Aluminium Metal buyback ₹3,400 crore on December 29"
-  },
-  "terms": [
-   {
-    "term": "record date",
-    "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a corporate action like a dividend."
-   },
-   {
-    "term": "buyback",
-    "meaning": "A company buying back its own shares from the market to reduce the number of shares available."
    }
   ],
   "check_figures": false
