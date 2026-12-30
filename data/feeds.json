@@ -1,5 +1,70 @@
 [
  {
+  "headline": "27 debt mutual fund schemes with ₹4.18 lakh crore AUM breach risk thresholds: RBI",
+  "summary": "According to the Reserve Bank of India, numerous debt mutual fund schemes holding large assets have breached risk thresholds, and mid-cap and small-cap equity schemes face liquidity risks.",
+  "why": "It highlights potential systemic vulnerabilities in mutual funds that could impact investor safety and market stability.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/27-debt-mutual-fund-schemes-with-418-lakh-crore-aum-breach-risk-thresholds-rbi/article71872718.ece",
+  "date": "2026-12-30",
+  "time": 1798641789,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "AUM",
+    "meaning": "Assets Under Management represents the total market value of investments that a fund manages on behalf of investors."
+   },
+   {
+    "term": "Liquidity risk",
+    "meaning": "The risk that an investor or fund cannot quickly buy or sell an asset without drastically affecting its price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Andhra Pradesh restructures MSME councils to expedite resolution of payment disputes",
+  "summary": "Andhra Pradesh has reorganized its councils to handle MSME payment disputes, setting different jurisdictions based on claim amounts.",
+  "why": "Faster resolution of payment disputes helps improve cash flow for small businesses.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-restructures-msme-councils-to-expedite-resolution-of-payment-disputes/article71873232.ece",
+  "date": "2026-12-30",
+  "time": 1798641789,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "MSME",
+    "meaning": "Micro, Small, and Medium Enterprises represent the smaller businesses in the economy that drive employment and manufacturing."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "MP seeks funds for Kovvur-Bhadrachalam railway line project in 2027-28 budget",
+  "summary": "A Member of Parliament requested fund allocation for a railway line project to ease congestion on a major transport corridor.",
+  "why": "Infrastructure funding proposals impact regional development and logistics efficiency.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/mp-seeks-funds-for-kovvur-bhadrachalam-railway-line-project-in-2027-28-budget/article71873048.ece",
+  "date": "2026-12-30",
+  "time": 1798641163,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Shares of Sagar Defence, Supreet Chem, Krishna Buildspace end flat on listing day",
   "summary": "Several companies finished their first day of trading flat or slightly lower than their issue prices. Some had initially shown positive gains during the trading session.",
   "why": "It reflects investor sentiment and initial listing performance for newly public companies.",
@@ -13344,66 +13409,6 @@
    {
     "term": "testbed",
     "meaning": "A platform used for conducting rigorous experimentation and testing of new products or technologies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rajya Sabha clears Railways Amendment Bill",
-  "summary": "The upper house of Parliament passed a bill concerning the railway sector to fund modern transit systems and improve safety.",
-  "why": "It enables funding for advanced rail networks and enhances public infrastructure safety.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-railways-amendment-bill/article71866286.ece",
-  "date": "2026-12-28",
-  "time": 1798479306,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "NCW seeks wider probe into oocyte racket in Telangana",
-  "summary": "A women's commission requested an expanded investigation into an illegal egg donation scandal in Telangana and action against involved medical facilities.",
-  "why": "It highlights regulatory crackdowns on illegal practices within the healthcare and fertility sector.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/ncw-seeks-wider-probe-into-oocyte-racket-in-telangana/article71866362.ece",
-  "date": "2026-12-28",
-  "time": 1798478626,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "IIP growth slows to 13-month low of 2.8% in November 2026 due to unfavourable base effect",
-  "summary": "Industrial output growth in India slowed to a 13-month low of 2.8% in November 2026, largely driven by an unfavorable base effect from the shifting festival calendar.",
-  "why": "It signals moderating industrial momentum, which influences monetary policy and overall economic growth.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/markets/iip-growth-slows-to-13-month-low-of-28-in-november-2026-due-to-unfavourable-base-effect/article71865593.ece",
-  "date": "2026-12-28",
-  "time": 1798478313,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "IIP",
-    "meaning": "Index of Industrial Production, a measure of manufacturing and industrial activity in the economy over time."
-   },
-   {
-    "term": "Base effect",
-    "meaning": "The distortion in growth rates caused by comparing current figures to unusually high or low figures from the same period a year ago."
    }
   ],
   "check_figures": false
