@@ -1,18 +1,22 @@
 {
  "date": "2026-12-30",
- "time": 1798602739,
+ "time": 1798614272,
  "themes": [
   {
-   "title": "RBI and Currency Policy Updates",
-   "text": "The Reserve Bank of India allowed state-run oil refiners to source most of their dollar requirements directly from the open market following rupee stabilization. Meanwhile, the central bank reported that payment frauds in India increased significantly in both value and volume."
+   "title": "Indian Equity Markets and Corporate Earnings",
+   "text": "Indian equity markets are seeing changing sector leadership as investors look at corporate earnings and foreign fund flows to guide market trends. Domestic stock indices experienced a strong recovery in early trading sessions supported by lower crude oil prices and foreign investments."
   },
   {
-   "title": "Indian Stock Market Movements and Recommendations",
-   "text": "Indian indices are expected to open on a positive note due to easing crude oil prices and net buying by foreign investors. Analysts and market firms have released various stock recommendations and technical targets for short-term trading."
+   "title": "Initial Public Offerings and Regulatory Guidance",
+   "text": "The SEBI chief stated that initial public offerings should be used to fund business growth rather than just paying off debt, while calling for better governance. Meanwhile, several new companies like Krishna Buildspace and Sagar Defence Engineering successfully made their market debuts."
   },
   {
-   "title": "Global Oil and Commodity Markets",
-   "text": "Crude oil prices declined as a surge in US stockpiles helped offset ongoing tensions and shipping attacks in the Middle East. Additionally, gold prices remained stable as investors waited for central bank meeting notes to gauge future interest rate directions."
+   "title": "Global Commodity Markets and Gold Prices",
+   "text": "Gold prices fell significantly from their record high due to rising interest rates and recorded a large annual drop. Crude oil prices also declined as a surge in US stockpiles helped offset ongoing geopolitical tensions and Middle East ship attacks."
+  },
+  {
+   "title": "Currency Fluctuations and Monetary Policy",
+   "text": "The Indian rupee weakened against the US dollar due to geopolitical concerns and year-end dollar demand. Meanwhile, the Reserve Bank of India permitted state-run oil refiners to source most of their dollar requirements directly from the open market as the currency stabilized."
   }
  ]
 }

@@ -1,5 +1,61 @@
 [
  {
+  "headline": "Krishna Buildspace shares list at nearly 3% premium over IPO price on BSE",
+  "summary": "Krishna Buildspace shares made their market debut with a nearly three percent gain above the issue price. The public issue saw healthy demand from investors, getting subscribed over six times.",
+  "why": "It shows current investor appetite for new equity offerings in the market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/krishna-buildspace-shares-list-at-nearly-3-premium-over-ipo-price-on-bse/article71871647.ece",
+  "date": "2026-12-30",
+  "time": 1798614029,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "IPO",
+   "company": "Krishna Buildspace",
+   "detail": "Listed at nearly 3% premium, subscription 6.52 times"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "An initial public offering is when a private company sells shares to the public for the first time to raise money."
+   },
+   {
+    "term": "Subscription",
+    "meaning": "The total number of applications and money received from investors for a share offering."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "GIFT City’s treasury business surges 131% in a year; Bosch, AdaniConneX, NMDC among fresh entrants",
+  "summary": "Treasury operations at GIFT City grew significantly over the past year, attracting several new corporate participants.",
+  "why": "It demonstrates the growing adoption of GIFT City as a preferred financial hub for large corporations.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/gift-citys-treasury-business-surges-131-in-a-year-bosch-adaniconnex-nmdc-among-fresh-entrants/article71871282.ece",
+  "date": "2026-12-30",
+  "time": 1798613991,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Treasury operations",
+    "meaning": "Managing a company's money, cash flow, and financial risks."
+   },
+   {
+    "term": "SEZ",
+    "meaning": "A special economic zone is an area with business and trade laws different from the rest of the country to promote investments."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
   "summary": "Ashok Leyland has finished combining its subsidiary Hinduja Leyland Finance into NDL Ventures Limited. As a result, the subsidiary has been dissolved without formal winding up.",
   "why": "Corporate restructuring events like mergers impact company structure and shareholder value.",
@@ -51,6 +107,28 @@
    {
     "term": "multibagger",
     "meaning": "A stock that generates multiple times its initial investment."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Micron shares fall 4.5% for seventh straight session: What's behind the decline?",
+  "summary": "Micron stock dropped for seven consecutive sessions due to worries about Chinese rivals, falling chip prices, and margin pressures despite high revenue.",
+  "why": "It highlights investor concerns regarding valuation and competition in the global technology hardware sector.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-shares-fall-4-5-for-seventh-straight-session-whats-behind-the-decline/slideshow/137161445.cms",
+  "date": "2026-12-30",
+  "time": 1798613150,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Profitability",
+    "meaning": "The ability of a business to earn a profit relative to its expenses."
    }
   ],
   "check_figures": false
@@ -198,6 +276,28 @@
    {
     "term": "Federal Reserve",
     "meaning": "The central bank of the United States that sets monetary policy."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Critical Metals stock jumps: Why the Greenland rare-earth developer is back in focus",
+  "summary": "Shares of Critical Metals rose sharply following geopolitical supply worries involving rare-earth materials. The company's mining venture drew attention despite ongoing financing and execution uncertainties.",
+  "why": "Geopolitical supply chain concerns can cause rapid volatility in critical mineral stocks.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/critical-metals-stock-jumps-why-the-greenland-rare-earth-developer-is-back-in-focus/slideshow/137161116.cms",
+  "date": "2026-12-30",
+  "time": 1798611543,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Rare-earth",
+    "meaning": "A group of seventeen metallic elements essential for making advanced electronics and green technologies."
    }
   ],
   "check_figures": false
@@ -13380,94 +13480,6 @@
   "sector": "None",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Centre moves a bill to strengthen land acquisition process for roads",
-  "summary": "The central government introduced a bill to improve accountability and transparency in land acquisition for roads through digital innovations.",
-  "why": "Streamlining land acquisition helps infrastructure projects finish faster without major delays.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/policy/centre-moves-a-bill-to-strengthen-land-acquisition-process-for-roads/article71864411.ece",
-  "date": "2026-12-28",
-  "time": 1798445777,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Land acquisition",
-    "meaning": "The process by which the government acquires private land for public use or infrastructure development."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "U.S. strikes Cuba LIVE updates: Trump warns of 'severe' attack if Cuba retaliates",
-  "summary": "The United States announced it attacked a drone program in Cuba, citing national security threats. President Trump warned of severe retaliation if Cuba strikes back.",
-  "why": "Escalating geopolitical tensions between the US and other nations can create volatility across global financial markets.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece",
-  "date": "2026-12-28",
-  "time": 1798445579,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "National security",
-    "meaning": "The requirement to maintain the survival of the state through the use of economic, military, and political power."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Karnataka CM seeks PM Modi’s appointment for all-party delegation on drought, invites LoP Ashok",
-  "summary": "Karnataka Chief Minister D.K. Shivakumar requested an appointment with Prime Minister Modi for an all-party delegation regarding severe drought conditions.",
-  "why": "Severe droughts can hurt agricultural yields and increase government spending on relief funds.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-seeks-pm-modis-appointment-for-all-party-delegation-on-drought-invites-lop-ashok/article71864312.ece",
-  "date": "2026-12-28",
-  "time": 1798445448,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Drought",
-    "meaning": "A prolonged period of abnormally low rainfall leading to a shortage of water."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Net worth ₹9,000 crore: SpiceJet MD Ajay Singh accused of leading lavish lifestyle amid airline crisis | Reports",
-  "summary": "Employees accused SpiceJet management of diverting funds to luxury properties and new ventures while salaries remain unpaid. They also alleged large advances were given to Managing Director Ajay Singh.",
-  "why": "Corporate governance issues and unpaid salaries highlight serious operational and financial distress in a listed company.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/net-worth-9-000-crore-spicejet-md-ajay-singh-accused-of-leading-lavish-lifestyle-amid-airline-crisis-reports-11798443859332.html",
-  "date": "2026-12-28",
-  "time": 1798444973,
-  "weight": 3,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "Net worth",
-    "meaning": "The total value of all assets minus liabilities owned by an individual or company."
-   }
-  ],
   "check_figures": false
  }
 ]
