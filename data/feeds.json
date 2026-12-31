@@ -1,5 +1,161 @@
 [
  {
+  "headline": "How did Nicobar port cost double in nine months, Jairam Ramesh asks Minister",
+  "summary": "A former minister questioned the massive cost escalation of the Nicobar port project over a short period.",
+  "why": "Significant budget overruns in public infrastructure projects impact government finances and fiscal deficits.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/how-did-nicobar-port-cost-double-in-nine-months-jairam-ramesh-asks-minister/article71877027.ece",
+  "date": "2026-12-31",
+  "time": 1798734454,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "SEBI’s 2027 reforms to lower investment thresholds, tighten scrutiny of IPO funds",
+  "summary": "SEBI has announced upcoming reforms for 2027 that will reduce investment limits and increase oversight on how companies use IPO funds.",
+  "why": "Regulatory changes affect market participation, compliance costs, and investor protection.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sebis-2027-reforms-to-lower-investment-thresholds-tighten-scrutiny-of-ipo-funds/article71876786.ece",
+  "date": "2026-12-31",
+  "time": 1798734137,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "An initial public offering is when a private company sells shares to the public for the first time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "NSE’s electricity futures market share plunges from 75% to 3% in 2026",
+  "summary": "The electricity futures market share of the NSE dropped significantly from 75 percent to 3 percent over a few months.",
+  "why": "A massive drop in turnover indicates a sudden shift in trading volume and liquidity in the power derivatives segment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/nses-electricity-futures-market-share-plunges-from-75-to-3-in-2026/article71877366.ece",
+  "date": "2026-12-31",
+  "time": 1798733969,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "futures",
+    "meaning": "A financial contract obligating a buyer to purchase an asset or a seller to sell an asset at a predetermined future date and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Robust demand lifts Indian coffee exports to a new high in 2026",
+  "summary": "Indian coffee exports reached record highs in both volume and value due to strong global demand.",
+  "why": "Higher agricultural exports boost foreign exchange earnings and benefit domestic producers.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/robust-demand-lifts-indian-coffee-exports-to-a-new-high-in-2026/article71876817.ece",
+  "date": "2026-12-31",
+  "time": 1798733901,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "From MINI to Rolls-Royce, British cars could get up to ₹38.5 lakh cheaper in 2027",
+  "summary": "British imported cars could become significantly cheaper in 2027 if manufacturers pass on potential tariff reductions.",
+  "why": "Lower tariffs can change pricing strategies and consumer demand patterns for luxury imported goods.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/from-mini-to-rolls-royce-british-cars-could-get-up-to-385-lakh-cheaper-in-2027/article71876289.ece",
+  "date": "2026-12-31",
+  "time": 1798733886,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "tariff",
+    "meaning": "A tax imposed by a government on imported goods and services."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Govt extends duty-free cotton imports till June 30",
+  "summary": "The government extended duty-free cotton imports until June 30, which is expected to reduce input costs for textile and apparel makers.",
+  "why": "Waiving import duties helps lower production costs for downstream industries like textiles.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/govt-extends-duty-free-cotton-imports-till-june-30/article71877584.ece",
+  "date": "2026-12-31",
+  "time": 1798733821,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "duty-free",
+    "meaning": "Exempt from the payment of import taxes."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre extends cotton import duty exemption by six months",
+  "summary": "The central government has prolonged the exemption on cotton import duties for another six months.",
+  "why": "Extending tax relief supports raw material availability and margins for domestic manufacturers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece",
+  "date": "2026-12-31",
+  "time": 1798733443,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Hatsun Agro Product crosses 5,000 retail stores across its formats",
+  "summary": "Hatsun Agro Product announced that it has surpassed 5,000 retail stores across its various formats.",
+  "why": "Retail expansion indicates business growth and stronger market penetration for consumer goods companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/hatsun-agro-product-crosses-5000-retail-stores-across-its-formats/article71876573.ece",
+  "date": "2026-12-31",
+  "time": 1798732893,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "SECI proposes ₹5,000-crore renewable energy project in Bhadradri Kothagudem district",
   "summary": "An energy corporation proposed a large renewable energy project worth thousands of crores in a specific district.",
   "why": "Large infrastructure investments boost local economies and drive growth in the clean energy sector.",
@@ -13151,190 +13307,6 @@
    {
     "term": "Open Market",
     "meaning": "A free market where economic forces of supply and demand determine prices without centralized intervention."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "ET Markets Poll: How high can Nifty go in 2027? Here's what 16 experts expect",
-  "summary": "A survey of 16 experts showed mostly positive expectations for Nifty50 returns in 2027, with domestic equities preferred.",
-  "why": "Market surveys provide insight into institutional sentiment and expected capital allocation trends.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/et-markets-poll-how-high-can-nifty-go-in-2027-heres-what-16-experts-expect/slideshow/137157268.cms",
-  "date": "2026-12-30",
-  "time": 1798600625,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Large-cap",
-    "meaning": "Companies with a very large market capitalization, typically the most established firms."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US markets today: Why Nvidia, AMD, Broadcom and other AI-chip stocks fell amid broader tech pullback? Explained",
-  "summary": "Share prices of major artificial intelligence chip makers fell during a general drop in technology stocks.",
-  "why": "It shows shifting investor sentiment in major global technology shares.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-nvidia-amd-broadcom-and-other-ai-chip-stocks-fell-amid-broader-tech-pullback-explained-11798598424845.html",
-  "date": "2026-12-30",
-  "time": 1798600382,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "tech pullback",
-    "meaning": "A temporary decline or downward movement in the prices of technology stocks after a period of gains."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Negative Breakout: These 7 stocks closed below their 200-DMAs",
-  "summary": "Seven Nifty200 stocks closed below their 200-day moving averages, which is identified as a negative technical signal by analysts. Trading below this benchmark indicates potential long-term price weakness for these equities.",
-  "why": "Technical indicators like the 200-DMA are widely watched by investors to assess momentum and market trends.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/137157033.cms",
-  "date": "2026-12-30",
-  "time": 1798600033,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Moving Average",
-    "meaning": "A stock's average closing price over a specified number of days, used to smooth out price data and identify trends."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IPO market outlook 2027: Domestic investors to drive India's next fundraising boom, says Equirus Capital MD Ajay Garg",
-  "summary": "An advisory firm executive predicts that local investors will power the upcoming wave of public share offerings in India.",
-  "why": "It indicates strong domestic capital availability for companies entering the stock market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/ipo-market-outlook-2027-domestic-investors-to-drive-indias-next-fundraising-boom-says-equirus-capital-md-ajay-garg-11798599123832.html",
-  "date": "2026-12-30",
-  "time": 1798599834,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "IPO",
-   "company": "Equirus Capital",
-   "detail": "141 companies raised ₹1.97 lakh crore"
-  },
-  "terms": [
-   {
-    "term": "fundraising boom",
-    "meaning": "A period when companies raise large amounts of capital from the public or investors."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Government eyes bigger disinvestment deals in 2027",
-  "summary": "The government is planning new public sector stake sales and strategic share divestments, led by the proposed sale of IDBI Bank.",
-  "why": "It affects government revenues and the supply of public sector shares in the market.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/disinvestment-a-policy-framework-born-under-vajpayee-govt-gains-momentum-under-modi-centre-eyes-bigger-deals-in-2027-11796402842242.html",
-  "date": "2026-12-30",
-  "time": 1798599600,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "disinvestment",
-    "meaning": "The process by which a government sells its stake in public sector companies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "NSE F&O stocks list with lot size: Groww, Cupid, Lenskart and others join Futures and Options segment from today",
-  "summary": "Several companies have been added to the National Stock Exchange futures and options segment.",
-  "why": "It expands the derivative trading options available to investors for these specific stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/nse-f-o-stocks-list-with-lot-size-groww-cupid-lenskart-and-others-join-nses-futures-and-options-segment-from-tod-11798598327403.html",
-  "date": "2026-12-30",
-  "time": 1798598942,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Futures and Options",
-    "meaning": "Financial contracts that allow investors to buy or sell an asset at a predetermined future date and price."
-   },
-   {
-    "term": "Lot size",
-    "meaning": "The standard number of units of a financial security that you must buy or sell in a single transaction."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Indian shares seen opening higher on easing crude",
-  "summary": "Indian stock indices were expected to open higher due to a decline in international crude oil prices.",
-  "why": "Lower oil prices help reduce India's import bill and support domestic market sentiment.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/indian-shares-seen-opening-higher-on-easing-crude-11798598759295.html",
-  "date": "2026-12-30",
-  "time": 1798598883,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Brent crude",
-    "meaning": "A major trading classification of sweet light crude oil that serves as a benchmark price for purchases worldwide."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "FBI to investigate as Google says hacker stole software code from recently released AI models",
-  "summary": "The FBI is investigating a security breach where a hacker stole software code from artificial intelligence models belonging to Google.",
-  "why": "It highlights growing cybersecurity threats and intellectual property risks within the technology sector.",
-  "category": "World News",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html",
-  "date": "2026-12-30",
-  "time": 1798598685,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Cloud testing environment",
-    "meaning": "A remote, server-based workspace used by developers to test software before public release."
    }
   ],
   "check_figures": false
