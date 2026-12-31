@@ -1,5 +1,109 @@
 [
  {
+  "headline": "Pantomath sees primary market fundraising nearing ₹4 lakh crore in 2027",
+  "summary": "Pantomath expects primary market fundraising to near four lakh crore rupees in 2027 after mainboard IPOs raised a record amount in 2026.",
+  "why": "It indicates capital availability and corporate growth through public equity markets.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/pantomath-sees-primary-market-fundraising-nearing-4-lakh-crore-in-2027/article71876306.ece",
+  "date": "2026-12-31",
+  "time": 1798720211,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "IPO",
+   "company": "Pantomath",
+   "detail": "Fundraising nearing ₹4 lakh crore in 2027"
+  },
+  "terms": [
+   {
+    "term": "Primary market",
+    "meaning": "The market where new securities are issued and sold to investors for the first time."
+   },
+   {
+    "term": "Mainboard IPO",
+    "meaning": "An initial public offering of shares on the main trading platform of a stock exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "New YouTube monetisation rules from January 2027: How creators can earn money as view and subscriber targets rise",
+  "summary": "YouTube is raising viewership and subscriber thresholds for its monetisation program in 2027 while creators seek alternative revenue streams.",
+  "why": "It affects the digital creator economy and online advertising revenues.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/new-youtube-monetisation-rules-from-january-2027-how-creators-can-earn-money-as-view-and-subscriber-targets-rise-11798717252957.html",
+  "date": "2026-12-31",
+  "time": 1798720075,
+  "weight": 1,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Monetisation",
+    "meaning": "The process of converting non-revenue-generating assets or content into financial revenue."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Data on India’s Invisibles for Second Quarter (July-September) of 2026-27",
+  "summary": "The Reserve Bank released data on India's invisibles for the second quarter of 2026-27 following the IMF's Balance of Payments format.",
+  "why": "It helps track India's trade in services and foreign remittances which impact the overall economy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64303",
+  "date": "2026-12-31",
+  "time": 1798719900,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Invisibles",
+    "meaning": "Transactions in the balance of payments that involve services, income, and transfers rather than physical goods."
+   },
+   {
+    "term": "Balance of Payments",
+    "meaning": "A statement that summarizes all economic transactions between a country and the rest of the world over a specific period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Review of Ways and Means Advances to State Governments",
+  "summary": "The RBI reviewed financial accommodation facilities for state governments, increasing the aggregate Ways and Means Advances limit to 67839 crore rupees effective January 2027.",
+  "why": "It alters how state governments manage short-term liquidity shortfalls through central bank borrowings.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302",
+  "date": "2026-12-31",
+  "time": 1798719300,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Ways and Means Advances",
+    "meaning": "Temporary loan facilities provided by the central bank to governments to bridge cash flow mismatches."
+   },
+   {
+    "term": "Special Drawing Facility",
+    "meaning": "A short-term credit facility provided by the central bank against specific reserve fund investments."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Akshayakalpa gets into backyard poultry to speed up manure composting",
   "summary": "Organic dairy firm Akshayakalpa is expanding into backyard poultry to help with manure composting.",
   "why": "Business expansions in the agricultural sector can create new supply chains and regional job opportunities.",
@@ -52,6 +156,58 @@
   "check_figures": false
  },
  {
+  "headline": "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
+  "summary": "SEBI has announced an eight-year tenure cap for depository managing directors and introduced stricter norms for physical storage of gold and silver in mutual fund ETFs.",
+  "why": "It strengthens market governance and improves safety standards for commodity-backed mutual funds.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms/articleshow/137199444.cms",
+  "date": "2026-12-31",
+  "time": 1798718538,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Depository",
+    "meaning": "An organization that holds securities in electronic form and facilitates their trading."
+   },
+   {
+    "term": "Exchange-Traded Fund",
+    "meaning": "An investment fund traded on stock exchanges, much like stocks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sebi overhauls SME IPO framework; minimum application size cut to Rs 1 lakh",
+  "summary": "SEBI overhauled the SME IPO framework by lowering the minimum application size to one lakh rupees and revising eligibility, underwriting, and subscription rules.",
+  "why": "It changes retail participation limits and compliance requirements for small and medium enterprise share sales.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
+  "date": "2026-12-31",
+  "time": 1798718467,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "SME IPO",
+    "meaning": "An initial public offering by small and medium enterprises on dedicated exchange platforms."
+   },
+   {
+    "term": "Underwriting",
+    "meaning": "An arrangement where a financial institution guarantees the sale of stock issues up to a certain amount."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "India’s International Investment Position (IIP), September 2026",
   "summary": "The RBI released India's International Investment Position data for September 2026, showing an increase in net claims of non-residents.",
   "why": "Tracking external assets and liabilities helps gauge a nation's overall financial health and external vulnerability.",
@@ -99,6 +255,36 @@
    {
     "term": "Balance of payments",
     "meaning": "A statement of all transactions made between entities in one country and the rest of the world."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
+  "summary": "Axis Bank extended the deadline for listing Axis Max Life Insurance to April 2028, giving Max Financial Services more time for amalgamation and regulatory filings.",
+  "why": "It delays the public market debut of a major life insurance business.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms",
+  "date": "2026-12-31",
+  "time": 1798718388,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Axis Bank",
+   "detail": "Listing deadline extended to April 5, 2028"
+  },
+  "terms": [
+   {
+    "term": "Amalgamation",
+    "meaning": "The combination of two or more companies into a single entity."
+   },
+   {
+    "term": "Share swap",
+    "meaning": "An exchange of shares between two companies during a merger or acquisition."
    }
   ],
   "check_figures": false
@@ -4950,6 +5136,254 @@
     "meaning": "An attempt to damage, disrupt, or gain unauthorized access to computer systems."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
+  "summary": "SEBI issued an adjudication order regarding an investigation into front running concerning JHP Securities Private Limited.",
+  "why": "It highlights regulatory enforcement against market abuse and illegal trading practices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Front running",
+    "meaning": "An illegal practice where a broker trades based on advance knowledge of pending large orders from clients."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "General Remittance dated 31.12.2026 against Ms. Arihant Securities (Proprietor Pravin Kumar Jain) (PAN: ADFPJ0754L) [\"Defaulter\"] in the matter of Betala Global Securities Limited under Recovery Certificate No. 9309 of 2",
+  "summary": "SEBI issued a general remittance against Ms. Arihant Securities in the matter of Betala Global Securities Limited under a recovery certificate.",
+  "why": "It reflects regulatory enforcement of penalties and financial dues collection.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-31-12-2026-against-ms-arihant-securities-proprietor-pravin-kumar-jain-pan-adfpj0754l-defaulter-in-the-matter-of-betala-global-securities-limited-under-recovery-certi-_106587.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Recovery Certificate",
+    "meaning": "An official document issued to recover dues or penalties ordered by a regulator or court."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Appeal No. 7214 of 2026 filed by Sushant Kadam",
+  "summary": "An appeal was filed by Sushant Kadam before SEBI.",
+  "why": "It shows ongoing legal or quasi-judicial appeals processed by the market regulator.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7214-of-2026-filed-by-sushant-kadam_106586.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Appeal No. 7213 of 2026 filed by Tushar Mittal",
+  "summary": "An appeal was filed by Tushar Mittal before SEBI.",
+  "why": "It shows ongoing legal or quasi-judicial appeals processed by the market regulator.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7213-of-2026-filed-by-tushar-mittal_106584.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Appeal No. 7212 of 2026 filed by Ajay Singh",
+  "summary": "An appeal was filed by Ajay Singh before SEBI.",
+  "why": "It shows ongoing legal or quasi-judicial appeals processed by the market regulator.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7212-of-2026-filed-by-ajay-singh_106583.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Appeal No. 7209 of 2026 filed by Savita Pathak",
+  "summary": "An appeal was filed by Savita Pathak before SEBI.",
+  "why": "It shows ongoing legal or quasi-judicial appeals processed by the market regulator.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7209-of-2026-filed-by-savita-pathak_106581.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Appeal No. 7206 of 2026 filed by Anang Manubhai Shah",
+  "summary": "An appeal was filed by Anang Manubhai Shah before SEBI.",
+  "why": "It shows ongoing legal or quasi-judicial appeals processed by the market regulator.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7206-of-2026-filed-by-anang-manubhai-shah_106580.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Appeal No. 7218 of 2026 filed by Heera Lal Khatri",
+  "summary": "An appeal was filed by Heera Lal Khatri before SEBI.",
+  "why": "It shows ongoing legal or quasi-judicial appeals processed by the market regulator.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7218-of-2026-filed-by-heera-lal-khatri_106578.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Appeal No. 7217 of 2026 filed by A Palaniappan",
+  "summary": "An appeal was filed by A Palaniappan before SEBI.",
+  "why": "It shows ongoing legal or quasi-judicial appeals processed by the market regulator.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7217-of-2026-filed-by-a-palaniappan_106576.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Appeal No. 7216 of 2026 filed by Pawan Kumar Choudhary",
+  "summary": "An appeal was filed by Pawan Kumar Choudhary before SEBI.",
+  "why": "It shows ongoing legal or quasi-judicial appeals processed by the market regulator.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7216-of-2026-filed-by-pawan-kumar-choudhary_106574.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Appeal No. 7211 of 2026 filed by Shambhunath Yadav",
+  "summary": "An appeal was filed by Shambhunath Yadav before SEBI.",
+  "why": "It shows ongoing legal or quasi-judicial appeals processed by the market regulator.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7211-of-2026-filed-by-shambhunath-yadav_106572.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Appeal No. 7210 of 2026 filed by Shubham Kumar Singh",
+  "summary": "An appeal was filed by Shubham Kumar Singh before SEBI.",
+  "why": "It shows ongoing legal or quasi-judicial appeals processed by the market regulator.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7210-of-2026-filed-by-shubham-kumar-singh_106571.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Appeal No. 7208 of 2026 filed by Jameel Akhatar",
+  "summary": "An appeal was filed by Jameel Akhatar before SEBI.",
+  "why": "It shows ongoing legal or quasi-judicial appeals processed by the market regulator.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7208-of-2026-filed-by-jameel-akhatar_106569.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Appeal No. 7207 of 2026 filed by Yogesh Maan",
+  "summary": "An appeal was filed by Yogesh Maan before SEBI.",
+  "why": "It shows ongoing legal or quasi-judicial appeals processed by the market regulator.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7207-of-2026-filed-by-yogesh-maan_106568.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -12952,441 +13386,6 @@
   "sector": "None",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Cardamom market shows positive trend as auctions resume amid El Niño threat",
-  "summary": "Cardamom auctions saw strengthening trends and higher buying volumes as drought conditions linked to El Nino raised supply concerns.",
-  "why": "Weather disruptions like El Nino directly impact agricultural output, commodity prices, and rural income.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/cardamom-market-shows-positive-trend-as-auctions-resume-amid-el-nino-threat/article71869699.ece",
-  "date": "2026-12-29",
-  "time": 1798559827,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "January 4 Tata Trusts meeting under spotlight amid Charity Commissioner’s warning",
-  "summary": "An upcoming Tata Trusts meeting faces scrutiny following a Charity Commissioner advisory and a call by Tata Sons to resolve internal trustee differences.",
-  "why": "Corporate governance and leadership cohesion at Tata Trusts directly impact the control and performance of the wider Tata Group.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/january-4-tata-trusts-meeting-under-spotlight-amid-charity-commissioners-warning/article71869720.ece",
-  "date": "2026-12-29",
-  "time": 1798559802,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "India's growth to remain resilient in 2027, capex and exports to drive momentum, say economists",
-  "summary": "Economists predict India's economic expansion will stay strong in 2027 before slowing to about 7% in FY28. Growth during this phase is projected to be led by capital spending and exports.",
-  "why": "Projections of strong growth and government investment signal positive macroeconomic conditions and opportunities for investors.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-growth-to-remain-resilient-in-2027-capex-and-exports-to-drive-momentum-say-economists/articleshow/137145394.cms",
-  "date": "2026-12-29",
-  "time": 1798559233,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "capex",
-    "meaning": "Funds used by companies or governments to acquire, upgrade, and maintain physical assets like buildings and machinery."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Kannur airport plans expansion with new flights, aviation complex",
-  "summary": "Kannur airport is expanding operations with Air India Express adding domestic flights and IndiGo beginning direct flights to Dubai in January 2027.",
-  "why": "Air travel connectivity supports regional infrastructure development, passenger traffic, and local trade.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/kannur-airport-plans-expansion-with-new-flights-aviation-complex/article71868748.ece",
-  "date": "2026-12-29",
-  "time": 1798559208,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Singur water reserves may last only till January 15: Ponguleti",
-  "summary": "A state minister reported that water levels in the Singur reservoir are depleted and may only sustain supply until mid-January.",
-  "why": "Water shortages can strain municipal services, urban living conditions, and local industrial or agricultural consumption.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/singur-water-reserves-may-last-only-till-january-15-ponguleti/article71869776.ece",
-  "date": "2026-12-29",
-  "time": 1798559182,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Structural transformation key to India achieving developed-nation status: economist Pulin Nayak",
-  "summary": "Economist Pulin Nayak stated that India must undergo structural transformation in order to become a developed nation.",
-  "why": "Long-term economic policy depends on transitioning labor and capital into higher-productivity sectors to achieve high-income status.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/structural-transformation-key-to-india-achieving-developed-nation-status-economist-pulin-nayak/article71869598.ece",
-  "date": "2026-12-29",
-  "time": 1798559144,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Telangana’s three-year energy snapshot: El Nino triggers record consumption in 2026, DISCOMs plan infra expansion",
-  "summary": "High power demand caused by El Nino in 2026 led Telangana's electricity distribution companies to outline infrastructure expansion plans.",
-  "why": "Surging electricity demand requires major utility investments and affects the financial health of state distribution companies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/telanganas-three-year-energy-snapshot-el-nino-triggers-record-consumption-in-2026-discoms-plan-infra-expansion/article71869073.ece",
-  "date": "2026-12-29",
-  "time": 1798558893,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Ensure mobile network for students in Gavi: Kerala State Commission for Protection of Child Rights",
-  "summary": "Kerala's child rights panel instructed authorities to provide mobile network connectivity in Gavi so students can participate in online education.",
-  "why": "Highlights regulatory pushes to expand telecom infrastructure into remote regions to bridge digital access gaps.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/ensure-mobile-network-for-students-in-gavi-kerala-state-commission-for-protection-of-child-rights/article71869611.ece",
-  "date": "2026-12-29",
-  "time": 1798558773,
-  "weight": 1,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "MHI sanctions proposals worth ₹1,177 crore for EV chargers under PM E-DRIVE Scheme",
-  "summary": "The Ministry of Heavy Industries has approved funding to install thousands of electric vehicle public chargers across multiple states and union territories.",
-  "why": "This spending supports the growth of electric vehicle infrastructure in the country.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/policy/mhi-sanctions-proposals-worth-1177-crore-for-ev-chargers-under-pm-e-drive-scheme/article71869640.ece",
-  "date": "2026-12-29",
-  "time": 1798558644,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "EV chargers",
-    "meaning": "Equipment that supplies electrical energy to recharge electric vehicles."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Three extensions, no take-off: SpiceJet flights grounded till 21 January",
-  "summary": "SpiceJet has delayed its flight restart deadline again as it struggles with funding shortages, unpaid salaries, and vendor dues.",
-  "why": "Financial troubles in major airlines impact aviation sector competition and credit markets.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/three-extensions-no-take-off-spicejet-flights-grounded-till-21-january-11798555998688.html",
-  "date": "2026-12-29",
-  "time": 1798558536,
-  "weight": 3,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "repossessions",
-    "meaning": "The act of a lender taking back property or assets because the borrower failed to make payments."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Market Trading Guide: Motilal Oswal among 4 stocks to buy on Wednesday for strong returns",
-  "summary": "Market analysts recommended four specific stocks, including Motilal Oswal, for short-term trading on Wednesday.",
-  "why": "Provides insight into technical trading picks and short-term speculative sentiment in Indian equities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-motilal-oswal-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/137145366.cms",
-  "date": "2026-12-29",
-  "time": 1798558474,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "stop losses",
-    "meaning": "An order placed with a broker to sell a security once it reaches a certain price to prevent further losses."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IndiGo to start overseas flights from Navi Mumbai from February 15",
-  "summary": "IndiGo plans to launch international flights from Navi Mumbai starting in mid-February.",
-  "why": "Expanding operations to a new airport can boost an airline's revenue and regional connectivity.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/indigo-to-start-overseas-flights-from-navi-mumbai-from-february-15/article71869518.ece",
-  "date": "2026-12-29",
-  "time": 1798558028,
-  "weight": 2,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "international traffic",
-    "meaning": "Passenger travel between different countries."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Amended anti-doping law criminalises supply of banned drugs, not athletes: Mansukh Mandaviya",
-  "summary": "An amended anti-doping law passed by the Lok Sabha imposes heavy prison terms and fines on those who supply and traffic banned performance-enhancing drugs.",
-  "why": "Stricter legal penalties for drug suppliers change regulatory compliance standards in sports administration.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/amended-anti-doping-law-criminalises-supply-of-banned-drugs-not-athletes-mansukh-mandaviya/article71869377.ece",
-  "date": "2026-12-29",
-  "time": 1798557752,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "anti-doping law",
-    "meaning": "Legislation aimed at preventing the use of banned performance-enhancing substances in sports."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sensex, Nifty fall on F&O expiry; rupee weakens to six-week low",
-  "summary": "Indian stock indices declined during derivatives expiry amid bank sell-offs, rising crude prices, and currency depreciation.",
-  "why": "Market volatility during expiry dates directly impacts investor portfolios and trading volumes.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-fall-on-fo-expiry-rupee-weakens-to-six-week-low/article71868474.ece",
-  "date": "2026-12-29",
-  "time": 1798557609,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "F&O expiry",
-    "meaning": "The final settlement date for futures and options derivative contracts."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Regulator eases Sir Ratan Tata Trust freeze partially; wants two of its three trustees to give up life tenure",
-  "summary": "The Charity Commissioner partially removed a freeze on Sir Ratan Tata Trust, allowing it to appoint new trustees under specific conditions.",
-  "why": "Changes in leadership and governance at major trusts affect philanthropic funding and large corporate shareholdings.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/sir-ratan-tata-trust-freeze-lifted-charity-commissioner-section-30a-tata-sons-agm-11798554034073.html",
-  "date": "2026-12-29",
-  "time": 1798557422,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "trustees",
-    "meaning": "Individuals appointed to manage assets and property for the benefit of a trust."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India’s automotive sector to reach ₹23.65 trillion by FY28: Report",
-  "summary": "A report projects that India's automotive industry will grow significantly by fiscal year 2028, supported by strong balance sheets and investments.",
-  "why": "Growth in the auto sector drives manufacturing output, employment, and capital goods demand.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/indias-automotive-sector-to-reach-2365-trillion-by-fy28-report/article71869435.ece",
-  "date": "2026-12-29",
-  "time": 1798557412,
-  "weight": 2,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "leverage",
-    "meaning": "The use of borrowed capital to fund investments or business operations."
-   }
-  ],
-  "check_figures": true
- },
- {
-  "headline": "Alternicq inks MoU with Telangana for ₹500 cr. drug delivery devices project",
-  "summary": "Alternicq has signed an agreement with the Telangana government to establish a drug delivery devices project.",
-  "why": "State-level industrial investments boost regional manufacturing capacity and job creation.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/Hyderabad/alternicq-inks-mou-with-telangana-for-500-cr-drug-delivery-devices-project/article71869245.ece",
-  "date": "2026-12-29",
-  "time": 1798557314,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "MoU",
-    "meaning": "A formal agreement outlining the intentions of two or more parties before a binding contract is signed."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Keralam faces double whammy of failed monsoons, harsher summer as it heads into 2027",
-  "summary": "Kerala is experiencing significant rainfall deficits from both the northeast and southwest monsoons heading into the year 2027.",
-  "why": "Severe rain deficits threaten agricultural yields, water reserves, and rural economic output.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/keralam-faces-double-whammy-of-failed-monsoons-harsher-summer-as-it-heads-into-2027/article71869594.ece",
-  "date": "2026-12-29",
-  "time": 1798557259,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "monsoon",
-    "meaning": "A seasonal prevailing wind that brings heavy rains to a region."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Karnataka: No end to crushers’ strike; construction and civil works affected",
-  "summary": "An ongoing strike by stone crushers in Karnataka continues to disrupt local construction and civil engineering works.",
-  "why": "Material shortages from industry strikes delay real estate projects and increase construction costs.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
-  "date": "2026-12-29",
-  "time": 1798557065,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "crushers",
-    "meaning": "Machines or facilities used to break large rocks into smaller aggregates for construction."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "First phase of land resurvey in Telangana to be completed by January 31",
-  "summary": "Telangana aims to finish the first phase of its land resurvey by the end of January while proposing a shorter appeal window to resolve disputes faster.",
-  "why": "Clear land titles reduce legal disputes and improve transparency in real estate transactions.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/first-phase-of-land-resurvey-in-telangana-to-be-completed-by-january-31/article71868977.ece",
-  "date": "2026-12-29",
-  "time": 1798556926,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "land resurvey",
-    "meaning": "The process of measuring and mapping land boundaries to update official ownership records."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Jio Financial gets Irdai nod to start general insurance business with Allianz",
-  "summary": "Jio Financial Services received approval from the insurance regulator to start a general insurance business. It formed a joint venture with Germany's Allianz.",
-  "why": "This allows a major financial player to enter the insurance sector, increasing competition and expanding its service offerings.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/jio-financial-gets-irdai-nod-to-start-general-insurance-business-with-allianz-11798554500103.html",
-  "date": "2026-12-29",
-  "time": 1798556912,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "Jio Financial",
-   "detail": "50:50 joint venture partnership"
-  },
-  "terms": [
-   {
-    "term": "Underwriting",
-    "meaning": "The process by which an insurance company assesses risk and decides whether to provide coverage and at what cost."
-   },
-   {
-    "term": "Reinsurance",
-    "meaning": "Insurance that is purchased by an insurance company from other companies to manage risk."
-   }
-  ],
   "check_figures": false
  }
 ]
