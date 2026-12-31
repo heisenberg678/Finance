@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:51:42+05:30",
+ "updated": "2026-12-31T09:01:36+05:30",
  "items": {
   "SENSEX": {
    "value": 81642.69,
@@ -42,11 +42,11 @@
    "decimals": 2
   },
   "USDINR": {
-   "value": 93.675,
-   "asof": 1798684582,
+   "value": 93.8325,
+   "asof": 1798687880,
    "source": "Yahoo Finance",
-   "change": 0.0,
-   "pct": 0.0,
+   "change": 0.1575,
+   "pct": 0.1681,
    "label": "USD / INR",
    "prefix": "₹",
    "decimals": 2
@@ -62,11 +62,11 @@
    "decimals": 2
   },
   "BTC": {
-   "value": 50790.21,
-   "asof": 1798687295,
+   "value": 50821.81,
+   "asof": 1798687894,
    "source": "Yahoo Finance",
-   "change": 849.05,
-   "pct": 1.7001,
+   "change": 880.65,
+   "pct": 1.7634,
    "label": "BITCOIN",
    "prefix": "$",
    "decimals": 0
