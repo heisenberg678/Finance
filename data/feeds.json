@@ -1,5 +1,53 @@
 [
  {
+  "headline": "Bihar to install one lakh biogas plants",
+  "summary": "The state government of Bihar plans to set up one hundred thousand clean energy biogas units.",
+  "why": "This green energy project impacts regional infrastructure development and rural economic support.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/bihar/bihar-to-install-one-lakh-biogas-plants/article71876623.ece",
+  "date": "2027-01-01",
+  "time": 1798754768,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Biogas",
+    "meaning": "A renewable fuel produced from the breakdown of organic matter."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US Treasury Benchmark Ends the Year at Highest Level Since 1999",
+  "summary": "United States government bond yields finished the year at their highest point since nineteen ninety-nine due to worries about rising prices.",
+  "why": "Higher government bond yields globally can influence borrowing costs and investment flows in India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/us-treasury-benchmark-ends-the-year-at-highest-level-since-1999-11798754544347.html",
+  "date": "2027-01-01",
+  "time": 1798754543,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Treasury yield",
+    "meaning": "The return an investor gets on government debt securities."
+   },
+   {
+    "term": "Inflationary concerns",
+    "meaning": "Worries that the cost of goods and services will rise rapidly."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Bitcoin Briefly Tops $50,000 on Quantum Security Plan Optimism",
   "summary": "The price of the cryptocurrency Bitcoin temporarily reached fifty thousand dollars at the end of the year following positive developments regarding its security.",
   "why": "It shows how technological security updates can directly influence digital asset prices and market sentiment.",
@@ -13226,62 +13274,6 @@
    {
     "term": "Public offering",
     "meaning": "The offering of shares of a company to the public for the first time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IPO Listing LIVE Updates: Supreet Chemicals, Sagar Defence, Krishna Buildspace Share Price",
-  "summary": "Several companies including Supreet Chemicals and Sagar Defence Engineering are preparing for their stock market debuts following completed subscriptions.",
-  "why": "New IPO listings expand investment choices available to market participants.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-sagar-defence-engineering-krishna-buildspace-ipo-listing-and-share-live-updates-dec-30/article71871333.ece",
-  "date": "2026-12-30",
-  "time": 1798606243,
-  "weight": 2,
-  "sector": "None",
-  "action": {
-   "type": "IPO",
-   "company": "Sagar Defence Engineering",
-   "detail": "Listings on December 30"
-  },
-  "terms": [
-   {
-    "term": "Subscription",
-    "meaning": "The process of applying for shares in a public offering."
-   },
-   {
-    "term": "Allotment",
-    "meaning": "The process of distributing shares to investors who applied for an IPO."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "PLI-Auto, PM E-DRIVE boost Tamil Nadu’s electric mobility ecosystem",
-  "summary": "Government incentive schemes have supported electric vehicle adoption and infrastructure expansion in Tamil Nadu.",
-  "why": "Government subsidies drive growth and infrastructure development in the electric vehicle sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/policy/pli-auto-pm-e-drive-boost-tamil-nadus-electric-mobility-ecosystem/article71871292.ece",
-  "date": "2026-12-30",
-  "time": 1798606206,
-  "weight": 2,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "Ecosystem",
-    "meaning": "A complex network or interconnected system of businesses and infrastructure."
-   },
-   {
-    "term": "Incentivised",
-    "meaning": "Encouraged or motivated through financial benefits or rewards."
    }
   ],
   "check_figures": false

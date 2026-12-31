@@ -1,14 +1,22 @@
 {
  "date": "2027-01-01",
- "time": 1798743729,
+ "time": 1798756317,
  "themes": [
   {
-   "title": "Private Credit and AI",
-   "text": "Private credit firms are increasingly investing in artificial intelligence. This comes following a difficult period in direct lending."
+   "title": "Bond Yields and Currency Strength",
+   "text": "United States government bond yields finished the year at their highest point since nineteen ninety-nine due to worries about rising prices. At the same time, the United States dollar recorded its strongest annual performance in ten years."
   },
   {
-   "title": "A24 Acquires Historic Theatre",
-   "text": "Independent film studio A24 has acquired the historic Los Feliz 3 Theatre. The property is located in Los Angeles."
+   "title": "Commodity and Crypto Market Pressures",
+   "text": "Concerns regarding potential interest rate increases by the Federal Reserve are pushing gold prices down toward their biggest yearly drop in a decade. Meanwhile, the price of the cryptocurrency Bitcoin temporarily reached fifty thousand dollars at the end of the year following positive developments regarding its security."
+  },
+  {
+   "title": "Corporate Finance and Private Credit",
+   "text": "SpiceJet has postponed its financial results for the June quarter due to an ongoing shortage of funds. In another sector, private credit firms are increasingly investing in artificial intelligence following a difficult period in direct lending."
+  },
+  {
+   "title": "Infrastructure and Regional Initiatives",
+   "text": "The state government of Bihar plans to set up one hundred thousand clean energy biogas units. Additionally, Eastern Railway is scheduled to receive seven new electric multiple unit trains for its divisions in the year 2027."
   }
  ]
 }
