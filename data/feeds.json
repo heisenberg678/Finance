@@ -1,5 +1,154 @@
 [
  {
+  "headline": "Flipkart retains Sriram Venkataraman as group CFO, reversing March exit plan",
+  "summary": "Flipkart reversed its earlier decision and retained Sriram Venkataraman as its group chief financial officer.",
+  "why": "Leadership stability at major e-commerce firms helps reassure investors about corporate governance and operational continuity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/flipkart-exits-cfo-sriram-venkataraman-walmart-ecommerce-india-online-retail-11798703630621.html",
+  "date": "2026-12-31",
+  "time": 1798704397,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "CFO",
+    "meaning": "A corporate officer primarily responsible for managing the financial risks and record-keeping of a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "ECGC export cover rises to ₹4.9 lakh crore in H1; West Asia relief sees limited claims",
+  "summary": "Export Credit Guarantee Corporation export cover grew significantly during the first half of the year as regional claim risks decreased.",
+  "why": "Higher export cover protects domestic businesses from international trade risks and supports national trade volumes.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/ecgc-export-cover-rises-to-49-lakh-crore-in-h1-west-asia-relief-sees-limited-claims/article71875812.ece",
+  "date": "2026-12-31",
+  "time": 1798704235,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Export Credit",
+    "meaning": "Financial services and insurance provided to exporters to help them manage the risks of selling goods abroad."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Construction Equipment industry gears up for fresh investment cycle in 2027",
+  "summary": "The construction equipment sector is preparing for fresh investments supported by a government incentive program.",
+  "why": "Government-backed capital expenditure boosts manufacturing capacity and reduces import dependency in critical industries.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/construction-equipment-industry-gears-up-for-fresh-investment-cycle-in-2027/article71875189.ece",
+  "date": "2026-12-31",
+  "time": 1798704223,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Incentive Scheme",
+    "meaning": "Financial support or tax benefits provided by the government to encourage production and investment in specific industries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Nifty tops 25,200, Sensex up 542 points",
+  "summary": "Indian stock indices closed higher, with the Nifty crossing 25,200 and the Sensex gaining 542 points alongside specific stock increases.",
+  "why": "Broader market rallies reflect overall investor confidence and positive sentiment in the domestic economy.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/nifty-tops-25200-sensex-up-542-points/article71875861.ece",
+  "date": "2026-12-31",
+  "time": 1798704157,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "A benchmark stock market index of 30 well-established companies listed on the Bombay Stock Exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "HDFC Bank shares gain on year’s last day",
+  "summary": "HDFC Bank shares recorded gains on the final trading day of the year.",
+  "why": "Movements in heavyweight banking stocks heavily influence overall market indices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-gain-on-years-last-day/article71875798.ece",
+  "date": "2026-12-31",
+  "time": 1798703734,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Trading Day",
+    "meaning": "A day during which a stock exchange is open for buying and selling securities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "What did India actually build in 2026? 10 big infra stories of the year",
+  "summary": "A financial and economic review looks back at the major infrastructure projects built in India during the year 2026.",
+  "why": "Infrastructure development drives long-term economic growth and creates jobs across multiple sectors.",
+  "category": "India",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/what-did-india-actually-build-in-2026-10-big-infra-stories-of-the-year/videoshow/137192652.cms",
+  "date": "2026-12-31",
+  "time": 1798703280,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s balance of payments set to turn surplus in FY27, says RBI",
+  "summary": "The Reserve Bank of India projected that India's balance of payments will turn into a surplus due to stronger investments and remittances.",
+  "why": "A balance of payments surplus strengthens foreign exchange reserves and stabilizes the domestic currency.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/indias-balance-of-payments-set-to-turn-surplus-in-fy27-says-rbi/article71875799.ece",
+  "date": "2026-12-31",
+  "time": 1798703120,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Balance of Payments",
+    "meaning": "A statement of all transactions made between entities in one country and the rest of the world over a defined period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
   "summary": "The Reserve Bank of India introduced a structured customer service interface mechanism for cross-border and foreign exchange services.",
   "why": "It improves the handling of international financial transactions and customer service.",
@@ -19,6 +168,23 @@
     "meaning": "The conversion of one currency into another for global trade and financial transactions."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Aadhaar update: step-by-step guide to update your details before December 31 deadline",
+  "summary": "A procedural guide was published detailing the steps required to update Aadhaar details before the deadline.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/aadhaar-card-updation-december-31-deadline-how-to-update-email-id-proof-of-residence-name-etc/article71851906.ece",
+  "date": "2026-12-31",
+  "time": 1798703028,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13149,201 +13315,6 @@
    {
     "term": "52-week low",
     "meaning": "The lowest price at which a stock has traded over the past year."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "360 ONE WAM, Divis Lab, KFin Tech shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
-  "summary": "Indian benchmark indices fell as geopolitical tensions in the Middle East drove up global crude oil prices.",
-  "why": "Rising crude prices negatively impact India's import costs and stock market sentiment.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/360-one-wam-divis-lab-kfin-tech-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11798544773774.html",
-  "date": "2026-12-29",
-  "time": 1798546440,
-  "weight": 3,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Benchmark indices",
-    "meaning": "Standard indexes like Nifty 50 and Sensex used to measure the overall performance of the stock market."
-   },
-   {
-    "term": "Brent crude",
-    "meaning": "A major trading classification of sweet light crude oil that serves as a benchmark price for purchases worldwide."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Ojanvu unveils cloud-accessible, room-temperature quantum computer, seeks $2 million funding",
-  "summary": "A quantum computing startup unveiled its cloud-accessible system and is seeking capital funding.",
-  "why": "It showcases early-stage funding and technological advancements in deep tech.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/ojanvu-unveils-cloud-accessible-room-temperature-quantum-computer-seeks-2-million-funding/article71868521.ece",
-  "date": "2026-12-29",
-  "time": 1798546204,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": {
-   "type": "Fund raise",
-   "company": "Ojanvu",
-   "detail": "Seeking $2 million funding"
-  },
-  "terms": [
-   {
-    "term": "Startup",
-    "meaning": "A newly emerged business enterprise designed to grow rapidly."
-   },
-   {
-    "term": "Quantum computer",
-    "meaning": "An advanced type of computer that uses quantum mechanics principles to solve complex problems faster."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Nandyal MP Byreddy Shabari raises plight of Banganapalli mango farmers in Lok Sabha",
-  "summary": "An MP raised the concerns of mango farmers in Lok Sabha, and a Union Minister stated he would take up the proposal with relevant departments.",
-  "why": "It points to parliamentary attention on agricultural trade and support.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-mp-byreddy-shabari-raises-plight-of-banganapalli-mango-farmers-in-lok-sabha/article71868584.ece",
-  "date": "2026-12-29",
-  "time": 1798546123,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Tata Group's 2026 roller coaster: ₹3 lakh crore market-cap loss, TCS selloff and 10 defining events | Experts decode",
-  "summary": "Tata Group lost a massive amount in combined market value over the year, driven largely by a sharp drop in its IT services firm due to tech spending trends and artificial intelligence fears. Meanwhile, the conglomerate continued funding new ventures in advanced manufacturing and technology sectors.",
-  "why": "Changes in the valuation of a major corporate house significantly impact broader stock market indices and investor sentiment.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/tata-groups-2026-roller-coaster-rs-3-lakh-crore-market-cap-loss-tcs-selloff-and-10-defining-events-experts-decode-11798540573395.html",
-  "date": "2026-12-29",
-  "time": 1798544668,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "market-cap",
-    "meaning": "The total dollar market value of a company's outstanding shares of stock."
-   },
-   {
-    "term": "conglomerate",
-    "meaning": "A large corporation made up of several different and independent business entities."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
-  "summary": "The central bank has released draft rules to amend regulations on branch closures for shadow banks in order to offer more operational flexibility. It is seeking feedback on these proposed changes from the public and regulated entities until January 19, 2027.",
-  "why": "It affects the regulatory framework and operational rules for lending institutions operating in the country.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
-  "date": "2026-12-29",
-  "time": 1798544400,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Non-Banking Financial Companies",
-    "meaning": "Financial institutions that offer various banking services but do not hold a banking license."
-   },
-   {
-    "term": "Regulated Entities",
-    "meaning": "Financial institutions and businesses that are monitored and controlled by a central regulatory authority."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
-  "summary": "Investors are shifting their focus in 2027 from technology suppliers to end-users to find real productivity gains and earnings impacts from artificial intelligence.",
-  "why": "It guides investors on where sector profitability and stock market returns may emerge next.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/ai-trade-faces-tougher-test-as-investors-seek-winners-beyond-tech-in-2027/article71868480.ece",
-  "date": "2026-12-29",
-  "time": 1798544102,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Supply",
-    "meaning": "The total amount of a given product or service that is available to consumers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Ola, Uber, Rapido must get bike taxi permits by January 31: What Maharashtra Govt directive means for operators, drivers",
-  "summary": "The Maharashtra government has set a deadline of January 31 for bike taxi operators like Ola, Uber, and Rapido to obtain proper permits or face criminal proceedings.",
-  "why": "Regulatory crackdowns can disrupt operations and business models of app-based transport aggregators.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/ola-uber-rapido-must-get-bike-taxi-permits-by-january-31-what-maharashtra-govt-directive-means-for-operators-drivers-11798542035683.html",
-  "date": "2026-12-29",
-  "time": 1798543974,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Permit",
-    "meaning": "An official document giving authorization to do something."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Saudi Prince Alwaleed’s Kingdom Holding sells $2 billion in global stocks, trims stakes in Meta, Uber, Citigroup",
-  "summary": "Saudi Prince Alwaleed bin Talal’s Kingdom Holding has sold over $2 billion in shares across multiple global companies to reshape its portfolio and reinvest.",
-  "why": "Major capital reallocation by large holding entities can influence global asset valuations and market sentiment.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/saudi-prince-alwaleed-s-kingdom-holding-sells-2-billion-in-global-stocks-trims-stakes-in-meta-uber-citigroup-11798540623946.html",
-  "date": "2026-12-29",
-  "time": 1798543637,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Divestment",
-    "meaning": "The action or process of selling off subsidiary business interests or investments."
-   },
-   {
-    "term": "Portfolio",
-    "meaning": "A collection of financial investments like stocks, bonds, and cash."
    }
   ],
   "check_figures": false
