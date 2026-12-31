@@ -1,5 +1,148 @@
 [
  {
+  "headline": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
+  "summary": "Gold prices decreased because higher energy costs pushed bond yields up ahead of upcoming US inflation data.",
+  "why": "It shows how energy prices and bond yields directly impact precious metal valuations globally.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/gold-slips-as-energy-prices-lift-yields-before-us-inflation-data-11798685187408.html",
+  "date": "2026-12-31",
+  "time": 1798685186,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "bond yields",
+    "meaning": "The return an investor expects to receive on a bond investment."
+   },
+   {
+    "term": "inflation",
+    "meaning": "The general increase in prices and fall in the purchasing value of money over time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off?",
+  "summary": "Major US technology stocks declined during a Wall Street sell-off, though Microsoft bucked the trend with a small gain.",
+  "why": "Movements in major US tech stocks often influence global technology sector sentiment.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-apple-to-meta-how-magnificent-seven-stocks-reacted-to-wall-streets-latest-selloff-11798683364943.html",
+  "date": "2026-12-31",
+  "time": 1798685179,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "sell-off",
+    "meaning": "Rapid selling of securities resulting in a drop in their prices."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Patanjali Foods shares: ₹7,459 crore market cap wiped out as stock crashes 23% in one day | Buyback board meeting date",
+  "summary": "Patanjali Foods shares dropped sharply by 23 percent in a single day after the company put its buyback plan on hold.",
+  "why": "Sudden cancellation or suspension of corporate buybacks can severely dent investor confidence and erode stock value.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-rs-7-459-crore-market-cap-wiped-out-as-stock-crashes-23-in-one-day-buyback-board-meeting-date-11798683970420.html",
+  "date": "2026-12-31",
+  "time": 1798684650,
+  "weight": 3,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "Buyback",
+   "company": "Patanjali Foods",
+   "detail": "Market cap wiped out by Rs 7,459 crore"
+  },
+  "terms": [
+   {
+    "term": "market cap",
+    "meaning": "The total dollar value of a company's shares of stock."
+   },
+   {
+    "term": "buyback",
+    "meaning": "When a company buys its own shares from the marketplace to reduce the number of shares available."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+  "summary": "Crude oil prices rose by over two percent following new Houthi strikes and warnings in Riyadh.",
+  "why": "Geopolitical conflicts in oil-producing regions can quickly drive up global energy prices.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/article71875136.ece",
+  "date": "2026-12-31",
+  "time": 1798684507,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Small-caps beat gold and bonds, but large-caps may lead in 2027",
+  "summary": "Small-cap stocks outperformed bonds and gold over the past year, though market leadership may shift toward large-caps next year.",
+  "why": "Asset class performance trends help investors decide where to allocate capital across market cycles.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/2026-asset-scorecard-small-caps-outshine-gold-and-bonds-large-caps-eye-2027-rebound-11797421167581.html",
+  "date": "2026-12-31",
+  "time": 1798684208,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "small-cap",
+    "meaning": "Publicly traded companies with a relatively small market capitalization."
+   },
+   {
+    "term": "large-caps",
+    "meaning": "Companies with very large market capitalizations, typically industry leaders."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ex-Panama President hit with 10 year jail term for money laundering",
+  "summary": "A former Panama president was sentenced to ten years in prison for money laundering.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/ex-panama-president-hit-with-10-year-jail-term-for-money-laundering/article71875121.ece",
+  "date": "2026-12-31",
+  "time": 1798683613,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "money laundering",
+    "meaning": "The process of making illegally obtained money appear legitimate."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Gold set for worst year since 2013 as war and rate hikes bite",
   "summary": "Gold prices are heading toward their largest annual drop since 2013 due to geopolitical conflicts and higher interest rates.",
   "why": "It shows how global economic uncertainty and monetary policy impact safe-haven assets.",
@@ -134,6 +277,32 @@
   "check_figures": false
  },
  {
+  "headline": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
+  "summary": "Gold prices are heading for their largest yearly drop since 2013 due to expectations of US Federal Reserve rate hikes and a stronger dollar.",
+  "why": "It reflects major shifts in global commodity prices driven by central bank monetary policies.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
+  "date": "2026-12-31",
+  "time": 1798682383,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "hawkish",
+    "meaning": "An economic stance favoring high interest rates to keep inflation in check."
+   },
+   {
+    "term": "futures",
+    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Top stocks to watch today: Yes Bank, BHEL, Adani Group, IRFC shares in focus on Thursday, Dec 31 | Full list here",
   "summary": "Several prominent Indian companies including Yes Bank and Adani Group stocks are drawing trader attention.",
   "why": "Tracking active stocks helps investors identify short-term momentum and trading opportunities.",
@@ -238,6 +407,28 @@
    {
     "term": "social security pensions",
     "meaning": "Regular welfare payments provided by the government to support vulnerable groups such as senior citizens and widows."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a muted start; Asian shares trade lower",
+  "summary": "The GIFT Nifty indicated a quiet start for the Indian stock market while Asian shares traded lower.",
+  "why": "It provides early cues on how the domestic stock market is likely to open.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-bhel-irfc-share-price-31-december-2026/liveblog/137185679.cms",
+  "date": "2026-12-31",
+  "time": 1798680927,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "GIFT Nifty",
+    "meaning": "A derivative index that lets investors trade Nifty futures outside traditional Indian market hours."
    }
   ],
   "check_figures": false
@@ -3402,6 +3593,28 @@
   "check_figures": false
  },
  {
+  "headline": "Rupee falls 5 paise to close at 93.68 against U.S. dollar",
+  "summary": "The Indian rupee fell further against the US dollar by the end of the trading session.",
+  "why": "Continuous depreciation of the rupee increases the cost of imported goods and energy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/rupee-falls-5-paise-to-close-at-9368-against-us-dollar/article71872495.ece",
+  "date": "2026-12-30",
+  "time": 1798629756,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "interbank foreign exchange",
+    "meaning": "A market where banks buy and sell foreign currencies from each other."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Air Ayodhya targets March 2027 launch; plans flights to Ayodhya, Varanasi, Gaya and other religious destinations",
   "summary": "Megamax Group's leader announced that a new airline named Air Ayodhya aims to launch in March 2027 to connect religious destinations.",
   "why": "New aviation entrants can increase regional connectivity and impact sector competition.",
@@ -4426,6 +4639,28 @@
    {
     "term": "Bauxite",
     "meaning": "A rock that is the principal source of aluminium."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee dips 2 paise to 93.65 against US dollar in early trade",
+  "summary": "The Indian rupee weakened slightly against the US dollar in morning trade due to rising geopolitical tensions.",
+  "why": "Currency fluctuations impact import costs and overall macroeconomic stability in India.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-2-paise-to-93-65-against-us-dollar-in-early-trade/articleshow/137164467.cms",
+  "date": "2026-12-30",
+  "time": 1798620970,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "foreign inflows",
+    "meaning": "Money invested by foreign entities into domestic financial markets."
    }
   ],
   "check_figures": false
@@ -13129,227 +13364,6 @@
    {
     "term": "52-week high",
     "meaning": "The highest price at which a stock has traded during the past year."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "‘Phuket has changed dramatically, and not for the better’: Zerodha's Nithin Kamath says amid Goa vs Phuket debate",
-  "summary": "Zerodha's CEO commented on how rapid tourism growth has altered Phuket, raising concerns about environmental impact versus local livelihoods.",
-  "why": "",
-  "category": "Other",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/people/phuket-has-changed-dramatically-and-not-for-the-better-zerodhas-nithin-kamath-says-amid-goa-vs-phuket-debate-11798523850076.html",
-  "date": "2026-12-29",
-  "time": 1798524482,
-  "weight": 1,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Alphabet Stock: Why Google parent shares are under pressure",
-  "summary": "Alphabet shares experienced downward pressure as investors scrutinized high capital expenditures on artificial intelligence relative to returns. Additional headwinds included pending export restrictions on AI chips and general year-end profit-taking.",
-  "why": "Big tech spending trends and regulatory chip curbs dictate sentiment across global equity markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms",
-  "date": "2026-12-29",
-  "time": 1798524312,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Capital expenditure",
-    "meaning": "Funds used by a company to acquire or upgrade physical assets such as equipment and facilities."
-   },
-   {
-    "term": "Free cash flow",
-    "meaning": "Cash generated by a company after accounting for cash outflows to support operations and maintain capital assets."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Indian equities have corrected, but are they cheap yet?",
-  "summary": "Recent market sell-offs have made some stock valuations more attractive, though earnings risks suggest investors should remain cautious.",
-  "why": "Understanding market-wide valuation levels helps investors identify entry points and manage downside risks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/indian-equities-stock-market-correction-buying-opportunities-large-caps-11798483419626.html",
-  "date": "2026-12-29",
-  "time": 1798524202,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Valuations",
-    "meaning": "The process of determining the current worth of an asset or company."
-   },
-   {
-    "term": "Correction",
-    "meaning": "A decline of 10% or more in the price of a security or market index from its recent peak."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Weathering the 2026 Storm: Gold and Silver’s Contrasting Journeys",
-  "summary": "Gold and silver both experienced early gains followed by steep price reversals.",
-  "why": "Tracking precious metal volatility provides insight into shifting investor risk sentiment.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/infographics/2026-12-29/gold-silver-prices-2026-volatile-market-record-highs-steep-lows/index.html",
-  "date": "2026-12-29",
-  "time": 1798524186,
-  "weight": 1,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "PNGS Reva Diamond Jewellery shares jump 17%, rally 58% from IPO price; can the surge continue? Key levels",
-  "summary": "PNGS Reva Diamond Jewellery shares rose significantly, trading well above their initial public offering price following strong quarterly results.",
-  "why": "Strong post-listing performance and profit growth highlight market appetite for select retail jewellery stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/pngs-reva-diamond-jewellery-shares-jump-17-rally-58-from-ipo-price-can-the-surge-continue-key-levels-11798521551454.html",
-  "date": "2026-12-29",
-  "time": 1798523674,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "Initial Public Offering, the process by which a private company offers shares to the public for the first time."
-   },
-   {
-    "term": "Net profit",
-    "meaning": "The actual profit a company makes after deducting all expenses from total revenue."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gocarin, ICAR-NIANP join hands to explore livestock nutrition research",
-  "summary": "Gocarin and ICAR-NIANP signed an agreement to cooperate on research and contract opportunities related to animal nutrition.",
-  "why": "Collaborative research agreements can advance specialized agricultural productivity sectors.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/gocarin-icar-nianp-join-hands-to-explore-livestock-nutrition-research/article71867643.ece",
-  "date": "2026-12-29",
-  "time": 1798523669,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "MoU",
-    "meaning": "Memorandum of Understanding, a formal document outlining a preliminary agreement between parties."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gold rises on bargain-hunting; Fed minutes in focus",
-  "summary": "Spot gold prices increased due to bargain-hunting as investors awaited upcoming Federal Reserve minutes.",
-  "why": "Precious metal price movements often reflect broader macroeconomic expectations and central bank policy outlooks.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/gold/gold-rises-on-bargain-hunting-fed-minutes-in-focus/article71867619.ece",
-  "date": "2026-12-29",
-  "time": 1798523429,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Spot gold",
-    "meaning": "Gold that is bought and sold for immediate delivery and payment."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Indian seafarer killed in drone strike on Antigua and Barbuda-flagged vessel",
-  "summary": "An Indian seafarer was killed in a drone attack on a foreign-flagged vessel, prompting government support for repatriating the body.",
-  "why": "Geopolitical conflicts impacting commercial shipping routes can affect international trade and maritime safety.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece",
-  "date": "2026-12-29",
-  "time": 1798523395,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "US Markets: Best AI stock to buy in 2027 by Jefferies - It's neither Nvidia nor Anthropic; check share, target price",
-  "summary": "Jefferies issued a buy recommendation and a high price target for SpaceX, citing substantial revenue driven by artificial intelligence.",
-  "why": "Analyst coverage on major technology firms shapes investor positioning in high-growth sectors.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-markets-best-ai-stock-to-buy-in-2027-by-jefferies-its-neither-nvidia-nor-anthropic-check-share-target-price-11798522687054.html",
-  "date": "2026-12-29",
-  "time": 1798523381,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Target price",
-    "meaning": "An analyst's projection of the future price of a stock."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Yes Bank slips after rally on SMFG stake reports",
-  "summary": "Yes Bank shares declined following previous gains on stake reports, with investors looking ahead to a board meeting on fundraising.",
-  "why": "Bank fundraising decisions and capital-raising plans directly influence share price volatility and lending capacity.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-slips-after-rally-on-smfg-stake-reports/article71867645.ece",
-  "date": "2026-12-29",
-  "time": 1798523339,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Fund raise",
-   "company": "Yes Bank",
-   "detail": ""
-  },
-  "terms": [
-   {
-    "term": "Stake",
-    "meaning": "The percentage of a company's shares owned by an investor."
    }
   ],
   "check_figures": false
