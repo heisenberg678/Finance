@@ -1,5 +1,291 @@
 [
  {
+  "headline": "YES Bank shares drop over 8% as investors book profits after SMBC deal",
+  "summary": "Shares of YES Bank fell over eight percent as investors booked profits following a deal with SMBC. This caused the company's market valuation to decline.",
+  "why": "It highlights stock price volatility and profit-taking by investors following corporate developments.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-shares-drop-over-8-as-investors-book-profits-after-smbc-deal/article71875513.ece",
+  "date": "2026-12-31",
+  "time": 1798697231,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Profit booking",
+    "meaning": "Selling an asset after it has increased in price to lock in the gains."
+   },
+   {
+    "term": "Market valuation",
+    "meaning": "The total dollar or rupee value of a company based on its current share price and total shares outstanding."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock to buy? Target, stop-loss",
+  "summary": "Financial experts compare several major steel stocks, including SAIL, Vedanta, JSW Steel, Tata Steel, and Jindal Steel, to determine the best investment option. Analysts suggest SAIL shares currently offer the most attractive valuations compared to its peers.",
+  "why": "It provides stock selection insights for investors looking to invest in the metals sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/sail-vs-vedanta-iron-steel-vs-jsw-steel-vs-tata-steel-vs-jindal-steel-best-steel-stock-to-buy-target-stoploss-11798688900344.html",
+  "date": "2026-12-31",
+  "time": 1798697204,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Valuation",
+    "meaning": "The process of determining the current worth of a company or its stock."
+   },
+   {
+    "term": "Stop-loss",
+    "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit an investor's loss."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bitcoin jumps above $51,000, liquidates bearish bets: What will determine its next move?",
+  "summary": "Bitcoin rose past a key price level, which liquidated bearish bets and triggered significant short-seller losses in the cryptocurrency market.",
+  "why": "High volatility in digital assets impacts speculative trading sentiment across global alternative markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-jumps-above-51-000-liquidates-bearish-bets-what-will-determine-its-next-move-11798694953121.html",
+  "date": "2026-12-31",
+  "time": 1798696978,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Liquidation",
+    "meaning": "The forced closing of a leveraged trading position by a broker when a trader lacks the margin to cover losses."
+   },
+   {
+    "term": "Short-seller",
+    "meaning": "An investor who sells borrowed assets in anticipation of a price decline to buy them back later at a lower price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IBC@10: NCLT capacity crunch slows insolvency closures; reforms to gather pace in 2027",
+  "summary": "Insolvency resolution processes continue to face delays due to prolonged litigation and capacity constraints at the NCLT. Reforms are expected to gather pace to address these bottlenecks.",
+  "why": "Delays in insolvency resolutions impact the recovery of bad loans and capital recycling in the banking system.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/ibc10-nclt-capacity-crunch-slows-insolvency-closures-reforms-to-gather-pace-in-2027/article71875409.ece",
+  "date": "2026-12-31",
+  "time": 1798696928,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Insolvency",
+    "meaning": "A state where a company or individual is unable to pay debts as they fall due."
+   },
+   {
+    "term": "Litigation",
+    "meaning": "The process of taking legal action in a court."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Kering CEO apologises for saying Gucci's biggest spenders were milked 'like cows'",
+  "summary": "The CEO of Kering apologized after leaked footage showed him describing Gucci's top-tier luxury customers in a derogatory manner, sparking a public backlash.",
+  "why": "Public relations missteps can hurt luxury brand reputation and consumer loyalty among high-spending clientele.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/kering-ceo-apologises-for-saying-guccis-biggest-spenders-were-milked-like-cows/article71875380.ece",
+  "date": "2026-12-31",
+  "time": 1798696641,
+  "weight": 1,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Luxury consumers",
+    "meaning": "High-net-worth individuals who purchase high-end designer goods and exclusive services."
+   },
+   {
+    "term": "Backlash",
+    "meaning": "A strong public reaction against a controversial action, statement, or policy."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Hindustan Copper eyes Chilean mines, targets three-fold production increase by 2030",
+  "summary": "Hindustan Copper is exploring mining blocks in Chile and expanding domestic production to support national self-reliance goals and reduce import dependence.",
+  "why": "Strategic resource acquisition abroad helps secure critical raw material supplies for domestic industrial growth.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/companies/hindustan-copper-eyes-chilean-mines-targets-three-fold-production-increase-by-2030/article71875393.ece",
+  "date": "2026-12-31",
+  "time": 1798696591,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Import dependence",
+    "meaning": "A country's reliance on foreign nations to supply essential commodities or raw materials."
+   },
+   {
+    "term": "Self-reliance",
+    "meaning": "An economic policy or state of being where a nation produces all essential goods domestically without foreign assistance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cupid share price crashes another 20% after F&O debut. Should you buy multibagger stock after 51% fall or avoid?",
+  "summary": "Cupid share prices hit a lower circuit following a sharp drop after its derivatives market debut, erasing a significant portion of its market value over two sessions.",
+  "why": "Extreme price volatility in popular retail stocks impacts investor wealth and trading participation.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/cupid-share-price-stock-crashes-another-20-after-f-o-debut-should-you-buy-the-multibagger-after-51-fall-or-avoid-11798694977769.html",
+  "date": "2026-12-31",
+  "time": 1798696563,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Lower circuit",
+    "meaning": "A regulatory limit set by stock exchanges on how much a stock's price can fall in a single trading session."
+   },
+   {
+    "term": "Multibagger",
+    "meaning": "A stock that multiplies its initial investment several times over."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 31, 2026",
+  "summary": "The Reserve Bank of India conducted an overnight variable rate repo auction where banks bid for funds. The total amount offered and allotted was 42,060 crore rupees at a cut-off rate of 6.02 percent.",
+  "why": "It reflects short-term liquidity conditions and monetary management by the central bank in the banking system.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293",
+  "date": "2026-12-31",
+  "time": 1798696500,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Variable Rate Repo",
+    "meaning": "An auction method used by the central bank to inject liquidity into the banking system at varying interest rates determined by market bids."
+   },
+   {
+    "term": "Cut off Rate",
+    "meaning": "The minimum interest rate accepted by the central bank in a liquidity auction."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US Markets Today: Dow Jones, Nasdaq Futures trade mixed after FOMC meeting minutes; will Fed hike interest in Jan?",
+  "summary": "US stock futures traded mixed as market participants evaluated recent Federal Reserve meeting minutes to gauge the likelihood of an upcoming interest rate hike.",
+  "why": "Global equity market movements and US monetary policy expectations heavily influence foreign institutional flows into Indian markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-dow-jones-nasdaq-futures-trade-mixed-after-fomc-meeting-minutes-will-fed-hike-interest-in-jan-11798695354411.html",
+  "date": "2026-12-31",
+  "time": 1798696194,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "FOMC meeting minutes",
+    "meaning": "A detailed record of the Federal Open Market Committee's policy meeting providing insights into future monetary policy direction."
+   },
+   {
+    "term": "Stock futures",
+    "meaning": "Financial contracts obligating the buyer to purchase shares or an index at a predetermined future date and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Oil top gainer among commodities in 2026, precious metals take a beating",
+  "summary": "Crude oil emerged as the top-performing commodity with substantial annual gains, while precious metals like gold and silver experienced sharp declines due to a stronger dollar and rising interest rates.",
+  "why": "Shifts in commodity prices affect inflation expectations, trade deficits, and sector-specific corporate earnings.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/article71875351.ece",
+  "date": "2026-12-31",
+  "time": 1798696145,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Precious metals",
+    "meaning": "Rare, naturally occurring metallic elements of high economic value, such as gold and silver."
+   },
+   {
+    "term": "Commodity",
+    "meaning": "A basic good used in commerce that is interchangeable with other goods of the same type, such as oil or metals."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Zoho reports data breach, says customer passwords not exposed",
+  "summary": "Zoho reported a data breach, confirming that customer passwords and data stored within applications remained safe and unaffected.",
+  "why": "Cybersecurity incidents can pose operational risks and impact brand trust for software-as-a-service providers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece",
+  "date": "2026-12-31",
+  "time": 1798696113,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Data breach",
+    "meaning": "A security incident where information is accessed or stolen from a system without authorization."
+   },
+   {
+    "term": "Application",
+    "meaning": "A software program designed to perform specific functions for end users."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "‘Shut down within 32 minutes’: Jio Payments Bank flags cyber incident, says no ‘material impact’; RBI issues advisory",
   "summary": "Jio Payments Bank faced a brief cyber incident and shut down temporarily, prompting an advisory from the central bank.",
   "why": "Cybersecurity issues in digital banks highlight operational risks in financial technology.",
@@ -43,6 +329,58 @@
    {
     "term": "Record date",
     "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a dividend."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India bonds buckle on last day of worst year in four",
+  "summary": "Indian government bonds declined on the final trading day of a difficult year following hawkish Federal Reserve minutes that raised expectations of US rate hikes. The benchmark bond yield rose as traders remained split on future rate increases and liquidity conditions.",
+  "why": "Rising bond yields increase borrowing costs for the government and influence broader interest rates in the economy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
+  "date": "2026-12-31",
+  "time": 1798695878,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Basis point",
+    "meaning": "A unit that is equal to 1/100th of 1%, used in financial contexts to denote the percentage change in a financial instrument."
+   },
+   {
+    "term": "Hawkish",
+    "meaning": "A stance by central bankers favoring high interest rates to keep inflation in check."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
+  "summary": "Analysts have released their top stock picks from the fast-moving consumer goods sector for the upcoming year. A sustained recovery in these stocks depends on improved volume growth and steady earnings.",
+  "why": "FMCG sector trends serve as an indicator of consumer demand and discretionary spending habits in the domestic market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms",
+  "date": "2026-12-31",
+  "time": 1798695828,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Volume growth",
+    "meaning": "An increase in the actual quantity of goods or services sold by a company, independent of price changes."
+   },
+   {
+    "term": "Margin",
+    "meaning": "The difference between the selling price of a product or service and its cost of production, expressed as a percentage."
    }
   ],
   "check_figures": false
@@ -187,6 +525,32 @@
    {
     "term": "Input tax credit",
     "meaning": "A mechanism allowing businesses to reduce the tax they pay on output by claiming credit for tax paid on inputs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks",
+  "summary": "Auto manufacturers are set to release their monthly wholesale numbers, with analysts projecting modest growth across various vehicle segments.",
+  "why": "Monthly auto dispatch data acts as a primary indicator of manufacturing output and consumer demand.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/will-auto-stocks-accelerate-in-2027-after-a-muted-2026-here-are-jefferies-top-picks/slideshow/137189048.cms",
+  "date": "2026-12-31",
+  "time": 1798694504,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "Wholesale numbers",
+    "meaning": "The count of vehicles dispatched by manufacturers to dealerships rather than sold directly to end consumers."
+   },
+   {
+    "term": "OEM",
+    "meaning": "Original Equipment Manufacturer, a company that produces parts or products that are marketed by another organization."
    }
   ],
   "check_figures": false
@@ -6182,6 +6546,58 @@
    {
     "term": "Tariffs",
     "meaning": "Taxes imposed by a government on imported goods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Today’s Gold Rate in India December 30: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+  "summary": "Retail gold prices for 22-carat and 24-carat variants dropped across major metropolitan cities in India.",
+  "why": "Domestic gold price movements affect retail consumer demand and investment trends in physical bullion.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-30-2026/article71871911.ece",
+  "date": "2026-12-30",
+  "time": 1798618367,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Carat",
+    "meaning": "A unit of measurement for the purity of gold, with 24 carats representing pure gold."
+   },
+   {
+    "term": "Retail price",
+    "meaning": "The final price paid by a consumer for goods purchased from a store or bullion dealer."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Today’s Gold Rate in India December 30: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+  "summary": "Gold prices for 22-carat and 24-carat categories declined across various non-metro cities in India.",
+  "why": "Tracks regional pricing trends for precious metals across the country.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-30-2026/article71871912.ece",
+  "date": "2026-12-30",
+  "time": 1798618314,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Bullion",
+    "meaning": "Gold or silver in the form of bars or ingots valued by weight."
+   },
+   {
+    "term": "Carat",
+    "meaning": "A measure of the purity of gold alloys."
    }
   ],
   "check_figures": false
@@ -13036,388 +13452,6 @@
   "sector": "None",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "BSE to levy 15% additional margin on select equity derivatives from January 1",
-  "summary": "BSE Clearing announced an extra 15% margin on equity derivatives where the top 10 clients control more than 20% of the market-wide position limit.",
-  "why": "Targeting concentrated holdings with higher margins reduces systemic settlement risks from large single-client defaults.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/bse-to-levy-15-additional-margin-on-select-equity-derivatives-from-january-1/article71868173.ece",
-  "date": "2026-12-29",
-  "time": 1798536159,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "equity derivatives",
-    "meaning": "Financial contracts whose value is derived from the price movement of an underlying company's shares."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tamil Nadu CM Vijay inaugurates projects worth ₹418.64 crore in Tirunelveli district",
-  "summary": "Tamil Nadu's Chief Minister launched developmental projects valued at ₹418.64 crore and laid foundation stones for 44 upcoming works in Tirunelveli.",
-  "why": "Government capital spending on local infrastructure supports regional commercial activity and generates construction demand.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-projects-worth-41864-crore-in-tirunelveli-district/article71867887.ece",
-  "date": "2026-12-29",
-  "time": 1798536133,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "F&O trading: BSE to charge 15% additional exposure margin on 22 futures and options stocks from January 1 | List",
-  "summary": "BSE Clearing Limited will impose an additional 15% exposure margin on 22 derivative contracts starting from January 1, 2027.",
-  "why": "Higher margin requirements elevate the capital required to trade derivatives, helping curb speculative excess and reduce clearing risk.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/fo-trading-bse-to-charge-15-additional-exposure-margin-on-22-futures-and-options-stocks-from-january-1-list-11798535162376.html",
-  "date": "2026-12-29",
-  "time": 1798535820,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "exposure margin",
-    "meaning": "An extra cash or collateral buffer demanded by exchanges to protect against unexpected adverse price swings."
-   },
-   {
-    "term": "futures and options",
-    "meaning": "Derivative contracts where buyers and sellers trade the right or obligation to buy or sell an asset at a set price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Industrial growth to remain weak in coming months; India's FY27 GDP growth seen at 7.3%: Crisil",
-  "summary": "Rating agency Crisil projected India's FY27 GDP growth at 7.3%, warning that elevated interest rates, inflation, and muted rural demand will slow industrial activity.",
-  "why": "Industrial momentum directly impacts corporate profitability, loan expansion, and the broader macroeconomic growth trajectory.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/industrial-growth-to-remain-weak-in-coming-months-indias-fy27-gdp-growth-seen-at-73-crisil/article71868025.ece",
-  "date": "2026-12-29",
-  "time": 1798535511,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "GDP growth",
-    "meaning": "The annual percentage increase in the total value of all finished goods and services produced by an economy."
-   },
-   {
-    "term": "inflation",
-    "meaning": "The general increase in prices over time, leading to a loss of purchasing power for currency."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bonus shares, stock split: Up 180% in 2026! Multibagger stock hits new high rising 10% after announcement of record date",
-  "summary": "A stock's price surged significantly following the announcement of a record date for bonus shares and a stock split.",
-  "why": "Corporate actions like bonus shares and splits affect share liquidity and retail investor participation.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/bonus-shares-stock-split-up-180-in-2026-multibagger-stock-hits-new-high-rising-10-after-announcement-of-record-date-11798532121677.html",
-  "date": "2026-12-29",
-  "time": 1798534800,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Multibagger",
-    "meaning": "A stock that gives returns manifold its initial investment."
-   },
-   {
-    "term": "Record date",
-    "meaning": "The cut-off date set by a company to determine which shareholders are eligible for a corporate action."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Mint Explainer: Who is responsible for the Himalayas' growing plastic problem?",
-  "summary": "A waste audit in the Himalayas revealed packaging from major FMCG companies among discarded waste, highlighting recycling gaps.",
-  "why": "Environmental compliance and waste management regulations can affect the operating costs and liabilities of consumer goods companies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/himalayan-plastic-waste-audit-pepsico-itc-fmcg-brands-11798518263872.html",
-  "date": "2026-12-29",
-  "time": 1798534315,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Producer accountability",
-    "meaning": "The responsibility of manufacturers for the environmental impacts of their products throughout their lifecycle."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Govt ensured adequate fertiliser supply despite Covid, Hormuz crises: Agriculture minister in LS",
-  "summary": "The agriculture minister stated in the Lok Sabha that adequate fertilizer was supplied during crises, exceeding the demand for the kharif season.",
-  "why": "Fertilizer availability directly impacts agricultural output and rural economic stability.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/govt-ensured-adequate-fertiliser-supply-despite-covid-hormuz-crises-agriculture-minister-in-ls/article71868070.ece",
-  "date": "2026-12-29",
-  "time": 1798534075,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Kharif",
-    "meaning": "Monsoon crops sown in India during the rainy season."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Top 10 IPO stories of 2026: Biggest IPOs & market highlights",
-  "summary": "A review of major initial public offerings in 2026 showed that most closed above their issue prices, including Carlsberg India.",
-  "why": "IPO market performance reflects investor sentiment and liquidity for primary market investments.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/top-10-ipo-stories-of-2026-biggest-ipos-market-highlights/article71867915.ece",
-  "date": "2026-12-29",
-  "time": 1798534007,
-  "weight": 2,
-  "sector": "None",
-  "action": {
-   "type": "IPO",
-   "company": "Carlsberg India",
-   "detail": "Listed on December 24 and ended 18.5% higher."
-  },
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "When a private company sells stock to the public for the first time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Multibagger stock: 129% up in 2026! Small-cap pharma stock hits 52-week high despite tepid market | Do you own?",
-  "summary": "A small-cap pharmaceutical stock reached a 52-week high despite a subdued market.",
-  "why": "Outperforming stocks in specific sectors can highlight pockets of strong investor demand during flat markets.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-129-up-in-2026-small-cap-pharma-stock-hits-52-week-high-despite-tepid-market-do-you-own-11798531567227.html",
-  "date": "2026-12-29",
-  "time": 1798533439,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "Small-cap",
-    "meaning": "Companies with a relatively small market capitalization."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Multibagger auto ancillary stock rallies 620% in 3 years, Motilal Oswal sees another 25% upside - Do you own it? Outlook",
-  "summary": "Brokerage firm Motilal Oswal started coverage on Lumax Auto Technologies with a Buy rating and set a target price implying further gains.",
-  "why": "Analyst ratings can influence investor decisions and short-term stock price movements.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/multibagger-auto-ancillary-stock-rallies-620-in-3-years-motilal-oswal-sees-another-25-upside-do-you-own-it-target-11798529862211.html",
-  "date": "2026-12-29",
-  "time": 1798533052,
-  "weight": 2,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "upside",
-    "meaning": "The expected increase in the price of a stock."
-   },
-   {
-    "term": "target",
-    "meaning": "The predicted future price of a stock set by financial analysts."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Telangana makes it through 14 days without any Nipah cases; seventh & last positive test result on December 12",
-  "summary": "Telangana has gone two weeks without any new Nipah cases while active contacts remain under a twenty-one-day quarantine.",
-  "why": "Public health updates help monitor disease outbreaks and potential regional economic disruptions.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/telangana-makes-it-through-14-days-without-any-nipah-cases-seventh-last-positive-test-result-on-december-12/article71867954.ece",
-  "date": "2026-12-29",
-  "time": 1798532898,
-  "weight": 1,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "quarantine",
-    "meaning": "Isolating people who may have been exposed to a disease to prevent its spread."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Truck crash kills at least 41 in Nigeria",
-  "summary": "A truck crash in Nigeria resulted in numerous fatalities after the driver reportedly lost control while speeding.",
-  "why": "",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/truck-crash-kills-at-least-41-in-nigeria/article71868066.ece",
-  "date": "2026-12-29",
-  "time": 1798532831,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Assetz plans to file updated papers for ₹1,200-crore IPO in Jan 2027, eyes Q2FY27 listing",
-  "summary": "Real estate developer Assetz plans to submit updated papers for a public share offering in January 2027 and target a subsequent listing.",
-  "why": "It represents a significant private equity exit and fundraising event in the real estate sector.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/assetz-plans-to-file-updated-papers-for-1200-crore-ipo-in-jan-2027-eyes-q2fy27-listing/article71867993.ece",
-  "date": "2026-12-29",
-  "time": 1798532012,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": {
-   "type": "IPO",
-   "company": "Assetz",
-   "detail": "₹1,200-crore IPO in Jan 2027"
-  },
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "When a private company sells shares to the public for the first time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Stock to buy: Timken India shares gain 9% in a year; Can the small-cap stock gain momentum? Expert view, target price",
-  "summary": "Timken India shares increased after a brokerage pointed to positive technical indicators and recent financial results.",
-  "why": "Brokerage recommendations often drive trading volume and retail investor interest in specific stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/stock-to-buy-timken-india-shares-gain-9-in-a-year-can-the-small-cap-stock-gain-momentum-expert-view-target-price-11798530227836.html",
-  "date": "2026-12-29",
-  "time": 1798532006,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "stop-loss",
-    "meaning": "An order placed to sell a security when it reaches a certain price to limit losses."
-   },
-   {
-    "term": "small-cap",
-    "meaning": "A company with a relatively small total market capitalization."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cyient DLM shares have crashed over 35% in the past three trading sessions…lets understand why and what lies ahead.",
-  "summary": "Cyient DLM shares dropped significantly following a lowered business outlook caused by supply constraints and declining margins.",
-  "why": "Guidance disappointments can trigger sharp stock sell-offs and reassessments of company valuations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-have-crashed-over-35-in-the-past-three-trading-sessions-lets-understand-why-and-what-lies-ahead-11798531183202.html",
-  "date": "2026-12-29",
-  "time": 1798531879,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "guidance",
-    "meaning": "A company's forecast of its future revenues and earnings."
-   },
-   {
-    "term": "margin",
-    "meaning": "The percentage of revenue that remains as profit after deducting expenses."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "RVNL dividend 2026: Last chance to buy Railway shares for extra money; know record date, amount per share, payment date",
-  "summary": "Rail Vikas Nigam announced a dividend of one rupee per share with December 31 set as the record date.",
-  "why": "Investors tracking corporate payouts need to know the record date to ensure they qualify for the dividend.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-record-date-last-chance-to-buy-railway-shares-for-extra-money-amount-per-share-payment-date-11798529580972.html",
-  "date": "2026-12-29",
-  "time": 1798531812,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": {
-   "type": "Dividend",
-   "company": "RVNL",
-   "detail": "₹1 per share, record date December 31"
-  },
-  "terms": [
-   {
-    "term": "interim dividend",
-    "meaning": "A dividend payment distributed to shareholders before the company's annual financial statements are finalized."
-   },
-   {
-    "term": "record date",
-    "meaning": "The cutoff date established by a company to determine which shareholders are eligible to receive a declared dividend."
-   }
-  ],
   "check_figures": false
  }
 ]
