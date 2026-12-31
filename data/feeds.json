@@ -1,5 +1,179 @@
 [
  {
+  "headline": "Trump signs legislation to ban Chinese cars through at least 2042",
+  "summary": "The U.S. enacted a law to prohibit Chinese vehicles until at least 2042 due to data collection and national security concerns.",
+  "why": "It restricts market access for Chinese automakers in the United States, impacting global supply chains.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece",
+  "date": "2026-12-31",
+  "time": 1798690581,
+  "weight": 3,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "legislation",
+    "meaning": "A law or a set of laws made by a government."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "End of a streak: decoding 2026’s markets in 5 charts",
+  "summary": "Market winning streaks ended in 2026 due to war, oil issues, and foreign outflows, despite record IPO fundraising.",
+  "why": "It highlights shifting macroeconomic conditions and market performance trends that influence investor sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/end-of-a-streak-decoding-2026-markets-in-5-charts-11798684523313.html",
+  "date": "2026-12-31",
+  "time": 1798690467,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "outflows",
+    "meaning": "Money moving out of a country's financial markets."
+   },
+   {
+    "term": "IPO",
+    "meaning": "An initial public offering is when a private company sells shares to the public for the first time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold prices set for biggest slump since 2013: Gold loan borrowers face margin calls; could you lose pledged jewellery?",
+  "summary": "Gold prices are facing a major slump, causing gold loan borrowers to face margin calls and potential risks of auctioned jewellery.",
+  "why": "It creates default risks for retail borrowers and credit stress for lenders offering gold-backed loans.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/gold-prices-set-for-biggest-slump-since-2013-gold-loan-borrowers-face-margin-calls-could-you-lose-pledged-jewellery-11798688633593.html",
+  "date": "2026-12-31",
+  "time": 1798690366,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "margin call",
+    "meaning": "A demand by a lender for a borrower to deposit additional money or collateral."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex, Nifty open higher; Hindalco jumps nearly 4%",
+  "summary": "Sensex and Nifty opened higher with Hindalco rising nearly 4 percent as investors weighed various domestic and global factors.",
+  "why": "It reflects daily market movements and how investors assess current economic risks and opportunities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-open-higher-hindalco-jumps-nearly-4/article71875261.ece",
+  "date": "2026-12-31",
+  "time": 1798690216,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Paytm among 5 stocks flashing White Marubozu signal",
+  "summary": "Paytm is among five stocks showing a White Marubozu signal, which indicates strong upward price momentum during a trading session.",
+  "why": "It helps traders identify short-term price momentum and potential continuation of stock price trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/paytm-among-5-stocks-flashing-white-marubozu-signal/slideshow/137187815.cms",
+  "date": "2026-12-31",
+  "time": 1798690196,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "technical analysis",
+    "meaning": "Studying past price movements and market data to forecast future stock trends."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "South India tea output set for a sharper decline in Q1 2027 amid dry spell",
+  "summary": "South India tea production is expected to decline further in the first quarter of 2027 because of a dry spell and deficit rains.",
+  "why": "Lower agricultural output can reduce export revenues and raise domestic prices for the commodity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/south-india-tea-output-set-for-a-sharper-decline-in-q1-2027-amid-dry-spell/article71853372.ece",
+  "date": "2026-12-31",
+  "time": 1798689673,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
+  "summary": "NTPC Green Energy plans to raise about 30 billion rupees through a 10-year bond sale in January for its second debt issuance of the financial year.",
+  "why": "Large corporate debt issuances impact liquidity and benchmark yields in the domestic bond market.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms",
+  "date": "2026-12-31",
+  "time": 1798689509,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": {
+   "type": "Fund raise",
+   "company": "NTPC Green Energy",
+   "detail": "30 billion rupees in January for a 10-year bond sale"
+  },
+  "terms": [
+   {
+    "term": "bond",
+    "meaning": "A fixed-income instrument where an investor loans money to an entity for a defined period at a variable or fixed interest rate."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Lenskart among 6 stocks flashing RSI Trending Up signal",
+  "summary": "Lenskart is among six stocks showing a rising Relative Strength Index, pointing to strengthening price momentum.",
+  "why": "It signals shifts in buying and selling pressure for specific equities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/lenskart-among-6-stocks-flashing-rsi-trending-up-signal/slideshow/137187554.cms",
+  "date": "2026-12-31",
+  "time": 1798688999,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Relative Strength Index",
+    "meaning": "A momentum indicator used to measure the speed and change of price movements."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "TIDCO invites bids for feasibility study of elevated Aero-Link road to Chennai airport’s proposed T5",
   "summary": "TIDCO is seeking bids to conduct a feasibility study for an elevated road connecting the city to the proposed T5 terminal at Chennai airport.",
   "why": "It highlights infrastructure development that can improve transport efficiency and regional commerce.",
@@ -13253,176 +13427,6 @@
     "meaning": "The total value of shares traded in a market or specific stock over a given period."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "After Hasina's failed bid to return to Bangladesh, trade resumes at South Bengal's border land ports",
-  "summary": "Cross-border trade and passenger movements resumed at a border land port following political developments in neighboring Bangladesh. Cargo operations and passenger clearance services recommenced in the morning hours.",
-  "why": "Border trade normalization directly affects bilateral commerce and regional supply chains.",
-  "category": "World News",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/after-hasinas-failed-bid-to-return-to-bangladesh-trade-resumes-at-south-bengals-border-land-ports/article71867741.ece",
-  "date": "2026-12-29",
-  "time": 1798527167,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Land port",
-    "meaning": "A designated border facility for the clearance of goods and travelers between neighboring countries."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Policies put electronics sector in top gear in 2026, exports to cross $60 billion by FY27-end",
-  "summary": "Government policies drove strong growth in the electronics manufacturing sector, with exports projected to surpass specific financial targets. Smartphones remain the primary driver of production alongside expanding segments.",
-  "why": "Expanding electronics manufacturing supports job creation and boosts India's export earnings.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/policy/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60-billion-by-fy27-end/article71867729.ece",
-  "date": "2026-12-29",
-  "time": 1798527097,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Exports",
-    "meaning": "Goods and services produced domestically and sold to customers in other countries."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Who is Rahul Arora? Vedanta Aluminium's new interim CFO has over 18 years of finance experience",
-  "summary": "Vedanta Aluminium appointed a new interim chief financial officer following the resignation of the previous executive. Simultaneously, the chief financial officer of Vedanta Oil and Gas stepped down to pursue external opportunities.",
-  "why": "CFO departures in major industrial groups can signal corporate restructuring or shifting management priorities.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/people/who-is-rahul-arora-vedanta-aluminiums-new-interim-cfo-has-over-18-years-of-finance-experience-11798524777153.html",
-  "date": "2026-12-29",
-  "time": 1798526858,
-  "weight": 1,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "CFO",
-    "meaning": "The senior executive responsible for managing the financial actions and risks of a company."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Exports withstand global trade turbulence in 2026; focus shifts to FTA gains, diversification in 2027",
-  "summary": "Indian exports remained resilient amid global trade challenges, with strategic focus shifting toward trade agreements and market diversification. Geopolitical conflicts and military strikes further complicated shipping logistics and costs for exporters.",
-  "why": "Global shipping disruptions and trade agreements directly impact the profitability of domestic export industries.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/exports-withstand-global-trade-turbulence-in-2026-focus-shifts-to-fta-gains-diversification-in-2027/article71867614.ece",
-  "date": "2026-12-29",
-  "time": 1798526815,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "FTA",
-    "meaning": "A treaty between countries to reduce or eliminate tariffs and trade barriers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "An Assembly siege: What triggered the protest by tribal groups in Chhattisgarh | Explained",
-  "summary": "Tribal groups staged protests outside the state assembly after official data indicated that nearly all local mineral mines had been transferred to private corporations. Activists raised concerns over resource allocation policies.",
-  "why": "Mineral concession policies and local protests affect mining operations and industrial raw material supplies.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/chhattisgarh/an-assembly-siege-what-triggered-the-protest-by-tribal-groups-in-chhattisgarh-explained/article71856334.ece",
-  "date": "2026-12-29",
-  "time": 1798526786,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Bauxite",
-    "meaning": "A rock primarily used as the world's main source of aluminum."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
-  "summary": "A brokerage forecasts earnings growth for the Nifty index and highlights ten recommended stocks across specific investment themes. Valuation multiples currently sit below their ten-year average.",
-  "why": "Brokerage stock picks and earnings forecasts guide retail and institutional investment strategies.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
-  "date": "2026-12-29",
-  "time": 1798526711,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Forward earnings",
-    "meaning": "An estimate of a company's profit for future periods, used to calculate valuation multiples."
-   },
-   {
-    "term": "Financialisation",
-    "meaning": "The increasing role of financial markets and institutions in the economy."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gold vs silver price prediction 2027: Which precious metal to buy for higher returns? Rate forecast by experts",
-  "summary": "Experts predict that gold and silver prices will stay sideways to positive through 2027.",
-  "why": "It helps investors evaluate precious metals for potential returns in their portfolios.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/commodities/gold-vs-silver-price-prediction-2027-which-precious-metal-to-buy-for-higher-returns-rate-forecast-by-experts-11798518440402.html",
-  "date": "2026-12-29",
-  "time": 1798526257,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Kerala HC leads judicial campaign for accountability in public life, public safety",
-  "summary": "The Kerala High Court improved case clearance rates using digital systems and dispute resolution campaigns.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/kerala-hc-leads-judicial-campaign-for-accountability-in-public-life-public-safety/article71865520.ece",
-  "date": "2026-12-29",
-  "time": 1798526144,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
