@@ -1,5 +1,141 @@
 [
  {
+  "headline": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
+  "summary": "China extended tariff suspensions on certain Canadian agricultural and seafood imports until 2028. This continuation applies exemptions originally put in place under anti-discrimination measures.",
+  "why": "Trade policy shifts between major nations can influence global commodity prices and supply chains.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028/article71875330.ece",
+  "date": "2026-12-31",
+  "time": 1798692271,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tariff",
+    "meaning": "A tax imposed by a government on imported goods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons",
+  "summary": "Yes Bank shares dropped after a prior rally following board approval for a major investment. Japan's SMBC is set to invest up to a specified amount to acquire a majority stake and control the lender.",
+  "why": "A foreign bank taking a controlling stake in a major Indian lender is a significant development for the banking sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-crashes-6-after-16-rally-in-2-weeks-check-key-reasons-11798690560527.html",
+  "date": "2026-12-31",
+  "time": 1798692055,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Fund raise",
+   "company": "Yes Bank",
+   "detail": "Up to ₹53,180 crore"
+  },
+  "terms": [
+   {
+    "term": "Stake",
+    "meaning": "The percentage or share of ownership a person or company holds in a business."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
+  "summary": "The opposition Congress party criticized the newly constituted Delimitation Commission as a pre-planned exercise. The government set up the panel to redraw constituencies following legislation for a women's legislative quota.",
+  "why": "Constituency redrawing alters the political landscape and electoral representation across the country.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece",
+  "date": "2026-12-31",
+  "time": 1798691992,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Delimitation",
+    "meaning": "The act of redrawing boundaries of Lok Sabha and Assembly constituencies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Vedanta shares rise 5% as Anil Agarwal's group targets ₹4.70 lakh crore revenue in 2 years: Buy, sell or hold?",
+  "summary": "Vedanta shares rose after the parent group announced aggressive future revenue and profit targets. The group aims to reach specific financial milestones within a two-year period.",
+  "why": "Ambitious growth targets from major conglomerates can significantly impact investor sentiment and stock prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/vedanta-shares-rise-5-as-anil-agarwals-group-targets-rs-4-70-lakh-crore-revenue-in-2-years-buy-sell-or-hold-11798690912801.html",
+  "date": "2026-12-31",
+  "time": 1798691847,
+  "weight": 3,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Demerged",
+    "meaning": "A corporate action in which a company splits into two or more independent business entities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "NALCO shares: Down 9% in one month! Navratna PSU stock jumps 5% despite Trump's tariff jolt; here's why",
+  "summary": "NALCO shares rose despite incoming US tariffs on refined copper. The public sector stock opened higher and traded up during the session.",
+  "why": "Trade actions by major economies can create volatility in metal stocks and related domestic PSUs.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/nalco-shares-down-9-in-one-month-navratna-psu-stock-jumps-5-despite-trumps-tariff-jolt-heres-why-11798689545441.html",
+  "date": "2026-12-31",
+  "time": 1798691444,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "PSU",
+    "meaning": "Public Sector Undertaking, a company owned by the government."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%",
+  "summary": "Hindustan Copper shares and futures surged following the announcement of US import tariffs on refined copper. The policy change prompted a sharp increase in domestic copper futures.",
+  "why": "International trade tariffs can cause sudden price swings in commodity futures and related domestic stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/hindustan-copper-share-price-jumps-nearly-10-after-trump-imposes-tariffs-on-copper-imports-mcx-copper-futures-surge-9-11798690139074.html",
+  "date": "2026-12-31",
+  "time": 1798690957,
+  "weight": 3,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Futures",
+    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Trump signs legislation to ban Chinese cars through at least 2042",
   "summary": "The U.S. enacted a law to prohibit Chinese vehicles until at least 2042 due to data collection and national security concerns.",
   "why": "It restricts market access for Chinese automakers in the United States, impacting global supply chains.",
@@ -17,6 +153,28 @@
    {
     "term": "legislation",
     "meaning": "A law or a set of laws made by a government."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Patanjali Foods among 4 stocks close crossing below VWAP. Do you own any?",
+  "summary": "Several Nifty500 stocks closed significantly below their volume-weighted average price, indicating selling pressure. Patanjali Foods recorded the largest gap among the mentioned companies.",
+  "why": "Technical indicators like VWAP help traders gauge intraday market momentum and institutional selling pressure.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-4-stocks-close-crossing-below-vwap-do-you-own-any/slideshow/137187873.cms",
+  "date": "2026-12-31",
+  "time": 1798690532,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "VWAP",
+    "meaning": "Volume Weighted Average Price is the average price a security has traded at throughout the day, based on both volume and price."
    }
   ],
   "check_figures": false
@@ -13247,184 +13405,6 @@
    {
     "term": "Annual General Meeting",
     "meaning": "A yearly gathering of a company's executives, directors, and shareholders to discuss business performance."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SBI digital services restored after overnight outage; shares slip over 1%",
-  "summary": "State Bank of India restored its digital banking services following a technical outage that occurred overnight. Following the incident, the bank's shares slipped by over one percent.",
-  "why": "Technical disruptions at large commercial banks can temporarily hurt investor confidence and customer transactions.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/sbi-digital-services-restored-after-overnight-outage-shares-slip-over-1/article71867774.ece",
-  "date": "2026-12-29",
-  "time": 1798528436,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Outage",
-    "meaning": "A period when a service or system, such as online banking, is temporarily unavailable."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "PSU stock dividend alert: Last chance to buy stock today to qualify for ₹3/share; record date, dividend history, yield",
-  "summary": "Indian Oil Corporation declared an interim dividend for eligible shareholders. The company established a record date for the payout, with funds scheduled to be distributed within thirty days.",
-  "why": "Dividend announcements provide direct cash returns to shareholders and influence stock price movements around the record date.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/psu-stock-dividend-alert-last-chance-to-buy-stock-today-to-qualify-for-rs-3-share-record-date-dividend-history-yield-11798526825902.html",
-  "date": "2026-12-29",
-  "time": 1798528152,
-  "weight": 3,
-  "sector": "Energy & Oil",
-  "action": {
-   "type": "Dividend",
-   "company": "Indian Oil Corporation",
-   "detail": "Interim dividend of ₹3 per share for FY2026-27; record date December 30; payment within 30 days"
-  },
-  "terms": [
-   {
-    "term": "Interim dividend",
-    "meaning": "A dividend payment distributed to shareholders before the company's annual financial statements are finalized."
-   },
-   {
-    "term": "Record date",
-    "meaning": "The cut-off date established by a company to determine which shareholders are eligible to receive a dividend."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Kirloskar Ferrous share price surges 11%, but remains down 27% in 2026; Relief rally or trend reversal? Experts decode",
-  "summary": "Kirloskar Ferrous shares jumped significantly after reaching a low for the year, though they remain lower overall for the period. Analysts are watching a specific price resistance level and a prolonged plant shutdown.",
-  "why": "It helps investors assess whether a stock's short-term price rebound signals a lasting market recovery.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/kirloskar-ferrous-share-price-surges-11-but-remains-down-27-in-2026-relief-rally-or-trend-reversal-experts-decode-11798525064913.html",
-  "date": "2026-12-29",
-  "time": 1798528135,
-  "weight": 1,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Resistance level",
-    "meaning": "A price point where a stock faces selling pressure that stops it from rising further."
-   },
-   {
-    "term": "Relief rally",
-    "meaning": "A temporary recovery in stock prices following a significant market decline."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Singur farmers given consent forms for land purchase; signing doesn't bind them to sell: Official",
-  "summary": "Authorities distributed land purchase consent forms to farmers, noting that signing the documents does not legally obligate them to sell. A base price will be determined based on official recommendations.",
-  "why": "Land acquisition policies directly impact infrastructure project timelines and regional economic development.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/singur-farmers-given-consent-forms-for-land-purchase-signing-doesnt-bind-them-to-sell-official/article71867791.ece",
-  "date": "2026-12-29",
-  "time": 1798527866,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Base price",
-    "meaning": "The minimum price set as a starting point for negotiations or transactions."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "FarEye IPO: Microsoft-backed delivery software firm files draft papers with SEBI",
-  "summary": "A delivery software firm backed by Microsoft submitted preliminary public offering papers to market regulators. The company operates across multiple countries and processed billions of delivery transactions.",
-  "why": "Upcoming initial public offerings provide new investment avenues in the technology sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/fareye-ipo-microsoft-backed-delivery-software-firm-files-draft-papers-with-sebi/article71867788.ece",
-  "date": "2026-12-29",
-  "time": 1798527600,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": {
-   "type": "IPO",
-   "company": "FarEye",
-   "detail": "Draft papers filed with SEBI"
-  },
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "When a private company offers its shares to the public for the first time to raise capital."
-   },
-   {
-    "term": "Draft papers",
-    "meaning": "Preliminary documents submitted by a company to the regulator detailing its financial health and business plans before going public."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Premier Explosives shares rally 13% on new order from Defence Ministry, multibagger stock up 1,150% in 5 years; buy?",
-  "summary": "Premier Explosives shares increased after the company secured new defense contracts. The stock has delivered strong multi-year gains for investors.",
-  "why": "Large defense orders boost order books and drive revenue growth for manufacturing companies.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/premier-explosives-shares-rally-13-on-new-order-from-defence-ministry-multibagger-stock-up-1-150-in-5-years-buy-11798518790375.html",
-  "date": "2026-12-29",
-  "time": 1798527451,
-  "weight": 2,
-  "sector": "None",
-  "action": {
-   "type": "Results",
-   "company": "Premier Explosives",
-   "detail": "₹374.84 crore order from Ministry of Defence"
-  },
-  "terms": [
-   {
-    "term": "Multibagger",
-    "meaning": "A stock that multiplies its initial investment several times over."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "HDFC Bank falls, annual streak at risk",
-  "summary": "HDFC Bank shares traded lower during the session after opening with minor gains. Millions of shares changed hands in heavy market turnover.",
-  "why": "Price movements in major banking stocks significantly influence broader benchmark indices.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-falls-annual-streak-at-risk/article71867749.ece",
-  "date": "2026-12-29",
-  "time": 1798527381,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Turnover",
-    "meaning": "The total value of shares traded in a market or specific stock over a given period."
    }
   ],
   "check_figures": false
