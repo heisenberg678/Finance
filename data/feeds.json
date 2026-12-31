@@ -1,5 +1,251 @@
 [
  {
+  "headline": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission",
+  "summary": "Justice Satish Chandra Sharma has moved to chair the Delimitation Commission. He brings his judicial experience to the panel.",
+  "why": "Changes in electoral boundaries can impact national political dynamics and policy formulation.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece",
+  "date": "2026-12-31",
+  "time": 1798701467,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Delimitation Commission",
+    "meaning": "A high-level body appointed to redraw the boundaries of parliamentary and assembly constituencies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+  "summary": "Seven tankers caught fire in Hormuz after hitting naval mines, according to Iranian reports. Additionally, the U.S. Military stated it destroyed an Iranian sea drone.",
+  "why": "Conflict in the Strait of Hormuz directly threatens global crude oil supply routes and energy prices.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/article71875716.ece",
+  "date": "2026-12-31",
+  "time": 1798701448,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Naval mines",
+    "meaning": "Explosive devices placed in water to damage or destroy ships."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SpiceJet to miss December 31 deadline for Q1 results",
+  "summary": "SpiceJet will miss the December 31 deadline to release its Q1 financial results. Meanwhile, the airline has extended its flight cancellations until January 21 as the government looks for potential investors.",
+  "why": "Delays in financial results and extended cancellations raise serious going-concern risks for the airline's investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-to-miss-december-31-deadline-for-q1-results/article71875675.ece",
+  "date": "2026-12-31",
+  "time": 1798701326,
+  "weight": 3,
+  "sector": "None",
+  "action": {
+   "type": "Results",
+   "company": "SpiceJet",
+   "detail": "Deadline: December 31 for Q1 results; Cancellations extended till January 21"
+  },
+  "terms": [
+   {
+    "term": "Q1 results",
+    "meaning": "Financial performance report for the first quarter of the fiscal year."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Former Maldivian President expresses concern over Maldivian Human Rights Commission’s statement on official denied entry into India",
+  "summary": "Former Maldivian President Mohamed Nasheed criticized the Maldivian Human Rights Commission's statement regarding an official denied entry into India. He stated the commission should not be used for geopolitical strategy.",
+  "why": "Diplomatic statements involving neighboring countries affect bilateral relations and regional stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/former-maldivian-president-expresses-concern-over-maldivian-human-rights-commissions-statement-on-official-denied-entry-into-india/article71875630.ece",
+  "date": "2026-12-31",
+  "time": 1798701041,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Geopolitical strategy",
+    "meaning": "Actions taken by countries to influence international relations and regional power."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
+  "summary": "Madhya Pradesh recorded 65 tiger deaths in 2026, the highest in the country, followed by Maharashtra and Tamil Nadu. Overall national tiger mortality was lower than the previous year.",
+  "why": "Wildlife conservation statistics reflect on environmental management and policy enforcement.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national//article71875600.ece",
+  "date": "2026-12-31",
+  "time": 1798700502,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "NTCA",
+    "meaning": "National Tiger Conservation Authority, a statutory body responsible for tiger conservation in India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Is US stock market open on New Year's Eve, New Year's Day? What Indian & global investors should know | Holiday details",
+  "summary": "US stock markets fell due to technology shares and rate-hike expectations, with major indices dropping. Markets will operate normally on New Year's Eve but will close on January 1, 2027.",
+  "why": "Global market trends and US interest rate expectations heavily influence investor sentiment in Indian equity markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/is-us-stock-market-open-on-new-years-eve-new-years-day-what-indian-global-investors-should-know-holiday-deta-11798700033244.html",
+  "date": "2026-12-31",
+  "time": 1798700455,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Rate-hike expectations",
+    "meaning": "Anticipation by investors that the central bank will raise interest rates."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "HC directs U.P. government to implement reservation order for MBBS admissions in 4 medical colleges",
+  "summary": "The High Court directed the Uttar Pradesh government to implement a reservation order for MBBS admissions across four medical colleges. The order incorporates state reservation acts and EWS quotas.",
+  "why": "Court rulings on educational reservations impact academic admissions and social policy implementation.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/uttar-pradesh/hc-directs-up-government-to-implement-reservation-order-for-mbbs-admissions-in-4-medical-colleges/article71875562.ece",
+  "date": "2026-12-31",
+  "time": 1798700414,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Seat matrix",
+    "meaning": "A detailed table showing the distribution of available educational seats across different reservation categories."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka bioenergy board proposes co-ordinated development with Andhra Pradesh",
+  "summary": "The Karnataka bioenergy board proposed co-ordinated development with Andhra Pradesh during a meeting between board officials and Andhra Pradesh's Deputy Chief Minister.",
+  "why": "Inter-state cooperation in renewable energy can drive regional infrastructure and green investments.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Mangalore/karnataka-bioenergy-board-proposes-co-ordinated-development-with-andhra-pradesh/article71875520.ece",
+  "date": "2026-12-31",
+  "time": 1798700323,
+  "weight": 1,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Bioenergy",
+    "meaning": "Renewable energy derived from biological materials and organic waste."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "U.S. intelligence has not found Cuba developing missiles cited by Trump: report",
+  "summary": "U.S. intelligence has not found evidence of Cuba developing missiles cited by Trump. Meanwhile, Democrats have promised to examine the reasons behind military actions against Latin American neighbors.",
+  "why": "Geopolitical tensions and legislative investigations in major economies can affect global market stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece",
+  "date": "2026-12-31",
+  "time": 1798700037,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Intelligence",
+    "meaning": "Information gathered by government agencies regarding foreign nations and security threats."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Serving CEC on delimitation panel has been norm since Independence, say government sources",
+  "summary": "Government sources stated that a serving Chief Election Commissioner sitting on the delimitation panel has been a norm since Independence. Retired Supreme Court judge Satish Chandra Sharma will chair the panel with the CEC as an ex-officio member.",
+  "why": "Composition of constitutional panels affects institutional governance and public policy oversight.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece",
+  "date": "2026-12-31",
+  "time": 1798700003,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Ex-officio",
+    "meaning": "Holding a position automatically by virtue of holding another office."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Why Hindustan Copper, Polycab India, KEI Industries shares are rising today? Explained",
+  "summary": "Shares of Hindustan Copper, Polycab India, and KEI Industries saw notable gains on the NSE on Thursday. Hindustan Copper rose 8.48%, Polycab India gained 7.96%, and KEI Industries advanced 6.47%.",
+  "why": "Sharp price movements in prominent industrial and metal stocks highlight sectoral investor interest.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/why-hindustan-copper-polycab-india-kei-industries-shares-are-rising-today-explained-11798697554300.html",
+  "date": "2026-12-31",
+  "time": 1798699885,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "NSE",
+    "meaning": "National Stock Exchange, one of India's leading stock exchanges."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "New Infosys Gratuity Policy from Jan 1, 2027: How employees benefits will change? All details here",
   "summary": "The IT company is changing how employee gratuity is calculated starting in 2027.",
   "why": "It alters employee compensation structures and potential long-term liabilities for the company.",
@@ -357,6 +603,28 @@
    {
     "term": "Cut off Rate",
     "meaning": "The minimum interest rate accepted by the central bank in a liquidity auction."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Meta stock outlook: What should investors watch next?",
+  "summary": "Meta shares fell after its AI chief apologized for controversial remarks about human intelligence and artificial intelligence. This incident creates uncertainty around the company's AI strategy and messaging.",
+  "why": "Shifts in major tech stock valuations can trigger broader technology sector movements globally.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
+  "date": "2026-12-31",
+  "time": 1798696358,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "AI strategy",
+    "meaning": "A company's long-term plan for developing and deploying artificial intelligence technologies."
    }
   ],
   "check_figures": false
@@ -13099,318 +13367,6 @@
    {
     "term": "Inflow",
     "meaning": "Money coming into a country or financial market from external sources."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US markets today: Meta shares fall continues in pre-market session; Facebook parent doubles AI investment opting layoffs",
-  "summary": "Meta shares continue to fall in pre-market trading as the company increases its artificial intelligence investments and implements layoffs. Analysts point out that rising capital expenditure on AI and falling free cash flow make the stock sensitive to earnings guidance and interest rates.",
-  "why": "It reflects broader investor concerns about the high capital costs of artificial intelligence investments relative to their short-term financial returns.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/us-markets-today-meta-shares-fall-continues-in-pre-market-session-facebook-parent-doubles-ai-investment-opting-layoffs-11798537174823.html",
-  "date": "2026-12-29",
-  "time": 1798540633,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Pre-market session",
-    "meaning": "Trading that takes place on stock exchanges before the official regular trading hours begin."
-   },
-   {
-    "term": "Free cash flow",
-    "meaning": "The cash a company generates after accounting for cash outflows to support operations and maintain its capital assets."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Government ensured adequate fertiliser supply despite COVID-19, West Asia war: Chouhan",
-  "summary": "The government maintained an adequate supply of fertilizers for farmers at subsidised rates despite challenges like the COVID-19 pandemic and regional conflicts. The state absorbed the burden of rising global prices for essential inputs like DAP and urea.",
-  "why": "It highlights government fiscal support for the agricultural sector through fertilizer subsidies during periods of global price volatility.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/government-ensured-adequate-fertiliser-supply-despite-covid-19-west-asia-war-chouhan/article71868224.ece",
-  "date": "2026-12-29",
-  "time": 1798540502,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "DAP",
-    "meaning": "Diammonium phosphate, a widely used agricultural fertilizer that provides phosphorus and nitrogen to crops."
-   },
-   {
-    "term": "Subsidised rates",
-    "meaning": "Lower prices charged to consumers because the government pays a portion of the actual cost."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Government Sponsored Schemes – Implementation",
-  "summary": "The Reserve Bank of India has combined its past circulars on various government-sponsored schemes into a single updated reference document for banks. This new circular covers four specific programs including rural livelihoods and agricultural credit for the specified fiscal year.",
-  "why": "It streamlines regulatory compliance and operational guidelines for banks implementing key government welfare and credit schemes.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64275",
-  "date": "2026-12-29",
-  "time": 1798540500,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Interest Subvention",
-    "meaning": "A subsidy or reduction in the interest rate provided by the government on specific types of loans."
-   },
-   {
-    "term": "Master Circular",
-    "meaning": "A consolidated document issued by a central bank that groups together all existing instructions on a particular subject."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IBM’s relocation-or-exit move, Microsoft’s voluntary buyouts: What December 31 means for employees",
-  "summary": "Technology companies are shifting their workforce strategies through relocation mandates and voluntary buyouts. These adjustments respond to changing business needs and tighter US immigration policies.",
-  "why": "It reflects how global technology firms are restructuring their personnel to navigate economic and regulatory shifts.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/ibms-relocation-or-exit-move-microsoft-s-voluntary-buyouts-what-december-31-means-for-employees-11798538615540.html",
-  "date": "2026-12-29",
-  "time": 1798540242,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Voluntary buyouts",
-    "meaning": "Financial compensation offered by employers to workers who agree to leave their jobs voluntarily."
-   },
-   {
-    "term": "Immigration policies",
-    "meaning": "Government rules and laws governing the entry and employment of foreign nationals in a country."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "FIIs favourite! IT among 10 sectors that attracted foreign money in CY26",
-  "summary": "Foreign institutional investors directed capital across nearly ten sectors in CY26, led heavily by consumer services.",
-  "why": "Sectoral investment trends highlight which industries are gaining foreign confidence and capital support.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-favourite-it-among-10-sectors-that-attracted-foreign-money-in-cy26/slideshow/137137159.cms",
-  "date": "2026-12-29",
-  "time": 1798540234,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Capital Goods",
-    "meaning": "Physical assets that a company uses in the production process to manufacture products."
-   },
-   {
-    "term": "Consumer Durables",
-    "meaning": "Goods that do not quickly wear out and yield utility over time, such as appliances."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
-  "summary": "The Reserve Bank of India issued an amendment regarding the commercial banks undertaking financial services directions. This follows a review of the Special Category Client framework at the India International Bullion Exchange by the relevant authority.",
-  "why": "It updates the regulatory framework for banks operating as special clients on international bullion exchanges.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
-  "date": "2026-12-29",
-  "time": 1798540200,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Nominated banks",
-    "meaning": "Banks authorized by the central bank or government to import and deal in precious metals."
-   },
-   {
-    "term": "Amendment Directions",
-    "meaning": "Official rules released by a regulator to modify previously issued guidelines."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "As U.S. bombs hit Cuba, Latin America hears Trump’s drums of war",
-  "summary": "Latin American nations responded with divided reactions following recent US military strikes on Cuba. The region views the military action as a significant geopolitical event rather than an isolated incident.",
-  "why": "Geopolitical tensions involving major world powers can influence international trade, commodity markets, and global stability.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/as-us-bombs-hit-cuba-latin-america-hears-trumps-drums-of-war/article71868222.ece",
-  "date": "2026-12-29",
-  "time": 1798539963,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Geopolitical",
-    "meaning": "Relating to politics, especially international relations, influenced by geographical factors."
-   },
-   {
-    "term": "Isolated incident",
-    "meaning": "An occurrence that happens once without connection to a broader pattern or ongoing trend."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Medical education expanding, MBBS seats rise from 51,000 to 1.41 lakh in 12 years: Nadda",
-  "summary": "The Union Health Minister stated in Parliament that medical education has expanded significantly over twelve years, with MBBS seats increasing from 51,000 to 1.41 lakh. Additionally, full immunisation coverage across the country reached 98%.",
-  "why": "Expansion of medical seats and public health indicators reflect structural developments in human capital and healthcare capacity.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/medical-education-expanding-mbbs-seats-rise-from-51000-to-141-lakh-in-12-years-nadda/article71868301.ece",
-  "date": "2026-12-29",
-  "time": 1798539906,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "Immunisation coverage",
-    "meaning": "The percentage of the target population that has received recommended vaccines."
-   },
-   {
-    "term": "Rajya Sabha",
-    "meaning": "The upper house of the Parliament of India."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Online platforms to face obligations based on social impact, not follower count: Vaishnaw",
-  "summary": "The government plans to base regulatory obligations for online platforms on their societal impact rather than numerical metrics like follower counts. The IT Minister stated that this shift aims to create more appropriate oversight.",
-  "why": "It signals a potential change in how digital platforms are regulated in India, moving away from simple size-based criteria.",
-  "category": "India",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/policy/online-platforms-to-face-obligations-based-on-social-impact-not-follower-count-vaishnaw/articleshow/137136252.cms",
-  "date": "2026-12-29",
-  "time": 1798539502,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Regulatory obligations",
-    "meaning": "Legal duties and rules that companies must follow to comply with government oversight."
-   },
-   {
-    "term": "Numerical thresholds",
-    "meaning": "Specific quantitative limits or cut-offs used to determine whether a rule applies to an entity."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US markets: Not any AI stock, but this Covid-19 winner is 2026's best performing stock, up 661%; is more steam left?",
-  "summary": "Moderna shares emerged as a top-performing large-cap stock in the US market with a significant gain, though they have recently retreated from record highs. Market experts are analyzing whether investors should take profits or hold the shares.",
-  "why": "It highlights extreme valuation shifts and investor sentiment surrounding major pharmaceutical equities.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-markets-not-any-ai-stock-but-this-covid-19-winner-is-2026-best-performing-stock-up-661-is-more-steam-left-11798536466820.html",
-  "date": "2026-12-29",
-  "time": 1798539402,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "Large-cap stock",
-    "meaning": "Shares of a corporation with a very high total market capitalization."
-   },
-   {
-    "term": "Profit booking",
-    "meaning": "Selling an investment that has increased in price to realize the financial gain."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
-  "summary": "Reserve Bank of India data shows that households accounted for the majority of deposits while banks maintained resilience amid global uncertainties. As credit growth outpaced deposit growth, banks increasingly relied on certificates of deposit to manage funding needs.",
-  "why": "The gap between credit and deposit growth indicates liquidity pressures in the banking system that can affect lending rates.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece",
-  "date": "2026-12-29",
-  "time": 1798539338,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Deposit mobilisation",
-    "meaning": "The process by which banks attract and collect savings from individuals and institutions."
-   },
-   {
-    "term": "Certificates of deposit",
-    "meaning": "Short-term financial instruments issued by banks to raise funds from the money market."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Top 3 worst-performing sectors in 2026: What dragged them down?",
-  "summary": "An industry expert noted that the IT, FMCG, and oil and gas sectors underperformed due to specific sector pressures. These challenges included AI-driven pricing pressure, higher tobacco taxes, and crude oil volatility.",
-  "why": "Understanding sectoral headwinds helps investors evaluate risks and allocate capital across different industries.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/top-3-worst-performing-sectors-in-2026-what-dragged-them-down/article71868017.ece",
-  "date": "2026-12-29",
-  "time": 1798539225,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Pricing pressure",
-    "meaning": "Downward force on the prices a business can charge customers, often caused by heavy competition or new technology."
-   },
-   {
-    "term": "Volatility",
-    "meaning": "The frequency and magnitude of price movements in a market or asset over time."
    }
   ],
   "check_figures": false
