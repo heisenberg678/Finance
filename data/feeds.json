@@ -1,5 +1,39 @@
 [
  {
+  "headline": "‘Namooralle Dudiyona Ba’ campaign to retain farm labour in villages starting today",
+  "summary": "The state government launched a campaign to keep farm workers in villages by offering extended employment in dry areas.",
+  "why": "It helps manage rural employment and supports agricultural labor availability in vulnerable regions.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/namooralle-dudiyona-ba-campaign-to-retain-farm-labour-in-villages-starting-today/article71873211.ece",
+  "date": "2026-12-31",
+  "time": 1798737563,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Xi calls on more people in Taiwan to join ’reunification’ cause in New Year message",
+  "summary": "The Chinese leader urged people in Taiwan to support reunification in his New Year address.",
+  "why": "Geopolitical tensions involving major global powers can impact international trade and financial markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message/article71877677.ece",
+  "date": "2026-12-31",
+  "time": 1798737167,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Select cars, whisky, wine to get cheaper as India cuts duties under three FTAs",
   "summary": "India is reducing import duties on certain vehicles and alcoholic beverages under free trade agreements with the UK, Australia, and New Zealand.",
   "why": "It changes import costs and domestic competition for specific consumer goods in India.",
@@ -13270,50 +13304,6 @@
    {
     "term": "Rights Issue",
     "meaning": "An invitation by a company to existing shareholders to purchase additional new shares in the company at a discounted price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "​Stocks to buy in 2027: Motilal Oswal raises earnings estimates for BSE, NSE, 2 other capital market stocks. Check target prices",
-  "summary": "Motilal Oswal raised earnings estimates and target prices for four capital-market stocks following higher trading activity.",
-  "why": "Analyst target price revisions can influence investor sentiment and trading volumes in listed stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-motilal-oswal-raises-earnings-estimates-for-bse-nse-2-other-capital-market-stocks-check-target-prices/slideshow/137157584.cms",
-  "date": "2026-12-30",
-  "time": 1798601928,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Brokerage",
-    "meaning": "A firm that buys and sells securities on behalf of clients."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "HUDCO among 6 stocks showing RSI Trending Up",
-  "summary": "HUDCO was among six Nifty500 stocks whose RSI crossed above 50, showing strengthening price momentum.",
-  "why": "Technical indicators help traders identify potential shifts in stock price momentum.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/hudco-among-6-stocks-showing-rsi-trending-up/slideshow/137157556.cms",
-  "date": "2026-12-30",
-  "time": 1798601919,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "RSI",
-    "meaning": "Relative Strength Index is a momentum indicator that measures the speed and change of price movements."
    }
   ],
   "check_figures": false
