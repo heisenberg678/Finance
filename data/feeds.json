@@ -1,5 +1,279 @@
 [
  {
+  "headline": "US markets today: Palantir shares m-cap top $500 bn as stock doubles from June lows: Can it join $1 trn club in 2027?",
+  "summary": "Palantir shares reached a record high after its market value exceeded 500 billion dollars. The growth is driven by rising demand for artificial intelligence and strong third-quarter revenue growth.",
+  "why": "It shows how artificial intelligence demand continues to drive massive valuations in the global technology sector.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-palantir-shares-m-cap-top-500-bn-as-stock-doubles-from-june-lows-can-it-join-1-trn-club-in-2027-11798704391666.html",
+  "date": "2026-12-31",
+  "time": 1798706902,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "market value",
+    "meaning": "The total dollar market value of a company's outstanding shares of stock."
+   },
+   {
+    "term": "valuation",
+    "meaning": "The process of determining the current worth of an asset or company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "HSBC MF bets on earnings, bond income in 2027",
+  "summary": "HSBC Mutual Fund holds a positive outlook on equities and bond income for the year 2027.",
+  "why": "Institutional views on equities help retail investors understand large asset manager expectations.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/hsbc-mf-bets-on-earnings-bond-income-in-2027/article71875946.ece",
+  "date": "2026-12-31",
+  "time": 1798706729,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "mutual fund",
+    "meaning": "An investment vehicle that pools money from many investors to purchase securities."
+   },
+   {
+    "term": "equities",
+    "meaning": "Shares that represent ownership interest in a corporation, also known as stocks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+  "summary": "The United States signed legislation to ban Chinese car sales for 15 years. This measure aims to limit Chinese technology and products due to national security concerns.",
+  "why": "Trade restrictions between major global economies impact international supply chains and sector growth.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+  "date": "2026-12-31",
+  "time": 1798706596,
+  "weight": 3,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "legislation",
+    "meaning": "Laws considered collectively or a single piece of enacted law."
+   },
+   {
+    "term": "national security",
+    "meaning": "The requirement to maintain the survival of the state through the use of economic, military, and political power."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Vedanta Aluminium buyback opens on January 1: Check closing date, buyback price, size, ratio, premium, stock returns",
+  "summary": "Vedanta Aluminium announced a share buyback program worth 3,400 crore rupees. The offer price is set at 425 rupees per share for up to 8 crore shares.",
+  "why": "Share buybacks often signal management confidence and reduce the number of shares available in the open market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-buyback-opens-on-january-1-check-closing-date-buyback-price-size-ratio-premium-stock-returns-11798702539357.html",
+  "date": "2026-12-31",
+  "time": 1798706557,
+  "weight": 3,
+  "sector": "Metals & Mining",
+  "action": {
+   "type": "Buyback",
+   "company": "Vedanta Aluminium",
+   "detail": "Up to 8 crore shares at 425 rupees each, totaling 3,400 crore rupees, opening January 1, 2027, and closing January 7, 2027."
+  },
+  "terms": [
+   {
+    "term": "buyback",
+    "meaning": "A corporate action in which a company buys back its own shares from the marketplace."
+   },
+   {
+    "term": "premium",
+    "meaning": "An amount above the basic price or nominal value."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian rice export prices ease from 21-month high as demand slows",
+  "summary": "Indian rice export prices dropped from a 21-month high because demand slowed down. Regional export prices displayed mixed trends due to holiday trading conditions and upcoming crop supply expectations.",
+  "why": "Changes in agricultural export prices affect domestic inflation and farmers' earnings.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-rice-export-prices-ease-from-21-month-high-as-demand-slows/article71875903.ece",
+  "date": "2026-12-31",
+  "time": 1798706490,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "quotations",
+    "meaning": "The stated current price of a commodity or security."
+   },
+   {
+    "term": "supply",
+    "meaning": "The total amount of a specific good or service that is available to consumers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock market holidays 2027: BSE, NSE to remain closed for 10 days in the new year | Check full official holiday calendar",
+  "summary": "The National Stock Exchange released the holiday calendar showing the Indian stock market will stay closed for 10 days in 2027 for various festivals.",
+  "why": "Traders and investors need exchange schedules to plan their trading positions and liquidity requirements.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-holidays-2027-bse-nse-to-remain-closed-for-10-days-in-the-new-year-check-full-official-holiday-calendar-11798703055001.html",
+  "date": "2026-12-31",
+  "time": 1798706447,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "holiday calendar",
+    "meaning": "A schedule of non-business days when exchanges remain closed for trading."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Mukul Agarwal-mentored fund buys 500,000 shares in this jewellery stock",
+  "summary": "A fund mentored by Mukul Agarwal purchased 500,000 shares of PNGS Reva Diamond Jewellery through a bulk deal.",
+  "why": "Large block purchases by prominent investors signal institutional confidence in specific small-cap companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/mukul-agarwal-mentored-fund-buys-500-000-shares-in-this-jewellery-stock-11798702823378.html",
+  "date": "2026-12-31",
+  "time": 1798706438,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "bulk deal",
+    "meaning": "A trade where a large quantity of shares is bought or sold at one time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "PANW stock price today: Palo Alto Networks hits record high, nearly triples in 2026; what's driving the rally?",
+  "summary": "Palo Alto Networks shares reached a record high after almost tripling in value during 2026, supported by broader gains in cybersecurity stocks following a reported Alphabet security breach.",
+  "why": "Security breaches and regulatory focus drive high demand and valuation growth across the cybersecurity sector.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/panw-stock-price-today-palo-alto-networks-hits-record-high-nearly-triples-in-2026-whats-driving-the-rally-11798704456665.html",
+  "date": "2026-12-31",
+  "time": 1798705974,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "cybersecurity",
+    "meaning": "The practice of protecting systems and programs from digital attacks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+  "summary": "Russia and Ukraine started a two-day holiday ceasefire and prepared to exchange prisoners despite ongoing accusations of violations and continuous heavy fighting.",
+  "why": "Geopolitical conflicts and truces directly influence global commodity prices, inflation, and market risk sentiment.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+  "date": "2026-12-31",
+  "time": 1798705795,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "ceasefire",
+    "meaning": "A temporary stoppage of a war in which each side agrees with the other to suspend aggressive actions."
+   },
+   {
+    "term": "truce",
+    "meaning": "An agreement between enemies to stop fighting for a certain time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "TCS shares gain 3% ahead of January 12 results",
+  "summary": "TCS shares rose 3% after the IT services company announced it will release its financial results for the October-December quarter on January 12.",
+  "why": "Major IT company earnings set the trend for the technology sector and overall market sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-gain-3-ahead-of-january-12-results/article71875828.ece",
+  "date": "2026-12-31",
+  "time": 1798705523,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Results",
+   "company": "TCS",
+   "detail": "Quarterly results announcement scheduled for January 12, 2027."
+  },
+  "terms": [
+   {
+    "term": "quarterly results",
+    "meaning": "Financial performance reports issued by a company every three months."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "CMFRI study clears confusion over two hairtail species, to aid fisheries enforcement",
+  "summary": "A study by CMFRI established new identification criteria for two hairtail species to assist fisheries enforcement officers with minimum legal size rules.",
+  "why": "Clear identification rules help regulate sustainable fishing practices and protect marine biodiversity.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/cmfri-study-clears-confusion-over-two-hairtail-species-to-aid-fisheries-enforcement/article71875889.ece",
+  "date": "2026-12-31",
+  "time": 1798705307,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "fisheries enforcement",
+    "meaning": "The regulatory control and policing of fishing activities to ensure compliance with conservation laws."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Flipkart retains Sriram Venkataraman as group CFO, reversing March exit plan",
   "summary": "Flipkart reversed its earlier decision and retained Sriram Venkataraman as its group chief financial officer.",
   "why": "Leadership stability at major e-commerce firms helps reassure investors about corporate governance and operational continuity.",
@@ -13068,255 +13342,6 @@
   "sector": "Auto",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Nifty 50 prediction for tomorrow, Wednesday, December 30: A break below this level could trigger more selling",
-  "summary": "The Nifty 50 index declined due to selling pressure in specific sectors, leaving analysts watching key support and resistance levels.",
-  "why": "Market indices reflect overall investor sentiment and the health of the broader stock market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-wednesday-december-30-a-break-below-this-level-could-trigger-more-selling-11798547462329.html",
-  "date": "2026-12-29",
-  "time": 1798548796,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Nifty 50",
-    "meaning": "The flagship stock market index of the National Stock Exchange of India, representing the top 50 companies."
-   },
-   {
-    "term": "Bulls",
-    "meaning": "Investors who believe that stock prices are going to rise."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "NBFC stocks down up to 30% in 3 months! InCred sees up to 70% upside in these 9 stocks. Time to buy?",
-  "summary": "Non-banking financial company shares have experienced sharp price corrections over the last three months, though analysts see potential for recovery.",
-  "why": "Such sector-wide corrections can present buying opportunities or signal underlying sector risks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/nbfc-stocks-down-up-to-30-in-3-months-incred-sees-up-to-70-upside-in-these-9-stocks-time-to-buy/slideshow/137141461.cms",
-  "date": "2026-12-29",
-  "time": 1798548599,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "NBFC",
-    "meaning": "Companies that provide banking services without holding a banking license."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India’s services sector grows 9.9% in October, third-slowest since April",
-  "summary": "India's services sector grew at a moderate pace, with most sub-sectors expanding despite contraction in air transport.",
-  "why": "Services growth is a key indicator of overall economic activity and employment trends in India.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/services-sector-grows-broad-based-9-9-october-third-slowest-since-april-air-transport-west-asia-conflict-energy-prices-11798535365344.html",
-  "date": "2026-12-29",
-  "time": 1798548558,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Services sector",
-    "meaning": "The part of the economy that offers intangible services rather than producing physical goods."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Vedanta Aluminium vs NALCO: Which stock could gain as experts see aluminium prices stabilising in 2027? Target price",
-  "summary": "A financial firm initiated coverage on two metal companies with specific stock price targets based on commodity price forecasts.",
-  "why": "Analyst targets and commodity price forecasts influence investment decisions in metal stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vs-nalco-which-stock-could-gain-as-experts-see-aluminium-prices-stabilising-in-2027-target-price-11798545042787.html",
-  "date": "2026-12-29",
-  "time": 1798548380,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Target price",
-    "meaning": "An analyst's projection of the future price of a stock."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gold, silver rate forecast: Will US Fed minutes trigger fresh rally or extend correction? Price prediction, levels",
-  "summary": "Domestic gold and silver prices rose due to currency movements, while traders awaited central bank minutes.",
-  "why": "Precious metal prices reflect safe-haven demand and currency fluctuations influenced by global central banks.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/gold-silver-rate-forecast-will-us-fed-minutes-trigger-fresh-rally-or-extend-correction-price-prediction-levels-11798542708346.html",
-  "date": "2026-12-29",
-  "time": 1798547892,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Federal Reserve",
-    "meaning": "The central banking system of the United States."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Govt extends sugar stock limits for bulk consumers till March 31, 2027",
-  "summary": "The government extended stockholding limits on sugar for bulk consumers and certain industries until a future date.",
-  "why": "Commodity controls impact supply chains and operating costs for food and beverage companies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/agriculture/govt-extends-sugar-stock-limits-for-bulk-consumers-till-march-31-2027/articleshow/137140555.cms",
-  "date": "2026-12-29",
-  "time": 1798547856,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Stockholding limits",
-    "meaning": "Government restrictions on the maximum quantity of a commodity a business or entity can hold in inventory."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Telangana’s new road safety bureau likely to be operational in two months",
-  "summary": "Telangana is launching a new road safety bureau to handle traffic management and accident prevention across state highways.",
-  "why": "It affects regional transport infrastructure and public administration.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/telanganas-new-road-safety-bureau-likely-to-be-operational-in-two-months/article71868235.ece",
-  "date": "2026-12-29",
-  "time": 1798547773,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Telangana EVs | Govt extends 100% tax exemption for electric vehicles till end of 2027",
-  "summary": "Telangana extended its full tax exemption for electric vehicles until the end of 2027.",
-  "why": "It encourages EV adoption and impacts the regional automobile market.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/telangana-evs-govt-extends-100-tax-exemption-for-electric-vehicles-till-end-of-2027/article71868701.ece",
-  "date": "2026-12-29",
-  "time": 1798547761,
-  "weight": 2,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "Tax exemption",
-    "meaning": "Freedom from the obligation to pay a specific tax imposed by the government."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tobacco farmers split over role of FDI curbs in price fall in Andhra Pradesh",
-  "summary": "Tobacco farmers in Andhra Pradesh are divided on whether foreign direct investment curbs or oversupply caused falling prices.",
-  "why": "It highlights policy impacts on agricultural commodity prices and farmer incomes.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/tobacco-farmers-split-over-role-of-fdi-curbs-in-price-fall-in-andhra-pradesh/article71868397.ece",
-  "date": "2026-12-29",
-  "time": 1798546877,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Foreign Direct Investment",
-    "meaning": "An investment made by a company or individual in one country in business interests in another country."
-   },
-   {
-    "term": "Oversupply",
-    "meaning": "A situation in which the supply of a commodity exceeds the demand for it."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India gold rate forecast 2027: After 33% correction from peak, is a rebound on the cards next year? Experts weigh in",
-  "summary": "Gold prices dropped by a third from their peak, while some experts project a potential rebound in the coming year.",
-  "why": "It provides insight into gold market trends and future investment expectations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/commodities/india-gold-rate-forecast-2027-after-33-correction-from-peak-is-gold-set-for-a-rebound-next-year-experts-weigh-in-11798544945172.html",
-  "date": "2026-12-29",
-  "time": 1798546663,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Correction",
-    "meaning": "A drop of 10% or more in the price of an asset from its recent peak."
-   },
-   {
-    "term": "Upside",
-    "meaning": "The potential amount by which the price of an asset can increase."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month",
-  "summary": "Several prominent stocks hit fresh 52-week lows amid a broader market downturn.",
-  "why": "It highlights declining sentiment in major listed equities during market corrections.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-4-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137140162.cms",
-  "date": "2026-12-29",
-  "time": 1798546541,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "52-week low",
-    "meaning": "The lowest price at which a stock has traded over the past year."
-   }
-  ],
   "check_figures": false
  }
 ]
