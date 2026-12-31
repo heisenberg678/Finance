@@ -1,5 +1,153 @@
 [
  {
+  "headline": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
+  "summary": "The United States has expanded its Section 232 tariffs to cover refined copper products. Analysts believe this move will not affect Indian shipments because refined copper constitutes under 0.5% of India's minimal copper exports to the US.",
+  "why": "Changes in international trade tariffs can alter export revenues and global commodity supply flows.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
+  "date": "2026-12-31",
+  "time": 1798711738,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "tariffs",
+    "meaning": "Taxes placed by a government on goods imported from other countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India notifies second phase of UK trade pact concessions from Jan 1; cuts import duties on whisky, beer, gin",
+  "summary": "The Indian government has issued a notification for the second stage of trade concessions with the UK starting January 1. The adjustments lower import taxes across more than 11,000 product types, including alcoholic drinks like whisky, beer, gin, and automobiles.",
+  "why": "Lower tariffs on imported foreign goods directly affect domestic prices, competition, and government customs revenue.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/policy/india-notifies-second-phase-of-uk-trade-pact-concessions-from-jan-1-cuts-import-duties-on-whisky-beer-gin/article71876203.ece",
+  "date": "2026-12-31",
+  "time": 1798711566,
+  "weight": 3,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "import duties",
+    "meaning": "Taxes collected on goods brought into a country from abroad."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Finished steel imports rise 33.3% to 5.64 MT in April-November 2026",
+  "summary": "India's imports of finished steel surged by 33.3% to 5.64 million tonnes between April and November 2026, while export expansion remained muted at 2.3%. Additionally, foreign shipments supplied 92% of the country's coking coal needs during the fiscal year.",
+  "why": "A surge in steel imports alongside slow export growth widens the trade deficit and impacts domestic producers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/finished-steel-imports-rise-333-to-564-mt-in-april-november-2026/article71876080.ece",
+  "date": "2026-12-31",
+  "time": 1798711138,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Net imports",
+    "meaning": "The total value or volume of imported products minus the exports of the same products."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
+  "summary": "Patanjali Foods saw its share price rise by nearly 8% following a steep 23% plunge the day before. The wild price swings occurred after the firm put its 965 crore rupee share repurchase program on hold ahead of a board review.",
+  "why": "Pausing or changing the terms of a planned share buyback alters investor returns and causes sharp stock price swings.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/patanjali-foods-share-price-today-jumps-8-after-brutal-23-single-day-fall-stock-down-38-in-month-what-went-wrong-11798708433655.html",
+  "date": "2026-12-31",
+  "time": 1798710671,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "Buyback",
+   "company": "Patanjali Foods",
+   "detail": "Paused its ₹965 crore buyback plan, with the board set to review revised terms."
+  },
+  "terms": [
+   {
+    "term": "buyback",
+    "meaning": "When a company purchases its own shares back from the market to reduce total outstanding shares."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Inside Tata Group's ₹687 crore CEO salary bill",
+  "summary": "A review reveals that Tata Group spent 687 crore rupees on CEO salaries, with some loss-making entities offering top compensations. It also showed that private arms paid higher wages on average and internal administrative alumni led only five of 46 units.",
+  "why": "Executive compensation structures affect corporate expenses and governance standards across major business conglomerates.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/inside-tata-groups-ceo-salary-bill-11798707130401.html",
+  "date": "2026-12-31",
+  "time": 1798710547,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Air India to introduce dedicated cargo product for sporting, entertainment events",
+  "summary": "Air India is rolling out a specialized cargo service tailored for transporting materials for entertainment and sporting events across India.",
+  "why": "New specialized commercial logistics offerings support revenue diversification for airlines and improve freight infrastructure.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-to-introduce-dedicated-cargo-product-for-sporting-entertainment-events/article71875838.ece",
+  "date": "2026-12-31",
+  "time": 1798710542,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "logistics",
+    "meaning": "The detailed coordination and movement of goods, materials, and equipment from one place to another."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Keralam recognises FYUGP degrees for PSC recruitment",
+  "summary": "The state of Kerala has approved four-year undergraduate degrees for public service recruitment exams. The decision covers certified degrees from recognized state, central, and deemed universities, helping clear up equivalence doubts for jobseekers.",
+  "why": "Expanding qualification criteria for government hiring alters public-sector workforce entry and youth employment conditions.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/keralam-recognises-fyugp-degrees-for-psc-recruitment/article71876098.ece",
+  "date": "2026-12-31",
+  "time": 1798710127,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Sagar Defence shares fall over 10% from listing price | Should you stay invested or sell? Expert views",
   "summary": "Shares of Sagar Defence Engineering declined further after performing poorly on their trading debut.",
   "why": "It shows how recent market debutants can face sustained downward pressure after listing.",
@@ -13208,163 +13356,6 @@
    {
     "term": "Stock rally",
     "meaning": "A sustained increase in the prices of shares across the stock market or in a specific company."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "7th State Finance Commission submits its fourth report",
-  "summary": "The State Finance Commission submitted its fourth report, introducing concepts for local body financing.",
-  "why": "State finance reports determine revenue distribution and fiscal management policies for local municipal bodies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/7th-state-finance-commission-submits-its-fourth-report/article71868778.ece",
-  "date": "2026-12-29",
-  "time": 1798552656,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Finance Commission",
-    "meaning": "A constitutional body that evaluates and recommends the distribution of financial resources between governments."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Motor Vehicles, National Highways Amendment Bills sent to Parliamentary Standing Committee",
-  "summary": "Two transport and highway amendment bills proposing traffic violation points and land acquisition compensation were sent to a parliamentary committee.",
-  "why": "Changes to highway and motor vehicle laws affect infrastructure project timelines and logistics costs.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/motor-vehicles-national-highways-amendment-bills-sent-to-parliamentary-standing-committee/article71868914.ece",
-  "date": "2026-12-29",
-  "time": 1798552495,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Land acquisition",
-    "meaning": "The process by which the government acquires private land for public infrastructure projects."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Karnataka CM urges Centre to convene High-Level Committee for drought relief",
-  "summary": "Karnataka's Chief Minister urged the Union Home Minister to quickly convene a committee meeting to clear pending drought relief funds.",
-  "why": "Disbursal of disaster relief funds directly impacts state fiscal health and rural purchasing power.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-urges-centre-to-convene-high-level-committee-for-drought-relief/article71868740.ece",
-  "date": "2026-12-29",
-  "time": 1798552266,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Drought relief",
-    "meaning": "Financial assistance provided by the government to regions and populations affected by severe drought."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India bonds slide as US debt selloff compounds supply pain",
-  "summary": "Indian government bonds declined as rising US Treasury yields and additional domestic spending plans exerted pressure on yields.",
-  "why": "Higher bond yields raise overall borrowing costs for both the government and corporations in the economy.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms",
-  "date": "2026-12-29",
-  "time": 1798551947,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Benchmark yield",
-    "meaning": "The annualized return of a benchmark government bond, used as a reference point for other borrowing costs."
-   },
-   {
-    "term": "Treasury yields",
-    "meaning": "The interest rate paid by the government on its debt securities."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
-  "summary": "The Reserve Bank of India announced a 14-day Variable Rate Repo auction to manage liquidity conditions in the banking system.",
-  "why": "It directly influences short-term interest rates and money supply in the Indian financial system.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
-  "date": "2026-12-29",
-  "time": 1798551600,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Variable Rate Repo",
-    "meaning": "An auction method used by the central bank to inject liquidity into the banking system at an interest rate determined through bidding."
-   },
-   {
-    "term": "Liquidity",
-    "meaning": "The availability of liquid funds or cash in the banking system to support lending and financial operations."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
-  "summary": "The central bank has penalized a cooperative bank in Karnataka for regulatory non-compliance.",
-  "why": "It highlights strict regulatory enforcement on cooperative banks.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
-  "date": "2026-12-29",
-  "time": 1798551600,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "IDH to launch ‘Waste to wealth’ project to produce yarn from old clothes in 3 clusters",
-  "summary": "IDH is launching a waste-to-wealth project to recycle old clothes into yarn across multiple industrial clusters.",
-  "why": "Sustainable recycling initiatives can lower raw material costs and environmental impact for the textile sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/textiles-ministry-to-launch-waste-to-wealth-project-to-produce-yarn-from-old-clothes-in-league-with-idh/article71819251.ece",
-  "date": "2026-12-29",
-  "time": 1798551453,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Industrial clusters",
-    "meaning": "Geographic concentrations of interconnected businesses and institutions in a particular field."
    }
   ],
   "check_figures": false
