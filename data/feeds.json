@@ -1,5 +1,283 @@
 [
  {
+  "headline": "IKIO Technologies shares rally nearly 11% on heavy volumes: What's driving the LED lighting stock?",
+  "summary": "IKIO Technologies shares experienced a price surge alongside high trading volumes following positive quarterly results and business expansion.",
+  "why": "Strong financial performance and rising share volumes can signal growing investor confidence in the company.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/ikio-technologies-shares-rally-nearly-11-on-heavy-volumes-whats-driving-the-led-lighting-stock-11798718315606.html",
+  "date": "2026-12-31",
+  "time": 1798722000,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Results",
+   "company": "IKIO Technologies",
+   "detail": "Q2 FY27 revenue grew by 27% and PAT grew by 18%; shares rose 8.01% to ₹167.80 on December 31, 2026."
+  },
+  "terms": [
+   {
+    "term": "PAT",
+    "meaning": "Profit After Tax, representing a company's net income after all expenses and taxes are deducted."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex, Nifty snap 10-year winning run",
+  "summary": "The Sensex and Nifty indices recorded annual losses for the year, ending a long period of consecutive yearly gains.",
+  "why": "Ending a multi-year winning streak reflects a shift in broader macroeconomic and market conditions.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-snap-10-year-winning-run/article71876374.ece",
+  "date": "2026-12-31",
+  "time": 1798721881,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "The benchmark stock market index of the Bombay Stock Exchange comprising 30 large, well-established companies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",
+  "summary": "Gold investors face potential headwinds heading into the year due to expected monetary policy tightening by the US central bank.",
+  "why": "Global interest rate expectations directly influence precious metal valuations and investor portfolios.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-is-a-recovery-possible-amid-hawkish-us-fed-signals-or-should-investors-brace-for-more-losses-11798719138082.html",
+  "date": "2026-12-31",
+  "time": 1798721728,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Hawkish",
+    "meaning": "A stance in monetary policy favoring high interest rates to control inflation."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Anbumani seeks 90 days of rural employment until March 31",
+  "summary": "A political figure urged the expansion of rural employment days to address regional insufficiency.",
+  "why": "Rural employment programs affect public expenditure and agrarian labor markets.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-seeks-90-days-of-rural-employment-until-march-31/article71876392.ece",
+  "date": "2026-12-31",
+  "time": 1798721712,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Dairy sector crisis: Milma seek urgent govt intervention",
+  "summary": "Dairy sector representatives urged the government to intervene and provide financial subsidies for cattle feed.",
+  "why": "Government intervention in agricultural inputs affects operational costs for regional dairy farmers.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/dairy-sector-crisis-milma-seek-urgent-govt-intervention/article71876565.ece",
+  "date": "2026-12-31",
+  "time": 1798721617,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support",
+  "summary": "Precious metal forecasts suggest potential price gains driven by currency shifts and changing monetary policy expectations.",
+  "why": "Forecasts for commodities help investors allocate assets across global asset classes.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/commodities/gold-silver-price-outlook-2027-precious-metals-eye-4-500-as-weaker-dollar-and-fed-policy-offer-support-11798717974425.html",
+  "date": "2026-12-31",
+  "time": 1798721380,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL",
+  "summary": "Petronet LNG invoked a force majeure clause regarding fuel supplies intended for major public sector oil companies.",
+  "why": "Disruptions in energy supply contracts can impact operational costs for state-run petroleum refiners.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece",
+  "date": "2026-12-31",
+  "time": 1798721207,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Force majeure",
+    "meaning": "A contractual clause freeing parties from liability when an extraordinary event beyond their control prevents fulfillment."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock Market 2026 Returns: Sensex, Nifty fall over 3% each; check top 10 gainers and losers",
+  "summary": "Major Indian stock market indices finished the year with minor losses, ending a decade-long streak of annual gains.",
+  "why": "A break in a long-term positive market trend impacts equity mutual fund performance and overall sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-2026-returns-sensex-nifty-fall-over-3-each-check-top-10-gainers-and-losers-11798720051365.html",
+  "date": "2026-12-31",
+  "time": 1798721108,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Benchmark indices",
+    "meaning": "Standardized portfolios used as a point of reference to measure the performance of a stock market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Final redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for final redemption of SGB 2018-19 Series-IV due on January 01, 2027",
+  "summary": "The Reserve Bank of India announced the final redemption price for a specific Sovereign Gold Bond series due in January 2027.",
+  "why": "It determines the exact payout for investors holding this specific series of gold bonds.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64305",
+  "date": "2026-12-31",
+  "time": 1798721100,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sovereign Gold Bond",
+    "meaning": "Government-issued bonds denominated in grams of gold, acting as a substitute for holding physical gold."
+   },
+   {
+    "term": "Redemption",
+    "meaning": "The repayment of a security by the issuer at or before maturity."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Reserve Bank of India imposes monetary penalty on Beed District Central Co-operative Bank Ltd., Maharashtra",
+  "summary": "The Reserve Bank of India penalized a regional co-operative bank for regulatory non-compliance and KYC guideline violations.",
+  "why": "Regulatory penalties highlight strict enforcement of banking governance standards by the central bank.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64304",
+  "date": "2026-12-31",
+  "time": 1798720800,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "KYC",
+    "meaning": "Know Your Customer guidelines requiring financial institutions to verify the identity of their clients."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Aegis Logistics among 8 stocks hitting 52-week highs; stock rallies up to 29% in a month",
+  "summary": "Several prominent stocks reached new 52-week high prices on the stock exchange.",
+  "why": "New highs indicate strong upward momentum for specific equities despite broader market trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/aegis-logistics-among-8-stocks-hitting-52-week-highs-stock-rallies-up-to-29-in-a-month/slideshow/137200901.cms",
+  "date": "2026-12-31",
+  "time": 1798720768,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "52-week high",
+    "meaning": "The highest price at which a stock has traded during the past year."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "JioStar to sell seven TV channels to Rahul Johri-led consortium under CCI mandate, says report – Which are they?",
+  "summary": "A buyer group has agreed to acquire several television channels from a major media entity following regulatory divestment conditions.",
+  "why": "Corporate asset sales resulting from mergers reshape the competitive media landscape.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/jiostar-to-sell-seven-tv-channels-to-rahul-johri-led-consortium-under-cci-mandate-says-report-which-are-they-11798717517535.html",
+  "date": "2026-12-31",
+  "time": 1798720763,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "JioStar",
+   "detail": "Consortium led by Rahul Johri to acquire seven channels; approval expected by March 2027."
+  },
+  "terms": [
+   {
+    "term": "Divestment",
+    "meaning": "The disposal of subsidiary assets or business units by a corporation, often to comply with regulatory mandates."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Kotagiri farmers urged to enrol in crop insurance scheme",
+  "summary": "Farmers in a specific region were advised to sign up for government crop insurance programs.",
+  "why": "Crop insurance helps protect agricultural income against weather-related yield losses.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Coimbatore/kotagiri-farmers-urged-to-enrol-in-crop-insurance-scheme/article71876133.ece",
+  "date": "2026-12-31",
+  "time": 1798720745,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Pantomath sees primary market fundraising nearing ₹4 lakh crore in 2027",
   "summary": "Pantomath expects primary market fundraising to near four lakh crore rupees in 2027 after mainboard IPOs raised a record amount in 2026.",
   "why": "It indicates capital availability and corporate growth through public equity markets.",
@@ -13118,274 +13396,6 @@
     "meaning": "The basic physical systems and structures needed for a country or organization to function."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "India’s financial sector faces 3,697 weekly cyberattacks per organisation, says Check Point",
-  "summary": "A cybersecurity report revealed that organizations in the Indian financial sector experience thousands of weekly digital attacks. It noted that most malicious files come through the web and information disclosure vulnerabilities are common.",
-  "why": "High levels of cyberattacks on financial institutions pose operational risks and increase compliance and technology costs.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/indias-financial-sector-faces-3697-weekly-cyberattacks-per-organisation-says-check-point/article71869835.ece",
-  "date": "2026-12-29",
-  "time": 1798564672,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "vulnerability",
-    "meaning": "A weakness in a system that can be exploited by cyber threats to gain unauthorized access."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Telangana government to restore State museum with ₹27 crore",
-  "summary": "The government of Telangana has allocated 27 crore rupees to renovate the State museum.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-government-to-restore-state-museum-with-27-crore/article71869954.ece",
-  "date": "2026-12-29",
-  "time": 1798563733,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "U.S. attack on Cuba may have indirect impact on India, say analysts",
-  "summary": "Analysts suggest that military actions by the United States against Cuba could have secondary effects on India.",
-  "why": "Global geopolitical tensions can create indirect economic repercussions for emerging economies like India.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/us-attack-on-cuba-may-have-indirect-impact-on-india-say-analysts/article71869876.ece",
-  "date": "2026-12-29",
-  "time": 1798563539,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "LTCG tax collections jump nearly 10-fold to ₹1.81 trillion in FY26: Government data",
-  "summary": "Collections from the tax on long-term capital gains grew substantially to 1.81 trillion rupees during the 2026 financial year due to higher retail participation and tax revisions.",
-  "why": "It shows substantial government revenue growth from equity markets driven by increased retail investor activity.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/ltcg-tax-collections-jump-nearly-10-fold-to-rs-1-81-trillion-in-fy26-government-data-11798561642524.html",
-  "date": "2026-12-29",
-  "time": 1798563357,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "LTCG tax",
-    "meaning": "A tax levied on the profit made from selling an investment held for a longer period."
-   },
-   {
-    "term": "STCG",
-    "meaning": "Tax applied to profits earned from selling investments that were held for a short duration."
-   }
-  ],
-  "check_figures": true
- },
- {
-  "headline": "Tightening control, an innovation push in China’s year of contestation",
-  "summary": "China experienced a year of heightened structural competition and tighter regulatory control amidst ongoing rivalries.",
-  "why": "Shifts in the relationship between the world's largest economies heavily influence global trade patterns and market stability.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/tightening-control-an-innovation-push-in-chinas-year-of-contestation/article71869220.ece",
-  "date": "2026-12-29",
-  "time": 1798563264,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Structural rivalry",
-    "meaning": "Deep-rooted and long-term competition between major economic or political powers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Reliance's new strategy leader has 21 years of Army experience: Who is Colonel Ashutosh Sharma?",
-  "summary": "Colonel Ashutosh Sharma, having two decades of military experience, has been appointed to lead strategy at Reliance.",
-  "why": "It highlights corporate hiring trends bringing military leadership into major conglomerates for strategic execution.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/people/reliances-new-strategy-leader-has-21-years-of-army-experience-who-is-colonel-ashutosh-sharma-11798554896853.html",
-  "date": "2026-12-29",
-  "time": 1798562825,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
-  "summary": "A parliamentary committee noted that state governments are primarily responsible for tracking and acting against illegal mining, which saw tens of thousands of detected cases in fiscal 2025-26.",
-  "why": "Regulatory enforcement in the mining sector impacts state revenues and industrial raw material supplies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
-  "date": "2026-12-29",
-  "time": 1798562555,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Private defence is a right, revenge is not, Supreme Court on ‘encounter’ deaths",
-  "summary": "The Supreme Court stated that individuals have a right to private defense but not revenge, referencing past inquiry reports into extrajudicial police killings.",
-  "why": "Judicial pronouncements on rule of law and police accountability affect the country's governance framework.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/private-defence-is-a-right-revenge-is-not-supreme-court-on-encounter-deaths/article71869661.ece",
-  "date": "2026-12-29",
-  "time": 1798562525,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Sugar stock limits relaxed until March 31, 2027",
-  "summary": "The Department relaxed the sugar stockholding limit for bulk consumers to 30 days, provided the extra stock comes entirely from imported sugar.",
-  "why": "Relaxing limits with import conditions helps manage domestic availability and balance international trade in agricultural commodities.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/sugar-stock-limits-relaxed-until-march-31-2027/article71869633.ece",
-  "date": "2026-12-29",
-  "time": 1798562090,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "stockholding limit",
-    "meaning": "A regulatory cap on how much inventory of a specific good can be held at one time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bengaluru suburban rail: ICF invites tenders for coach design consultancy",
-  "summary": "ICF invited tenders for coach design consultancy for the Bengaluru suburban rail project.",
-  "why": "Infrastructure tenders signal project progress and create commercial contracts for engineering firms.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-suburban-rail-icf-invites-tenders-for-coach-design-consultancy/article71869577.ece",
-  "date": "2026-12-29",
-  "time": 1798561531,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "tenders",
-    "meaning": "Inviting formal bids from contractors to execute a project or supply services."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US Markets Today: Nvidia shares struggle to stage year-end rebound, down 24% in 2026; what's weighing on the chip stock?",
-  "summary": "Nvidia's stock is struggling with a 24% drop in 2026 due to higher Treasury yields, trade restrictions, and artificial intelligence spending concerns.",
-  "why": "Movements in major technology stocks and US yields affect global investor sentiment and tech sector valuations.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-shares-struggle-to-stage-year-end-rebound-down-24-in-2026-whats-weighing-on-the-chip-stock-11798556064935.html",
-  "date": "2026-12-29",
-  "time": 1798561167,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Treasury yields",
-    "meaning": "The return an investor gets on government debt securities."
-   },
-   {
-    "term": "chip stock",
-    "meaning": "Shares of companies that manufacture semiconductor microchips."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India extends sugar stockholding limits for bulk consumers till March 2027, eases norms for imports",
-  "summary": "The government extended sugar stockholding limits for bulk consumers until March 2027 while easing norms for imports.",
-  "why": "These supply regulations directly impact commodity prices, sugar industry revenues, and food inflation.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/commodities/india-extends-sugar-stockholding-limits-for-bulk-consumers-till-march-2027-eases-norms-for-imports/article71869304.ece",
-  "date": "2026-12-29",
-  "time": 1798560613,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "stockholding limits",
-    "meaning": "Government restrictions on the maximum quantity of a commodity a business can store."
-   },
-   {
-    "term": "bulk consumers",
-    "meaning": "Large-scale industrial buyers who use commodities as raw materials in production."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Telangana to establish separate commissions for SCs and STs",
-  "summary": "The Telangana government introduced two bills in the Assembly to establish dedicated commissions for Scheduled Castes and Scheduled Tribes.",
-  "why": "Changes in state administrative frameworks can affect policy implementation and public welfare distribution.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/telangana-to-establish-separate-commissions-for-scs-and-sts/article71869862.ece",
-  "date": "2026-12-29",
-  "time": 1798560077,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
