@@ -1,5 +1,44 @@
 [
  {
+  "headline": "Dollar posts best year in a decade",
+  "summary": "The United States dollar recorded its strongest annual performance in ten years.",
+  "why": "A stronger dollar impacts global trade balances, commodity prices, and currency values worldwide.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/dollar-posts-best-year-in-a-decade-11798746827923.html",
+  "date": "2027-01-01",
+  "time": 1798746827,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "FOREX",
+    "meaning": "The market where different national currencies are traded against one another."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
+  "summary": "P.C. Mody has stepped down from his position as the Secretary General of the Rajya Sabha.",
+  "why": "Changes in key administrative positions affect the functioning of India's parliamentary institution.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
+  "date": "2027-01-01",
+  "time": 1798745614,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Maldives President faces backlash over remarks against ‘neighbour’ seemingly aimed at India",
   "summary": "The Maldives president is facing criticism for comments that appear to target India by suggesting that a neighboring country tries to control the nation.",
   "why": "Diplomatic tensions between India and the Maldives can impact regional stability and bilateral trade.",
@@ -13247,50 +13286,6 @@
    {
     "term": "interim dividend",
     "meaning": "A dividend payment distributed to shareholders before the company's annual financial statements are completed."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sandisk shares have crashed 70% from their peak | Is it time to buy the dip?",
-  "summary": "Shares of a hardware maker experienced a sharp decline from annual highs due to falling component prices and shifting market demand. Investors are evaluating whether the correction presents a buying opportunity.",
-  "why": "Demonstrates cyclical volatility in technology hardware and semiconductor valuations.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/sandisk-shares-have-crashed-70-from-their-peak-is-it-time-to-buy-the-dip-11798603410314.html",
-  "date": "2026-12-30",
-  "time": 1798605425,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "oversupply",
-    "meaning": "A situation in which the quantity of a good supplied exceeds the quantity demanded in the market."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IRFC GST notice tax demand cut to ₹50,000 from ₹397 crore; stock rises 3%: Buy, sell or hold before Budget 2027?",
-  "summary": "A railway corporation saw its stock price rise after a substantial reduction in its pending tax demand. Market participants are cautious regarding rail sector valuations ahead of the national budget.",
-  "why": "Removing large contingent liabilities significantly improves a company's financial health and market valuation.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/irfc-gst-notice-tax-demand-cut-to-rs-50-000-from-rs-397-crore-stock-rises-3-buy-sell-or-hold-before-budget-2027-11798604684174.html",
-  "date": "2026-12-30",
-  "time": 1798605163,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "GST notice",
-    "meaning": "An official communication from tax authorities regarding discrepancies or unpaid Goods and Services Tax."
    }
   ],
   "check_figures": false
