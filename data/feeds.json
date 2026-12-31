@@ -1,5 +1,49 @@
 [
  {
+  "headline": "Mumbai property registrations hit 14-year high in 2026",
+  "summary": "Property registrations in Mumbai reached a fourteen-year high, driven by an annual increase in registrations and higher stamp duty collections.",
+  "why": "It indicates strong demand in the real estate sector and provides higher revenue for the government.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/mumbai-property-registrations-hit-14-year-high-in-2026/article71875988.ece",
+  "date": "2026-12-31",
+  "time": 1798707485,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "stamp duty",
+    "meaning": "A tax paid to the government when buying property or legal documents."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Russian governor says Ukrainian attacks killed five in border region",
+  "summary": "Attacks in a Russian border region resulted in casualties while both countries observed a temporary truce and prepared for a prisoner exchange.",
+  "why": "Ongoing geopolitical conflicts can impact global commodity prices and market stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/russian-governor-says-ukrainian-attacks-killed-five-in-border-region/article71876010.ece",
+  "date": "2026-12-31",
+  "time": 1798707044,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "truce",
+    "meaning": "An agreement between warring parties to stop fighting for a certain time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "US markets today: Palantir shares m-cap top $500 bn as stock doubles from June lows: Can it join $1 trn club in 2027?",
   "summary": "Palantir shares reached a record high after its market value exceeded 500 billion dollars. The growth is driven by rising demand for artificial intelligence and strong third-quarter revenue growth.",
   "why": "It shows how artificial intelligence demand continues to drive massive valuations in the global technology sector.",
@@ -47,6 +91,28 @@
    {
     "term": "equities",
     "meaning": "Shares that represent ownership interest in a corporation, also known as stocks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Andhra Pradesh in 2026: A year in review",
+  "summary": "Andhra Pradesh experienced a year featuring new infrastructure developments like a railway zone and airport, alongside a poor monsoon.",
+  "why": "Infrastructure development and agricultural conditions heavily influence regional economic growth.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-in-2026-a-year-in-review/article71872429.ece",
+  "date": "2026-12-31",
+  "time": 1798706701,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "monsoon",
+    "meaning": "A seasonal wind system that brings heavy rains, crucial for agriculture in India."
    }
   ],
   "check_figures": false
@@ -6101,6 +6167,28 @@
    {
     "term": "interbank foreign exchange",
     "meaning": "A market where banks buy and sell foreign currencies from each other."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Suzlon Energy among 9 stocks hitting 52-week low; slipped up to 17% in a month",
+  "summary": "Several major Indian stocks, including Suzlon Energy, reached their lowest prices in a year after dropping significantly over the past month.",
+  "why": "It shows weak investor sentiment and falling valuations for these specific companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-among-9-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/137168734.cms",
+  "date": "2026-12-30",
+  "time": 1798629496,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "52-week low",
+    "meaning": "The lowest price a stock has traded at over the past year."
    }
   ],
   "check_figures": false
@@ -13262,84 +13350,6 @@
   "time": 1798550400,
   "weight": 1,
   "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "A.P. Information Commission imposes ₹75,000 penalty on officials in four RTI cases",
-  "summary": "An information commission has penalized officials for failing to provide information within statutory timelines under right to information laws.",
-  "why": "Enforcement of statutory timelines ensures government accountability.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-information-commission-imposes-75000-penalty-on-officials-in-four-rti-cases/article71868604.ece",
-  "date": "2026-12-29",
-  "time": 1798550070,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Mukul Agrawal portfolio stock up 440% in 5 years, SBI Sec bullish on Daawat rice maker, LT Foods | Check target price",
-  "summary": "A brokerage firm has given a positive recommendation on a food company stock despite a slight drop in its share price.",
-  "why": "Analyst ratings can influence investor sentiment and share price movements.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/mukul-agrawal-portfolio-stock-up-440-in-5-years-sbi-sec-bullish-on-daawat-rice-maker-lt-foods-check-target-price-11798549753937.html",
-  "date": "2026-12-29",
-  "time": 1798549984,
-  "weight": 1,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "brokerage",
-    "meaning": "A financial firm that buys and sells securities on behalf of clients."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US Stock Market live updates: US stock futures slip as AI concerns and Cuba tensions weigh, Treasury yields jump",
-  "summary": "US stock futures slipped due to artificial intelligence concerns, geopolitical tensions involving Cuba, and jumping Treasury yields.",
-  "why": "Global market sentiment heavily influences opening trends in Indian equity indices.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms",
-  "date": "2026-12-29",
-  "time": 1798549754,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Stock futures",
-    "meaning": "Financial contracts obligating the buyer to purchase stock at a predetermined future price and date."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Broker’s Call: Apollo Tyres (Buy)",
-  "summary": "A brokerage firm issued a buy recommendation for Apollo Tyres based on its analysis.",
-  "why": "Brokerage calls can influence investor sentiment and short-term stock price movements.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/brokers-call-apollo-tyres-buy/article71868739.ece",
-  "date": "2026-12-29",
-  "time": 1798549262,
-  "weight": 2,
-  "sector": "Auto",
   "action": null,
   "terms": [],
   "check_figures": false
