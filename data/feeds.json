@@ -1,5 +1,49 @@
 [
  {
+  "headline": "Maldives President faces backlash over remarks against ‘neighbour’ seemingly aimed at India",
+  "summary": "The Maldives president is facing criticism for comments that appear to target India by suggesting that a neighboring country tries to control the nation.",
+  "why": "Diplomatic tensions between India and the Maldives can impact regional stability and bilateral trade.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/maldives-president-faces-backlash-over-remarks-against-neighbour-seemingly-aimed-at-india/article71877855.ece",
+  "date": "2027-01-01",
+  "time": 1798745189,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "political influence",
+    "meaning": "The power to affect the decisions and actions of a government."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Fed rate hike fears drag gold towards worst annual loss since 2013",
+  "summary": "Concerns regarding potential interest rate increases by the Federal Reserve are pushing gold prices down toward their biggest yearly drop in a decade.",
+  "why": "Changes in US monetary policy affect global commodity prices and investor sentiment toward safe-haven assets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html",
+  "date": "2027-01-01",
+  "time": 1798743722,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "rate hike",
+    "meaning": "An increase in interest rates by a central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Indie Film Studio A24 Buys Los Feliz 3 Theatre in Los Angeles",
   "summary": "Independent film studio A24 has acquired the historic Los Feliz 3 Theatre located in Los Angeles.",
   "why": "It shows expansion activities of a notable independent studio in the entertainment sector.",
@@ -13247,54 +13291,6 @@
    {
     "term": "GST notice",
     "meaning": "An official communication from tax authorities regarding discrepancies or unpaid Goods and Services Tax."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Twitter India to get unutilised ITC refunds for providing marketing support to Singapore entity, rules GSTAT",
-  "summary": "The tax tribunal ruled that a social media company's Indian unit is eligible for unutilised tax refunds on marketing support provided to a Singapore entity. The decision resolves disputes spanning multiple tax periods from 2018 to 2023.",
-  "why": "It affects corporate tax liabilities and interpretations of cross-border service taxation.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/twitter-india-to-get-unutilised-itc-refunds-for-providing-marketing-support-to-singapore-entity-rules-gstat/article71871278.ece",
-  "date": "2026-12-30",
-  "time": 1798605157,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "ITC",
-    "meaning": "Input Tax Credit allows businesses to reduce the tax they pay on purchases from the tax they owe on sales."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Why are Physicswallah shares rising today? Edutech stock jumps 4% after key acquisition | Check details, stock returns",
-  "summary": "An educational technology firm's shares advanced following an agreement to acquire a majority stake in a digital learning provider. The transaction aims to integrate artificial intelligence tools and expand market reach into schools.",
-  "why": "Corporate consolidations in the edtech sector alter competitive landscapes and growth trajectories.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/why-are-physicswallah-shares-rising-today-edutech-stock-jumps-4-after-key-acquisition-check-details-stock-returns-11798603732568.html",
-  "date": "2026-12-30",
-  "time": 1798604965,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "Physicswallah",
-   "detail": "Acquiring up to a 65.86% stake in SmartSchool Education."
-  },
-  "terms": [
-   {
-    "term": "acquisition",
-    "meaning": "The process by which one company takes over controlling ownership stake in another firm."
    }
   ],
   "check_figures": false
