@@ -1,5 +1,183 @@
 [
  {
+  "headline": "PE-VC investments reach a four-year high at $48.5 billion in 2026",
+  "summary": "Private equity and venture capital investments reached a four-year high of $48.5 billion, with fintech and artificial intelligence infrastructure leading the funding.",
+  "why": "High private funding activity indicates strong investor confidence in emerging domestic sectors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/pe-vc-investments-reach-a-four-year-high-at-485-billion-in-2026/article71876632.ece",
+  "date": "2026-12-31",
+  "time": 1798725786,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Private Equity",
+    "meaning": "Investment funds that buy shares in private companies or take public companies private."
+   },
+   {
+    "term": "Venture Capital",
+    "meaning": "Financing provided to startup companies and small businesses that are believed to have long-term growth potential."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Crypto hacks got 80% smaller in 2026 — but Binance heist pushed losses to a record $9 billion",
+  "summary": "Crypto hacks decreased by 80 percent in number, but a major Binance heist drove total theft losses to a record $9 billion.",
+  "why": "Escalating losses highlight severe security vulnerabilities and regulatory risks in digital assets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/cryptocurrency/crypto-hacks-got-80-per-cent-smaller-in-2026-but-binance-heist-pushed-losses-to-a-record-9-billion-11798723931833.html",
+  "date": "2026-12-31",
+  "time": 1798725705,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Heist",
+    "meaning": "A theft or robbery, often referring to a large-scale cyberattack in the digital asset space."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bengaluru Suburban Transport Project land acquisition gathers pace as Karnataka releases ₹2,505 crore",
+  "summary": "The Karnataka government released ₹2,505 crore to accelerate land acquisition for the Bengaluru Suburban Transport Project.",
+  "why": "Substantial capital outlays for urban transit accelerate regional infrastructure development and public spending.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-suburban-transport-project-land-acquisition-gathers-pace-as-karnataka-releases-2505-crore/article71876865.ece",
+  "date": "2026-12-31",
+  "time": 1798725643,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "IBM's relocate-or-resign ultimatum, Microsoft's VEO: How two employee severance packages compare amid Dec 31 deadline",
+  "summary": "IBM offered consulting employees three months of pay if they refuse to relocate overseas, while Microsoft provided a voluntary exit severance package.",
+  "why": "Major tech workforce adjustments reflect broader cost-optimization and restructuring trends in multinational firms.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/ibms-relocate-or-resign-ultimatum-microsofts-veo-how-two-employee-severance-packages-compare-amid-dec-31-deadline-11798720818869.html",
+  "date": "2026-12-31",
+  "time": 1798725563,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Severance",
+    "meaning": "Compensation paid by an employer to an employee when they are laid off or let go."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IRDAI extends deadline for panel report on distribution reforms",
+  "summary": "The insurance regulator IRDAI extended the deadline for submitting the panel report on distribution reforms.",
+  "why": "Regulatory reforms in distribution affect how insurance products are sold and commissions are structured.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/irdai-extends-deadline-for-panel-report-on-distribution-reforms/article71876838.ece",
+  "date": "2026-12-31",
+  "time": 1798725115,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Regulator",
+    "meaning": "An official body created by the government to supervise and enforce rules in a specific industry."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Greenfield Machilipatnam port on course for 2027 launch",
+  "summary": "The Machilipatnam port project remains on schedule for its 2027 launch despite a fuel shortage caused by war.",
+  "why": "Infrastructure progress affects regional trade capacity and execution timelines for heavy engineering firms.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/greenfield-machilipatnam-port-on-course-for-2027-launch/article71876408.ece",
+  "date": "2026-12-31",
+  "time": 1798724726,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Greenfield",
+    "meaning": "A project built on unused land from scratch without utilizing prior structures."
+   },
+   {
+    "term": "EPC",
+    "meaning": "Engineering, Procurement, and Construction, a common form of contracting in construction and infrastructure."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "MF investor base set to double to 12 crore in 3-4 years: Aditya Birla Sun Life AMC",
+  "summary": "Aditya Birla Sun Life AMC projected that the mutual fund investor base will double over the next three to four years.",
+  "why": "Growth in retail participation through mutual funds channels more domestic household savings into capital markets.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/mf-investor-base-set-to-double-to-12-crore-in-3-4-years-aditya-birla-sun-life-amc/article71876370.ece",
+  "date": "2026-12-31",
+  "time": 1798724647,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "AMC",
+    "meaning": "Asset Management Company that invests pooled funds from public investors into securities."
+   },
+   {
+    "term": "SIP",
+    "meaning": "Systematic Investment Plan allowing investors to invest a fixed amount periodically in mutual funds."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IndiGo sees 'significant opportunities ahead'; to add 10 A321 XLRs in 2027",
+  "summary": "IndiGo plans to add ten A321 XLR aircraft in 2027 to capture upcoming expansion opportunities.",
+  "why": "Fleet expansions by major carriers impact aviation sector capacity, capital expenditure, and market share.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/indigo-sees-significant-opportunities-ahead-to-add-10-a321-xlrs-in-2027/article71876816.ece",
+  "date": "2026-12-31",
+  "time": 1798724415,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "New Year to see fresh tariff cuts under four FTAs, tighter e-commerce rules",
   "summary": "New trade agreements will bring tariff cuts and reduce prices for imported goods while introducing tighter rules for e-commerce.",
   "why": "Lower tariffs reduce import costs and affect domestic pricing for several consumer goods.",
@@ -13213,206 +13391,6 @@
    {
     "term": "joint operation",
     "meaning": "A military campaign involving different branches of armed forces working together."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Will businesses risk losing ITC over RCM lapses from Jan 2027? Experts explain potential e-invoicing compliance gaps",
-  "summary": "New reporting categories for reverse charge mechanisms have been introduced on the GST network, raising compliance questions for businesses regarding tax credits.",
-  "why": "Changes in tax compliance rules directly affect corporate tax liabilities and working capital management.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/will-businesses-risk-losing-itc-over-rcm-lapses-from-jan-2027-experts-explain-potential-e-invoicing-compliance-gaps-11798568661764.html",
-  "date": "2026-12-30",
-  "time": 1798571615,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "ITC",
-    "meaning": "Input Tax Credit allows businesses to claim credit for the GST paid on their business purchases."
-   },
-   {
-    "term": "RCM",
-    "meaning": "Reverse Charge Mechanism where the recipient of goods or services pays the tax directly instead of the supplier."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "J&J moves ahead with $5.5 billion talc settlement",
-  "summary": "Johnson and Johnson is proceeding with a major legal settlement regarding its talc products.",
-  "why": "Resolving massive liabilities removes a long-term financial risk for a major multinational company.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/jj-moves-ahead-with-55-billion-talc-settlement/article71870126.ece",
-  "date": "2026-12-30",
-  "time": 1798571104,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "Johnson and Johnson",
-   "detail": "Amount: $5.5 billion"
-  },
-  "terms": [
-   {
-    "term": "settlement",
-    "meaning": "An official agreement that resolves a legal dispute without a full court trial."
-   },
-   {
-    "term": "bankruptcy",
-    "meaning": "A legal status of a company that cannot repay its debts to creditors."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Google says hacker stole code of two Gemini AI models in data breach",
-  "summary": "A cyber attacker managed to steal source code relating to two artificial intelligence models from Google.",
-  "why": "Security breaches at major tech firms can impact investor confidence and raise regulatory concerns about data protection.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html",
-  "date": "2026-12-30",
-  "time": 1798570445,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Source code",
-    "meaning": "The fundamental computer instructions written by programmers that make software work."
-   },
-   {
-    "term": "Data breach",
-    "meaning": "An incident where private or secure information is accessed without permission by an outsider."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Govt appoints Sunil Kumar Singh as CBDT chief",
-  "summary": "The government appointed a new head for the central direct taxes administration board.",
-  "why": "Leadership changes at the apex tax body affect national tax policy implementation and administration.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/govt-appoints-sunil-kumar-singh-as-cbdt-chief/article71870123.ece",
-  "date": "2026-12-30",
-  "time": 1798570362,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "CBDT",
-    "meaning": "The official body in India that deals with collecting and managing direct taxes like income tax."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Amit Shah chairs security review meeting on Manipur",
-  "summary": "The Union Home Minister led a meeting to evaluate the security situation and deployment of forces in Manipur following recent ethnic violence.",
-  "why": "Regional stability and internal security are crucial for local economic activity and investor sentiment in the country.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/amit-shah-chairs-security-review-meeting-on-manipur/article71870069.ece",
-  "date": "2026-12-30",
-  "time": 1798569939,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Security review",
-    "meaning": "An official meeting to evaluate existing safety measures and law enforcement strategies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "ECI directs agencies to keep strict vigilance against flow of money, drugs, other inducements during Punjab polls",
-  "summary": "Election officials instructed enforcement agencies to monitor the illegal movement of cash and goods during upcoming regional elections.",
-  "why": "Strict financial monitoring during elections aims to curb illegal cash flows and influence peddling.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/punjab/eci-directs-agencies-to-keep-strict-vigilance-against-flow-of-money-drugs-other-inducements-during-punjab-polls/article71870121.ece",
-  "date": "2026-12-30",
-  "time": 1798569561,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Vigilance",
-    "meaning": "Careful watchfulness to spot problems or illegal activities."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US 10-year yield highest in nearly a month, 7-year-note auction sees lukewarm demand",
-  "summary": "The yield on the United States 10-year Treasury note reached its highest point in almost a month following a weak demand for 7-year notes at an auction.",
-  "why": "Changes in US bond yields influence global borrowing costs and capital flows into emerging markets like India.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/us-10-year-yield-highest-in-nearly-a-month-7-year-note-auction-sees-lukewarm-demand-11798569218318.html",
-  "date": "2026-12-30",
-  "time": 1798569217,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Treasury note",
-    "meaning": "A debt obligation issued by the government with a maturity between one and ten years."
-   },
-   {
-    "term": "Yield",
-    "meaning": "The earnings generated on an investment over a certain period of time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SEBI Order for Compliance - Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-  "summary": "SEBI issued a completion order for a recovery certificate against a private company regarding illiquid stock options. This marks the closing of a specific regulatory recovery case.",
-  "why": "It shows regulatory enforcement actions taken against entities misusing derivatives markets.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106549.html",
-  "date": "2026-12-30",
-  "time": 1798569000,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Recovery Certificate",
-    "meaning": "An official order issued to recover dues or penalties levied by a regulator from a defaulter."
-   },
-   {
-    "term": "Illiquid Stock Options",
-    "meaning": "Derivatives contracts that have very low trading volume and few buyers or sellers."
    }
   ],
   "check_figures": false
