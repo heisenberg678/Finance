@@ -1,5 +1,93 @@
 [
  {
+  "headline": "Sensex today | Stock Market Live Updates: Stock to buy today: Gabriel India (₹1,530) – BUY",
+  "summary": "A financial publication recommends purchasing shares of Gabriel India as the short-term market trend appears positive.",
+  "why": "It provides specific stock recommendations for retail investors looking at short-term gains.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-31-december-2026/article71872574.ece",
+  "date": "2026-12-31",
+  "time": 1798679199,
+  "weight": 1,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "bullish",
+    "meaning": "A market condition where prices are expected to rise."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Here are the market surprises investment advisors are bracing for in 2027",
+  "summary": "Investment advisors are preparing for potential unexpected market events in the year 2027 that differ from current Wall Street predictions.",
+  "why": "It highlights potential risks and shifts in global financial expectations that could impact investment strategies.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/here-are-the-market-surprises-investment-advisors-are-bracing-for-in-2027-11798678411482.html",
+  "date": "2026-12-31",
+  "time": 1798678813,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "consensus",
+    "meaning": "A general agreement among financial analysts about the future direction of the economy or markets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+  "summary": "The benchmark yield on US Treasury bonds is concluding the year above five percent, marking its highest level in twenty-five years due to ongoing inflation concerns and elevated interest rates.",
+  "why": "Higher US bond yields often trigger capital outflows from emerging economies like India as foreign investors seek safer returns.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak-11798678155130.html",
+  "date": "2026-12-31",
+  "time": 1798678154,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "benchmark yield",
+    "meaning": "The standard interest rate paid by government bonds used to measure returns across the financial system."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Global Market Today: Asian stocks dip in thin trading, dollar steadies",
+  "summary": "Asian stock markets decreased during quiet holiday trading following Federal Reserve meeting minutes that kept the possibility of future interest rate hikes open. Meanwhile, the US dollar remained stable and US equities declined due to worries regarding artificial intelligence chip restrictions and potential reactions from China.",
+  "why": "Shifts in US monetary policy and global market trends directly influence foreign capital flows into Indian markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-dip-in-thin-trading-dollar-steadies/articleshow/137185244.cms",
+  "date": "2026-12-31",
+  "time": 1798677609,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "rate hikes",
+    "meaning": "An increase in the benchmark interest set by a central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Home Centre targets double-digit growth, bets on store expansion and local sourcing",
   "summary": "Home Centre plans to open new stores and increase local sourcing to achieve fast growth.",
   "why": "It shows retail expansion and supply chain shifts in the domestic market.",
@@ -13267,98 +13355,6 @@
    {
     "term": "earnings",
     "meaning": "The amount of profit a company makes over a specific period."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Ola Electric Mobility shares jump over 8% on F&O inclusion: What changes for investors? Technical levels to watch",
-  "summary": "Ola Electric Mobility shares rose after the National Stock Exchange announced the stock will enter the futures and options segment. The inclusion provides traders with new hedging instruments despite a weak broader technical trend.",
-  "why": "Derivatives inclusion typically alters trading volumes and liquidity for a stock.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/ola-electric-mobility-shares-jump-over-8-on-f-o-inclusion-what-changes-for-investors-technical-levels-to-watch-11798517303921.html",
-  "date": "2026-12-29",
-  "time": 1798520379,
-  "weight": 2,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "Hedging",
-    "meaning": "An investment position taken to offset potential losses in another asset."
-   },
-   {
-    "term": "Futures and options",
-    "meaning": "Derivative contracts that allow investors to buy or sell an asset at a predetermined future date and price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cupid shares: 304% returns in 1 yr, stock price jumps 5% ahead of F&O entry; what's next for this multibagger stock",
-  "summary": "Cupid Limited shares rebounded ahead of their upcoming entry into the futures and options segment. The stock is among several companies joining the segment from the January 2027 series.",
-  "why": "Inclusion in the F&O segment can change trading dynamics and market participation for small-cap equities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-304-returns-in-1-year-stock-price-jumps-5-ahead-of-f-o-entry-whats-next-for-this-multibagger-stoc-11798519567253.html",
-  "date": "2026-12-29",
-  "time": 1798519913,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Multibagger",
-    "meaning": "A stock that gives several times its initial investment as a return."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Olectra Greentech among 4 stocks showing RSI Trending Up. Do you own any?",
-  "summary": "Four Nifty500 stocks gained over 4.5% as their Relative Strength Index crossed above 50. Olectra Greentech was among these selected securities.",
-  "why": "It highlights shifting momentum in specific listed equities for market participants.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/olectra-greentech-among-4-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/137127965.cms",
-  "date": "2026-12-29",
-  "time": 1798519680,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Relative Strength Index",
-    "meaning": "A momentum indicator used in technical analysis that measures the speed and change of price movements."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India's sugar mills find a sweeter deal overseas as crop outlook sours",
-  "summary": "Indian buyers booked significant amounts of raw sugar under a duty-free quota as domestic crop output is projected to decline. New Delhi extended the quota through July amid weather disruptions and lower prices.",
-  "why": "It impacts agricultural commodity supplies and domestic pricing trends.",
-  "category": "India",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-sugar-mills-find-a-sweeter-deal-overseas-as-crop-outlook-sours-import-global-prices/articleshow/137127549.cms",
-  "date": "2026-12-29",
-  "time": 1798519524,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Quota",
-    "meaning": "A government-imposed limit on the quantity of a specific good that can be imported."
    }
   ],
   "check_figures": false

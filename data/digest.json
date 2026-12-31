@@ -1,22 +1,22 @@
 {
  "date": "2026-12-31",
- "time": 1798668699,
+ "time": 1798679522,
  "themes": [
   {
-   "title": "Global Markets and Commodities React to US Economic Signals",
-   "text": "Gold prices dipped and wavered as the Federal Reserve signaled potential interest rate hikes and traders awaited meeting notes. International shares stayed down, oil dropped due to higher US inventories, and corn and soybean futures decreased as the dollar strengthened."
+   "title": "Global Markets and Federal Reserve Rate Policies",
+   "text": "Asian and international stock markets decreased following Federal Reserve meeting minutes that kept the possibility of future interest rate hikes open. Meanwhile, US Treasury bond yields concluded the year at a 25-year peak due to ongoing inflation concerns and elevated interest rates, while gold and commodity prices fluctuated in response."
   },
   {
-   "title": "Government Financial Aid and State Support in India",
-   "text": "The central government approved drought assistance for Karnataka while deducting a disaster response fund amount. Meanwhile, the Uttarakhand government distributed funds to over five lakh women under a self-reliance scheme, and Tamil Nadu announced cash and gift hampers for Pongal."
+   "title": "Indian Economic Outlook and Investment Trends",
+   "text": "India remains a fast-growing economy with fund managers favoring large-cap stocks over small-caps because small-cap prices already reflect their expected earnings growth. Additionally, the government is planning a large financial push for rooftop solar power including subsidies and storage requirements."
   },
   {
-   "title": "Metals and Corporate Actions",
-   "text": "Aluminum prices dropped to an 18-month low as the market shifted from shortage to surplus. Additionally, Anglo American established a financial fund to support people affected by toxic spills in Chile."
+   "title": "Regional Governance and Financial Schemes in India",
+   "text": "Several state governments announced financial distributions, including the Uttarakhand government distributing funds under a self-reliance program and the Tamil Nadu government announcing cash handouts and gift hampers for Pongal. Meanwhile, the central government sanctioned drought relief financial aid to Karnataka while subtracting a specific disaster response fund amount."
   },
   {
-   "title": "Technology Sector and Cybersecurity Updates",
-   "text": "Anthropic removed a hidden tracking feature from its desktop application following negative user reactions. Sources also reported that the company experienced failed cyberattack attempts around the same time as a Google AI security breach."
+   "title": "International Relations and Geopolitical Developments",
+   "text": "The US President formally informed Congress about military airstrikes carried out against a naval shipyard in Cuba, prompting the Cuban government to try to silence opposition figures. Furthermore, the Kremlin announced that the United States is working on a new round of Russia-Ukraine peace talks for January."
   }
  ]
 }
