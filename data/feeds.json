@@ -1,5 +1,27 @@
 [
  {
+  "headline": "Bitcoin Briefly Tops $50,000 on Quantum Security Plan Optimism",
+  "summary": "The price of the cryptocurrency Bitcoin temporarily reached fifty thousand dollars at the end of the year following positive developments regarding its security.",
+  "why": "It shows how technological security updates can directly influence digital asset prices and market sentiment.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/bitcoin-briefly-tops-50-000-on-quantum-security-plan-optimism-11798751906080.html",
+  "date": "2027-01-01",
+  "time": 1798751905,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cryptocurrency",
+    "meaning": "A digital currency that uses cryptography for security and operates independently of a central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Indias SpiceJet delays overdue June-quarter results amid funding crisis",
   "summary": "SpiceJet has postponed its financial results for the June quarter due to an ongoing shortage of funds.",
   "why": "Delays in financial reporting create uncertainty for investors regarding the airline's financial health.",
@@ -13260,32 +13282,6 @@
    {
     "term": "Incentivised",
     "meaning": "Encouraged or motivated through financial benefits or rewards."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gold faces biggest annual decline since 2013, down over 17% this year",
-  "summary": "Gold prices recorded their largest annual drop in over a decade due to shifting monetary policies and international risk factors.",
-  "why": "Changes in precious metal prices affect portfolio strategies and safe-haven asset allocations.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/gold/gold-faces-biggest-annual-decline-since-2013-down-over-17-this-year/article71871274.ece",
-  "date": "2026-12-30",
-  "time": 1798606082,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Bullion",
-    "meaning": "Gold or silver in bulk before coining, or valued by weight."
-   },
-   {
-    "term": "Monetary policy",
-    "meaning": "The macroeconomic policy laid down by a central bank concerning interest rates and money supply."
    }
   ],
   "check_figures": false
