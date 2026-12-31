@@ -1,5 +1,161 @@
 [
  {
+  "headline": "21.9 crore passengers took SCR trains in 2026",
+  "summary": "South Central Railway carried a large number of passengers and approved several new rail infrastructure projects.",
+  "why": "Rail expansions improve transport efficiency and economic connectivity.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/year-ender-scr-carries-219-cr-passengers-earns-a-record-5065-cr-revenue/article71876208.ece",
+  "date": "2026-12-31",
+  "time": 1798715159,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Result: Conversion/Switch Auction of State Government Securities",
+  "summary": "The central bank conducted a conversion and switch auction for securities issued by state governments.",
+  "why": "It helps manage public debt and government bond market liquidity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64296",
+  "date": "2026-12-31",
+  "time": 1798714800,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Switch Auction",
+    "meaning": "An arrangement where investors can exchange existing government securities for new ones."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee falls for ninth year as oil, outflows test RBI defences",
+  "summary": "The Indian currency depreciated against the dollar for the ninth consecutive year despite central bank interventions and massive funding measures.",
+  "why": "A weakening currency increases import costs and affects macroeconomic stability.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences/articleshow/137197269.cms",
+  "date": "2026-12-31",
+  "time": 1798714575,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Capital Outflows",
+    "meaning": "Money flowing out of a country as investors withdraw their investments."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Big decisions ahead in 2027 for Hyderabad Metro Rail expansion",
+  "summary": "Plans for the second phase of the Hyderabad Metro Rail network involve multiple corridors and stations divided into packages.",
+  "why": "Urban transit projects boost local real estate and regional economic activity.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/big-decisions-ahead-in-2027-for-hyderabad-metro-rail-expansion/article71875588.ece",
+  "date": "2026-12-31",
+  "time": 1798714134,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Paytm shares: BofA trims target despite strong Q3 outlook; should you buy One97 Communications stock",
+  "summary": "Bank of America lowered its share price target for One97 Communications despite anticipating positive third-quarter financial results.",
+  "why": "Analyst revisions influence investor sentiment and short-term stock price movements.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/paytm-shares-bofa-trims-target-despite-strong-q3-outlook-should-you-buy-one97-communications-stock-11798713152534.html",
+  "date": "2026-12-31",
+  "time": 1798713944,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Target Price",
+    "meaning": "An analyst's prediction of the future price of a stock."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee ends 2026 down 4% against dollar after volatile year, recovers from record low",
+  "summary": "The Indian rupee recorded a yearly loss against the US dollar following significant volatility and central bank market interventions.",
+  "why": "Currency depreciation impacts the cost of imported goods and overall inflation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/forex/rupee-ends-2026-down-4-against-dollar-after-volatile-year-recovers-from-record-low/article71876300.ece",
+  "date": "2026-12-31",
+  "time": 1798713806,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Volatility",
+    "meaning": "The frequency and magnitude of price changes in a market or asset."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Wanbury bets on new products; shares jump 10%",
+  "summary": "Wanbury shares rose following company plans focused on new product offerings.",
+  "why": "Product launches can drive positive stock momentum for small pharmaceutical firms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/wanbury-bets-on-new-products-shares-jump-10/article71876242.ece",
+  "date": "2026-12-31",
+  "time": 1798713766,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock Market in 2026: Crashes, IPOs and Shockers",
+  "summary": "The year in the stock market featured notable market crashes, initial public offerings, and major surprises.",
+  "why": "Reviewing past market trends helps investors understand historical risks and returns.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/stock-market-in-2026-crashes-ipos-and-shockers/videoshow/137196946.cms",
+  "date": "2026-12-31",
+  "time": 1798713660,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Universal Cables shares jump 11% on volume surge - Smallcap stock delivers 500% return in 5 years - Check details",
   "summary": "Universal Cables shares saw a sharp price and volume increase on the stock exchange.",
   "why": "It shows high market interest and price movement in a small-cap stock.",
@@ -2640,6 +2796,28 @@
    {
     "term": "procurement",
     "meaning": "The process by which the government buys crops directly from farmers at predetermined prices."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rabi onion acreage dips 3% amid drought, moisture stress in key producing States",
+  "summary": "Planting area for Rabi onions decreased due to drought conditions and moisture issues in major producer states.",
+  "why": "Lower crop acreage can lead to reduced supplies and higher food inflation.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/rabi-onion-acreage-dips-3-amid-drought-moisture-stress-in-key-producing-states/article71869080.ece",
+  "date": "2026-12-31",
+  "time": 1798689545,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Acreage",
+    "meaning": "The total area of land planted with a specific crop."
    }
   ],
   "check_figures": false
@@ -13170,215 +13348,6 @@
     "meaning": "Fraudulent activities carried out using computers or the internet."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "Thirty-four lakh beneficiaries under PM Surya Ghar receive zero electricity bills",
-  "summary": "Thirty-four lakh beneficiaries under the PM Surya Ghar scheme received zero electricity bills.",
-  "why": "Government adoption of renewable energy impacts household finances and power sector demand.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/policy/thirty-four-lakh-beneficiaries-under-pm-surya-ghar-receive-zero-electricity-bills/article71869320.ece",
-  "date": "2026-12-29",
-  "time": 1798554186,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "RTS plant",
-    "meaning": "A rooftop solar power plant installed on buildings to generate electricity."
-   },
-   {
-    "term": "Solar irradiance",
-    "meaning": "The power per unit area received from the sun in the form of electromagnetic radiation."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Invested in BSE shares at the start of 2026? Here's how much your investment would be worth now as stock surges 60%",
-  "summary": "BSE shares surged 60% year to date, driven by strong derivatives market share, trading volumes, earnings, and Nifty 50 inclusion.",
-  "why": "A surging stock exchange reflects growing investor participation and robust market volumes.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/invested-in-bse-shares-at-the-start-of-2026-heres-how-much-your-investment-would-be-worth-now-as-stock-surges-60-11798552137618.html",
-  "date": "2026-12-29",
-  "time": 1798554145,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Derivatives",
-    "meaning": "Financial contracts whose value depends on an underlying asset."
-   },
-   {
-    "term": "Nifty 50",
-    "meaning": "The flagship index of the National Stock Exchange of India representing fifty major companies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Higher welfare spending may raise states’ revenue expenditure in H2 FY27: Icra",
-  "summary": "Icra reported that higher welfare spending could raise states' revenue expenditure in H2 FY27 and potentially limit capital expenditure.",
-  "why": "State fiscal health and borrowing limits affect overall economic infrastructure spending.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/higher-welfare-spending-raise-state-revenue-ependiture-h2fy27-icra-capex-borrowing-limit-breach-11798548145870.html",
-  "date": "2026-12-29",
-  "time": 1798554066,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Revenue expenditure",
-    "meaning": "Spending that does not result in the creation of assets and is incurred for normal day-to-day operations."
-   },
-   {
-    "term": "Capital expenditure",
-    "meaning": "Funds used by a government or organization to acquire or upgrade physical assets."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Speed up ₹5,000 drought relief to eligible farmers, Yathindra tells officials in Mysuru",
-  "summary": "Officials in Mysuru were directed to speed up drought relief payments after ₹84.64 crore was disbursed to farmers.",
-  "why": "Agricultural relief spending directly impacts rural cash flows and agrarian stability.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/speed-up-5000-drought-relief-to-eligible-farmers-yathindra-tells-officials-in-mysuru/article71868610.ece",
-  "date": "2026-12-29",
-  "time": 1798553993,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Drought relief",
-    "meaning": "Financial assistance provided by the government to support affected agricultural communities."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "MP seeks special incentives for AI computing infra, semiconductor and data centre development",
-  "summary": "An MP submitted a memorandum to the Union Finance Minister seeking special incentives for AI computing infrastructure, semiconductors, and data centers.",
-  "why": "Policy incentives for high-tech manufacturing can shape capital investments in the technology sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/mp-seeks-special-incentives-for-ai-computing-infra-semiconductor-and-data-centre-development/article71869275.ece",
-  "date": "2026-12-29",
-  "time": 1798553882,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Semiconductor",
-    "meaning": "A material used to manufacture computer chips essential for modern electronic devices."
-   },
-   {
-    "term": "Data centre",
-    "meaning": "A physical facility used to house computer systems and associated components."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Poringalkuthu phase II expansion: SEIAA sets conditions to curb impact on Chalakudy river",
-  "summary": "SEIAA granted environmental clearance for the Poringalkuthu phase II expansion project with specific conditions.",
-  "why": "Environmental clearances are critical milestones for executing large infrastructure and energy projects.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/poringalkuthu-phase-ii-expansion-seiaa-sets-conditions-to-curb-impact-on-chalakudy-river/article71869046.ece",
-  "date": "2026-12-29",
-  "time": 1798553547,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Environmental clearance",
-    "meaning": "Official approval required for industrial or infrastructure projects to ensure ecological compliance."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Don’t drill new borewells for fresh cultivation, Karnataka CM tells farmers",
-  "summary": "The Karnataka Chief Minister appealed to farmers not to drill new borewells or start fresh cultivation due to drought conditions.",
-  "why": "Water scarcity advisory measures affect agricultural output and rural credit repayment capacities.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/dont-drill-new-borewells-for-fresh-cultivation-karnataka-cm-tells-farmers/article71869169.ece",
-  "date": "2026-12-29",
-  "time": 1798553488,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Borewell",
-    "meaning": "A deep hole drilled into the ground to tap into underground water reservoirs."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Govt’s move on extending duty free imports to set price trend for cotton in the new year",
-  "summary": "The textile industry is urging the government to extend duty-free cotton imports due to a shortfall in domestic crop production.",
-  "why": "Import duty policies dictate raw material costs and profit margins for domestic textile manufacturers.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/govts-move-on-extending-duty-free-imports-to-set-price-trend-for-cotton-in-the-new-year/article71869145.ece",
-  "date": "2026-12-29",
-  "time": 1798553297,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Duty-free imports",
-    "meaning": "Bringing goods into a country from abroad without paying any import taxes or custom duties."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "BJP delegation presents ambitious development package for Thrissur to PM Modi",
-  "summary": "A political delegation presented infrastructure and development demands for Thrissur to the Prime Minister, seeking special central assistance.",
-  "why": "Regional infrastructure spending proposals can impact local economic development and state allocations.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/bjp-delegation-presents-ambitious-development-package-for-thrissur-to-pm-modi/article71869147.ece",
-  "date": "2026-12-29",
-  "time": 1798553213,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
