@@ -1,5 +1,71 @@
 [
  {
+  "headline": "Who is Anand? Meet Mahanadi Coalfields’ new Director (Technical), former Coal India executive",
+  "summary": "Mahanadi Coalfields has appointed a former Coal India executive with over three decades of mining experience as its new technical director.",
+  "why": "Top-level appointments can influence the operational efficiency of major state-owned energy companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/who-is-anand-meet-mahanadi-coalfields-new-director-technical-former-coal-india-executive-11798740654193.html",
+  "date": "2026-12-31",
+  "time": 1798741484,
+  "weight": 1,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Director (Technical)",
+    "meaning": "A board member responsible for managing the technical and operational aspects of a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ministry of Information and Broadcasting revokes broadcasting licence of Reporter TV",
+  "summary": "The broadcasting licence of Reporter TV was cancelled by the Information and Broadcasting ministry following a complaint regarding unauthorised licence transfers.",
+  "why": "Regulatory actions against media companies highlight compliance risks in the broadcasting sector.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/ministry-of-information-and-broadcasting-revokes-broadcasting-licence-of-reporter-tv/article71877651.ece",
+  "date": "2026-12-31",
+  "time": 1798741392,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "broadcasting licence",
+    "meaning": "Official permission granted by the government to transmit radio or television programs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "32 NH projects delayed in Tamil Nadu due to various reasons: Gadkari",
+  "summary": "Thirty-two national highway projects in Tamil Nadu have faced delays due to land acquisition challenges, utility shifting, and pending clearances.",
+  "why": "Delays in major infrastructure projects can increase costs and slow down economic development in the region.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/chennai/32-nh-projects-delayed-in-tamil-nadu-due-to-various-reasons-gadkari/article71877654.ece",
+  "date": "2026-12-31",
+  "time": 1798739782,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "land acquisition",
+    "meaning": "The process by which the government acquires private land for public infrastructure projects."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Trump signs 15-year Chinese car ban: How will it affect billions in auto trade between US and China?",
   "summary": "The US president has approved a ban on automobiles manufactured in China for the next 15 years. This policy is expected to impact cross-border commerce and limit Chinese electric vehicle manufacturers.",
   "why": "It heavily impacts international trade relations and alters the competitive landscape for global automakers.",
@@ -13230,67 +13296,6 @@
    {
     "term": "joint venture",
     "meaning": "A business arrangement in which two or more parties agree to pool their resources for a specific task."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "China holds naval, air patrols around disputed Scarborough Shoal",
-  "summary": "Military forces conducted patrols around a disputed shoal to reinforce control and counter perceived provocations. The actions were announced through official communication channels.",
-  "why": "Geopolitical tensions in trade routes can disrupt global supply chains and financial markets.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/china-holds-naval-air-patrols-around-disputed-scarborough-shoal/article71871271.ece",
-  "date": "2026-12-30",
-  "time": 1798604406,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Sensex up 533 points as Trent leads gains",
-  "summary": "Domestic benchmark indices opened higher in morning trade, driven by gains in specific large-cap stocks. The market recovery followed previous closing levels.",
-  "why": "Reflects investor sentiment and daily capital flows within the domestic stock exchange.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sensex-up-533-points-as-trent-leads-gains/article71871262.ece",
-  "date": "2026-12-30",
-  "time": 1798604387,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "benchmark indices",
-    "meaning": "Standard portfolios of securities used to measure the overall performance of a stock market."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Winter Session Day 7 updates: Parliament to reconvene for final day of shortest session",
-  "summary": "The government informed Parliament that wheat, mustard, and lentil crops may be hit by strong El Nino conditions.",
-  "why": "Crop damage from adverse weather can lead to higher food inflation and affect rural incomes.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece",
-  "date": "2026-12-30",
-  "time": 1798603204,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "El Nino",
-    "meaning": "A climate pattern involving warming surface waters in the eastern Pacific ocean that can disrupt global weather."
    }
   ],
   "check_figures": false
