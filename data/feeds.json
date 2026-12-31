@@ -1,5 +1,274 @@
 [
  {
+  "headline": "Zydus inks deal with Formycon to launch cancer drug Keytruda biosimilar in 21 European markets",
+  "summary": "Zydus partnered with Formycon to launch a biosimilar version of a cancer drug in 21 European markets. Previously, both companies had also entered into a licensing agreement for the US and Canada.",
+  "why": "Expands the company's global product footprint in the pharmaceutical market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/zydus-inks-deal-to-launch-keytruda-biosimilar-in-21-european-markets-11798713048954.html",
+  "date": "2026-12-31",
+  "time": 1798717019,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Zydus",
+   "detail": ""
+  },
+  "terms": [
+   {
+    "term": "Biosimilar",
+    "meaning": "A biological medicine that is highly similar to another already approved biologic medicine."
+   },
+   {
+    "term": "Licensing Agreement",
+    "meaning": "A legal contract allowing one party to use another party's property, such as a drug formula or brand."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Broker’s call: Genus Power (Buy)",
+  "summary": "Emkay Global Research issued a buy recommendation for Genus Power. Brokerage reports suggest an optimistic outlook for the stock.",
+  "why": "Helps investors gauge market sentiment and potential price movements for the company.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/brokers-call-genus-power-buy/article71876224.ece",
+  "date": "2026-12-31",
+  "time": 1798716935,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Broker's Call",
+    "meaning": "An investment recommendation given by a brokerage firm to buy, hold, or sell a specific stock."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Broker’s call: Dixon Tech (Buy)",
+  "summary": "Motilal Oswal issued a buy call on Dixon Tech. Brokerage houses regularly issue such updates to guide investors on stock potentials.",
+  "why": "Provides retail investors with professional analyst perspectives on stock positioning.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/brokers-call-dixon-tech-buy/article71876206.ece",
+  "date": "2026-12-31",
+  "time": 1798716863,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka will move Supreme Court again over drought relief: Deputy CM G. Parameshwara",
+  "summary": "Karnataka's Deputy Chief Minister stated that the state will approach the Supreme Court again regarding drought relief. The state claims it received only 2,762 crore rupees against a demand of 22,400 crore rupees from the Centre.",
+  "why": "Highlights fiscal disputes between state and central governments regarding disaster management funds.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-will-move-supreme-court-again-over-drought-relief-deputy-cm-g-parameshwara/article71876218.ece",
+  "date": "2026-12-31",
+  "time": 1798716764,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Drought Relief",
+    "meaning": "Financial and material assistance provided by the government to regions affected by severe water scarcity and crop failure."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RR Kabel shares rally 5% after Trump’s tariff order- Can copper rally revive the stock after 37% slump in 3 months?",
+  "summary": "RR Kabel shares rose by 5.68 percent to 1,573 rupees after copper prices rallied due to a US tariff order. Higher copper prices can improve realisations but might increase working capital needs.",
+  "why": "Demonstrates how global trade policies and raw material price fluctuations directly impact company stock prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/rr-kabel-shares-rally-5-after-trump-s-tariff-order-can-copper-rally-revive-the-stock-after-37-slump-in-3-months-11798716510615.html",
+  "date": "2026-12-31",
+  "time": 1798716748,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tariff",
+    "meaning": "A tax imposed by a government on imported goods and services."
+   },
+   {
+    "term": "Working Capital",
+    "meaning": "The money used by a company for its daily operating expenses and short-term obligations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sectoral Deployment of Credit by NBFC – November 2026",
+  "summary": "The Reserve Bank of India released data showing that credit given by NBFCs grew by 15.7 percent year-on-year in November 2026. Retail loans and services saw strong credit growth, while industrial credit growth slowed down.",
+  "why": "It shows which sectors of the economy are borrowing more money, giving clues about economic health and credit demand.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64298",
+  "date": "2026-12-31",
+  "time": 1798716600,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sectoral Deployment of Credit",
+    "meaning": "The distribution of bank or lender loans across different sectors of the economy like agriculture, industry, and services."
+   },
+   {
+    "term": "NBFC",
+    "meaning": "Non-Banking Financial Companies provide financial services and loans like banks but do not hold traditional savings bank licenses."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India's April-November fiscal deficit at 63.2% of full-year target on rising subsidy spend",
+  "summary": "India's fiscal deficit for the April to November period reached 63.2 percent of the full-year target. Increased subsidy spending and higher expenditure growth compared to revenue collection are pressuring government finances.",
+  "why": "High fiscal deficits can lead to increased government borrowing, potentially pushing interest rates up in the economy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/india-fiscal-deficit-november-revenue-receipts-subsidy-spending-government-finances-11798698634916.html",
+  "date": "2026-12-31",
+  "time": 1798716523,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Fiscal Deficit",
+    "meaning": "The amount by which a government's total spending exceeds its total income excluding borrowings."
+   },
+   {
+    "term": "Subsidy",
+    "meaning": "A sum of money granted by the government to assist an industry or business so that the price of a commodity or service may remain low."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Refex bags ₹244-crore ash contract",
+  "summary": "Refex secured an ash contract worth 244 crore rupees. Following the announcement, the company's shares closed higher at 180.25 rupees on the BSE.",
+  "why": "New business contracts directly boost investor confidence and positively influence company revenues.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/companies/refex-bags-244-crore-ash-contract/article71876226.ece",
+  "date": "2026-12-31",
+  "time": 1798716405,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "BSE",
+    "meaning": "Bombay Stock Exchange, one of India's primary stock exchanges where shares are traded."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Markets wrap up last trading session of 2026 on bullish note; Sensex, Nifty down over 3% annually",
+  "summary": "Indian stock markets finished the last trading session of 2026 on a positive note. The BSE Sensex rose by 702.77 points to close at 82,249.19, though it suffered a drop of over 3 percent annually.",
+  "why": "Summarizes overall yearly market performance and investor returns for benchmark equity indices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/markets/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-annually/article71876382.ece",
+  "date": "2026-12-31",
+  "time": 1798716145,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "A benchmark stock index of 30 well-established companies listed on the Bombay Stock Exchange."
+   },
+   {
+    "term": "Bullish",
+    "meaning": "A market condition where share prices are rising or expected to rise."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Nifty 50 prediction for tomorrow: Decade-long winning streak ends in 2026; can bulls reclaim 25,500 on 1st January 2027?",
+  "summary": "The Nifty 50 ended its decade-long winning streak in 2026 despite a late recovery. Analysts are speculating whether the index can cross 25,500 on the first trading session of 2027.",
+  "why": "Highlights historic trend breaks in benchmark equity indices that guide investor sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-by-experts-1st-january-2027-11798714386767.html",
+  "date": "2026-12-31",
+  "time": 1798715817,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Nifty 50",
+    "meaning": "The flagship stock index of the National Stock Exchange of India, representing the 50 largest companies."
+   },
+   {
+    "term": "Index",
+    "meaning": "A statistical measure of the changes in a portfolio of stocks representing a portion of the overall market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "New UK import rules from Jan 1, 2027: Johnnie Walker, Cadbury & more - Which British goods are getting cheaper in India?",
+  "summary": "A new phase of the India-UK trade agreement takes effect on January 1, 2027, reducing duties on over 3,000 tariff lines. British goods like whisky, chocolates, and cars may become cheaper in India depending on specific rules.",
+  "why": "Lowers import barriers, altering competitive dynamics for consumer goods and international trade.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/new-uk-import-rules-from-jan-1-2027-johnnie-walker-cadbury-more-which-british-goods-are-getting-cheaper-in-ind-11798711003009.html",
+  "date": "2026-12-31",
+  "time": 1798715667,
+  "weight": 3,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Trade Agreement",
+    "meaning": "A pact between countries outlining tariffs, duties, and trade rules to encourage commerce."
+   },
+   {
+    "term": "Tariff Lines",
+    "meaning": "Specific categories of products listed in trade schedules for duty assessments."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "21.9 crore passengers took SCR trains in 2026",
   "summary": "South Central Railway carried a large number of passengers and approved several new rail infrastructure projects.",
   "why": "Rail expansions improve transport efficiency and economic connectivity.",
@@ -14,6 +283,32 @@
   "sector": "Infrastructure & Realty",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee ends 2026 at 93.45/U.S. dollar; registers ninth annual drop",
+  "summary": "The Indian rupee ended 2026 at 93.45 against the US dollar, registering its ninth consecutive annual decline. Despite late-year recoveries driven by policy support, the currency recorded a 4 percent annual drop.",
+  "why": "A depreciating currency increases import costs, particularly for crude oil and electronic goods, impacting inflation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/markets/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop/article71876355.ece",
+  "date": "2026-12-31",
+  "time": 1798715116,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Forex",
+    "meaning": "Foreign exchange market where currencies are traded globally."
+   },
+   {
+    "term": "External Dynamics",
+    "meaning": "Global economic factors like trade balances, foreign investments, and international capital flows."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -13060,292 +13355,6 @@
    {
     "term": "Cooperative Banks",
     "meaning": "Financial entities established on a cooperative basis for the benefit of their members."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Police declare Andhra Pradesh a Maoist-free State in 2026",
-  "summary": "Police declared Andhra Pradesh free of Maoists after neutralising insurgents and securing surrenders to meet a central government deadline.",
-  "why": "Internal security improvements reduce geopolitical risk and foster a stable environment for regional economic investments.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/police-declare-andhra-pradesh-a-maoist-free-state-in-2026/article71865782.ece",
-  "date": "2026-12-29",
-  "time": 1798555307,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Left Wing Extremism",
-    "meaning": "Insurgent movements adhering to Maoist or communist ideologies operating outside state control."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "14 out of 22 services sub-sectors log double-digit growth in October",
-  "summary": "A majority of services sub-sectors recorded double-digit growth in October, with average year-on-year growth during April–October FY27 reaching 11.1 per cent.",
-  "why": "Strong service sector performance indicates robust economic activity.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/14-out-of-22-services-sub-sectors-log-double-digit-growth-in-october/article71869238.ece",
-  "date": "2026-12-29",
-  "time": 1798555103,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Sub-sector",
-    "meaning": "A smaller, more specific division of a larger economic sector."
-   },
-   {
-    "term": "Year-on-year",
-    "meaning": "A method of comparing data from one period with the same period from the previous year."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for 2027",
-  "summary": "Several major brokerages have selected fifteen stocks with strong return potential for the year 2027.",
-  "why": "Analyst stock picks influence retail and institutional investment trends.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/brokerages-choice-kotak-neo-motilal-oswal-icici-direct-pick-15-stocks-for-2027/slideshow/137144621.cms",
-  "date": "2026-12-29",
-  "time": 1798554830,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Brokerages",
-    "meaning": "Financial firms that buy and sell stocks and other securities on behalf of clients."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Keralam govt. approves new Compressed Biogas policy",
-  "summary": "The Kerala government approved a new Compressed Biogas policy to help local bodies establish CBG plants.",
-  "why": "New clean energy policies create business opportunities in waste management and alternative fuels.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-approves-new-compressed-biogas-policy/article71869079.ece",
-  "date": "2026-12-29",
-  "time": 1798554827,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Compressed Biogas",
-    "meaning": "A purified form of biogas with properties similar to compressed natural gas."
-   },
-   {
-    "term": "Biodegradable waste",
-    "meaning": "Organic waste material that can be broken down by microorganisms into natural elements."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Horticulture field staff receive training to tackle El Nino impacts",
-  "summary": "Horticulture field staff received training to help farmers manage El Nino impacts such as depleted groundwater.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/horticulture-field-staff-receive-training-to-tackle-el-nino-impacts/article71869254.ece",
-  "date": "2026-12-29",
-  "time": 1798554774,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "El Nino",
-    "meaning": "A climate pattern that describes the unusual warming of surface waters in the eastern tropical Pacific Ocean."
-   },
-   {
-    "term": "Horticulture",
-    "meaning": "The branch of agriculture that deals with garden crops, generally fruits, vegetables, and ornamental plants."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Andhra Pradesh offers RTGS platform as testbed for quantum-safe solutions",
-  "summary": "Andhra Pradesh offered its RTGS platform as a testbed for startups and researchers to develop quantum-safe solutions.",
-  "why": "Technology initiatives in government systems foster domestic innovation in cybersecurity.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-offers-rtgs-platform-as-testbed-for-quantum-safe-solutions/article71869181.ece",
-  "date": "2026-12-29",
-  "time": 1798554712,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Cryptography",
-    "meaning": "The practice and study of techniques for secure communication in the presence of adversarial behavior."
-   },
-   {
-    "term": "Testbed",
-    "meaning": "A platform configured for conducting rigorous experimentation and testing of new technologies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed",
-  "summary": "SEBI introduced stricter advertising rules for online bond platforms to warn investors that fixed returns are not guaranteed. Advertisements must carry risk warnings and display issuer and yield details.",
-  "why": "This regulation protects retail investors from misleading marketing regarding fixed income debt products.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms",
-  "date": "2026-12-29",
-  "time": 1798554682,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Yield",
-    "meaning": "The earnings generated on an investment over a particular period, expressed as a percentage."
-   },
-   {
-    "term": "Credit Rating",
-    "meaning": "An evaluation of the credit risk of a prospective debtor, predicting their ability to pay back debt."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Expedite search in blast-hit coal mine, Meghalaya CM Sangma tells officials",
-  "summary": "The Meghalaya Chief Minister instructed officials to expedite the search operation in a blast-hit coal mine.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/meghalaya/expedite-search-in-blast-hit-coal-mine-meghalaya-cm-sangma-tells-officials/article71869043.ece",
-  "date": "2026-12-29",
-  "time": 1798554595,
-  "weight": 1,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Industrial inputs, capital goods dominate India’s imports from China as economy grows: Govt",
-  "summary": "The government stated that industrial inputs and capital goods dominate India's imports from China.",
-  "why": "Understanding import composition helps assess industrial dependency on foreign suppliers.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/industrial-inputs-capital-goods-dominate-indias-imports-from-china-as-economy-grows-govt/article71869042.ece",
-  "date": "2026-12-29",
-  "time": 1798554491,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Capital goods",
-    "meaning": "Physical assets that a company uses in the production of other goods and services."
-   },
-   {
-    "term": "Trade deficit",
-    "meaning": "The amount by which the cost of a country's imports exceeds the value of its exports."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Andhra Pradesh police busted ISIS terror links, espionage racket in 2026, says DGP",
-  "summary": "The Andhra Pradesh police reported a drop in total crime rate alongside an increase in cybercrimes for 2026.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-police-busted-isis-terror-links-espionage-racket-in-2026-says-dgp/article71868883.ece",
-  "date": "2026-12-29",
-  "time": 1798554381,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Jio Allianz General Insurance gets IRDAI approval, prepares to enter India’s non-life insurance market",
-  "summary": "Jio Allianz General Insurance received approval from IRDAI to enter the non-life insurance market in India.",
-  "why": "A new entrant in the insurance space increases competition and expands consumer choices.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/jio-allianz-general-insurance-gets-irdai-approval-prepares-to-enter-india-s-non-life-insurance-market-11798553373609.html",
-  "date": "2026-12-29",
-  "time": 1798554327,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "IPO",
-   "company": "Jio Allianz General Insurance",
-   "detail": ""
-  },
-  "terms": [
-   {
-    "term": "IRDAI",
-    "meaning": "The regulatory authority tasked with regulating and developing the insurance industry in India."
-   },
-   {
-    "term": "Non-life insurance",
-    "meaning": "Insurance policies such as auto, property, and travel that do not cover loss of life."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Adilabad police arrest cyber fraudster involved in ₹41 crore fake airline job racket",
-  "summary": "Adilabad police arrested a cyber fraudster connected to a fake airline job racket involving ₹41 crore.",
-  "why": "Large-scale financial frauds highlight systemic vulnerabilities in digital employment and banking transactions.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/adilabad-police-arrest-cyber-fraudster-involved-in-41-crore-fake-airline-job-racket/article71868994.ece",
-  "date": "2026-12-29",
-  "time": 1798554297,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Cyber fraud",
-    "meaning": "Fraudulent activities carried out using computers or the internet."
    }
   ],
   "check_figures": false
