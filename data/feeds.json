@@ -1,5 +1,136 @@
 [
  {
+  "headline": "Home Centre targets double-digit growth, bets on store expansion and local sourcing",
+  "summary": "Home Centre plans to open new stores and increase local sourcing to achieve fast growth.",
+  "why": "It shows retail expansion and supply chain shifts in the domestic market.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/home-centre-targets-double-digit-growth-bets-on-store-expansion-and-local-sourcing-11798628192511.html",
+  "date": "2026-12-31",
+  "time": 1798677008,
+  "weight": 1,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Will 2027 be a year of tailwinds for India’s economy?",
+  "summary": "India remains a fast-growing economy with positive outlooks expected for the upcoming year.",
+  "why": "Economic growth projections influence investment decisions and market sentiment.",
+  "category": "India",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/india-2027-economy-outlook-inflation-trade-deals-capex-11798620645420.html",
+  "date": "2026-12-31",
+  "time": 1798677008,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "tailwinds",
+    "meaning": "Conditions that help improve economic growth or business performance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rooftop solar plan set for a ₹1.2 trillion push, battery storage mandate",
+  "summary": "The government is planning a large financial push for rooftop solar power including subsidies and storage requirements.",
+  "why": "Government spending impacts the renewable energy sector and fiscal deficit.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/pm-suryaghar-2-0-allocation-budget-renewable-energy-bess-11798620063677.html",
+  "date": "2026-12-31",
+  "time": 1798677007,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "subsidies",
+    "meaning": "Financial support given by the government to help lower costs for certain sectors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Large-caps may offer better value than small-caps going into 2027",
+  "summary": "Fund managers prefer large-cap stocks because small-cap prices already reflect their expected earnings growth.",
+  "why": "Asset allocation preferences affect market valuations across different stock categories.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/largecaps-may-offer-better-value-than-small-caps-going-into-2027-11797415082804.html",
+  "date": "2026-12-31",
+  "time": 1798677005,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "large-caps",
+    "meaning": "Shares of very large, well-established companies with high market value."
+   },
+   {
+    "term": "small-caps",
+    "meaning": "Shares of smaller companies that typically carry higher risk and growth potential."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "After losing out to Taiwan and South Korea, can Indian equities reclaim global investor interest in 2027?",
+  "summary": "Indian stocks have recovered momentum after facing competition from other Asian markets earlier.",
+  "why": "Foreign investor flows directly influence domestic stock market indices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/after-losing-out-to-taiwan-and-south-korea-can-indian-equities-reclaim-global-investor-interest-in-2027-11797228826791.html",
+  "date": "2026-12-31",
+  "time": 1798677001,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "valuations",
+    "meaning": "An estimate of how much a company or market is worth based on its financial performance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
+  "summary": "Chinese stocks finished the year poorly due to economic sluggishness and regional competition.",
+  "why": "Global market trends in major economies influence international investor sentiment.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags-11798676618039.html",
+  "date": "2026-12-31",
+  "time": 1798676617,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "geopolitical",
+    "meaning": "Relating to politics and international relations influenced by geographic factors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "SME to mainboard migrations slow, but larger issuers make the cut",
   "summary": "Firms moving from small and medium enterprise platforms to main stock exchanges are facing a slowdown due to stricter regulations.",
   "why": "It affects how smaller companies raise capital and transition into larger publicly traded firms.",
@@ -13228,142 +13359,6 @@
    {
     "term": "Quota",
     "meaning": "A government-imposed limit on the quantity of a specific good that can be imported."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Dr. Reddy's Laboratories among 3 stocks showing White Marubozu Pattern. Do you own any?",
-  "summary": "Endurance Technologies, UNO Minda, and Dr. Reddy's Laboratories appeared on a bullish candlestick scan for the Nifty500. The pattern indicated strong buying momentum through the trading session.",
-  "why": "Technical patterns help traders identify ongoing buying or selling momentum in listed companies.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/dr-reddys-laboratories-among-3-stocks-showing-white-marubozu-pattern-do-you-own-any/slideshow/137127930.cms",
-  "date": "2026-12-29",
-  "time": 1798519436,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "Bullish",
-    "meaning": "Market conditions or indicators that signal rising asset prices."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Northeast monsoon deficit: Tamil Nadu govt. declares entire State drought-affected",
-  "summary": "The Tamil Nadu government declared the entire state drought-affected due to a northeast monsoon deficit. The Chief Minister ordered a relief package and allocated funds for rural employment generation.",
-  "why": "It directs substantial fiscal resources toward rural relief and impacts agricultural output.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece",
-  "date": "2026-12-29",
-  "time": 1798519337,
-  "weight": 3,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Drought",
-    "meaning": "A prolonged period of abnormally low rainfall leading to a shortage of water."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cyient DLM shares crash 42% in 3 days; ₹1,790 crore m-cap gone; what went wrong? Should you buy or sell or hold?",
-  "summary": "Cyient DLM shares crashed significantly over three days, wiping out a substantial portion of its market capitalization. The sharp sell-off was triggered by the company cutting its revenue guidance.",
-  "why": "Downward revisions in revenue forecasts severely impact investor sentiment and stock valuations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-crash-42-in-3-days-rs-1-790-crore-m-cap-gone-what-went-wrong-should-you-buy-or-sell-or-hold-11798518938567.html",
-  "date": "2026-12-29",
-  "time": 1798519157,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Guidance",
-    "meaning": "An informal statement issued by a company regarding its expected future earnings and revenue."
-   },
-   {
-    "term": "Market capitalization",
-    "meaning": "The total dollar market value of a company's outstanding shares of stock."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
-  "summary": "China's foreign minister described relations with the United States as historic after more than a year of stability following earlier trade conflicts.",
-  "why": "Stable relations between the world's largest economies can reduce global market uncertainty.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece",
-  "date": "2026-12-29",
-  "time": 1798519005,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "trade war",
-    "meaning": "A situation where countries put heavy taxes on each other's goods to protect their own industries."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Chief Financial Officer of Vedanta Oil and Gas steps down - Who is Arpit Mundra, and why did he resign?",
-  "summary": "Arpit Mundra has resigned from his position as the Chief Financial Officer of Vedanta Oil and Gas and will leave at the end of December.",
-  "why": "Changes in senior management can sometimes cause short-term uncertainty for investors in the company.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/people/chief-financial-officer-of-vedanta-oil-and-gas-steps-down-who-is-arpit-mundra-and-why-did-he-resign-11798518307473.html",
-  "date": "2026-12-29",
-  "time": 1798518806,
-  "weight": 1,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Chief Financial Officer",
-    "meaning": "The senior executive responsible for managing the financial actions of a company."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sensex, Nifty slip on expiry day",
-  "summary": "Indian benchmark indices Sensex and Nifty declined on the day of contract expiry following an earlier market recovery.",
-  "why": "Expiry days often experience higher volatility and sudden price swings in the stock market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-slip-on-expiry-day/article71867384.ece",
-  "date": "2026-12-29",
-  "time": 1798518131,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "expiry day",
-    "meaning": "The date when derivative contracts like futures and options expire and must be settled."
    }
   ],
   "check_figures": false
