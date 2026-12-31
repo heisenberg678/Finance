@@ -1,22 +1,22 @@
 {
  "date": "2026-12-31",
- "time": 1798728100,
+ "time": 1798740134,
  "themes": [
   {
-   "title": "Indian Stock Markets and Bond Performance",
-   "text": "Major Indian stock market indices like the Sensex and Nifty recorded annual losses, ending a ten-year winning streak due to factors like foreign selling and geopolitical tensions. Simultaneously, Indian government bonds suffered their worst performance in years, with benchmark yields rising amid rate hikes and higher oil prices."
+   "title": "Indian Stock Market Ends Multi-Year Winning Streak",
+   "text": "Major Indian stock market indices like the Sensex and Nifty recorded annual losses for the year, ending a ten-year winning streak. The downturn was driven by factors such as rising oil prices, interest rate hikes, and foreign capital outflows."
   },
   {
-   "title": "Rupee Depreciation and Inflation Pressures",
-   "text": "The Indian rupee registered its ninth consecutive annual decline, closing at 93.45 against the US dollar under pressure from oil prices and Federal Reserve rate hike signals. Meanwhile, India's consumer price inflation rose to 6.17 percent in November, remaining above the central bank's preferred comfort zone."
+   "title": "India and UK Free Trade Agreement Triggers Duty Cuts",
+   "text": "India is reducing import duties on various vehicles and alcoholic beverages under free trade agreements with partners including the UK. This regulatory change is expected to lower prices on British goods like whisky, beer, and imported cars starting January."
   },
   {
-   "title": "Precious Metals Face Severe Slump",
-   "text": "Gold and silver prices are heading for their largest yearly drops since 2013 due to hawkish US Federal Reserve signals and a stronger US dollar. This sharp slump has led to gold loan borrowers facing margin calls and potential risks regarding their pledged jewellery."
+   "title": "Indian Bond Yields and Currency Face Pressure from Global Factors",
+   "text": "Indian bonds suffered their worst performance in years due to rising yields, higher oil prices, and rate hikes by the central bank. Concurrently, the Indian rupee registered its ninth consecutive annual decline against the US dollar amid hawkish signals from the Federal Reserve."
   },
   {
-   "title": "Trade Pacts and Import Tariffs",
-   "text": "A new phase of the India-UK trade agreement takes effect, reducing import duties on over 3,000 tariff lines, including British whisky and chocolates. In contrast, the United States announced a 15 percent import tariff on refined copper starting January 1, which prompted a sharp rise in domestic Indian copper futures."
+   "title": "SEBI Announces Major Regulatory Overhauls and Reforms",
+   "text": "SEBI announced upcoming reforms for 2027 to lower investment thresholds and tighten oversight on IPO funds, alongside overhauling the SME IPO framework and setting a tenure cap for depository managing directors."
   }
  ]
 }

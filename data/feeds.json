@@ -1,5 +1,66 @@
 [
  {
+  "headline": "Trump signs 15-year Chinese car ban: How will it affect billions in auto trade between US and China?",
+  "summary": "The US president has approved a ban on automobiles manufactured in China for the next 15 years. This policy is expected to impact cross-border commerce and limit Chinese electric vehicle manufacturers.",
+  "why": "It heavily impacts international trade relations and alters the competitive landscape for global automakers.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/trump-signs-15-year-chinese-car-ban-how-will-it-affect-billions-in-auto-trade-between-us-and-china-11798737766257.html",
+  "date": "2026-12-31",
+  "time": 1798739081,
+  "weight": 3,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "EV makers",
+    "meaning": "Companies that manufacture electric vehicles powered by electricity rather than gasoline."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
+  "summary": "Military operations in Pakistan resulted in the deaths of 23 soldiers and 45 individuals identified as terrorists following a clash.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece",
+  "date": "2026-12-31",
+  "time": 1798739024,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Bima Sugam launches motor insurance renewal facility for existing car, two-wheeler owners",
+  "summary": "An insurance platform regulated by the insurance authority has introduced a new feature for renewing car and two-wheeler policies. The service is designed to offer vehicle owners more transparency and competitive rates.",
+  "why": "It changes how vehicle owners interact with insurance providers, potentially increasing price competition in the market.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/bima-sugam-launches-motor-insurance-renewal-facility-for-existing-car-two-wheeler-owners/article71877700.ece",
+  "date": "2026-12-31",
+  "time": 1798737813,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "IRDAI",
+    "meaning": "The regulatory body responsible for supervising and developing the insurance industry in India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "‘Namooralle Dudiyona Ba’ campaign to retain farm labour in villages starting today",
   "summary": "The state government launched a campaign to keep farm workers in villages by offering extended employment in dry areas.",
   "why": "It helps manage rural employment and supports agricultural labor availability in vulnerable regions.",
@@ -13230,80 +13291,6 @@
    {
     "term": "El Nino",
     "meaning": "A climate pattern involving warming surface waters in the eastern Pacific ocean that can disrupt global weather."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rupee records steepest weekly fall since mid-September",
-  "summary": "The Indian rupee recorded its steepest weekly fall since mid-September due to year-end dollar demand and high oil prices.",
-  "why": "A weakening rupee makes imports more expensive, which can increase domestic inflation.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/forex/rupee-records-steepest-weekly-fall-since-mid-september/article71871218.ece",
-  "date": "2026-12-30",
-  "time": 1798602598,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Depreciation",
-    "meaning": "A decrease in the value of a currency relative to other currencies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?",
-  "summary": "HEG Advanced Materials was among five Nifty500 stocks that closed more than 2 percent below their VWAP.",
-  "why": "Trading below the VWAP at the close often signals selling pressure from market participants.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/heg-advanced-materials-among-5-stocks-closing-below-vwap-do-you-own-any/slideshow/137157698.cms",
-  "date": "2026-12-30",
-  "time": 1798602451,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "VWAP",
-    "meaning": "Volume Weighted Average Price is the average price a stock has traded at throughout the day, based on both volume and price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Dividend, stock split, rights issue record date today: Indian Oil, Hypersoft Technologies, Avio Smart Market - Details",
-  "summary": "Several companies including Indian Oil, Hypersoft Technologies, and Avio Smart Market have corporate actions such as dividends, stock splits, or rights issues reaching their record dates. Investors monitor these dates to determine eligibility for the announced benefits.",
-  "why": "It affects share prices and yields direct returns or structural changes for existing shareholders.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/dividend-stock-split-rights-issue-record-date-today-indian-oil-hypersoft-technologies-avio-smart-market-details-11798599948967.html",
-  "date": "2026-12-30",
-  "time": 1798601970,
-  "weight": 2,
-  "sector": "None",
-  "action": {
-   "type": "Dividend",
-   "company": "Indian Oil",
-   "detail": "Record date is today"
-  },
-  "terms": [
-   {
-    "term": "Record Date",
-    "meaning": "The cutoff date established by a company to determine which shareholders are eligible to receive a dividend or corporate action."
-   },
-   {
-    "term": "Rights Issue",
-    "meaning": "An invitation by a company to existing shareholders to purchase additional new shares in the company at a discounted price."
    }
   ],
   "check_figures": false
