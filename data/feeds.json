@@ -1,5 +1,236 @@
 [
  {
+  "headline": "Six district hospitals in A.P. to get MRI, digital mammography equipment worth ₹52 crore",
+  "summary": "Six district hospitals in Andhra Pradesh will receive MRI and digital mammography machines. The equipment is valued at ₹52 crore.",
+  "why": "It improves regional public health infrastructure through government capital expenditure.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/six-district-hospitals-in-ap-to-get-mri-digital-mammography-equipment-worth-52-crore/article71877019.ece",
+  "date": "2026-12-31",
+  "time": 1798731408,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "digital mammography",
+    "meaning": "An imaging system using low-dose X-rays to examine breasts for early detection of disease."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Carbon credits issued from gasification project at cement plant in TG",
+  "summary": "Carbon credits have been issued for a gasification project located at a cement plant in Telangana.",
+  "why": "Carbon credits create secondary revenue streams for industrial companies undertaking sustainable projects.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/carbon-credits-issued-from-gasification-project-at-cement-plant-in-tg/article71876563.ece",
+  "date": "2026-12-31",
+  "time": 1798731258,
+  "weight": 1,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "carbon credits",
+    "meaning": "Permits allowing companies to emit a certain amount of carbon dioxide, which can be traded."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Villagers block Arcot–Kathiavadi Road in protest against discharge of wastewater into open farm wells",
+  "summary": "Villagers blocked a road to protest wastewater discharge into open farm wells following environmental audits of common effluent treatment plants. The inspections check compliance with pollution control board norms.",
+  "why": "Environmental compliance issues can lead to regulatory shutdowns or penalties for industrial clusters.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/villagers-block-arcotkathiavadi-road-in-protest-against-discharge-of-wastewater-into-open-farm-wells/article71876550.ece",
+  "date": "2026-12-31",
+  "time": 1798731047,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "effluent",
+    "meaning": "Liquid waste or sewage discharged into a river or the sea."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SVIMS to expand surgical, ICU and OP wings in 2027",
+  "summary": "SVIMS plans to expand its surgical, intensive care unit, and outpatient wings in 2027.",
+  "why": "Healthcare infrastructure expansions increase regional medical capacity and capital deployment.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/svims-to-expand-surgical-icu-and-op-wings-in-2027/article71877042.ece",
+  "date": "2026-12-31",
+  "time": 1798730746,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Central assistance given as per drought manual prepared in UPA regime, says BJP",
+  "summary": "The BJP stated that central assistance for droughts is distributed according to a manual prepared during the UPA regime. The party also maintained that current financial assistance is much higher than previous allocations.",
+  "why": "Central financial allocations affect state fiscal health and disaster relief management.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka//article71877295.ece",
+  "date": "2026-12-31",
+  "time": 1798730731,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Cotton traders, ginning mills gear up for four-day nationwide strike from January 1",
+  "summary": "Cotton traders and ginning mills are planning a four-day nationwide strike starting January 1. They are protesting the proposed self e-invoicing system under the Goods and Services Tax Reverse Charge Mechanism, citing increased compliance burdens.",
+  "why": "Supply chain disruptions in the cotton sector can impact raw material prices for textile manufacturers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/cotton-traders-ginning-mills-gear-up-for-four-day-nationwide-strike-from-january-1/article71877187.ece",
+  "date": "2026-12-31",
+  "time": 1798730645,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Reverse Charge Mechanism",
+    "meaning": "A system where the recipient of goods or services pays tax directly instead of the supplier."
+   },
+   {
+    "term": "compliance",
+    "meaning": "The process of adhering to government regulations and laws."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "NIUM, HYDRAA sign deal to protect heritage water structures",
+  "summary": "NIUM and HYDRAA have signed a Memorandum of Understanding to protect heritage water structures.",
+  "why": "Urban conservation agreements influence municipal development policies and land use regulations.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/nium-hydraa-sign-deal-to-protect-heritage-water-structures/article71877162.ece",
+  "date": "2026-12-31",
+  "time": 1798730609,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Memorandum of Understanding",
+    "meaning": "A formal agreement outlining future joint actions between parties."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "New airfare rules to come into effect amid steep rise in ticket prices",
+  "summary": "New airfare regulations are being introduced following sharp increases in ticket prices. The government retains the power to intervene during extraordinary situations, while airlines maintain pricing freedom.",
+  "why": "It balances consumer protection against high travel costs with commercial flexibility for airlines.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/news/new-airfare-rules-to-come-into-effect-amid-steep-rise-in-ticket-prices/article71877214.ece",
+  "date": "2026-12-31",
+  "time": 1798730157,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "pricing freedom",
+    "meaning": "The ability of businesses to set their own prices without government intervention."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Pharmexcil’s new Chairman seeks ‘leeway’ on getting NOCs for exports",
+  "summary": "Pharmexcil's new Chairman plans to request leniency and a streamlined clearance process for export No Objection Certificates. Current procedures involving the Drug Controller General of India are multi-step and time-consuming.",
+  "why": "Streamlining regulatory approvals can lower operational costs and boost export volumes for Indian pharmaceutical companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/pharmexcils-new-chairman-seeks-leeway-on-getting-nocs-for-exports/article71877348.ece",
+  "date": "2026-12-31",
+  "time": 1798730067,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "No Objection Certificate",
+    "meaning": "An official document issued by an agency permitting specific activities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "‘If every decision waits for me, I’m the delay’: At ₹400 crore, YesMadam CEO lists 5 habits he’s dropping in 2027",
+  "summary": "The CEO of YesMadam is dropping five management habits that are slowing business growth at scale. The company is valued at ₹400 crore.",
+  "why": "Founder leadership changes can impact the operational efficiency and future growth of expanding startups.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/if-every-decision-waits-for-me-i-m-the-delay-at-400-crore-yesmadam-ceo-lists-5-habits-he-s-dropping-in-2027-11798726525427.html",
+  "date": "2026-12-31",
+  "time": 1798730027,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "scale",
+    "meaning": "The growth of a company where revenue increases faster than costs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Anantapur district sees 8.23% dip in crimes",
+  "summary": "The Anantapur district reported an 8.23% decrease in crimes. The police department established goals for 2027 focusing on drug elimination, road safety, and protection for women and children.",
+  "why": "Lower crime statistics contribute to regional social stability and business confidence.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/anantapur-district-sees-823-dip-in-crimes/article71876543.ece",
+  "date": "2026-12-31",
+  "time": 1798729954,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "New apartments may need provision for piped gas connections",
   "summary": "New residential buildings might be required to include installations for piped gas lines.",
   "why": "It could impact construction standards and real estate development costs.",
@@ -14,6 +245,32 @@
   "sector": "Infrastructure & Realty",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Dollar may wrong-foot bears again in 2027, say investors",
+  "summary": "Analysts suggest the US dollar may surprise investors with continued strength in 2027 driven by interest rate outlooks and economic growth. However, anticipated cheaper oil and European debt relief could cause the dollar to weaken.",
+  "why": "Global currency movements affect international trade balances, commodity prices, and foreign capital flows into emerging markets like India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
+  "date": "2026-12-31",
+  "time": 1798729630,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Federal Reserve",
+    "meaning": "The central banking system of the United States."
+   },
+   {
+    "term": "rate hikes",
+    "meaning": "Increases in benchmark interest rates set by a central bank."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -13084,262 +13341,6 @@
     "meaning": "Companies whose shares are not traded on a public stock exchange."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others",
-  "summary": "Solar Industries India and its subsidiary secured a large international order to supply defense products over a five-year period.",
-  "why": "Large multi-year export orders can significantly boost the future revenue and market sentiment of the company.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece",
-  "date": "2026-12-30",
-  "time": 1798596661,
-  "weight": 3,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "subsidiary",
-    "meaning": "A company that is controlled by a larger parent company."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Dollar perched near 22-month high ahead of Fed minutes",
-  "summary": "The US dollar remained close to a high level as currency traders awaited Federal Reserve meeting minutes and expected interest rate hikes.",
-  "why": "Global currency and yield movements affect foreign capital flows into emerging markets like India.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms",
-  "date": "2026-12-30",
-  "time": 1798596595,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Treasury yields",
-    "meaning": "The return an investor expects to receive on government debt securities."
-   },
-   {
-    "term": "Rate hikes",
-    "meaning": "An increase in benchmark interest rates by a central bank."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
-  "summary": "Crude oil prices decreased following a report showing a rise in US oil inventories, despite ongoing regional supply concerns.",
-  "why": "Fluctuations in global oil prices directly influence domestic inflation and energy costs in India.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
-  "date": "2026-12-30",
-  "time": 1798596486,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Crude inventories",
-    "meaning": "The total amount of unprocessed crude oil held in storage by refineries and commercial operators."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Indian market may see positive beginning despite weak global signal",
-  "summary": "Indian indices are expected to open on a positive note despite weak international cues, while foreign investors turned net buyers.",
-  "why": "Tracking foreign fund flows and key index levels helps investors gauge short-term market direction.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/indian-market-may-see-positive-beginning-despite-weak-global-signal/article71871134.ece",
-  "date": "2026-12-30",
-  "time": 1798596296,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "FPIs",
-    "meaning": "Foreign Portfolio Investors who invest in financial assets of another country."
-   },
-   {
-    "term": "support",
-    "meaning": "A price level where a falling stock or index tends to stop dropping due to a concentration of buyers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gold holds steady as markets await Fed minutes for rate clues",
-  "summary": "Gold prices remained stable as investors waited for upcoming central bank meeting notes to gauge future interest rate directions.",
-  "why": "Changes in central bank interest rates heavily impact the prices of precious metals and other commodities.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms",
-  "date": "2026-12-30",
-  "time": 1798596186,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "spot bullion",
-    "meaning": "Precious metals traded for immediate delivery and payment."
-   },
-   {
-    "term": "non-yielding",
-    "meaning": "Assets like gold that do not generate regular income such as interest or dividends."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Top stocks to watch today: Jio Financial, IndiGo, LIC, IRFC, shares in focus on Wednesday, Dec 30 | Full list here",
-  "summary": "Several prominent equities including Jio Financial, IndiGo, and LIC are highlighted for trader attention on Wednesday.",
-  "why": "It helps investors identify active equities that may see higher trading volumes during the session.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-jio-financial-indigo-lic-irfc-shares-in-focus-on-wednesday-dec-30-full-list-here-11798593817075.html",
-  "date": "2026-12-30",
-  "time": 1798594973,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Elon Musk, Mark Zuckerberg, Sam Altman among tech CEOs to testify before Democrat-controlled Congress on AI",
-  "summary": "Several technology leaders are scheduled to testify before a congressional committee regarding industry accountability and oversight.",
-  "why": "Legislative scrutiny can lead to new compliance rules that affect tech business models.",
-  "category": "World News",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/elon-musk-mark-zuckerberg-sam-altman-among-tech-ceos-to-testify-before-democrat-controlled-congress-on-ai-11798593810361.html",
-  "date": "2026-12-30",
-  "time": 1798594497,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
-  "summary": "Flight disruptions continue in Cuba and key U.S. gateways following recent military strikes on a naval shipyard.",
-  "why": "Transport delays can impact regional commerce and tourism revenues.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/us-eases-some-restrictions-on-flights-over-cuba-but-flight-disruptions-persist/article71871125.ece",
-  "date": "2026-12-30",
-  "time": 1798594469,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Stock Market Live Updates: Sensex surges over 550 pts, Nifty above 25,400; auto, bank stocks rally",
-  "summary": "The Sensex surged over 550 points and the Nifty crossed 24,400 as auto and bank stocks rallied.",
-  "why": "Broad market rallies reflect general economic confidence and investor capital deployment.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
-  "date": "2026-12-30",
-  "time": 1798594438,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Sensex",
-    "meaning": "A stock market index representing 30 well-established companies on the Bombay Stock Exchange."
-   }
-  ],
-  "check_figures": true
- },
- {
-  "headline": "Johnson & Johnson moves ahead with $5.5 billion talc settlement: What it means for cancer claimants | Explained",
-  "summary": "Johnson & Johnson is proceeding with a multi-billion dollar settlement to resolve cancer lawsuits linked to its talc products.",
-  "why": "Massive legal payouts can significantly impact a corporation's cash flow and financial health.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/johnson-johnson-moves-ahead-with-5-5-billion-talc-settlement-what-it-means-for-cancer-claimants-explained-11798593149296.html",
-  "date": "2026-12-30",
-  "time": 1798594350,
-  "weight": 3,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "settlement",
-    "meaning": "An official agreement to resolve a legal dispute without a court trial."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "AI trade faces tougher test as Street seeks winners beyond tech",
-  "summary": "Investors are shifting their focus from technology providers to companies adopting artificial intelligence to improve earnings.",
-  "why": "Changes in investor focus can shift capital allocations across different sectors of the stock market.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/ai-trade-faces-tougher-test-as-street-seeks-winners-beyond-tech/articleshow/137155400.cms",
-  "date": "2026-12-30",
-  "time": 1798593695,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "hyperscaler",
-    "meaning": "A large provider of cloud computing and data center infrastructure."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
-  "summary": "The U.S. President stated that bilateral talks involving regional diplomats are progressing well.",
-  "why": "Diplomatic developments can influence international trade agreements and geopolitical stability.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece",
-  "date": "2026-12-30",
-  "time": 1798593559,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
