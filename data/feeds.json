@@ -1,5 +1,159 @@
 [
  {
+  "headline": "New Infosys Gratuity Policy from Jan 1, 2027: How employees benefits will change? All details here",
+  "summary": "The IT company is changing how employee gratuity is calculated starting in 2027.",
+  "why": "It alters employee compensation structures and potential long-term liabilities for the company.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/new-infosys-gratuity-policy-from-jan-1-2027-how-employees-benefits-will-change-all-details-here-11798697106186.html",
+  "date": "2026-12-31",
+  "time": 1798699403,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Gratuity",
+    "meaning": "A lump sum amount paid by an employer to an employee as a token of appreciation for services rendered upon retirement or resignation."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tamil Nadu drought relief package: Farmers to get 12-month moratorium on agricultural loan repayment",
+  "summary": "Tamil Nadu announced a drought relief package offering a repayment moratorium on agricultural loans for farmers.",
+  "why": "It provides financial relief to distressed farmers and impacts rural credit recovery rates.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-drought-relief-package-farmers-to-get-12-month-moratorium-on-agricultural-loan-repayment/article71875420.ece",
+  "date": "2026-12-31",
+  "time": 1798699222,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Moratorium",
+    "meaning": "A temporary authorization to delay the payment of debts or obligations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Investors warm to India’s robotics startups, but hurdles remain",
+  "summary": "Funding for Indian robotics startups increased significantly as investors backed automation technologies.",
+  "why": "It highlights growing investor interest in deep-tech and industrial automation sectors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/start-ups/indian-robotics-startups-venture-capital-funding-11798685428189.html",
+  "date": "2026-12-31",
+  "time": 1798699204,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Automation",
+    "meaning": "The use of largely automatic equipment in a system of manufacturing or other production process."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India proposes local sourcing rules for battery storage equipment, allows cell imports",
+  "summary": "India released draft rules proposing local sourcing requirements for battery storage equipment while permitting cell imports.",
+  "why": "It impacts domestic manufacturing and clean energy supply chains.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/india-proposes-local-sourcing-rules-for-battery-storage-equipment-allows-cell-imports/article71875410.ece",
+  "date": "2026-12-31",
+  "time": 1798699067,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Local sourcing",
+    "meaning": "The practice of obtaining materials or services from domestic suppliers within the country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock Market 2026 Review: STT hike, CAS, change in weekly expiries - What changed for investors?",
+  "summary": "The Indian stock market underwent several regulatory alterations during the year.",
+  "why": "Regulatory changes directly impact trading costs and market liquidity for retail and institutional investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-2026-review-stt-hike-cas-change-in-weekly-expiries-what-changed-for-investors-11798697387395.html",
+  "date": "2026-12-31",
+  "time": 1798698728,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Derivatives",
+    "meaning": "Financial contracts whose value depends on an underlying asset, index, or security."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Startup employees find new ways to sell Esops. Secondary funds take the load off",
+  "summary": "Startup employees and early investors are utilizing secondary funds and platforms to cash out before an IPO.",
+  "why": "It provides liquidity options for private company equity holders prior to public listings.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/start-ups/startup-employees-esop-liquidity-secondary-funds-india-11798685283664.html",
+  "date": "2026-12-31",
+  "time": 1798698336,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Secondary market",
+    "meaning": "A market where investors buy and sell securities from other investors rather than from the issuing company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "From cautious to bullish: Global brokerages raise India bets as 2026 progresses",
+  "summary": "Major global brokerages grew more optimistic about Indian markets over the course of the year.",
+  "why": "Positive shifts from international brokerages can influence foreign institutional inflows.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/from-cautious-to-bullish-global-brokerages-raise-india-bets-as-2026-progresses/article71875452.ece",
+  "date": "2026-12-31",
+  "time": 1798698114,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Brokerage",
+    "meaning": "A firm that charges a fee or commission for executing buy and sell orders submitted by an investor."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "YES Bank shares drop over 8% as investors book profits after SMBC deal",
   "summary": "Shares of YES Bank fell over eight percent as investors booked profits following a deal with SMBC. This caused the company's market valuation to decline.",
   "why": "It highlights stock price volatility and profit-taking by investors following corporate developments.",
@@ -2578,6 +2732,74 @@
     "meaning": "An attempt to damage, disrupt, or gain unauthorized access to computer systems."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+  "summary": "The securities regulator published new regulations regarding capital and disclosures.",
+  "why": "It sets compliance standards for companies raising capital in the market.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
+  "summary": "The market regulator issued new amendment regulations for alternative investment funds.",
+  "why": "It updates the regulatory framework for private investment pools.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-alternative-investment-funds-fourth-amendment-regulations-2026_106555.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
+  "summary": "The regulator enacted amendments concerning stock exchanges and clearing corporations.",
+  "why": "It affects the operational and governance rules of market infrastructure institutions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Securities and Exchange Board of India (Depositories and Participants) (Amendment) Regulations, 2026​",
+  "summary": "New amendments were introduced regarding depositories and participants.",
+  "why": "It governs how securities are held in electronic form and handled by market participants.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-depositories-and-participants-amendment-regulations-2026-_106550.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13191,267 +13413,6 @@
     "meaning": "The frequency and magnitude of price movements in a market or asset over time."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "U.S. strikes Cuba: From India to France, how the world has reacted to American attack",
-  "summary": "Governments around the world, from India to France, issued various reactions following US military strikes on capital facilities in Cuba. The strikes targeted locations described by the US president as containing offensive weapons.",
-  "why": "International reactions to military conflicts can shift diplomatic alliances and create uncertainty in global trade and financial markets.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/us-strikes-cuba-from-france-to-india-how-the-world-has-reacted-to-american-attack/article71867456.ece",
-  "date": "2026-12-29",
-  "time": 1798539210,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Military facilities",
-    "meaning": "Physical infrastructure and bases used by armed forces."
-   },
-   {
-    "term": "Offensive weapons",
-    "meaning": "Armaments designed for attacking rather than purely for defense."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rupee edges closer to 94 against US dollar as oil prices, corporate demand weigh",
-  "summary": "The Indian rupee traded close to 94 per US dollar, pressured by rising oil prices and corporate demand. The currency closed with little change compared to the previous trading session.",
-  "why": "Exchange rate movements against the US dollar impact the cost of imports like crude oil and influence domestic inflation.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/forex/rupee-edges-closer-to-94-against-us-dollar-as-oil-prices-corporate-demand-weigh/article71868306.ece",
-  "date": "2026-12-29",
-  "time": 1798539083,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Corporate demand",
-    "meaning": "The need for foreign currency by domestic businesses to make international payments, such as for oil imports."
-   },
-   {
-    "term": "Previous session",
-    "meaning": "The most recent preceding period during which financial markets were open for trading."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "BSE vs NSE vs Groww vs Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks",
-  "summary": "Brokerage firm Motilal Oswal updated its earnings estimates and target prices for several major capital market companies.",
-  "why": "It gives investors professional guidance on the valuation and outlook of financial service stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html",
-  "date": "2026-12-29",
-  "time": 1798538063,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Target price",
-    "meaning": "An analyst's prediction of the future price of a stock."
-   },
-   {
-    "term": "Brokerage",
-    "meaning": "A firm that charges a fee to execute buy and sell orders for investors."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "MSMEs lifeline of Indian economy: Karnataka Governor Sudha Yadav",
-  "summary": "A state governor stated that micro, small, and medium enterprises are vital to the economy and emphasized adopting modern technology.",
-  "why": "It highlights government and institutional support for small businesses driving employment and economic output.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/msmes-lifeline-of-indian-economy-karnataka-governor-sudha-yadav/article71866268.ece",
-  "date": "2026-12-29",
-  "time": 1798538044,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "MSME",
-    "meaning": "Micro, Small and Medium Enterprises forming the backbone of the industrial sector."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "HUDCO share price jumps 7%, still down 32% in 2026: Relief rally or fresh uptrend? Check support and resistance levels",
-  "summary": "HUDCO shares increased following a large loan for climate-resilient infrastructure and a funding commitment for urban redevelopment.",
-  "why": "Large infrastructure financing deals impact the stock valuation and growth outlook of development finance companies.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/hudco-share-price-jumps-7-still-down-32-in-2026-relief-rally-or-fresh-uptrend-check-support-and-resistance-levels-11798533667978.html",
-  "date": "2026-12-29",
-  "time": 1798537645,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Relief rally",
-    "meaning": "A brief recovery in stock prices after a long period of decline."
-   },
-   {
-    "term": "Support",
-    "meaning": "A price level where a falling stock tends to stop dropping because buying interest increases."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Small-cap pharma stock under ₹100 shows resilience against sharp sell-off in Indian stock market today; do you own?",
-  "summary": "Lord’s Mark Industries obtained certification that allows it to sell its surgical and wound care products in European markets.",
-  "why": "Regulatory approvals open up new international markets, potentially driving future revenue growth for small-cap companies.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/smallcap-pharma-stock-under-rs-100-shows-resilience-against-sharp-sell-off-in-indian-stock-market-today-do-you-own-11798535991082.html",
-  "date": "2026-12-29",
-  "time": 1798537404,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "Certification",
-    "meaning": "An official document proving that a product meets certain regulatory standards."
-   },
-   {
-    "term": "Small-cap",
-    "meaning": "A company with a relatively small total market capitalization."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Emami shares rally 9% on heavy volumes, hit a four-week high; what's driving the FMCG stock higher?",
-  "summary": "Shares of FMCG firm Emami climbed around 9% to touch a four-week peak on strong trading activity, even though there was no obvious fundamental catalyst.",
-  "why": "Significant price jumps accompanied by heavy volume can signal strong institutional interest or speculative shifts in consumer goods stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/emami-shares-rally-9-on-heavy-volumes-hit-a-four-week-high-whats-driving-the-fmcg-stock-higher-11798532632419.html",
-  "date": "2026-12-29",
-  "time": 1798536979,
-  "weight": 1,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "volumes",
-    "meaning": "The total number of shares bought and sold for a given security during a specific period."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Result of Yield/Price Based Auction of State Government Securities",
-  "summary": "The Reserve Bank of India has announced the results for its yield and price-based auction of state government securities.",
-  "why": "State government bond auctions reveal borrowing costs for states and set baseline yields for regional government debt.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64273",
-  "date": "2026-12-29",
-  "time": 1798536900,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "auction",
-    "meaning": "A public sale system where financial assets are sold to the bidders offering the best price or yield."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Basmati export revenue seen rising 18-20% despite West Asia disruptions",
-  "summary": "India's basmati export revenue is expected to grow significantly despite regional transport disruptions, driven by higher realisations.",
-  "why": "Higher export revenues boost foreign exchange earnings and benefit agricultural commodity markets.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-basmati-rice-export-revenue-seen-rising-18-20-despite-west-asia-disruptions/articleshow/137134866.cms",
-  "date": "2026-12-29",
-  "time": 1798536727,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Realisation",
-    "meaning": "The actual amount of money a company receives from selling its goods."
-   },
-   {
-    "term": "Working-capital",
-    "meaning": "The money used to run day-to-day business operations."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Remunerative prices push up turmeric acreage in Erode despite water shortage",
-  "summary": "Favourable crop prices have encouraged farmers in Erode to plant more turmeric, compensating for higher labour, fertiliser, and irrigation costs.",
-  "why": "Strong market prices can motivate agricultural production despite input inflation and water constraints, impacting future commodity supplies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/remunerative-prices-push-up-turmeric-acreage-in-erode-despite-water-shortage/article71868097.ece",
-  "date": "2026-12-29",
-  "time": 1798536658,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "profit margins",
-    "meaning": "The percentage of revenue that remains as profit after deducting all production and operating costs."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Indian sailor killed in attack on commercial vessel in Strait of Hormuz",
-  "summary": "An attack on a commercial vessel in the Strait of Hormuz resulted in the death of an Indian seafarer, while 16 other Indian crew members survived safely.",
-  "why": "Attacks in vital trade corridors like the Strait of Hormuz threaten global trade flows, spike shipping insurance, and impact energy transit.",
-  "category": "World News",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/news/indian-sailor-killed-in-attack-on-commercial-vessel-in-strait-of-hormuz/article71868137.ece",
-  "date": "2026-12-29",
-  "time": 1798536320,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
