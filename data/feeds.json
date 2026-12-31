@@ -1,5 +1,87 @@
 [
  {
+  "headline": "SME to mainboard migrations slow, but larger issuers make the cut",
+  "summary": "Firms moving from small and medium enterprise platforms to main stock exchanges are facing a slowdown due to stricter regulations.",
+  "why": "It affects how smaller companies raise capital and transition into larger publicly traded firms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/sme-to-mainboard-migrations-slow-larger-issuers-make-cut-11798603865105.html",
+  "date": "2026-12-31",
+  "time": 1798675201,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "mainboard",
+    "meaning": "The main trading platform of a stock exchange for larger and more established companies."
+   },
+   {
+    "term": "liquidity",
+    "meaning": "How easily an asset or security can be bought or sold in the market without affecting its price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Springboard 2027 | Standing tall on thin ice: Inside India’s roller-coaster 2026—and what follows, in 20 charts",
+  "summary": "A media publication released a data report reviewing economic events and challenges for the country.",
+  "why": "It helps students understand macroeconomic trends shaping the country's financial outlook.",
+  "category": "India",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/standing-tall-on-thin-ice-inside-india-s-roller-coaster-2026-and-what-follows-in-20-charts-11798518901641.html",
+  "date": "2026-12-31",
+  "time": 1798675201,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Trump has formally notified Congress of Cuba strikes, calls attack ’limited, measured, planned’",
+  "summary": "The US President informed Congress about military airstrikes carried out against a naval shipyard in Cuba.",
+  "why": "Geopolitical conflicts and military actions can heavily impact global markets and commodity prices.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece",
+  "date": "2026-12-31",
+  "time": 1798674445,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "airstrikes",
+    "meaning": "An attack carried out by military aircraft using bombs or missiles."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bangladesh to open private visa application centre in Agartala from January 1",
+  "summary": "A foreign mission announced the opening of a new private facility for handling visa requests.",
+  "why": "Cross-border travel facilities affect international mobility and bilateral engagement.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/bangladesh-to-open-private-visa-application-centre-in-agartala-from-january-1/article71874047.ece",
+  "date": "2026-12-31",
+  "time": 1798671414,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Odisha Cabinet approves agreement reached between Odisha, Chhattisgarh CMs on Mahanadi water sharing",
   "summary": "The state government approved a pact regarding water sharing with a neighboring state and set a deadline for an official legal filing.",
   "why": "Inter-state resource agreements can impact regional infrastructure and agricultural economies.",
@@ -13284,89 +13366,6 @@
     "meaning": "The date when derivative contracts like futures and options expire and must be settled."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "Bengal mine blast: Rescue operation enters 16th day, 20 still feared trapped",
-  "summary": "Rescue operations at a mine in Bengal reached the sixteenth day following an explosion, with twenty people still missing.",
-  "why": "Industrial accidents impact operations and safety compliance within the mining sector.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-rescue-operation-enters-16th-day-20-still-feared-trapped/article71867406.ece",
-  "date": "2026-12-29",
-  "time": 1798518062,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "bulletin",
-    "meaning": "A short official statement or broadcast providing news or updates on a specific situation."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tata Trusts given time till January 15 to resolve disputes ‘amicably’ by Charity Commissioner",
-  "summary": "The Charity Commissioner of Maharashtra gave Tata Trusts until January 15 to resolve their internal disputes amicably to avoid legal action.",
-  "why": "Regulatory interventions involving major philanthropic trusts can impact their governance and operations.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/tata-trusts-given-time-till-january-15-to-resolve-disputes-amicably-by-charity-commissioner/article71867375.ece",
-  "date": "2026-12-29",
-  "time": 1798517755,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Charity Commissioner",
-    "meaning": "A regulatory authority that supervises and administers public trusts and charitable institutions."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Top 10 microcap stocks turn multibaggers with gains of up to 400% in 2026! How many do you have?",
-  "summary": "Ten microcap stocks delivered massive triple-digit returns in 2026, significantly outperforming the broader market benchmarks.",
-  "why": "It highlights high returns available in smaller companies, which also carry higher investment risks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-10-microcap-stocks-turn-multibaggers-with-gains-of-up-to-400-in-2026-how-many-do-you-have/slideshow/137127377.cms",
-  "date": "2026-12-29",
-  "time": 1798517221,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "microcap stocks",
-    "meaning": "Shares of very small publicly traded companies with a low total market value."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Winter Session of Parliament Day 6 LIVE updates: Anti-doping, Railways Bills among three up for debate in Lok Sabha",
-  "summary": "Parliament is discussing several legislative items including the National Anti-Doping and Railways Amendment Bills.",
-  "why": "Legislative updates help track upcoming policy and regulatory changes in the country.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
-  "date": "2026-12-29",
-  "time": 1798517126,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
