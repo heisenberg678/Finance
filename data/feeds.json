@@ -1,5 +1,149 @@
 [
  {
+  "headline": "India’s inflation rises to 6.17% in November, stays above RBI’s comfort zone",
+  "summary": "Consumer price inflation in the country increased to 6.17 percent in November and remained higher than the central bank's preferred limit.",
+  "why": "Higher inflation creates pressure on the central bank to keep interest rates elevated.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/indias-inflation-rises-to-617-in-november-stays-above-rbis-comfort-zone/article71875197.ece",
+  "date": "2026-12-31",
+  "time": 1798686930,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Inflation",
+    "meaning": "The rate at which the general price level of goods and services rises over time."
+   },
+   {
+    "term": "Monetary policy",
+    "meaning": "Actions taken by a central bank to manage interest rates and money supply in an economy."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock to buy today for intraday: Religare Broking picks Meesho; check target price, stop loss",
+  "summary": "Religare Broking has suggested buying shares of Meesho for short-term trading with a specific target price and stop loss.",
+  "why": "It offers trade ideas for short-term stock market participants.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-to-buy-today-for-intraday-religare-broking-picks-meesho-check-target-price-stop-loss-11798686200767.html",
+  "date": "2026-12-31",
+  "time": 1798686710,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Intraday trading",
+    "meaning": "Buying and selling stocks within the same trading day before the market closes."
+   },
+   {
+    "term": "Stop loss",
+    "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit losses."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Xi Jinping tells Vladimir Putin will ‘maintain close exchanges’ in 2027: state media",
+  "summary": "Chinese leader Xi Jinping informed Vladimir Putin that both nations will keep maintaining close communication in the year 2027.",
+  "why": "Diplomatic ties between major global powers influence geopolitical stability and international trade.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/xi-jinping-tells-vladimir-putin-will-maintain-close-exchanges-in-2027-state-media/article71875178.ece",
+  "date": "2026-12-31",
+  "time": 1798686266,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Enabler",
+    "meaning": "A party that makes something, such as an action or policy, possible."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Zoho data breach: Customer names, emails, phone numbers and subscription details may be exposed",
+  "summary": "Zoho verified that a cyber attack compromised two employee accounts and potentially exposed client contact and subscription information.",
+  "why": "Cybersecurity incidents can hurt customer trust and operational stability for technology firms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/zoho-data-breach-customer-names-emails-phone-numbers-and-subscription-details-may-be-exposed-11798685752851.html",
+  "date": "2026-12-31",
+  "time": 1798686083,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Data breach",
+    "meaning": "A security incident where sensitive information is accessed or stolen without authorization."
+   },
+   {
+    "term": "Social engineering",
+    "meaning": "Manipulating individuals into giving up confidential information through deception."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "The sectors that stood out in a turbulent year for the Nifty",
+  "summary": "The Nifty Pharma index recorded the highest sectoral gain during the year while several other sectors saw mixed movements.",
+  "why": "Sector performance trends guide investors on where capital is flowing within the equities market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/the-sectors-that-stood-out-in-a-turbulent-year-for-the-nifty-11798189531786.html",
+  "date": "2026-12-31",
+  "time": 1798686011,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sectoral indices",
+    "meaning": "Indexes that track the performance of specific industry groups within the stock market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US to impose 15% tariff on imports of refined copper from January 1, 2027",
+  "summary": "The United States announced a 15 percent import tax on refined copper starting January 1, 2027, which will later increase.",
+  "why": "Import duties affect global metal prices and trade flows for mining companies.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-to-impose-15-tariff-on-imports-of-refined-copper-from-january-1-2027/articleshow/137186571.cms",
+  "date": "2026-12-31",
+  "time": 1798685872,
+  "weight": 3,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tariff",
+    "meaning": "A tax imposed by a government on imported goods and services."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
   "summary": "Gold prices decreased because higher energy costs pushed bond yields up ahead of upcoming US inflation data.",
   "why": "It shows how energy prices and bond yields directly impact precious metal valuations globally.",
@@ -13250,122 +13394,6 @@
   "sector": "Agriculture",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Chennai Metro’s Parandur extension deferred; State prioritises Poonamallee-Sunguvarchatram stretch",
-  "summary": "The Chennai Metro Parandur extension was deferred while the state prioritises another stretch.",
-  "why": "Changes in metro rail project priorities affect local infrastructure development and urban transit timelines.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/news/national/chennai-metros-parandur-extension-deferred-state-prioritises-poonamallee-sunguvarchatram-stretch/article71867672.ece",
-  "date": "2026-12-29",
-  "time": 1798525283,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Carlsberg vs United Breweries: Which beer stock deserves a place in your portfolio?",
-  "summary": "An analysis compares the financial performance, debt levels, and growth metrics of Carlsberg India and United Breweries.",
-  "why": "Stock comparisons help investors determine valuations and fundamentals within the consumer beverages sector.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/carlsberg-vs-united-breweries-which-beer-stock-deserves-a-place-in-your-portfolio-11798454123407.html",
-  "date": "2026-12-29",
-  "time": 1798525220,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
-  "summary": "Numerous Indian companies are projected to see pre-listing shareholder lock-in periods expire over the coming months. While eligibility allows for selling, it does not guarantee that shareholders will liquidate their holdings.",
-  "why": "Lock-in expirations can increase stock supply in the market and potentially lead to higher volatility.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
-  "date": "2026-12-29",
-  "time": 1798525136,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Lock-in expiry",
-    "meaning": "The end of a restricted period during which early investors and insiders are barred from selling their shares."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "What is the points-based system for road violations proposed by Nitin Gadkari? | Explained",
-  "summary": "Nitin Gadkari proposed a points-based penalty system for road traffic violations.",
-  "why": "Changes in national transport regulations and fine structures impact compliance requirements for commercial and private vehicle owners.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/what-is-the-points-based-system-for-road-violations-proposed-by-nitin-gadkari-explained/article71867670.ece",
-  "date": "2026-12-29",
-  "time": 1798524787,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Forces bent on fomenting discord continue to wreak havoc in Manipur: Biren condemned killing of Seven Nagas",
-  "summary": "Political figures condemned a violent attack in Manipur that resulted in multiple deaths.",
-  "why": "Ongoing regional conflicts and law-and-order issues affect domestic stability and localized economic activity.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/manipur/forces-bent-on-fomenting-discord-continue-to-wreak-havoc-in-manipur-biren-condemned-killing-of-seven-nagas/article71867561.ece",
-  "date": "2026-12-29",
-  "time": 1798524638,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "101% return in 6 months: Divi’s Laboratories shares hit 52-week high - What's fuelling the pharma stock rally? Outlook",
-  "summary": "Divi’s Laboratories stock reached a new 52-week high after gaining significantly over six months, driven by positive sentiment in the CDMO sector and strong demand for complex drugs.",
-  "why": "It shows how sector-specific optimism and drug demand can drive strong momentum in individual pharma stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/101-return-in-6-months-divi-s-laboratories-shares-hit-52-week-high-whats-fuelling-the-pharma-stock-rally-outlook-11798522093441.html",
-  "date": "2026-12-29",
-  "time": 1798524541,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "CDMO",
-    "meaning": "Contract Development and Manufacturing Organization, a company that serves other companies in the pharmaceutical industry on a contract basis."
-   },
-   {
-    "term": "52-week high",
-    "meaning": "The highest price at which a stock has traded during the past year."
-   }
-  ],
   "check_figures": false
  }
 ]
