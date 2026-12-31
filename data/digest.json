@@ -1,22 +1,14 @@
 {
- "date": "2026-12-31",
- "time": 1798741941,
+ "date": "2027-01-01",
+ "time": 1798743729,
  "themes": [
   {
-   "title": "Indian Stock Markets and Bond Pressures in 2026",
-   "text": "Major Indian stock market indices like the Sensex and Nifty ended the year with annual losses, snapping a ten-year winning streak due to foreign selling and external pressures. Meanwhile, Indian government bonds suffered their worst performance in years as rising yields, higher oil prices, and rate hikes impacted returns."
+   "title": "Private Credit and AI",
+   "text": "Private credit firms are increasingly investing in artificial intelligence. This comes following a difficult period in direct lending."
   },
   {
-   "title": "Trade Pacts and Global Tariffs Impacting Imports",
-   "text": "India is reducing import duties on various vehicles and alcoholic beverages under free trade agreements with the UK, Australia, and New Zealand. Concurrently, new international trade policies, such as US import tariffs on refined copper and a 15-year ban on Chinese cars, are altering global and domestic market dynamics."
-  },
-  {
-   "title": "Corporate Buybacks, IPOs, and Regulatory Changes",
-   "text": "Vedanta Aluminium announced a share buyback worth 3,400 crore rupees while the Indian IPO market set records with numerous companies raising capital. Additionally, SEBI introduced major regulatory reforms, including lowering investment thresholds, tightening scrutiny on IPO funds, and setting an eight-year tenure cap for depository managing directors."
-  },
-  {
-   "title": "Macroeconomic Indicators: Inflation, Fiscal Deficit, and Currency",
-   "text": "India's consumer price inflation rose to 6.17 percent in November, remaining above the central bank's comfort zone, while the April-November fiscal deficit reached 63.2 percent of the full-year target. The Indian rupee also registered its ninth consecutive annual decline, ending the year at 93.45 against the US dollar amid oil price pressures."
+   "title": "A24 Acquires Historic Theatre",
+   "text": "Independent film studio A24 has acquired the historic Los Feliz 3 Theatre. The property is located in Los Angeles."
   }
  ]
 }

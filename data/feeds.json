@@ -1,5 +1,52 @@
 [
  {
+  "headline": "Indie Film Studio A24 Buys Los Feliz 3 Theatre in Los Angeles",
+  "summary": "Independent film studio A24 has acquired the historic Los Feliz 3 Theatre located in Los Angeles.",
+  "why": "It shows expansion activities of a notable independent studio in the entertainment sector.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html",
+  "date": "2027-01-01",
+  "time": 1798742926,
+  "weight": 1,
+  "sector": "Telecom & Media",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "A24",
+   "detail": ""
+  },
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Private Credit Finds Opportunity in AI Boom That Rattled It",
+  "summary": "Private credit firms are increasingly investing in artificial intelligence following a difficult period in direct lending.",
+  "why": "It highlights shifting investment trends in alternative financing and technology sectors.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/private-credit-finds-opportunity-in-ai-boom-that-rattled-it-11798741950287.html",
+  "date": "2027-01-01",
+  "time": 1798741949,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Private credit",
+    "meaning": "Lending money to companies by non-bank financial institutions instead of traditional bank loans."
+   },
+   {
+    "term": "Direct lending",
+    "meaning": "A type of private debt where a fund provides loans directly to a business without intermediaries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Who is Anand? Meet Mahanadi Coalfields’ new Director (Technical), former Coal India executive",
   "summary": "Mahanadi Coalfields has appointed a former Coal India executive with over three decades of mining experience as its new technical director.",
   "why": "Top-level appointments can influence the operational efficiency of major state-owned energy companies.",
@@ -13248,54 +13295,6 @@
    {
     "term": "acquisition",
     "meaning": "The process by which one company takes over controlling ownership stake in another firm."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Jio Financial Services shares: 10% dip in one month! Reliance Group stock jumps after this IRDAI approval; buy or wait?",
-  "summary": "A financial services firm's stock gained following regulatory approval from the insurance sector authority. The move comes after a period of recent price correction.",
-  "why": "Regulatory clearances unlock new revenue streams for diversified financial conglomerates.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/jio-financial-services-shares-10-dip-in-one-month-reliance-group-stock-jumps-after-this-irdai-approval-buy-or-wait-11798602703763.html",
-  "date": "2026-12-30",
-  "time": 1798604809,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "regulatory approval",
-    "meaning": "Official permission granted by a government body to operate or offer specific products and services."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Dixon Tech share price crashes to lower circuit after scrapping HKC JV; shares down 12% in a week | Is more pain ahead?",
-  "summary": "An electronics manufacturer terminated a joint venture agreement after failing to meet conditions prior to the deadline. The firm intends to pursue display and assembly operations independently through a subsidiary.",
-  "why": "Partnership terminations can alter a company's strategic manufacturing roadmap and near-term stock performance.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/dixon-tech-share-price-crashes-to-lower-circuit-after-scrapping-hkc-jv-shares-down-12-in-a-week-is-more-pain-ahead-11798603100701.html",
-  "date": "2026-12-30",
-  "time": 1798604711,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "Dixon Technologies",
-   "detail": "Terminated JV with HKC Overseas with a deadline of Dec 2026; shares down 10%."
-  },
-  "terms": [
-   {
-    "term": "joint venture",
-    "meaning": "A business arrangement in which two or more parties agree to pool their resources for a specific task."
    }
   ],
   "check_figures": false
