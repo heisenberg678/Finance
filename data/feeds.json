@@ -1,5 +1,204 @@
 [
  {
+  "headline": "Gold set for worst year since 2013 as war and rate hikes bite",
+  "summary": "Gold prices are heading toward their largest annual drop since 2013 due to geopolitical conflicts and higher interest rates.",
+  "why": "It shows how global economic uncertainty and monetary policy impact safe-haven assets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/gold/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite/article71875108.ece",
+  "date": "2026-12-31",
+  "time": 1798683388,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "spot prices",
+    "meaning": "The current price for immediate delivery and payment of a commodity."
+   },
+   {
+    "term": "bull run",
+    "meaning": "A financial market condition where prices are rising or are expected to rise."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Last day of 2026 to begin on a cautious opening note for Indian stocks",
+  "summary": "Indian equities are expected to begin the final trading day of the year cautiously, with analysts warning of ongoing volatility in mid-cap and small-cap stocks.",
+  "why": "It guides retail and institutional investors on risk levels in smaller company stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/last-day-of-2026-to-begin-on-a-cautious-opening-note-for-indian-stocks/article71875113.ece",
+  "date": "2026-12-31",
+  "time": 1798683358,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "valuation",
+    "meaning": "The process of determining the current worth of a company or asset."
+   },
+   {
+    "term": "volatility",
+    "meaning": "The frequency and magnitude of price movements in a market or security."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Russia-Ukraine New Year ceasefire begins after deadly strikes",
+  "summary": "A ceasefire between Russia and Ukraine has started following severe attacks, and new peace talks mediated by the United States are being discussed.",
+  "why": "Geopolitical peace talks can greatly influence global supply chains, energy costs, and investor sentiment.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/article71875093.ece",
+  "date": "2026-12-31",
+  "time": 1798683174,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "ceasefire",
+    "meaning": "A temporary suspension of fighting by agreement between warring parties."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Explosion heard in Saudi capital after aerial threat alert",
+  "summary": "An explosion was heard in the capital of Saudi Arabia after Houthi rebels warned residents to evacuate near a targeted tower.",
+  "why": "Attacks in major oil-producing regions can disrupt global energy markets and spike petroleum prices.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/explosion-heard-in-saudi-capital-after-aerial-threat-alert/article71875114.ece",
+  "date": "2026-12-31",
+  "time": 1798683066,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Buzzing stocks: Zydus Life, Bajaj Steel, IndoStar, Uravi Defence, HEG Advanced, Tejas Networks, Gallantt Ispat",
+  "summary": "A group of companies including Zydus Life and Tejas Networks are experiencing stock gains driven by new business orders and partnerships.",
+  "why": "Corporate announcements about orders and expansions signal fundamental growth for specific sectors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/buzzing-stocks-zydus-life-bajaj-steel-indostar-uravi-defence-heg-advanced-tejas-networks-gallantt-ispat/article71875107.ece",
+  "date": "2026-12-31",
+  "time": 1798683049,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Market set to snap 10-year winning streak in 2026",
+  "summary": "The Indian stock market's multi-year winning streak may end as profit-taking, oil price increases, and high interest rates weigh on the Nifty index.",
+  "why": "An end to a long market winning streak signals changing macroeconomic conditions that affect investor portfolios.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/nifty-50-winning-streak-risk-rbi-rate-hike-crude-oil-block-deals-2026-11798442415521.html",
+  "date": "2026-12-31",
+  "time": 1798682404,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "profit booking",
+    "meaning": "Selling an asset that has increased in value to lock in the gains made."
+   },
+   {
+    "term": "Nifty",
+    "meaning": "A major stock market index in India representing the weighted average of 50 large companies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Top stocks to watch today: Yes Bank, BHEL, Adani Group, IRFC shares in focus on Thursday, Dec 31 | Full list here",
+  "summary": "Several prominent Indian companies including Yes Bank and Adani Group stocks are drawing trader attention.",
+  "why": "Tracking active stocks helps investors identify short-term momentum and trading opportunities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-bhel-adani-group-irfc-shares-in-focus-on-thursday-dec-31-full-list-here-11798680584675.html",
+  "date": "2026-12-31",
+  "time": 1798681975,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "EAM Jaishankar reviews India's 2026 diplomatic achievements, calls it \"Year of Europe\" citing India-EU FTA",
+  "summary": "India's External Affairs Minister highlighted major diplomatic milestones, emphasizing European partnerships and the bilateral Free Trade Agreement.",
+  "why": "International trade pacts directly expand export opportunities and alter business landscapes for domestic corporations.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/eam-jaishankar-reviews-indias-2026-diplomatic-achievements-calls-it-year-of-europe-citing-india-eu-fta/article71875076.ece",
+  "date": "2026-12-31",
+  "time": 1798681782,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Free Trade Agreement",
+    "meaning": "A treaty between countries to reduce or eliminate tariffs and trade barriers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?",
+  "summary": "Minutes from the U.S. Federal Reserve show that policymakers are considering more interest rate increases next year due to persistent inflation and robust economic growth.",
+  "why": "U.S. monetary policy decisions heavily influence global capital flows and Indian market liquidity.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/us-federal-reserve-december-meeting-minutes-takeaways-why-policymakers-believe-more-rate-hikes-may-be-needed-in-2027-11798678198017.html",
+  "date": "2026-12-31",
+  "time": 1798681771,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "inflation",
+    "meaning": "The general increase in prices and fall in the purchasing value of money over time."
+   },
+   {
+    "term": "meeting minutes",
+    "meaning": "The official detailed record of a central bank's policy meeting discussions and decisions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Trump mulling new attacks on Iran: reports",
   "summary": "Reports indicate that the United States government is considering new military actions against Iran. This comes as American officials are unhappy with Iranian attacks in a key shipping strait and stalled negotiations.",
   "why": "Escalating geopolitical tensions in the Middle East can significantly disrupt global oil supplies and impact financial markets.",
@@ -1782,6 +1981,23 @@
     "meaning": "Micro, Small, and Medium Enterprises represent the smaller businesses in the economy that drive employment and manufacturing."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Code got cheap in 2026. Caring for it did not",
+  "summary": "The proliferation of artificial intelligence has increased the number of software creators in India, raising questions about long-term maintenance.",
+  "why": "Shifts in software development economics impact India's massive IT sector and employment market.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/code-got-cheap-in-2026-caring-for-it-did-not/article71870170.ece",
+  "date": "2026-12-30",
+  "time": 1798641331,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13134,227 +13350,6 @@
    {
     "term": "Stake",
     "meaning": "The percentage of a company's shares owned by an investor."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "4 flights cancelled at Lucknow airport due to fog, low visibility",
-  "summary": "Four flights were cancelled at Lucknow airport due to fog and low visibility.",
-  "why": "Weather-related flight disruptions can impact airline operational efficiency and short-term revenues.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/4-flights-cancelled-at-lucknow-airport-due-to-fog-low-visibility/article71867618.ece",
-  "date": "2026-12-29",
-  "time": 1798523150,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "This Tata group stock falls over 5% today; what’s driving the decline? Experts weigh in",
-  "summary": "Tata Consumer Products shares experienced a decline of over 5% during trading.",
-  "why": "Sharp movements in major consumer goods stocks can influence sector sentiment on the broader index.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/this-tata-group-stock-falls-over-5-today-what-s-driving-the-decline-experts-weigh-in-11798521537390.html",
-  "date": "2026-12-29",
-  "time": 1798522767,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Inflation outlook: Food prices, weak winter sowing and West Asia risks cloud 2027 outlook",
-  "summary": "The Reserve Bank of India has raised the repo rate by a total of 75 basis points since October 2026. This decision reflects continued concerns over inflation risks driven by food prices, weak winter sowing, and global tensions.",
-  "why": "Higher repo rates increase borrowing costs for businesses and consumers, influencing overall economic growth.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/inflation-outlook-food-prices-weak-winter-sowing-and-west-asia-risks-cloud-2027-outlook/article71867504.ece",
-  "date": "2026-12-29",
-  "time": 1798522568,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "repo rate",
-    "meaning": "The interest rate at which the central bank lends money to commercial banks."
-   },
-   {
-    "term": "MPC",
-    "meaning": "The committee responsible for fixing the benchmark interest rate in India."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Higher US yields, oil drag govt bonds in muted trade",
-  "summary": "Government bond trading volumes dropped to a four-year low as higher US yields and oil prices dragged down the market. Only ₹11,800 crore of bonds changed hands on Monday.",
-  "why": "Low trading volumes indicate cautious investor sentiment in the debt market.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/higher-us-yields-oil-drag-govt-bonds-in-muted-trade/article71867502.ece",
-  "date": "2026-12-29",
-  "time": 1798522391,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "yields",
-    "meaning": "The earnings generated on an investment, expressed as a percentage."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Stock market tax revenue rises 8.4 times in 9 years, trade body seeks investor relief in Budget 2027",
-  "summary": "A trade body reported an 8.4-fold rise in stock market tax revenue over nine years and urged the government to provide investor relief in the upcoming Budget. Proposals include cutting capital gains taxes and raising exemption limits.",
-  "why": "Changes in capital gains taxes directly affect net returns for stock market investors.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/stock-market-tax-revenue-rises-84-times-in-9-years-trade-body-seeks-investor-relief-in-budget-2027/article71867445.ece",
-  "date": "2026-12-29",
-  "time": 1798522328,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "LTCG",
-    "meaning": "Tax levied on profits earned from selling an asset held for a longer duration."
-   },
-   {
-    "term": "STT",
-    "meaning": "A tax levied on the purchase and sale of securities listed on recognized stock exchanges in India."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Oil advances as ship strikes drag on with diplomacy in deadlock",
-  "summary": "Global benchmark Brent crude advanced due to ship strikes and stalled diplomacy in the Middle East. The commodity is heading for its biggest annual gain since 2021 after a volatile year.",
-  "why": "Rising crude oil prices increase import bills and inflation pressures for net-importing nations like India.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/commodities/oil-advances-as-ship-strikes-drag-on-with-diplomacy-in-deadlock/article71867506.ece",
-  "date": "2026-12-29",
-  "time": 1798522310,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "benchmark",
-    "meaning": "A standard against which the performance of a security or market can be measured."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Assetz plans ₹1,200 crore IPO in Q2 2027; eyes expansion in Maharashtra, Tamil Nadu",
-  "summary": "Assetz plans to launch an initial public offering to raise ₹1,200 crore in the second quarter of 2027. The company intends to use the funds for expansion into Maharashtra and Tamil Nadu.",
-  "why": "It creates a new investment opportunity for public market participants in the realty sector.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/assetz-plans-1200-crore-ipo-in-q2-2027-eyes-expansion-in-maharashtra-tamil-nadu/article71867473.ece",
-  "date": "2026-12-29",
-  "time": 1798522254,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": {
-   "type": "IPO",
-   "company": "Assetz",
-   "detail": "₹1,200 crore in Q2 2027"
-  },
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "The process by which a private company offers shares to the public for the first time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IREDA shares rise 4% today after 15% fall in 2026 | What's behind the rally? Check target price, stop-loss, returns",
-  "summary": "Shares of IREDA rose by 4% on the stock exchange following a 15% decline in 2026. The stock touched an intraday high of ₹119.90 on December 29.",
-  "why": "It tracks price movements of a notable company stock for investors.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/ireda-shares-rise-4-today-after-15-fall-in-2026-whats-behind-the-rally-today-check-target-returns-11798518994169.html",
-  "date": "2026-12-29",
-  "time": 1798522017,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "intraday high",
-    "meaning": "The highest price a stock reaches during a single trading day."
-   },
-   {
-    "term": "stop-loss",
-    "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit losses."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rupee falls 5 paise to 93.63 against US dollar in early trade",
-  "summary": "The rupee fell 5 paise against the US dollar in early trade due to a weak opening in domestic equity markets.",
-  "why": "Exchange rate fluctuations impact foreign investments and the cost of imported goods.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-5-paise-to-9363-against-us-dollar-in-early-trade/article71867442.ece",
-  "date": "2026-12-29",
-  "time": 1798521926,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "India boosts duty-free sugar imports after global prices slump",
-  "summary": "India has increased duty-free sugar imports following a slump in global prices to control local inflation. Imports are projected to reach up to 3 million tonnes for the 2026-27 season after the duty-free program was extended through July.",
-  "why": "Higher imports can stabilize domestic food inflation and alter global trade flows for agricultural commodities.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/india-boosts-duty-free-sugar-imports-after-global-prices-slump/article71867430.ece",
-  "date": "2026-12-29",
-  "time": 1798521921,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "duty-free",
-    "meaning": "Exempt from local import taxes or tariffs."
    }
   ],
   "check_figures": false
