@@ -1,5 +1,113 @@
 [
  {
+  "headline": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
+  "summary": "An oil tanker was attacked in the Strait of Hormuz, leaving two Indian crew members missing.",
+  "why": "Security threats in key oil routes can disrupt global crude supplies and impact oil import costs for India.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz/article71877866.ece",
+  "date": "2027-01-01",
+  "time": 1798760704,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Strait of Hormuz",
+    "meaning": "A vital sea passage for oil shipments located between the Persian Gulf and the Gulf of Oman."
+   },
+   {
+    "term": "seafarers",
+    "meaning": "People who work as sailors or crew members on ships."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+  "summary": "Russia and Ukraine accused each other of violating a New Year truce while exchanging prisoners of war.",
+  "why": "Ongoing geopolitical conflicts continue to cause global economic and energy uncertainties.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece",
+  "date": "2027-01-01",
+  "time": 1798760228,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "truce",
+    "meaning": "An agreement between enemies to stop fighting for a certain time."
+   },
+   {
+    "term": "POWs",
+    "meaning": "Prisoners of war captured by the enemy during armed conflict."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
+  "summary": "Congo and rebel groups agreed to a brief pause in fighting to allow humanitarian aid delivery.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article71878012.ece",
+  "date": "2027-01-01",
+  "time": 1798759922,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "humanitarian aid",
+    "meaning": "Material or logistical assistance provided to people in need, typically following a crisis."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
+  "summary": "Donald Trump named Lee Zeldin as the acting U.S. Ambassador to the United Nations.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
+  "date": "2027-01-01",
+  "time": 1798759706,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+  "summary": "Donald Trump called for federal investigations using an older law against groups linked to the Cuban regime.",
+  "why": "",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/article71878018.ece",
+  "date": "2027-01-01",
+  "time": 1798759227,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Odisha’s coal town on shaky ground",
   "summary": "A sinkhole appeared in an Odisha coal town due to old underground mines, threatening local families and property. Large empty spaces underground remain unfilled despite past safety efforts.",
   "why": "It highlights safety and environmental challenges related to mining regions that can impact regional stability.",
@@ -13132,140 +13240,6 @@
    {
     "term": "countermeasures",
     "meaning": "Actions taken in response to another action, typically by a rival government."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Ashoka Buildcon share price jumps 9% on ₹2,758 crore order win, but stock down 37% in 2026 | experts decode key levels",
-  "summary": "Ashoka Buildcon shares increased significantly after its joint venture secured two metro construction contracts in Jaipur. These projects have a total value of over two thousand seven hundred crore rupees and a completion window of three years.",
-  "why": "Large infrastructure orders can boost a company's future revenue and impact its stock price.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/ashoka-buildcon-share-price-jumps-9-on-rs-2-758-crore-order-win-but-stock-down-37-in-2026-experts-decode-key-levels-11798606905261.html",
-  "date": "2026-12-30",
-  "time": 1798607809,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Joint Venture",
-    "meaning": "A business arrangement where two or more parties agree to pool their resources for a specific task."
-   },
-   {
-    "term": "Viaduct",
-    "meaning": "A long bridge-like structure carrying a road or railway across a valley or other low ground."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Want to ride the 2027 market rally? Axis Direct names 9 stocks with up to 54% upside",
-  "summary": "Brokerage firm Axis Direct recommends nine stocks across various sectors for a potential market rally in 2027.",
-  "why": "Analyst stock picks can influence retail investor sentiment and capital allocation in the specified sectors.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/want-to-ride-the-2027-market-rally-axis-direct-names-9-stocks-with-up-to-54-upside/slideshow/137159876.cms",
-  "date": "2026-12-30",
-  "time": 1798607426,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "upside",
-    "meaning": "The expected increase in the price of a security or market index from its current level."
-   },
-   {
-    "term": "benchmark",
-    "meaning": "A standard against which the performance of securities or markets can be measured, such as an index like Nifty or Sensex."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "PSU dividend stock alert: Indian Oil record date today; IRCON, RVNL set deadlines for Dec 31 - Amount, stock returns",
-  "summary": "State-owned companies Indian Oil, IRCON International, and RVNL declared interim dividends with specified record dates.",
-  "why": "Dividend announcements provide immediate cash returns to shareholders.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/psu-dividend-stock-alert-indian-oil-record-date-today-ircon-rvnl-set-deadlines-for-dec-31-amount-stock-returns-11798607008786.html",
-  "date": "2026-12-30",
-  "time": 1798607325,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Dividend",
-   "company": "Indian Oil",
-   "detail": "Indian Oil ₹3, IRCON ₹2, RVNL ₹1 per share"
-  },
-  "terms": [
-   {
-    "term": "Interim dividend",
-    "meaning": "A dividend payment made before a company's annual general meeting and final financial statements."
-   },
-   {
-    "term": "Record date",
-    "meaning": "The cut-off date established by a company to determine which shareholders are eligible to receive a dividend."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Investors seek new winners on D-Street as blue-chip bets unravel",
-  "summary": "Indian equity markets are seeing changing sector leadership as certain industries like pharmaceuticals outperform while others lag. Investors are looking at corporate earnings and foreign fund flows to guide market trends.",
-  "why": "Shifting market leadership helps investors identify which sectors are driving returns.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-seek-new-winners-on-d-street-as-blue-chip-bets-unravel/articleshow/137158662.cms",
-  "date": "2026-12-30",
-  "time": 1798606724,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Blue-chip",
-    "meaning": "Shares in a corporation with a national reputation for quality, reliability, and the ability to operate profitably in good and bad times."
-   },
-   {
-    "term": "Foreign inflows",
-    "meaning": "Money invested in a country's domestic assets by foreign investors or institutions."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rupee falls 2 paise to 93.65 against dollar as geopolitical tensions weigh",
-  "summary": "The Indian rupee weakened slightly against the US dollar due to geopolitical concerns driving demand for safe assets.",
-  "why": "A falling rupee can make imports more expensive and impact the domestic economy.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-2-paise-to-9365-against-dollar-as-geopolitical-tensions-weigh/article71871312.ece",
-  "date": "2026-12-30",
-  "time": 1798606664,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Safe-haven",
-    "meaning": "An investment that is expected to retain or increase in value during times of market turbulence."
-   },
-   {
-    "term": "Geopolitical",
-    "meaning": "Relating to politics, especially international relations, influenced by geographical factors."
    }
   ],
   "check_figures": false
