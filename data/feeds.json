@@ -1,5 +1,182 @@
 [
  {
+  "headline": "Select cars, whisky, wine to get cheaper as India cuts duties under three FTAs",
+  "summary": "India is reducing import duties on certain vehicles and alcoholic beverages under free trade agreements with the UK, Australia, and New Zealand.",
+  "why": "It changes import costs and domestic competition for specific consumer goods in India.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/scheduled-tariff-concessions-under-uk-australia-and-nz-trade-pacts-take-effect-from-january-1-alcohol-cars-in-focus-11798728180475.html",
+  "date": "2026-12-31",
+  "time": 1798736236,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tariff",
+    "meaning": "A tax imposed by a government on imported goods."
+   },
+   {
+    "term": "Free Trade Agreement",
+    "meaning": "A treaty between countries to reduce or eliminate trade barriers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "National security, development complementary pillars of nation-building, says Rajnath Singh",
+  "summary": "The Defence Minister stated that national security and development are complementary pillars of nation-building.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/national-security-development-complementary-pillars-of-nation-building-says-rajnath-singh/article71877080.ece",
+  "date": "2026-12-31",
+  "time": 1798735927,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Baroda BNP Paribas MF mops up ₹828 cr via Balanced Hybrid NFO",
+  "summary": "Baroda BNP Paribas Mutual Fund raised 828 crore rupees through a new balanced hybrid fund offering.",
+  "why": "It shows retail investor participation and capital flows into mutual funds.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/baroda-bnp-paribas-mf-mops-up-828-cr-via-balanced-hybrid-nfo/article71876308.ece",
+  "date": "2026-12-31",
+  "time": 1798735921,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Fund raise",
+   "company": "Baroda BNP Paribas MF",
+   "detail": "828 crore rupees"
+  },
+  "terms": [
+   {
+    "term": "NFO",
+    "meaning": "The first time a mutual fund company offers units of a new scheme to the public."
+   },
+   {
+    "term": "Hybrid Fund",
+    "meaning": "A mutual fund that invests in a mix of different asset classes like stocks and bonds."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Israel aims to revive India-Middle East-Europe economic corridor plan",
+  "summary": "Israel formed a new cabinet panel to revive the India-Middle East-Europe economic corridor project within 120 days.",
+  "why": "It aims to improve trade connectivity and logistics between Asia and Europe.",
+  "category": "World News",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/israel-aims-to-revive-india-middle-east-europe-economic-corridor-plan/article71877193.ece",
+  "date": "2026-12-31",
+  "time": 1798735822,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Economic Corridor",
+    "meaning": "An integrated network of transport and infrastructure to promote trade between regions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Up to 760% returns! Meet the top wealth-creator stocks of the US markets in 2026",
+  "summary": "An analysis highlights top-performing stocks in the US markets that generated up to 760 percent returns in 2026.",
+  "why": "It highlights international market trends and high-return investment opportunities.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/up-to-760-returns-meet-the-top-wealth-creator-stocks-of-the-us-markets-in-2026/slideshow/137206423.cms",
+  "date": "2026-12-31",
+  "time": 1798735411,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre appoints Chief Justices to five High Courts",
+  "summary": "The central government appointed new Chief Justices to five High Courts based on Supreme Court Collegium recommendations.",
+  "why": "Judicial appointments affect the administrative functioning of the legal system.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/centre-appoints-chief-justices-to-five-high-courts/article71876954.ece",
+  "date": "2026-12-31",
+  "time": 1798735330,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Collegium",
+    "meaning": "A system of appointment and transfer of judges in the higher judiciary of India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s reservoirs’ storage situation turns grim as water level drops below 40% in North and South",
+  "summary": "Water storage levels in major reservoirs dropped below 40 percent in the northern and southern regions of India.",
+  "why": "Low reservoir levels can negatively impact agricultural output and drinking water supply.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-reservoirs-storage-situation-turns-grim-as-water-level-drops-below-40-in-north-and-south/article71877425.ece",
+  "date": "2026-12-31",
+  "time": 1798735279,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Vedanta Aluminium ₹3,400 crore share buyback opens January 1, closes January 7",
+  "summary": "Vedanta Aluminium announced a share buyback worth 3,400 crore rupees, opening on January 1 and closing on January 7.",
+  "why": "A buyback reduces the number of shares in the market and can signal management's confidence in the company.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/vedanta-aluminium-3400-crore-share-buyback-opens-january-1-closes-january-7/article71877337.ece",
+  "date": "2026-12-31",
+  "time": 1798735075,
+  "weight": 3,
+  "sector": "Metals & Mining",
+  "action": {
+   "type": "Buyback",
+   "company": "Vedanta Aluminium",
+   "detail": "3400 crore rupees, 8 crore shares at 425 rupees each, January 1 to January 7"
+  },
+  "terms": [
+   {
+    "term": "Buyback",
+    "meaning": "When a company buys back its own shares from existing shareholders."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "How did Nicobar port cost double in nine months, Jairam Ramesh asks Minister",
   "summary": "A former minister questioned the massive cost escalation of the Nicobar port project over a short period.",
   "why": "Significant budget overruns in public infrastructure projects impact government finances and fiscal deficits.",
@@ -5610,6 +5787,28 @@
    {
     "term": "Stop loss",
     "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit losses."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Negative Breakout: These 4 stocks closed below their 200-DMAs",
+  "summary": "Four Nifty 200 stocks closed below their 200-day moving averages, indicating potential long-term weakness.",
+  "why": "Technical indicators like the 200-DMA help investors gauge long-term stock trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-4-stocks-closed-below-their-200-dmas/slideshow/137186909.cms",
+  "date": "2026-12-31",
+  "time": 1798686705,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Moving Average",
+    "meaning": "An indicator that helps smooth out price data by creating a constantly updated average price."
    }
   ],
   "check_figures": false
@@ -13115,198 +13314,6 @@
    {
     "term": "RSI",
     "meaning": "Relative Strength Index is a momentum indicator that measures the speed and change of price movements."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Telangana’s water crisis forces govt to prioritise drinking needs, alternative crops",
-  "summary": "Telangana is prioritizing drinking water and alternative crops due to a water crisis and plans an awareness campaign regarding El Nino. This highlights resource management and agricultural adjustments under changing weather patterns.",
-  "why": "Changes in agricultural practices and water scarcity can impact regional crop yields and food inflation.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/telanganas-water-crisis-forces-govt-to-prioritise-drinking-needs-alternative-crops/article71869197.ece",
-  "date": "2026-12-30",
-  "time": 1798601889,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "El Nino",
-    "meaning": "A climate pattern involving the warming of surface waters in the eastern tropical Pacific Ocean, which can severely disrupt global weather."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bengaluru-based deeptech startup Minus Zero to wind down operations after five years, announces co-founder: Here’s why",
-  "summary": "Bengaluru-based deeptech startup Minus Zero is shutting down after five years of developing autonomous vehicle technology. The co-founder cited difficulties bridging technological feasibility, commercial viability, and ecosystem readiness.",
-  "why": "It reflects the commercialization and funding challenges faced by early-stage advanced technology startups in India.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/bengalurubased-deeptech-startup-minus-zero-to-wind-down-operations-after-five-years-announces-co-founder-here-s-why-11798601067784.html",
-  "date": "2026-12-30",
-  "time": 1798601635,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Deeptech",
-    "meaning": "Startups founded on substantial scientific advances or high-engineering innovation rather than a new business model."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
-  "summary": "Samsung Electronics shares are heading toward their worst quarterly performance since 2000 due to growing doubts regarding artificial intelligence. This sentiment has negatively clouded profit outlooks for the company's memory-chip business.",
-  "why": "As a major global tech bellwether, Samsung's performance reflects broader demand trends in technology and memory chips.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts-11798601418939.html",
-  "date": "2026-12-30",
-  "time": 1798601418,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Sentiment",
-    "meaning": "The overall attitude of investors toward a particular security or financial market."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Oil Declines as Stockpile Surge Helps Counter Mideast Tensions",
-  "summary": "Oil prices declined as a surge in US stockpiles helped offset ongoing tensions and ship attacks in the Middle East. Traders largely looked past geopolitical disruptions in favor of domestic supply inventory data.",
-  "why": "Fluctuations in crude oil prices influence global energy costs, inflation, and import bills for countries like India.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/oil-declines-as-stockpile-surge-helps-counter-mideast-tensions-11798601419309.html",
-  "date": "2026-12-30",
-  "time": 1798601418,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Stockpile",
-    "meaning": "An accumulated reserve of goods or commodities held in reserve for future use."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Four growth themes to watch in 2027",
-  "summary": "An analysis highlights four primary growth themes that investors should monitor throughout the year 2027.",
-  "why": "It offers strategic focus areas for investors planning long-term equity allocations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/four-growth-themes-to-watch-in-2027-11798547846039.html",
-  "date": "2026-12-30",
-  "time": 1798601401,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Funding pressures, protection gap to test banks and insurers in 2027",
-  "summary": "Banks and insurers face distinct challenges in 2027, with banks needing stable funding as credit demand outpaces deposits. Meanwhile, insurers must focus on translating regulatory reforms and fresh capital into wider protection and distribution.",
-  "why": "Funding pressures directly constrain lending growth and profitability across the financial sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/funding-pressures-protection-gap-to-test-banks-and-insurers-in-2027-11797442335528.html",
-  "date": "2026-12-30",
-  "time": 1798601401,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Mobilisation",
-    "meaning": "The process of gathering or pooling resources, such as deposits or capital, for productive use."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Money Market Operations as on December 29, 2026",
-  "summary": "The Reserve Bank of India published data detailing money market volumes, weighted average rates, and liquidity adjustment operations. It shows the daily borrowing and lending activities across various segments like call money and triparty repos.",
-  "why": "It helps traders and analysts track daily liquidity conditions and borrowing costs in the financial system.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284",
-  "date": "2026-12-30",
-  "time": 1798601400,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Repo",
-    "meaning": "An agreement where banks borrow money from the central bank by selling securities with an obligation to buy them back later."
-   },
-   {
-    "term": "Liquidity",
-    "meaning": "The ease with which an asset, security, or company can be converted into ready cash without affecting its market price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Stocks to buy today for short term: Sudeep Shah recommends 360 ONE WAM, Phoenix Mills; check targets",
-  "summary": "Analyst Sudeep Shah has recommended short-term purchases in two specific equities, providing target prices for investors. The recommended companies are 360 ONE WAM and Phoenix Mills.",
-  "why": "It provides short-term trading ideas based on technical and fundamental evaluations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-today-for-short-term-sudeep-shah-recommends-360-one-wam-phoenix-mills-check-targets-11798600755400.html",
-  "date": "2026-12-30",
-  "time": 1798601302,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "RBI allows state-run oil refiners to source most dollars from open market",
-  "summary": "The Reserve Bank of India has permitted state-run oil refiners to source most of their dollar requirements directly from the open market. This follows the stabilization of the rupee and rolls back prior full central bank currency support.",
-  "why": "It shifts foreign exchange demand from the central bank directly to the open market, impacting rupee liquidity and forex flows.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/forex/rbi-allows-state-run-oil-refiners-to-source-most-dollars-from-open-market/article71871201.ece",
-  "date": "2026-12-30",
-  "time": 1798601081,
-  "weight": 3,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Open Market",
-    "meaning": "A free market where economic forces of supply and demand determine prices without centralized intervention."
    }
   ],
   "check_figures": false
