@@ -1,5 +1,197 @@
 [
  {
+  "headline": "‘Shut down within 32 minutes’: Jio Payments Bank flags cyber incident, says no ‘material impact’; RBI issues advisory",
+  "summary": "Jio Payments Bank faced a brief cyber incident and shut down temporarily, prompting an advisory from the central bank.",
+  "why": "Cybersecurity issues in digital banks highlight operational risks in financial technology.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/shut-down-within-32-minutes-jio-payments-bank-flags-cyber-incident-says-no-material-impact-rbi-issues-advisory-11798695053503.html",
+  "date": "2026-12-31",
+  "time": 1798696037,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cyber incident",
+    "meaning": "An unauthorized event or attack on computer systems and digital networks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IRCTC dividend alert: Last day to buy railway stock for ₹6 cash reward! Check record date, yield, history, returns",
+  "summary": "Investors have a final chance to buy shares of IRCTC to qualify for a cash dividend reward.",
+  "why": "Dividend announcements influence short-term stock price movements and provide income to investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/irctc-dividend-alert-last-day-to-buy-railway-stock-for-6-cash-reward-check-record-date-yield-history-returns-11798694476406.html",
+  "date": "2026-12-31",
+  "time": 1798696024,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": {
+   "type": "Dividend",
+   "company": "IRCTC",
+   "detail": "Cash reward of ₹6 per share"
+  },
+  "terms": [
+   {
+    "term": "Record date",
+    "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a dividend."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on January 01, 2027",
+  "summary": "The Reserve Bank of India has announced an underwriting auction to sell government securities worth 36,000 crore rupees.",
+  "why": "It affects government borrowing and banking system liquidity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64292",
+  "date": "2026-12-31",
+  "time": 1798695600,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Underwriting Auction",
+    "meaning": "A process where financial institutions guarantee the sale of government securities by agreeing to buy any unsold portion."
+   },
+   {
+    "term": "Government Securities",
+    "meaning": "Tradable instruments issued by the government to borrow money from the market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI likely tapped $5 bn of FX swaps to ease cash crunch and hedging costs, bankers say",
+  "summary": "The central bank reportedly used foreign exchange swaps to manage a cash shortage and reduce hedging costs for banks.",
+  "why": "Central bank intervention in currency markets helps ease banking liquidity and stabilize borrowing costs.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/forex/rbi-likely-tapped-5-bn-of-fx-swaps-to-ease-cash-crunch-and-hedging-costs-bankers-say/article71875403.ece",
+  "date": "2026-12-31",
+  "time": 1798695265,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "FX swaps",
+    "meaning": "An agreement to exchange currencies between two parties for a specific period."
+   },
+   {
+    "term": "Hedging costs",
+    "meaning": "The expense of protecting investments against unfavorable price movements."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Copper surges over 9% on Trump tariffs, wiping out annual losses",
+  "summary": "Global copper prices surged after new trade tariffs were announced on refined copper imports.",
+  "why": "Trade tariffs directly affect global commodity prices and industrial production costs.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/copper-surges-over-9-on-trump-tariffs-wiping-out-annual-losses/article71875406.ece",
+  "date": "2026-12-31",
+  "time": 1798695098,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tariff",
+    "meaning": "A tax imposed by a government on imported goods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Last dividend stock record date of 2026: IRCON, RVNL - Check amount, payout timeline",
+  "summary": "IRCON International and RVNL have set the record date for interim dividend payouts.",
+  "why": "Corporate dividend distributions provide cash returns to equity shareholders.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/last-dividend-stock-record-date-of-2026-ircon-rvnl-check-amount-payout-timeline-railway-psu-dividend-11798692838003.html",
+  "date": "2026-12-31",
+  "time": 1798694966,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "Dividend",
+   "company": "IRCON International",
+   "detail": "IRCON: ₹2 per share, RVNL: ₹1 per share, payout within 30 days of declaration."
+  },
+  "terms": [
+   {
+    "term": "Interim dividend",
+    "meaning": "A dividend payment distributed before a company's annual financial statements are completed."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "MCX copper rate today: Prices up 7% per kg after Donald Trump's fresh tariff announcement - What investors should know",
+  "summary": "Copper futures on the domestic commodity exchange increased significantly following international tariff announcements.",
+  "why": "Domestic commodity prices track global trade developments and impact local manufacturing input costs.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/commodities/mcx-copper-rate-today-prices-up-7-per-kg-after-donald-trumps-fresh-tariff-announcement-what-investors-should-know-11798694208934.html",
+  "date": "2026-12-31",
+  "time": 1798694886,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Futures",
+    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "LIC gets ₹506 crore GST demand notice: What is tax dispute about?",
+  "summary": "State-owned insurer LIC received a goods and services tax demand notice from Maharashtra authorities.",
+  "why": "Large tax disputes can create contingent liabilities for major financial corporations.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/lic-gets-506-crore-gst-demand-notice-what-is-the-tax-dispute-about-11798692802949.html",
+  "date": "2026-12-31",
+  "time": 1798694767,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Input tax credit",
+    "meaning": "A mechanism allowing businesses to reduce the tax they pay on output by claiming credit for tax paid on inputs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Hindalco shares rise 5% amid rally in Sensex, Nifty | Experts remain bullish; check target, stop-loss, returns",
   "summary": "Hindalco Industries share prices increased by five percent during a broader market rally, reaching an intraday high on the final day of December.",
   "why": "It reflects positive momentum for major metal stocks amid broader market movements.",
@@ -43,6 +235,32 @@
    {
     "term": "Cybercrime",
     "meaning": "Criminal activities carried out via computers or the internet, including financial fraud."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds",
+  "summary": "Rising inflation, crude prices, and interest rate hikes pushed Indian bond yields higher and widened credit spreads in the year 2026.",
+  "why": "Higher bond yields and borrowing costs impact corporate financing and debt market returns.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-liquidity-to-leverage-how-2026-changed-the-risk-return-equation-for-indian-bonds/articleshow/137188740.cms",
+  "date": "2026-12-31",
+  "time": 1798693986,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Repo rate",
+    "meaning": "The interest rate at which the central bank lends money to commercial banks."
+   },
+   {
+    "term": "Basis points",
+    "meaning": "Units of measure used for interest rates and other percentages, where one basis point equals 0.01%."
    }
   ],
   "check_figures": false
@@ -13198,209 +13416,6 @@
    {
     "term": "record date",
     "meaning": "The cutoff date established by a company to determine which shareholders are eligible to receive a declared dividend."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Centre's natural farming push gathers pace across states",
-  "summary": "The central government is expanding natural farming initiatives across states to help reduce high fertilizer subsidy burdens.",
-  "why": "Changes in fertilizer subsidies directly impact government fiscal deficits and agricultural input costs.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/india-natural-farming-mission-andhra-pradesh-maharashtra-rajasthan-11798517985508.html",
-  "date": "2026-12-29",
-  "time": 1798531790,
-  "weight": 3,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "subsidy",
-    "meaning": "Financial support given by the government to help lower the cost of essential goods."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Today’s Gold Rate in India December 29: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
-  "summary": "Gold prices for 22 and 24 carats increased across major metro cities in India.",
-  "why": "Retail gold price changes reflect domestic demand and international bullion market trends.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-29-2026/article71868001.ece",
-  "date": "2026-12-29",
-  "time": 1798531584,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Today’s Gold Rate in India December 29: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
-  "summary": "Retail gold prices for 22 and 24 carats went up across various non-metro cities in India.",
-  "why": "Fluctuations in precious metal prices affect retail investment choices and consumer demand.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-29-2026/article71868002.ece",
-  "date": "2026-12-29",
-  "time": 1798531572,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Monthly LPG under-recovery rises 32% to ₹339 per cylinder in November; may hit ₹370 in December 2026",
-  "summary": "The under-recovery for selling domestic liquefied petroleum gas below market rates increased due to higher international prices and winter demand.",
-  "why": "Rising under-recoveries put financial pressure on state-owned oil marketing companies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/companies/monthly-lpg-under-recovery-rises-32-to-339-per-cylinder-in-november-may-hit-370-in-december-2026/article71867900.ece",
-  "date": "2026-12-29",
-  "time": 1798531048,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "under-recovery",
-    "meaning": "The revenue loss oil marketing companies face when they sell fuels below the cost price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SBI, PNB, Bank of Baroda shares: Jefferies sees up to 22% upside in PSU Bank stocks as government plans FDI limit hike",
-  "summary": "Brokerage firm Jefferies expects public sector bank stocks to rise because the government is planning to increase the foreign direct investment limit.",
-  "why": "Higher foreign investment limits can increase liquidity and stock prices for state-owned banks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html",
-  "date": "2026-12-29",
-  "time": 1798531016,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Foreign Direct Investment",
-    "meaning": "An investment made by a company or individual in one country into business interests located in another country."
-   },
-   {
-    "term": "paid-up capital",
-    "meaning": "The amount of money a company has received from shareholders in exchange for shares of stock."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "T.N. CM Vijay to attend World Economic Forum conclave in Davos in Jan.",
-  "summary": "The Chief Minister of Tamil Nadu plans to attend the World Economic Forum conclave in Davos.",
-  "why": "State participation at global economic forums can help attract international investments.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-cm-vijay-to-travel-to-davos-in-jan-to-attend-world-economic-forum-conclave/article71867716.ece",
-  "date": "2026-12-29",
-  "time": 1798530446,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Sensex sinks 509 points as selling deepens",
-  "summary": "Indian benchmark indices fell significantly due to heavy selling in major stocks like Reliance and HDFC Bank. Meanwhile, the rupee weakened against the dollar as crude oil prices rose, and precious metals gained.",
-  "why": "A falling stock market and weaker rupee impact overall investor wealth and macroeconomic stability in India.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sensex-sinks-509-points-as-selling-deepens/article71867865.ece",
-  "date": "2026-12-29",
-  "time": 1798529762,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Sensex",
-    "meaning": "A stock market index that tracks the performance of thirty large and financially sound companies listed on the Bombay Stock Exchange."
-   },
-   {
-    "term": "MCX",
-    "meaning": "Multi Commodity Exchange, an Indian commodity derivatives exchange where contracts for goods like gold and silver are traded."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "PC Jeweller share price jumps after the announcement of floor price for QIP issue; check relevant date, other details",
-  "summary": "PC Jeweller's share price increased after the company announced a floor price for its upcoming Qualified Institutional Placement. The stock traded within a specific price band on the National Stock Exchange.",
-  "why": "Capital-raising actions directly affect share supply and corporate funding for business growth.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/pc-jeweller-share-price-jumps-after-the-announcement-of-floor-price-for-qip-issue-check-relevant-date-other-details-11798526649177.html",
-  "date": "2026-12-29",
-  "time": 1798529662,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": {
-   "type": "Fund raise",
-   "company": "PC Jeweller",
-   "detail": "Dec 29 intraday high of ₹13.22"
-  },
-  "terms": [
-   {
-    "term": "QIP",
-    "meaning": "Qualified Institutional Placement, a method for listed companies to raise capital by issuing securities to institutional buyers."
-   },
-   {
-    "term": "Floor price",
-    "meaning": "The minimum price set by a company below which shares cannot be issued during a capital-raising event."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Vedanta Aluminium Metal shares down nearly 20% in Dec quarter despite Sept being best-ever quarter - Know why it crashed",
-  "summary": "Vedanta Aluminium Metal experienced a sharp decline in its share price during the December quarter amid rising risk concerns. Key factors include supply disputes, market pressures, management uncertainty, and pledged shares tied to parent company debt.",
-  "why": "Investor sentiment and parent company debt issues can significantly erode a subsidiary's market valuation.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-metal-shares-down-nearly-20-in-dec-quarter-despite-sept-being-best-ever-quarter-know-why-it-crashed-11798528368942.html",
-  "date": "2026-12-29",
-  "time": 1798529643,
-  "weight": 3,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Pledged shares",
-    "meaning": "Shares held by promoters that are given as collateral to lenders to secure loans."
-   },
-   {
-    "term": "Backward integration",
-    "meaning": "A business strategy where a company acquires or builds operations related to its supply chain inputs."
    }
   ],
   "check_figures": false
