@@ -1,5 +1,79 @@
 [
  {
+  "headline": "Cannot afford a meal, medicines: Senior citizens, widows go months without social security pensions in Bengaluru",
+  "summary": "Eligible elderly individuals and widows in Bengaluru are facing long delays in receiving government social security pensions, despite a recent expansion of income eligibility limits.",
+  "why": "Operational delays in government welfare disbursements impact the financial well-being of vulnerable populations and reflect public administration efficiency.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/cannot-afford-a-meal-medicines-senior-citizens-widows-go-months-without-social-security-pensions-in-bengaluru/article71873170.ece",
+  "date": "2026-12-31",
+  "time": 1798681005,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "social security pensions",
+    "meaning": "Regular welfare payments provided by the government to support vulnerable groups such as senior citizens and widows."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Where Will Tata Power stock be in the next five years?",
+  "summary": "Tata Power shows long-term promise through clean energy initiatives, but faces hurdles such as decelerating profits, squeezed margins, increased debt, and legal uncertainties.",
+  "why": "It outlines key financial risks and growth drivers that could impact investor returns for a major Indian power utility.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/tata-power-share-price-tata-power-stock-analysis-11798634203499.html",
+  "date": "2026-12-31",
+  "time": 1798680607,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "margin pressure",
+    "meaning": "A situation where a company's profit per unit of sales shrinks due to rising costs or lower selling prices."
+   },
+   {
+    "term": "debt",
+    "meaning": "Money that a company has borrowed and must repay in the future, usually with interest."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Reliance and Adani led wealth creation in 2026. Who will top the charts in 2027?",
+  "summary": "Reliance and Adani generated the most market value in 2026 among India's top 10 business groups, while half of the conglomerates saw declines. Future market performance will depend heavily on business execution, profitability, and earnings growth.",
+  "why": "It highlights how major corporate groups drive overall stock market wealth and what financial factors dictate their valuation trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/reliance-and-adani-led-wealth-creation-in-2026-who-will-top-the-charts-in-2027-11797416534241.html",
+  "date": "2026-12-31",
+  "time": 1798680603,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "conglomerates",
+    "meaning": "Large corporations made up of several different and independent businesses operating across various industries."
+   },
+   {
+    "term": "listing",
+    "meaning": "The process of making a company's shares available for trading on a public stock exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Sensex today | Stock Market Live Updates: Stock to buy today: Gabriel India (₹1,530) – BUY",
   "summary": "A financial publication recommends purchasing shares of Gabriel India as the short-term market trend appears positive.",
   "why": "It provides specific stock recommendations for retail investors looking at short-term gains.",
@@ -13281,80 +13355,6 @@
    {
     "term": "foreign fund inflows",
     "meaning": "Money coming into domestic financial markets from foreign institutional investors."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "A profitability test awaits: Can private banks sustain momentum?",
-  "summary": "Private banks face profitability tests due to tighter monetary policy, rising borrowing costs, and new regulatory requirements. These factors are expected to weigh heavily on their operating margins.",
-  "why": "It affects bank profitability and borrowing costs across the economy.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/mark-to-market/private-banks-profitability-test-credit-growth-fy27-11798516938927.html",
-  "date": "2026-12-29",
-  "time": 1798520739,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Monetary policy tightening",
-    "meaning": "Actions taken by a central bank to raise interest rates and slow down economic growth to control inflation."
-   },
-   {
-    "term": "Credit risk",
-    "meaning": "The probability that a borrower will fail to repay a loan and default on their debt obligations."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Who is Anup Agarwal? Vedanta Aluminium’s former CFO who stepped down effective immediately: Here’s why",
-  "summary": "Vedanta Aluminium Metal CFO Anup Agarwal resigned, effective December 28, 2026, to pursue outside career opportunities. Rahul Arora was appointed as the interim CFO.",
-  "why": "Leadership changes in major corporate roles can influence investor confidence and financial strategy.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/people/who-is-anup-agarwal-vedanta-aluminium-s-former-cfo-who-stepped-down-effective-immediately-here-s-why-11798520028395.html",
-  "date": "2026-12-29",
-  "time": 1798520724,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "CFO",
-    "meaning": "The senior executive responsible for managing the financial actions of a company."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "USA Rare Earth stock jumps: What's driving the rally?",
-  "summary": "USA Rare Earth shares surged by 13% due to renewed US-China trade tensions and potential export restrictions from China. This happened despite weak earnings and ongoing commercialisation risks.",
-  "why": "Geopolitical tensions can create sudden volatility in specific commodity sectors.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/usa-rare-earth-stock-jumps-whats-driving-the-rally/slideshow/137128324.cms",
-  "date": "2026-12-29",
-  "time": 1798520445,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "export restrictions",
-    "meaning": "Government-imposed limits on the quantity or destination of goods sent out of a country."
-   },
-   {
-    "term": "earnings",
-    "meaning": "The amount of profit a company makes over a specific period."
    }
   ],
   "check_figures": false
