@@ -1,5 +1,93 @@
 [
  {
+  "headline": "SECI proposes ₹5,000-crore renewable energy project in Bhadradri Kothagudem district",
+  "summary": "An energy corporation proposed a large renewable energy project worth thousands of crores in a specific district.",
+  "why": "Large infrastructure investments boost local economies and drive growth in the clean energy sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/seci-proposes-5000-crore-renewable-energy-project-in-bhadradri-kothagudem-district/article71877347.ece",
+  "date": "2026-12-31",
+  "time": 1798732886,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Renewable energy",
+    "meaning": "Energy from a source that is not depleted when used, such as wind or solar power."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "4.19 crore women are now Lakhpati Didis: Shivraj Singh Chouhan",
+  "summary": "A union minister reported that millions of women are now part of a specific financial empowerment program with targeted annual earnings.",
+  "why": "Women-centric financial inclusion initiatives impact rural credit growth and household consumption patterns.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/419-crore-women-are-now-lakhpati-didis-shivraj-singh-chouhan/article71876841.ece",
+  "date": "2026-12-31",
+  "time": 1798732587,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "SHG",
+    "meaning": "A small voluntary association of poor people formed to solve their common problems through self-help."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Exclusive: Nikhil Kamath never approached Goa govt for startup city land — sources | Why acquiring 2,000 acres is tough",
+  "summary": "Sources stated that a prominent entrepreneur never asked the Goa government for land to build a startup city, while land acquisition laws remain difficult.",
+  "why": "It highlights the regulatory and land acquisition hurdles faced by large business projects in India.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/start-ups/exclusive-nikhil-kamath-never-approached-goa-govt-for-startup-city-land-sources-why-acquiring-2-000-acres-is-tough-11798725725655.html",
+  "date": "2026-12-31",
+  "time": 1798731788,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Startup",
+    "meaning": "A newly formed company designed to grow fast."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "NALCO proposes new aluminium plant in Vizianagaram district, seeks 2,000-acre land from government",
+  "summary": "A public sector enterprise proposed a new aluminium manufacturing plant and requested land from the state government.",
+  "why": "Industrial capacity expansions by state-owned metal producers affect sectoral output and capital expenditure cycles.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/nalco-proposes-new-aluminium-plant-in-vizianagaram-district-seeks-2000-acre-land-from-government/article71875207.ece",
+  "date": "2026-12-31",
+  "time": 1798731563,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Aluminium",
+    "meaning": "A silvery-white metal known for its lightness and high resistance to corrosion."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Six district hospitals in A.P. to get MRI, digital mammography equipment worth ₹52 crore",
   "summary": "Six district hospitals in Andhra Pradesh will receive MRI and digital mammography machines. The equipment is valued at ₹52 crore.",
   "why": "It improves regional public health infrastructure through government capital expenditure.",
@@ -13247,98 +13335,6 @@
    {
     "term": "Cloud testing environment",
     "meaning": "A remote, server-based workspace used by developers to test software before public release."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US markets today: Coinbase, Strategy, MARA Holdings and other crypto stocks fall up to 4% | What's behind the sell-off?",
-  "summary": "Several cryptocurrency-related stocks in the US markets traded lower, continuing a downward trend for the sector.",
-  "why": "Declines in crypto equities reflect shifting risk appetite among global investors.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-coinbase-strategy-mara-holdings-and-other-crypto-stocks-fall-up-to-4-whats-behind-the-selloff-11798596832301.html",
-  "date": "2026-12-30",
-  "time": 1798598152,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Sell-off",
-    "meaning": "A rapid and heavy selling of assets, leading to a significant drop in their prices."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India’s growth resilience faces a tougher test in 2027 as risks mount",
-  "summary": "Economists indicate that persistent inflation and a poor monsoon will challenge India's economic growth and consumer spending.",
-  "why": "Weaker consumption and elevated inflation can impact overall corporate earnings and economic expansion.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/indias-growth-resilience-faces-a-tougher-test-in-2027-as-risks-mount-11797498966690.html",
-  "date": "2026-12-30",
-  "time": 1798597800,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Discretionary spending",
-    "meaning": "Money spent on non-essential goods and services such as entertainment and dining out."
-   },
-   {
-    "term": "Inflation",
-    "meaning": "The general increase in prices and fall in the purchasing value of money over time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
-  "summary": "According to official statements from Seoul, North Korea stole a record amount of cryptocurrency.",
-  "why": "Large-scale digital asset thefts raise international regulatory concerns regarding the security of blockchain networks.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/article71871154.ece",
-  "date": "2026-12-30",
-  "time": 1798597306,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Cryptocurrency",
-    "meaning": "A digital or virtual currency that uses cryptography for security and operates independently of a central bank."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Air India's ₹60 crore CEO deal fits a Tata pattern: big pay, big losses at unlisted companies",
-  "summary": "A study revealed that top executives at Tata companies received high compensation despite several of those firms reporting financial losses.",
-  "why": "It raises questions about whether high executive pay at major conglomerates should be linked to financial performance.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/tatagroupceopayfy26airindiatewoldegebremariamjlrchandrasekaran-11798533859845.html",
-  "date": "2026-12-30",
-  "time": 1798596954,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "unlisted companies",
-    "meaning": "Companies whose shares are not traded on a public stock exchange."
    }
   ],
   "check_figures": false
