@@ -61,6 +61,28 @@
   "check_figures": false
  },
  {
+  "headline": "Eastern Railway gets seven new EMU trains in 2027",
+  "summary": "Eastern Railway is scheduled to receive seven new electric multiple unit trains for its divisions in the year 2027.",
+  "why": "It improves regional public transport infrastructure and scheduling for passengers.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/west-bengal/eastern-railway-gets-seven-new-emu-trains-in-2027/article71877481.ece",
+  "date": "2027-01-01",
+  "time": 1798744943,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "EMU trains",
+    "meaning": "Electric multiple unit trains are passenger trains that are powered by electricity and do not require a separate locomotive."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Fed rate hike fears drag gold towards worst annual loss since 2013",
   "summary": "Concerns regarding potential interest rate increases by the Federal Reserve are pushing gold prices down toward their biggest yearly drop in a decade.",
   "why": "Changes in US monetary policy affect global commodity prices and investor sentiment toward safe-haven assets.",
@@ -13260,32 +13282,6 @@
    {
     "term": "ableist slur",
     "meaning": "Offensive language that discriminates against people with disabilities."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IRCTC dividend 2026 record date: When to buy railway share to get highest-ever payout post stock split; Amount, deadline",
-  "summary": "A state-owned railway enterprise announced a record date for its interim dividend payout following a previous stock split. Investors must purchase shares by the designated date to qualify for the distribution.",
-  "why": "Directly impacts cash returns for retail and institutional investors holding the stock.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-record-date-when-to-buy-railway-share-to-get-highest-ever-payout-post-stock-split-amount-deadline-11798603869568.html",
-  "date": "2026-12-30",
-  "time": 1798605915,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": {
-   "type": "Dividend",
-   "company": "IRCTC",
-   "detail": "Record date is January 1."
-  },
-  "terms": [
-   {
-    "term": "interim dividend",
-    "meaning": "A dividend payment distributed to shareholders before the company's annual financial statements are completed."
    }
   ],
   "check_figures": false
