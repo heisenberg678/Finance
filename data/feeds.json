@@ -1,5 +1,126 @@
 [
  {
+  "headline": "Sagar Defence shares fall over 10% from listing price | Should you stay invested or sell? Expert views",
+  "summary": "Shares of Sagar Defence Engineering declined further after performing poorly on their trading debut.",
+  "why": "It shows how recent market debutants can face sustained downward pressure after listing.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/sagar-defence-shares-fall-over-10-from-listing-price-should-you-stay-invested-or-sell-expert-views-11798708251159.html",
+  "date": "2026-12-31",
+  "time": 1798709971,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "listing price",
+    "meaning": "The initial price at which a company's shares are traded when it first enters the stock exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge",
+  "summary": "A market analyst suggested seven artificial intelligence-focused stocks for long-term investment in India.",
+  "why": "Provides retail investors with specific sector recommendations based on emerging technology trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html",
+  "date": "2026-12-31",
+  "time": 1798709454,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "long term",
+    "meaning": "An investment strategy where assets are held for a prolonged period to generate returns."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Akasa Air wins relief in ₹1.08 crore dispute with AI over flight ticket cancellations | Here's what's the case",
+  "summary": "Akasa Air received relief in a financial dispute involving ticket cancellations, while courts issued guidelines on using artificial intelligence.",
+  "why": "Judicial directives on technology use set precedents for how digital tools are handled in legal proceedings.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/akasa-air-wins-relief-in-1-08-crore-dispute-with-ai-over-flight-ticket-cancellations-heres-whats-the-case-11798708444905.html",
+  "date": "2026-12-31",
+  "time": 1798709344,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "CCI clears Blackstone-backed ASK Group's acquisition of SageOne Investment Managers",
+  "summary": "The Competition Commission of India approved the acquisition of SageOne Investment Managers by the Blackstone-backed ASK Group.",
+  "why": "Consolidations in the asset management industry can alter market competition and investment offerings.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece",
+  "date": "2026-12-31",
+  "time": 1798709230,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "ASK Group",
+   "detail": ""
+  },
+  "terms": [
+   {
+    "term": "acquisition",
+    "meaning": "When one company buys most or all of another company's shares or assets to take control of it."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre’s drought relief a drop of buttermilk for an elephant: Karnataka Congress chief B.K. Hariprasad",
+  "summary": "A political leader in Karnataka stated that central drought relief funds given to the state were far below expectations.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/centres-drought-relief-a-drop-of-buttermilk-for-an-elephant-karnataka-congress-chief-bk-hariprasad/article71876003.ece",
+  "date": "2026-12-31",
+  "time": 1798709151,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "BJP donations at ₹2,414 crore in 2025-26, over 18 times those of Congress",
+  "summary": "Election Commission data shows that the BJP's political donations declined significantly compared to the previous financial year.",
+  "why": "Political funding trends reflect party finances and broader electoral funding patterns.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/bjp-donations-at-2414-crore-in-2025-26-over-18-times-those-of-congress/article71876086.ece",
+  "date": "2026-12-31",
+  "time": 1798708507,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Mumbai property registrations hit 14-year high in 2026",
   "summary": "Property registrations in Mumbai reached a fourteen-year high, driven by an annual increase in registrations and higher stamp duty collections.",
   "why": "It indicates strong demand in the real estate sector and provides higher revenue for the government.",
@@ -17,6 +138,28 @@
    {
     "term": "stamp duty",
     "meaning": "A tax paid to the government when buying property or legal documents."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India revises customs duties on multiple imports from Australia and Norway",
+  "summary": "India changed the import taxes on various goods coming from Australia and Norway following trade pacts.",
+  "why": "Changes in import duties directly impact the landed cost of goods and international trade dynamics.",
+  "category": "World News",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-revises-customs-duties-on-multiple-imports-from-australia-and-norway/articleshow/137194116.cms",
+  "date": "2026-12-31",
+  "time": 1798707052,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "customs duties",
+    "meaning": "Taxes imposed on goods when they are transported across international borders."
    }
   ],
   "check_figures": false
@@ -2159,6 +2302,28 @@
   "sector": "Agriculture",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "From monsoon shocks to shrinking farm share: How 2026 tested Indian agriculture and what must change in 2027",
+  "summary": "An assessment of Indian agriculture highlights the need for better support prices and procurement rules to encourage sustainable farming.",
+  "why": "Agricultural policies heavily influence rural incomes, inflation, and the broader domestic economy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/from-monsoon-shocks-to-shrinking-farm-share-how-2026-tested-indian-agriculture-and-what-must-change-in-2027/article71857211.ece",
+  "date": "2026-12-31",
+  "time": 1798689622,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "procurement",
+    "meaning": "The process by which the government buys crops directly from farmers at predetermined prices."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -13202,156 +13367,6 @@
     "meaning": "Geographic concentrations of interconnected businesses and institutions in a particular field."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "BSE to levy 15% additional margin on 22 F&O stocks from January 1",
-  "summary": "The stock exchange is increasing the margin requirement on selected derivatives to curb excessive leverage and risk.",
-  "why": "Higher margins reduce speculative trading and protect the market from sudden volatility.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/bse-to-levy-15-additional-margin-on-22-fo-stocks-from-january-1/article71868928.ece",
-  "date": "2026-12-29",
-  "time": 1798551447,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "margin",
-    "meaning": "The amount of money or collateral a trader must deposit with a broker to trade derivatives."
-   },
-   {
-    "term": "derivatives",
-    "meaning": "Financial contracts whose value depends on an underlying asset like a stock."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rajiv Yuva Vikasam scheme will be implemented in phases from Jan. 30: Minister Adluri",
-  "summary": "A state government welfare scheme has received numerous applications with partial funds released against the allocated budget.",
-  "why": "Government expenditure allocations affect state fiscal deficits and public welfare.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/rajiv-yuva-vikasam-scheme-will-be-implemented-in-phases-from-jan-30-minister-adluri/article71868529.ece",
-  "date": "2026-12-29",
-  "time": 1798551400,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
-  "summary": "The reserve bank has levied a monetary penalty on a cooperative bank located in Karnataka.",
-  "why": "It shows continued regulatory oversight on smaller cooperative lenders.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
-  "date": "2026-12-29",
-  "time": 1798551300,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Broker’s Call: IIFL Finance (Buy)",
-  "summary": "A research firm has issued a buy recommendation for a financial company.",
-  "why": "Research calls help investors decide on buying or selling specific stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/brokers-call-iifl-finance-buy/article71868715.ece",
-  "date": "2026-12-29",
-  "time": 1798550795,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
-  "summary": "A monetary penalty was imposed by the central bank on a cooperative bank in Karnataka.",
-  "why": "It reinforces the central bank's compliance standards across all banking tiers.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280",
-  "date": "2026-12-29",
-  "time": 1798550700,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Rethinking the MBA: the growing case for specialised wealth management education",
-  "summary": "Experts argue that business schools need to offer more specialized courses in wealth management to meet rising investor demand.",
-  "why": "It highlights the growing need for professional guidance as more people start investing.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/education/rethinking-the-mba-the-growing-case-for-specialised-wealth-management-education/article71868884.ece",
-  "date": "2026-12-29",
-  "time": 1798550661,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "wealth management",
-    "meaning": "An advisory service that combines financial and investment advice, accounting, and retirement planning."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bengaluru ranks third in foreign tourist arrivals, Karnataka fourth in domestic tourism",
-  "summary": "Tourist arrivals in a major southern city and state grew significantly according to a national tourism report.",
-  "why": "Growth in tourism boosts local businesses, hospitality revenues, and employment.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-ranks-third-in-foreign-tourist-arrivals-karnataka-fourth-in-domestic-tourism/article71868600.ece",
-  "date": "2026-12-29",
-  "time": 1798550463,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
-  "summary": "The banking regulator has penalized a district central cooperative bank in Karnataka.",
-  "why": "Regulatory penalties highlight governance lapses in cooperative institutions.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279",
-  "date": "2026-12-29",
-  "time": 1798550400,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
