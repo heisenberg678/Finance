@@ -1,5 +1,175 @@
 [
  {
+  "headline": "Universal Cables shares jump 11% on volume surge - Smallcap stock delivers 500% return in 5 years - Check details",
+  "summary": "Universal Cables shares saw a sharp price and volume increase on the stock exchange.",
+  "why": "It shows high market interest and price movement in a small-cap stock.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/universal-cables-shares-jump-11-on-volume-surge-smallcap-stock-delivers-500-return-in-5-years-check-details-11798711566078.html",
+  "date": "2026-12-31",
+  "time": 1798713338,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Trading volume",
+    "meaning": "The total number of shares traded during a given period."
+   },
+   {
+    "term": "Net profit",
+    "meaning": "The total earnings of a company after all expenses are subtracted from revenue."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "CAIT and IACCIA sign MoU to expand trade and investment ties with 22 Arab countries",
+  "summary": "CAIT and IACCIA partnered to boost trade and investment with 22 Arab countries.",
+  "why": "International trade partnerships can open new export markets for domestic businesses.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/cait-and-iaccia-sign-mou-to-expand-trade-and-investment-ties-with-22-arab-countries/article71875708.ece",
+  "date": "2026-12-31",
+  "time": 1798713227,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "MoU",
+    "meaning": "A formal agreement between two or more parties outlining a planned common line of action."
+   },
+   {
+    "term": "MSMEs",
+    "meaning": "Micro, Small and Medium Enterprises forming the backbone of the manufacturing sector."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "New loan aims to rescue lapsed life policies",
+  "summary": "A new loan product has been introduced to help customers rescue lapsed life insurance policies.",
+  "why": "Financing solutions for insurance can help policyholders retain their financial protection benefits.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/new-loan-aims-to-rescue-lapsed-life-policies/article71876191.ece",
+  "date": "2026-12-31",
+  "time": 1798713101,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Lapsed policy",
+    "meaning": "An insurance policy that has terminated because premium payments were not made."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IPO market 2026: 141 companies raise record ₹1.98 lakh crore; Jio Platforms, NSE, SBI Funds top the list",
+  "summary": "The Indian IPO market set a record in 2026 with 141 companies raising massive capital.",
+  "why": "A booming IPO market indicates strong capital raising activity and investor participation.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/ipo/ipo-market-2026-141-companies-raise-record-rs-1-98-lakh-crore-jio-platforms-nse-sbi-funds-top-the-list-11798711785853.html",
+  "date": "2026-12-31",
+  "time": 1798712823,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "IPO",
+   "company": "Jio Platforms",
+   "detail": "141 companies raised ₹1.98 lakh crore in 2026"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "An Initial Public Offering where a private company sells shares to the public for the first time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Dilip Buildcon shares rally nearly 14% in their biggest 1-day jump since Feb on heavy volumes, but snap a 3-year rally",
+  "summary": "Dilip Buildcon shares rallied significantly alongside heavy trading volumes and a strong order book.",
+  "why": "Large order books and revenue growth projections reflect strong operational health in infrastructure.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/dilip-buildcon-shares-rally-nearly-14-in-their-biggest-1-day-jump-since-feb-on-heavy-volumes-but-snap-a-3-year-rally-11798711778947.html",
+  "date": "2026-12-31",
+  "time": 1798712818,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Order book",
+    "meaning": "The total value of signed contracts a company has yet to execute."
+   },
+   {
+    "term": "Guidance",
+    "meaning": "A company's official forecast of its future financial performance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Manufacturing, quick commerce to drive demand for Grade A c in 2027",
+  "summary": "Manufacturing and quick commerce are projected to drive demand for Grade A commercial real estate.",
+  "why": "Commercial real estate demand is a key indicator of industrial expansion and economic activity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/manufacturing-quick-commerce-to-drive-demand-for-grade-a-c-in-2027/article71876158.ece",
+  "date": "2026-12-31",
+  "time": 1798712001,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Grade A",
+    "meaning": "High-quality commercial real estate properties with modern facilities and prime locations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US stock market: AMD vs Nvidia - which AI chip stock is a better buy in 2027; comparison, analysis by experts",
+  "summary": "Market experts are comparing the performance and investment potential of AI chipmakers AMD and Nvidia.",
+  "why": "Semiconductor trends dictate valuations and growth trajectories in the global technology sector.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-amd-vs-nvidia-which-ai-chip-stock-is-a-better-buy-in-2027-comparison-analysis-by-experts-11798710665950.html",
+  "date": "2026-12-31",
+  "time": 1798711903,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "AI chip",
+    "meaning": "Specialized microprocessors designed to accelerate artificial intelligence applications."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
   "summary": "The United States has expanded its Section 232 tariffs to cover refined copper products. Analysts believe this move will not affect Indian shipments because refined copper constitutes under 0.5% of India's minimal copper exports to the US.",
   "why": "Changes in international trade tariffs can alter export revenues and global commodity supply flows.",
@@ -13209,155 +13379,6 @@
   "sector": "Infrastructure & Realty",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Key rabi, zaid crops at stake as 413 Indian reservoirs are half-empty",
-  "summary": "Data from the Central Water Commission indicates that hundreds of Indian reservoirs are half-empty or lower, posing risks to crops.",
-  "why": "Water storage levels are critical for agricultural output, rural income, and food inflation.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/key-rabi-zaid-crops-at-stake-as-413-indian-reservoirs-are-half-empty/article71869016.ece",
-  "date": "2026-12-29",
-  "time": 1798553183,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Reservoir",
-    "meaning": "A large natural or artificial lake used as a source of water supply."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Draft framework sets blending targets on alternative fuels for international flights",
-  "summary": "A draft framework requires international flight fuel suppliers to use domestically manufactured sustainable aviation fuel.",
-  "why": "New green mandates affect operational costs and compliance requirements for the aviation and energy sectors.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/draft-framework-sets-blending-targets-on-alternative-fuels-for-international-flights/article71868738.ece",
-  "date": "2026-12-29",
-  "time": 1798553174,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Sustainable aviation fuel",
-    "meaning": "A cleaner alternative to fossil jet fuel made from sustainable resources to reduce carbon emissions."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India is not prepared for comprehensive regulation of cryptos, finds Parliamentary Standing Committee",
-  "summary": "A parliamentary committee found India unready for comprehensive crypto regulation and advised reviewing current taxation alongside investor protection.",
-  "why": "Parliamentary recommendations shape upcoming legislative actions on digital currencies and taxes.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece",
-  "date": "2026-12-29",
-  "time": 1798552987,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Standing Committee",
-    "meaning": "A permanent committee appointed by a legislative body to review specific policy areas or bills."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SpiceJet extends flight suspension until at least January 20, sources say",
-  "summary": "Airline carrier SpiceJet has reportedly extended its flight suspension period.",
-  "why": "Operational disruptions severely impact the financial health, stock valuation, and market share of an airline.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-extends-flight-suspension-until-at-least-january-20-sources-say/article71869226.ece",
-  "date": "2026-12-29",
-  "time": 1798552909,
-  "weight": 2,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Rabi onion acreage dips 3% amid drought, moisture stress in key producing States",
-  "summary": "Rabi onion acreage has decreased due to drought conditions and moisture stress in major producing states following a decline in production.",
-  "why": "Lower crop acreage typically leads to supply shortages and higher retail food inflation.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/rabi-onion-acreage-dips-3-amid-drought-moisture-stress-in-key-producing-states/article71869080.ece",
-  "date": "2026-12-29",
-  "time": 1798552781,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Acreage",
-    "meaning": "The total area of land planted with a particular crop."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India seeks to avoid premature legitimisation of crypto-assets, FinMin to House Panel",
-  "summary": "The Finance Ministry informed a parliamentary panel that India wants to avoid premature legitimisation of crypto-assets.",
-  "why": "Regulatory stances on virtual digital assets dictate the future legal framework for cryptocurrency trading and taxation in India.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/india-seeks-to-avoid-premature-legitimisation-of-crypto-assets-finmin-to-house-panel/article71869150.ece",
-  "date": "2026-12-29",
-  "time": 1798552699,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Crypto-assets",
-    "meaning": "Digital assets that use cryptography for security and operate on decentralized blockchain networks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US markets: Xerox shares fly 245% in 8 days, Eastman Kodak rises 45%; what's behind big jump? Can it last? Experts speak",
-  "summary": "Traditional US printing stocks like Xerox and Eastman Kodak saw massive surges over a short period, prompting analyst discussions.",
-  "why": "Sharp movements in global equities signal sudden shifts in market sentiment and speculative trading.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/why-xerox-shares-rally-245-in-8-days-eastman-kodak-stock-rises-45-experts-weigh-in-11798550508382.html",
-  "date": "2026-12-29",
-  "time": 1798552686,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Stock rally",
-    "meaning": "A sustained increase in the prices of shares across the stock market or in a specific company."
-   }
-  ],
   "check_figures": false
  }
 ]
