@@ -1,5 +1,27 @@
 [
  {
+  "headline": "Trump mulling new attacks on Iran: reports",
+  "summary": "Reports indicate that the United States government is considering new military actions against Iran. This comes as American officials are unhappy with Iranian attacks in a key shipping strait and stalled negotiations.",
+  "why": "Escalating geopolitical tensions in the Middle East can significantly disrupt global oil supplies and impact financial markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-mulling-new-attacks-on-iran-reports/article71875075.ece",
+  "date": "2026-12-31",
+  "time": 1798681098,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Strait of Hormuz",
+    "meaning": "A crucial narrow waterway for global oil shipments connecting the Persian Gulf with the Gulf of Oman."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Cannot afford a meal, medicines: Senior citizens, widows go months without social security pensions in Bengaluru",
   "summary": "Eligible elderly individuals and widows in Bengaluru are facing long delays in receiving government social security pensions, despite a recent expansion of income eligibility limits.",
   "why": "Operational delays in government welfare disbursements impact the financial well-being of vulnerable populations and reflect public administration efficiency.",
@@ -13333,28 +13355,6 @@
    {
     "term": "duty-free",
     "meaning": "Exempt from local import taxes or tariffs."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Stock markets rebound after falling in early trade",
-  "summary": "Indian stock indices Sensex and Nifty recovered from early losses. The rebound was supported by foreign fund inflows, buying in bank stocks, and positive trends in Asian markets.",
-  "why": "Inflows from foreign investors often drive broader market recoveries in Indian equities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/stock-markets-rebound-after-falling-in-early-trade/article71867514.ece",
-  "date": "2026-12-29",
-  "time": 1798521471,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "foreign fund inflows",
-    "meaning": "Money coming into domestic financial markets from foreign institutional investors."
    }
   ],
   "check_figures": false
