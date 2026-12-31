@@ -1,5 +1,291 @@
 [
  {
+  "headline": "Akshayakalpa gets into backyard poultry to speed up manure composting",
+  "summary": "Organic dairy firm Akshayakalpa is expanding into backyard poultry to help with manure composting.",
+  "why": "Business expansions in the agricultural sector can create new supply chains and regional job opportunities.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/akshayakalpa-gets-into-backyard-poultry-to-speed-up-manure-composting/article71876481.ece",
+  "date": "2026-12-31",
+  "time": 1798718735,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Organic dairy",
+    "meaning": "Dairy farming that follows organic farming standards, avoiding synthetic fertilizers and antibiotics."
+   },
+   {
+    "term": "Composting",
+    "meaning": "The biological decomposition of organic waste into nutrient-rich fertilizer."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Lending and Deposit Rates of Scheduled Commercial Banks – December 2026",
+  "summary": "The Reserve Bank released data showing increases in various lending and deposit rates for scheduled commercial banks in late 2026.",
+  "why": "Higher bank lending rates make borrowing more expensive for businesses and individuals, impacting credit growth and economic activity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64301",
+  "date": "2026-12-31",
+  "time": 1798718700,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "WALR",
+    "meaning": "Weighted average lending rate is the average interest rate charged by a bank across all its loans weighted by the size of each loan."
+   },
+   {
+    "term": "MCLR",
+    "meaning": "Marginal Cost of Funds based Lending Rate is the minimum interest rate that a bank can charge for loans."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s International Investment Position (IIP), September 2026",
+  "summary": "The RBI released India's International Investment Position data for September 2026, showing an increase in net claims of non-residents.",
+  "why": "Tracking external assets and liabilities helps gauge a nation's overall financial health and external vulnerability.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64300",
+  "date": "2026-12-31",
+  "time": 1798718400,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "External liabilities",
+    "meaning": "The total debts and obligations owed by residents of a country to foreign entities."
+   },
+   {
+    "term": "Reserve Assets",
+    "meaning": "Foreign currency deposits and bonds held by a central bank to back its liabilities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Monthly Data on India’s International Trade in Services for the Month of November 2026",
+  "summary": "The RBI published monthly data showing growth in India's international trade in services for November 2026.",
+  "why": "Service trade data is a critical component of India's current account balance and foreign exchange reserves.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64299",
+  "date": "2026-12-31",
+  "time": 1798718400,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Services exports",
+    "meaning": "The sale of services like IT, travel, and financial services by domestic residents to foreign buyers."
+   },
+   {
+    "term": "Balance of payments",
+    "meaning": "A statement of all transactions made between entities in one country and the rest of the world."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "CUPID shares crash: ₹28,550 crore gone in a month! 5 lessons for investors after a multibagger rally",
+  "summary": "CUPID share prices crashed by about 50 percent in a single month, wiping out significant investor wealth.",
+  "why": "Sharp stock corrections highlight market volatility and the risks associated with sharp rallies in small or mid-cap stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-crash-rs-28-550-crore-gone-in-a-month-5-lessons-for-investors-after-a-multibagger-rally-11798708028299.html",
+  "date": "2026-12-31",
+  "time": 1798718287,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "Multibagger",
+    "meaning": "A stock that generates multiple times its initial investment cost over a period."
+   },
+   {
+    "term": "Wealth erosion",
+    "meaning": "The decline in the market value of shares held by investors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock market open or closed tomorrow on 1st day of New Year 2027? Sensex, Nifty trading on or off?",
+  "summary": "Indian stock exchanges will operate normally on New Year's Day 2027, with minor changes for commodity trading.",
+  "why": "Knowing market holiday schedules helps traders plan their positions and liquidity needs.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-open-or-closed-tomorrow-on-1st-day-of-new-year-2027-sensex-nifty-trading-on-or-off-11798717896682.html",
+  "date": "2026-12-31",
+  "time": 1798718139,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Exchange holiday",
+    "meaning": "A day when stock exchanges are closed for trading."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian stock market ends decade-long winning streak in 2026: Why Nifty 50, Sensex failed to extend rally into 11th year",
+  "summary": "India's stock market ended a ten-year winning streak in 2026 due to factors like geopolitical tensions and foreign selling.",
+  "why": "A break in a long-term winning streak reflects shifting macroeconomic realities and investor sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/indian-stock-market-ends-decade-long-winning-streak-in-2026-why-nifty-50-sensex-failed-to-extend-rally-into-11th-year-11798715731591.html",
+  "date": "2026-12-31",
+  "time": 1798717943,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Geopolitical tensions",
+    "meaning": "Political friction and conflicts between nations that can disrupt global financial markets."
+   },
+   {
+    "term": "Foreign selling",
+    "meaning": "When international institutional investors sell their holdings in domestic markets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Deep-sea fishing, offshore mariculture offer growth opportunities for India: CMFRI",
+  "summary": "CMFRI stated that deep-sea fishing and offshore mariculture present growth opportunities for India.",
+  "why": "Development in marine fisheries can boost export revenues and coastal livelihoods.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/deep-sea-fishing-offshore-mariculture-offer-growth-opportunities-for-india-cmfri/article71876429.ece",
+  "date": "2026-12-31",
+  "time": 1798717904,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Mariculture",
+    "meaning": "The cultivation of marine organisms in the open ocean for food and other products."
+   },
+   {
+    "term": "Artificial reefs",
+    "meaning": "Man-made underwater structures built to promote marine life in areas with a generally featureless bottom."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Meet Mira Kulkarni, who started Forest Essentials with ₹2 lakh at 45; now acquired by Estée Lauder",
+  "summary": "Estée Lauder acquired full ownership of Forest Essentials, a natural skincare brand founded by Mira Kulkarni.",
+  "why": "Cross-border beauty brand acquisitions demonstrate global interest in Indian premium consumer businesses.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/meet-mira-kulkarni-who-started-forest-essentials-with-rs-2-lakh-at-45-now-acquired-by-est-e-lauder-11798713069509.html",
+  "date": "2026-12-31",
+  "time": 1798717686,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Forest Essentials",
+   "detail": "Acquired in March 2026"
+  },
+  "terms": [
+   {
+    "term": "Acquisition",
+    "meaning": "When one company takes over another company and establishes complete control."
+   },
+   {
+    "term": "Skincare range",
+    "meaning": "A product line designed for skin care and cosmetic maintenance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now",
+  "summary": "India's 2026 IPO market raised a record amount led by major offerings, though subsequent performance has varied widely.",
+  "why": "A robust primary market indicates strong investor appetite and provides large capital infusions for expanding corporations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-jio-platforms-to-nse-how-the-biggest-ipos-of-2026-are-faring-now/slideshow/137199113.cms",
+  "date": "2026-12-31",
+  "time": 1798717587,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "IPO",
+   "company": "Jio Platforms",
+   "detail": "Raised Rs 1.93 lakh crore in 2026"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "Initial Public Offering is the process by which a private company offers shares to the public for the first time."
+   },
+   {
+    "term": "Issue price",
+    "meaning": "The price at which shares are offered to investors when first sold on the primary market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India Post, KSRTC to join hands to launch logistics initiatives",
+  "summary": "India Post and KSRTC are partnering to launch joint logistics initiatives including doorstep delivery and transport services.",
+  "why": "Collaborations between state transport and postal services can improve supply chain efficiency in regional areas.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/india-post-ksrtc-to-join-hands-to-launch-logistics-initiatives/article71876397.ece",
+  "date": "2026-12-31",
+  "time": 1798717345,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Logistics",
+    "meaning": "The detailed coordination of a complex operation involving the movement of supplies and equipment."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Zydus inks deal with Formycon to launch cancer drug Keytruda biosimilar in 21 European markets",
   "summary": "Zydus partnered with Formycon to launch a biosimilar version of a cancer drug in 21 European markets. Previously, both companies had also entered into a licensing agreement for the US and Canada.",
   "why": "Expands the company's global product footprint in the pharmaceutical market.",
@@ -13099,262 +13385,6 @@
    {
     "term": "Reinsurance",
     "meaning": "Insurance that is purchased by an insurance company from other companies to manage risk."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "No compromise on road quality: Greater Bengaluru Development Minister Krishna Byre Gowda warns civic officials",
-  "summary": "A minister in Greater Bengaluru warned civic officials to maintain high road quality standards. He directed them to use proper bitumen content in all road works.",
-  "why": "Public infrastructure spending and quality control impact local economic development and urban management.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/bangalore/no-compromise-on-road-quality-greater-bengaluru-development-minister-krishna-byre-gowda-warns-civic-officials/article71869361.ece",
-  "date": "2026-12-29",
-  "time": 1798556876,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "8 remarkable trades in global markets in 2026",
-  "summary": "Global markets were shaped in 2026 by geopolitical events, inflation, and artificial intelligence, resulting in sharp market swings across stocks, oil, and crypto.",
-  "why": "Shows how major macroeconomic and geopolitical themes drive capital flows and volatility across international asset classes.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms",
-  "date": "2026-12-29",
-  "time": 1798556700,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "inflation",
-    "meaning": "The rate at which the general level of prices for goods and services rises, eroding purchasing power."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Atchannaidu seeks Centre’s support to shield horticulture from El Nino impact",
-  "summary": "An official sought central government support to protect horticulture from the El Nino impact and requested a research centre. He also sought GST relief for the aquaculture sector during a meeting with the Finance Minister.",
-  "why": "Policy interventions and tax reliefs in agriculture and allied sectors impact rural incomes and food supply chains.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/atchannaidu-seeks-centres-support-to-shield-horticulture-from-el-nino-impact/article71869024.ece",
-  "date": "2026-12-29",
-  "time": 1798556503,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Horticulture",
-    "meaning": "The branch of agriculture that deals with the art, science, technology, and business of growing plants."
-   },
-   {
-    "term": "Aquaculture",
-    "meaning": "The breeding, rearing, and harvesting of fish, shellfish, and aquatic plants."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Fewer flights, costlier tickets: India’s aviation duopoly tightens as airlines battle rising costs",
-  "summary": "India experienced significant double-digit annual increases in air travel inflation over several months due to rising operating costs.",
-  "why": "Rising transportation inflation contributes to overall cost-of-living pressures in the economy.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/fewer-flights-costlier-tickets-indias-aviation-duopoly-tightens-as-airlines-battle-rising-costs/article71869308.ece",
-  "date": "2026-12-29",
-  "time": 1798556279,
-  "weight": 2,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "Consumer Price Index",
-    "meaning": "A measure of the average change over time in the prices paid by consumers for goods and services."
-   },
-   {
-    "term": "Duopoly",
-    "meaning": "A market situation where two companies dominate the entire sector."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SC, ST lists grew by over 200 communities since 2011 Census",
-  "summary": "Parliamentary bills passed since 2014 expanded the Scheduled Castes and Scheduled Tribes lists by adding numerous communities.",
-  "why": "Modifications to reservation lists influence social welfare policies, affirmative action, and public sector employment access.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/sc-st-lists-grew-by-over-200-communities-since-2011-census/article71869069.ece",
-  "date": "2026-12-29",
-  "time": 1798555986,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Scheduled Castes",
-    "meaning": "Official designations given to various groups of historically disadvantaged people in India."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "GI Amendment Bill seeks to leverage FTAs, strengthen protection for Indian products",
-  "summary": "A proposed amendment bill aims to simplify overseas registration and strengthen enforcement for geographical indication products. It seeks to leverage free trade agreements to protect Indian products.",
-  "why": "Stronger protection for regional Indian goods can boost exports and safeguard traditional producer communities.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/gi-amendment-bill-seeks-to-leverage-ftas-strengthen-protection-for-indian-products/article71869495.ece",
-  "date": "2026-12-29",
-  "time": 1798555892,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "FTA",
-    "meaning": "A treaty between two or more countries to reduce or eliminate barriers to trade and investment."
-   },
-   {
-    "term": "Geographical Indication",
-    "meaning": "A sign used on products that have a specific geographical origin and possess qualities or a reputation due to that origin."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "One crore residential rooftop solar systems can generate 1,000 BU in 25 years",
-  "summary": "Data shows that a large number of residential rooftop solar systems can generate massive amounts of electricity over twenty-five years. Each properly maintained plant can generate four units per day per kilowatt-peak.",
-  "why": "Expanding rooftop solar capacity supports renewable energy adoption and decentralised power generation in the country.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/one-crore-residential-rooftop-solar-systems-can-generate-1000-bu-in-25-years/article71869446.ece",
-  "date": "2026-12-29",
-  "time": 1798555852,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Kilowatt-peak",
-    "meaning": "The nominal peak power of a solar panel system under standard test conditions."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case?",
-  "summary": "A US court selected a Dutch fund as the lead plaintiff in a shareholder lawsuit against HDFC Bank and its CEO. The lawsuit alleges improper payments related to MSRDC.",
-  "why": "Legal disputes involving major banking institutions can affect investor confidence and share price volatility.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/hdfc-banks-alleged-msrdc-deal-under-us-scrutiny-dutch-fund-to-lead-investor-class-action-11798554173580.html",
-  "date": "2026-12-29",
-  "time": 1798555648,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Plaintiff",
-    "meaning": "A person or entity who brings a case against another in a court of law."
-   },
-   {
-    "term": "Lead Plaintiff",
-    "meaning": "The primary investor or party representing the class of plaintiffs in a class-action lawsuit."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Thrissur-Ponnani kole development plan set for major push; joint meeting to be convened",
-  "summary": "Authorities scheduled a joint meeting to push forward a development plan focused on the rejuvenation of agricultural paddy fields and water management.",
-  "why": "Agricultural infrastructure and water resource management projects affect regional crop yields and local farming economies.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/thrissur-ponnani-kole-development-plan-set-for-major-push-joint-meeting-to-be-convened/article71869349.ece",
-  "date": "2026-12-29",
-  "time": 1798555521,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "PE-backed IPO exits hit record 50 in 2026 as investors turn to public markets",
-  "summary": "Private equity backed IPO exits reached a record high as investors increasingly turned to public markets. Meanwhile, private equity and venture capital investments registered year-on-year growth.",
-  "why": "High levels of private equity exits via public markets indicate robust liquidity and strong investor appetite in the stock exchange.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/pe-backed-ipo-exits-hit-record-50-in-2026-as-investors-turn-to-public-markets/article71869123.ece",
-  "date": "2026-12-29",
-  "time": 1798555440,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Private Equity",
-    "meaning": "Investments made in private companies that are not publicly traded on a stock exchange."
-   },
-   {
-    "term": "IPO",
-    "meaning": "The process of offering shares of a private corporation to the public in a new stock issuance."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Laxman Savadi cautions DCC banks against NPAs",
-  "summary": "A political leader cautioned district central cooperative banks to remain vigilant against rising bad loans.",
-  "why": "Controlling non-performing assets is crucial for maintaining the financial health and lending capacity of cooperative banks.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/laxman-savadi-cautions-dcc-banks-against-npas/article71869076.ece",
-  "date": "2026-12-29",
-  "time": 1798555351,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "NPAs",
-    "meaning": "Loans or advances that are in default or in arrears for a specified prolonged period."
-   },
-   {
-    "term": "Cooperative Banks",
-    "meaning": "Financial entities established on a cooperative basis for the benefit of their members."
    }
   ],
   "check_figures": false
