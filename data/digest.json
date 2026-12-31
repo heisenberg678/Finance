@@ -1,18 +1,22 @@
 {
  "date": "2026-12-31",
- "time": 1798715506,
+ "time": 1798728100,
  "themes": [
   {
-   "title": "Indian Stock Market Performance and Corporate Actions",
-   "text": "Indian stock indices closed higher with the Nifty topping 25,200 and the Sensex gaining 542 points, though markets face a potential end to their multi-year winning streak due to high interest rates and oil price pressures. Meanwhile, individual companies saw significant movement, such as TCS rising ahead of quarterly results, Vedanta and Patanjali experiencing share price volatility following buyback and financial announcements, and Yes Bank shares dropping after a prior rally."
+   "title": "Indian Stock Markets and Bond Performance",
+   "text": "Major Indian stock market indices like the Sensex and Nifty recorded annual losses, ending a ten-year winning streak due to factors like foreign selling and geopolitical tensions. Simultaneously, Indian government bonds suffered their worst performance in years, with benchmark yields rising amid rate hikes and higher oil prices."
   },
   {
-   "title": "Rupee Depreciation, Inflation, and Monetary Pressures",
-   "text": "The Indian rupee fell against the dollar for the ninth consecutive year, pressured by capital outflows and oil prices, while consumer price inflation rose to 6.17 percent in November, staying above the central bank's comfort zone. Concurrently, Indian government bonds declined on the final trading day of the year following hawkish Federal Reserve minutes that raised expectations of US rate hikes."
+   "title": "Rupee Depreciation and Inflation Pressures",
+   "text": "The Indian rupee registered its ninth consecutive annual decline, closing at 93.45 against the US dollar under pressure from oil prices and Federal Reserve rate hike signals. Meanwhile, India's consumer price inflation rose to 6.17 percent in November, remaining above the central bank's preferred comfort zone."
   },
   {
-   "title": "Global Trade Pacts, Tariffs, and Commodity Impacts",
-   "text": "India notified the second phase of its trade pact with the UK, lowering import taxes on over 11,000 product types, and changed customs duties on goods from Australia and Norway. In global markets, the US imposed a 15 percent tariff on refined copper imports starting January 1, which prompted a sharp increase in domestic Indian copper futures and related stock prices like Hindustan Copper and Polycab."
+   "title": "Precious Metals Face Severe Slump",
+   "text": "Gold and silver prices are heading for their largest yearly drops since 2013 due to hawkish US Federal Reserve signals and a stronger US dollar. This sharp slump has led to gold loan borrowers facing margin calls and potential risks regarding their pledged jewellery."
+  },
+  {
+   "title": "Trade Pacts and Import Tariffs",
+   "text": "A new phase of the India-UK trade agreement takes effect, reducing import duties on over 3,000 tariff lines, including British whisky and chocolates. In contrast, the United States announced a 15 percent import tariff on refined copper starting January 1, which prompted a sharp rise in domestic Indian copper futures."
   }
  ]
 }

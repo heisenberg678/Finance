@@ -1,5 +1,219 @@
 [
  {
+  "headline": "Centre plans higher cash assistance for Kashmiri migrants, 8,000 additional bunkers along J&K border",
+  "summary": "The central government plans to increase cash assistance for Kashmiri migrants and build additional bunkers along the border.",
+  "why": "Government social spending impacts fiscal allocations and regional development.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/centre-plans-higher-cash-assistance-for-kashmiri-migrants-8000-additional-bunkers-along-jk-border/article71876663.ece",
+  "date": "2026-12-31",
+  "time": 1798727582,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Irrg. Dept. plans 6-month mission to revive minor, medium irrigation works with ₹8,500 cr.",
+  "summary": "The Irrigation Department announced a multi-billion mission to revive minor and medium irrigation works across the state.",
+  "why": "Large infrastructure spending boosts regional economic activity and agricultural output.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/irrg-dept-plans-6-month-mission-to-revive-minor-medium-irrigation-works-with-8500-cr/article71877024.ece",
+  "date": "2026-12-31",
+  "time": 1798727540,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Ginning industries’ stir will not hit cotton procurement, says Agriculture Minister Atchannaidu",
+  "summary": "The Agriculture Minister stated that ginning industry protests will not disrupt cotton procurement as most sales are complete.",
+  "why": "Agricultural procurement trends affect crop pricing and rural incomes.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/ginning-industries-stir-will-not-hit-cotton-procurement-says-agriculture-minister-atchannaidu/article71877050.ece",
+  "date": "2026-12-31",
+  "time": 1798727451,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "procurement",
+    "meaning": "The action of obtaining goods or services, often used by governments to purchase crops from farmers at minimum support prices."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka to launch ‘Nammuralle Dudiyona Baa’ campaign in all gram panchayats from January 1",
+  "summary": "Karnataka is launching a new employment campaign across gram panchayats to curb distress migration.",
+  "why": "Rural employment programs affect local labor markets and migration patterns.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-to-launch-nammuralle-dudiyona-baa-campaign-in-all-gram-panchayats-from-january-1/article71876867.ece",
+  "date": "2026-12-31",
+  "time": 1798727139,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "gram panchayat",
+    "meaning": "A local self-government institution at the village level in India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Warm December, New Year celebrations drive up electricity consumption in Keralam",
+  "summary": "Warm weather and New Year celebrations caused a spike in electricity consumption in Keralam.",
+  "why": "Power demand surges test utility grid capacity and energy supply costs.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/warm-december-new-year-celebrations-drive-up-electricity-consumption-in-keralam/article71876785.ece",
+  "date": "2026-12-31",
+  "time": 1798726737,
+  "weight": 1,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "electricity consumption",
+    "meaning": "The amount of electrical energy used by consumers over a given period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Protect micro enterprises in T.N. with subsidies and incentives: industry associations",
+  "summary": "Industry associations have requested subsidies and incentives to protect micro enterprises in Tamil Nadu.",
+  "why": "Support policies for small businesses influence employment and industrial output.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Coimbatore/protect-micro-enterprises-in-tn-with-subsidies-and-incentives-industry-associations/article71876939.ece",
+  "date": "2026-12-31",
+  "time": 1798726605,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "micro enterprises",
+    "meaning": "Very small businesses characterized by low investments and a small number of employees."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Did Elon Musk’s SpaceX secretly train Grok on Claude? He plays it down, touts Tesla’s Anthropic deal",
+  "summary": "Elon Musk downplayed reports that SpaceX used Claude AI to train Grok while confirming a long-term deal between Tesla and Anthropic.",
+  "why": "Corporate AI partnerships impact technology development and market valuations.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/did-elon-musk-s-spacex-secretly-train-grok-on-claude-he-plays-it-down-touts-tesla-s-anthropic-deal-11798724541468.html",
+  "date": "2026-12-31",
+  "time": 1798726377,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "AI",
+    "meaning": "Artificial intelligence refers to computer systems able to perform tasks normally requiring human intelligence."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "No communication from Qatar Energy on LNG supply from January: Petronet LNG",
+  "summary": "Petronet LNG stated it received no communication from Qatar Energy regarding liquefied natural gas supply starting January.",
+  "why": "Supply disruptions can affect fuel availability and energy prices.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/no-communication-from-qatar-energy-on-lng-supply-from-january-petronet-lng/article71876911.ece",
+  "date": "2026-12-31",
+  "time": 1798726189,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "LNG",
+    "meaning": "Liquefied natural gas is natural gas that has been cooled to a liquid state for ease of storage or transport."
+   },
+   {
+    "term": "force majeure",
+    "meaning": "A clause in contracts that frees parties from liability when an extraordinary event prevents them from fulfilling obligations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Wild birds not solely to blame for recurring avian influenza outbreaks in Keralam",
+  "summary": "An international conference observed that recurring avian influenza outbreaks are driven by multiple factors beyond wild birds alone.",
+  "why": "Disease outbreaks can impact poultry farming sectors and agricultural trade.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/wild-birds-not-solely-to-blame-for-recurring-avian-influenza-outbreaks-in-keralam/article71876626.ece",
+  "date": "2026-12-31",
+  "time": 1798726119,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "avian influenza",
+    "meaning": "A contagious viral disease affecting birds, commonly known as bird flu."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services",
+  "summary": "ICICI Bank experienced digital service disruptions affecting its mobile app and internet banking amid broader cybersecurity concerns.",
+  "why": "Technical outages at major banks disrupt customer transactions and raise regulatory concerns over digital infrastructure.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
+  "date": "2026-12-31",
+  "time": 1798726042,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "cybersecurity",
+    "meaning": "The protection of computer systems and networks from information disclosure, theft, or damage."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "PE-VC investments reach a four-year high at $48.5 billion in 2026",
   "summary": "Private equity and venture capital investments reached a four-year high of $48.5 billion, with fintech and artificial intelligence infrastructure leading the funding.",
   "why": "High private funding activity indicates strong investor confidence in emerging domestic sectors.",
@@ -264,6 +478,28 @@
    {
     "term": "Sugar output",
     "meaning": "The total quantity of sugar produced during a specific period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
+  "summary": "Several Adani Group stocks saw significant gains in 2026, contributing to an overall rise in the group's market capitalisation.",
+  "why": "Movements in major conglomerate stocks influence broader stock market trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms",
+  "date": "2026-12-31",
+  "time": 1798723336,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "market capitalisation",
+    "meaning": "The total dollar market value of a company's outstanding shares of stock."
    }
   ],
   "check_figures": false
@@ -5865,6 +6101,23 @@
     "meaning": "An attempt to damage, disrupt, or gain unauthorized access to computer systems."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
+  "summary": "SEBI issued a final order following an inspection regarding an individual.",
+  "why": "Regulatory orders help maintain market integrity and compliance.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-the-matter-of-inspection-of-mr-sumit-kumar-waghmare_106596.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13139,258 +13392,6 @@
    {
     "term": "Copper mine",
     "meaning": "An industrial site where copper ore is extracted from the earth."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Six industrial parks in A.P. under BHAVYA scheme, says Union Minister Jitin Prasada",
-  "summary": "A Union Minister announced that six sector-specific industrial parks covering thousands of acres in Andhra Pradesh are established under the BHAVYA scheme.",
-  "why": "Development of industrial parks can boost regional manufacturing capacity and employment.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/six-industrial-parks-in-ap-under-bhavya-scheme-says-union-minister-jitin-prasada/article71869394.ece",
-  "date": "2026-12-30",
-  "time": 1798584055,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Roadmap to provide uninterrupted power during summer in Andhra Pradesh",
-  "summary": "The Andhra Pradesh government announced a plan to supply uninterrupted power to homes, farmers, and industries during the summer without increasing costs.",
-  "why": "Reliable electricity supply is crucial for continuous industrial production and agricultural output.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/roadmap-to-provide-uninterrupted-power-during-summer-in-andhra-pradesh/article71869451.ece",
-  "date": "2026-12-30",
-  "time": 1798583981,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "2027-28 Telangana Budget preparation exercise kicks off",
-  "summary": "Telangana has started preparing its Budget for the year 2027-28, with a review of current spending and future proposals for the Agriculture and Textile departments.",
-  "why": "State budget allocations dictate public spending priorities for key sectors like agriculture and textiles.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/2027-28-telangana-budget-preparation-exercise-kicks-off/article71868999.ece",
-  "date": "2026-12-30",
-  "time": 1798583703,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Budget",
-    "meaning": "An official financial plan showing estimated government revenues and expenditures for a specific period."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
-  "summary": "Emerging-market stocks recovered from previous losses due to a rise in technology shares, driven by reduced worries regarding a US strike on Cuba and chip-export controls.",
-  "why": "It shows how international political and policy worries directly influence global stock market directions.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/tech-rally-lifts-emerging-market-stocks-as-chip-concerns-ease-11798581362507.html",
-  "date": "2026-12-30",
-  "time": 1798581362,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "chip-export controls",
-    "meaning": "Government rules that restrict selling computer chips to certain foreign buyers."
-   },
-   {
-    "term": "emerging-market stocks",
-    "meaning": "Shares of companies located in developing economies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Oil Dips Below $90 in Quiet Holiday Trading With Focus on Hormuz",
-  "summary": "Crude oil prices fell below ninety dollars due to slow holiday trading despite ongoing shipping attacks.",
-  "why": "Changes in oil prices directly impact global inflation and energy costs in India.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/oil-dips-below-90-in-quiet-holiday-trading-with-focus-on-hormuz-11798579331271.html",
-  "date": "2026-12-30",
-  "time": 1798579330,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Strait of Hormuz",
-    "meaning": "A critical sea passage for global oil shipments connecting the Persian Gulf with the Gulf of Oman."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "CBI files chargesheets against 23 accused in Gain Bitcoin cases involving over 1.59 lakh Bitcoins",
-  "summary": "Investigative authorities filed charges against multiple individuals regarding a major cryptocurrency fraud scheme.",
-  "why": "It highlights regulatory and criminal risks in the digital currency sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece",
-  "date": "2026-12-30",
-  "time": 1798577090,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Bitcoin",
-    "meaning": "A type of digital money that exists only on computers and is not controlled by any government."
-   },
-   {
-    "term": "Chargesheet",
-    "meaning": "A formal document prepared by police or investigators accusing a person of a crime."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
-  "summary": "Diplomats from the United States and Cuba argued at the United Nations regarding recent airstrikes. Public protests and criticism from international allies occurred prior to a Security Council meeting.",
-  "why": "Geopolitical tensions can impact global stability and international trade markets.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
-  "date": "2026-12-30",
-  "time": 1798576093,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Security Council",
-    "meaning": "A principal organ of the United Nations responsible for maintaining international peace and security."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India remains committed to Kim Davy's extradition: MEA",
-  "summary": "The Ministry of External Affairs stated that India is still pursuing the extradition of Neils Holck, also known as Kim Davy, regarding the Purulia arms drop.",
-  "why": "",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/india-remains-committed-to-kim-davys-extradition-mea/article71870246.ece",
-  "date": "2026-12-30",
-  "time": 1798575186,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Extradition",
-    "meaning": "The official process where one country transfers a suspected criminal to another country for trial."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "INLD alleges irregularities in paddy procurement in Haryana, seeks probe",
-  "summary": "The INLD has alleged corruption in the procurement of paddy in Haryana and demanded a formal investigation.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/haryana/inld-alleges-irregularities-in-paddy-procurement-in-haryana-seeks-probe/article71870260.ece",
-  "date": "2026-12-30",
-  "time": 1798573221,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan 6-11",
-  "summary": "The Grand Duke and Duchess of Luxembourg are scheduled to visit India with a delegation of ministers and industry leaders.",
-  "why": "High-level state visits often foster bilateral trade and economic partnerships between nations.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/grand-duke-and-duchess-of-luxembourg-to-make-maiden-state-visit-to-india-from-january-6-11/article71870176.ece",
-  "date": "2026-12-30",
-  "time": 1798572829,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Dollar reaches 22-month high as Fed minutes loom",
-  "summary": "The US dollar touched its highest level in nearly two years as markets awaited upcoming policy meeting records from the central bank.",
-  "why": "Strength in the US dollar can impact global currency exchange rates and foreign investments.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/dollar-reaches-22-month-high-as-fed-minutes-loom-11798572737309.html",
-  "date": "2026-12-30",
-  "time": 1798572736,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Fed minutes",
-    "meaning": "Official detailed records of the US Federal Reserve's policy meeting discussions and decisions."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
-  "summary": "Bangladesh has started a nationwide joint military operation after protests broke out following a failed attempt by former Prime Minister Sheikh Hasina to return.",
-  "why": "Political instability in a neighboring country can impact cross-border trade and regional security.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece",
-  "date": "2026-12-30",
-  "time": 1798571965,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "joint operation",
-    "meaning": "A military campaign involving different branches of armed forces working together."
    }
   ],
   "check_figures": false
