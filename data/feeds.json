@@ -1,5 +1,252 @@
 [
  {
+  "headline": "New Year to see fresh tariff cuts under four FTAs, tighter e-commerce rules",
+  "summary": "New trade agreements will bring tariff cuts and reduce prices for imported goods while introducing tighter rules for e-commerce.",
+  "why": "Lower tariffs reduce import costs and affect domestic pricing for several consumer goods.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/new-year-to-see-fresh-tariff-cuts-under-four-ftas-tighter-e-commerce-rules/article71876857.ece",
+  "date": "2026-12-31",
+  "time": 1798724182,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tariff",
+    "meaning": "A tax imposed by a government on imported goods and services."
+   },
+   {
+    "term": "FTA",
+    "meaning": "An international treaty between two or more economies to reduce or eliminate barriers to trade."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s GDP grew in double digits in FY22, FY23 under new back series",
+  "summary": "Government data using a new base year revised India's GDP growth upward for the pandemic era, showing double-digit growth in two fiscal years.",
+  "why": "Revisions to historical GDP data change our understanding of past macroeconomic performance and recovery.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/india-gdp-growth-new-back-series-indian-economy-11798720875405.html",
+  "date": "2026-12-31",
+  "time": 1798724071,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "GDP",
+    "meaning": "The total monetary value of all finished goods and services produced within a country."
+   },
+   {
+    "term": "Base year",
+    "meaning": "A benchmark year used for comparing economic data and calculating real growth rates."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Iran ‘loaded, locked’ as Trump reportedly mulls new strikes",
+  "summary": "An Iranian official stated readiness for war amid reports that the U.S. is considering new military strikes.",
+  "why": "Geopolitical tensions in the Middle East can disrupt global oil supplies and impact financial markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/iran-loaded-locked-as-trump-reportedly-mulls-new-strikes/article71876710.ece",
+  "date": "2026-12-31",
+  "time": 1798723968,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s sugar output reaches 142 lakh tonnes till December 31",
+  "summary": "India's total sugar output reached a specific tonnage by the end of December, with early mill closures expected in some states.",
+  "why": "Sugar production volumes influence domestic commodity prices and the financial health of sugar mills.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-sugar-output-reaches-142-lakh-tonnes-till-december-31/article71876673.ece",
+  "date": "2026-12-31",
+  "time": 1798723493,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sugar output",
+    "meaning": "The total quantity of sugar produced during a specific period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ration distribution hit again in Keralam after UIDAI server glitch",
+  "summary": "Ration distribution was disrupted due to a server glitch, prompting a request to extend the allocation period.",
+  "why": "Technical disruptions in public distribution systems affect subsidized food delivery to citizens.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/ration-distribution-hit-again-in-keralam-after-uidai-server-glitch/article71876640.ece",
+  "date": "2026-12-31",
+  "time": 1798723317,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "SCTIMST to set up National Biomedical Devices Museum",
+  "summary": "An institution is setting up a museum to showcase national milestones in indigenous medical device development.",
+  "why": "Highlights domestic manufacturing achievements in the healthcare and medical device sector.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/sctimst-to-setup-national-biomedical-devices-museum/article71876708.ece",
+  "date": "2026-12-31",
+  "time": 1798723188,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Capex grows by over 14.6% in April-Nov",
+  "summary": "Capital expenditure grew over a specific percentage during an eight-month period while the fiscal deficit reached a portion of budget estimates.",
+  "why": "Government capital expenditure and fiscal deficit figures are key indicators of economic health and public finances.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/capex-grows-by-over-146-in-april-nov/article71876670.ece",
+  "date": "2026-12-31",
+  "time": 1798722660,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Capital expenditure",
+    "meaning": "Money spent by the government or a company on acquiring or maintaining fixed assets."
+   },
+   {
+    "term": "Fiscal deficit",
+    "meaning": "The gap between the government's total expenditure and its total receipts."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Modi’s first term saw lowest average growth since 1999, new government data shows",
+  "summary": "New official data indicates that specific past government terms experienced lower average economic growth.",
+  "why": "Historical GDP revisions provide economists with better long-term perspectives on policy outcomes.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/modis-first-term-saw-lowest-average-growth-since-1999-new-government-data-shows/article71876584.ece",
+  "date": "2026-12-31",
+  "time": 1798722637,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Economic growth",
+    "meaning": "An increase in the production of goods and services in an economy over a period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "QatarEnergy to cut LNG supplies to Petronet by a third in 2027",
+  "summary": "An energy company plans to cut liquefied natural gas supplies to an Indian firm, following previous cargo shortfalls.",
+  "why": "Reduced LNG supplies can impact the operational capacity and financial performance of gas-importing firms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/qatarenergy-to-cut-lng-supplies-to-petronet-by-a-third-in-2027/article71814231.ece",
+  "date": "2026-12-31",
+  "time": 1798722584,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "LNG",
+    "meaning": "Natural gas that has been cooled to liquid form for ease and safety of transport."
+   },
+   {
+    "term": "Cargo",
+    "meaning": "Goods carried by a large ship, aircraft, or vehicle."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+  "summary": "Indian bonds suffered their worst performance in years due to rising yields, higher oil prices, and rate hikes by the central bank.",
+  "why": "Higher bond yields raise borrowing costs for the government and corporations across the economy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
+  "date": "2026-12-31",
+  "time": 1798722482,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Bond yield",
+    "meaning": "The return an investor realizes on a bond."
+   },
+   {
+    "term": "Basis point",
+    "meaning": "A unit equal to one-hundredth of a percentage point, used in finance for interest rates."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US Stock Market live: US stocks head for weakest year since 2022 as AI concerns and rate hikes weigh",
+  "summary": "US stocks headed toward their weakest annual performance in years, pressured by artificial intelligence concerns and interest rate hikes.",
+  "why": "Movements in US equity markets can significantly impact global investor sentiment and capital flows.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-wall-street-nvidia-ai-stocks-semiconductor-stocks-copper-stocks-oil-prices-brent-crude-fed-rate-hikes-interest-rates-treasury-yields-us-iran-tensions-stock-market-today-31st-december-2026/liveblog/137201510.cms",
+  "date": "2026-12-31",
+  "time": 1798722226,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Rate hike",
+    "meaning": "An increase in benchmark interest rates by a central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "IKIO Technologies shares rally nearly 11% on heavy volumes: What's driving the LED lighting stock?",
   "summary": "IKIO Technologies shares experienced a price surge alongside high trading volumes following positive quarterly results and business expansion.",
   "why": "Strong financial performance and rising share volumes can signal growing investor confidence in the company.",
@@ -21,6 +268,32 @@
    {
     "term": "PAT",
     "meaning": "Profit After Tax, representing a company's net income after all expenses and taxes are deducted."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Smallcap mutual funds rule 2026 return charts. Check top 5 performers",
+  "summary": "Smallcap mutual funds topped equity category returns for the year, led by specific fund performers.",
+  "why": "Strong performance in smallcap funds reflects retail investor appetite and segment-specific market rallies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-rule-2026-return-charts-check-top-5-performers/slideshow/137201362.cms",
+  "date": "2026-12-31",
+  "time": 1798721914,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Mutual fund",
+    "meaning": "An investment vehicle that pools money from multiple investors to purchase securities."
+   },
+   {
+    "term": "Smallcap",
+    "meaning": "Companies with a relatively small total market capitalization."
    }
   ],
   "check_figures": false
@@ -13140,260 +13413,6 @@
    {
     "term": "Illiquid Stock Options",
     "meaning": "Derivatives contracts that have very low trading volume and few buyers or sellers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Order in Respect of Wealth Factor Proprietor Mr. Snehil Sharma",
-  "summary": "SEBI issued an order regarding an individual operating under the name Wealth Factor.",
-  "why": "It shows regulatory actions taken against unregistered or problematic financial entities.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-wealth-factor-proprietor-mr-snehil-sharma_106538.html",
-  "date": "2026-12-30",
-  "time": 1798569000,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
-  "summary": "The market regulator issued an amendment to its employee service regulations.",
-  "why": "It helps keep track of regulatory updates affecting the market watchdog.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html",
-  "date": "2026-12-30",
-  "time": 1798569000,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Regulations",
-    "meaning": "Official rules made by an authority to govern how things are done."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "RBI issues issues amended directions to curb digital frauds",
-  "summary": "The Reserve Bank of India has released updated rules aimed at reducing digital financial frauds.",
-  "why": "It impacts the security measures and compliance requirements for digital banking services in the country.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece",
-  "date": "2026-12-29",
-  "time": 1798568971,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Digital frauds",
-    "meaning": "Illegal activities involving computers and the internet to steal money or sensitive data."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Iraq PM orders dismantling of Iran-backed brigade",
-  "summary": "The Prime Minister of Iraq has commanded the dismantling of a military brigade backed by Iran.",
-  "why": "Geopolitical shifts in the Middle East can affect global crude oil supplies and energy prices.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/iraq-pm-orders-dismantling-of-iran-backed-brigade/article71870147.ece",
-  "date": "2026-12-29",
-  "time": 1798568439,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Brigade",
-    "meaning": "A large military unit of troops."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "28 people killed by strike in Yemeni port: Health Ministry",
-  "summary": "An airstrike at a port in Yemen resulted in twenty-eight deaths according to the health ministry.",
-  "why": "Disruptions in critical shipping regions like the Red Sea can increase international trade and freight costs.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/28-people-killed-by-strike-in-yemeni-port-health-ministry/article71870148.ece",
-  "date": "2026-12-29",
-  "time": 1798567947,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Shipping",
-    "meaning": "The transport of goods by sea or other means."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says",
-  "summary": "A recent report highlights a significant increase in militant attacks and drone usage in Pakistan during the year 2026, primarily concentrated near the Afghan border.",
-  "why": "Geopolitical instability in neighboring countries can impact regional security and economic policies.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/militant-attacks-surged-in-pakistan-in-2026-as-drone-use-rose-sharply-report-says/article71870131.ece",
-  "date": "2026-12-29",
-  "time": 1798566995,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "insurgency",
-    "meaning": "An active revolt or rebellion against a constituted government."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rajya Sabha clears Bill on protecting GI products against imitation",
-  "summary": "The Rajya Sabha passed a bill designed to protect Geographical Indication products from imitation, though critics raised concerns over the lack of quality control provisions.",
-  "why": "This legislation affects agricultural and traditional producers by safeguarding the branding and market value of regional specialties.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-bill-on-protecting-gi-products-against-imitation/article71870082.ece",
-  "date": "2026-12-29",
-  "time": 1798566466,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Geographical Indication",
-    "meaning": "A sign used on products that have a specific geographical origin and possess qualities or a reputation due to that origin."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Palaniswami criticises TVK-led government for announcing drought relief without doing proper homework",
-  "summary": "Political leader Palaniswami criticized the government's drought relief announcement, arguing that the allocated funds are insufficient and lacking proper district-wise breakdown.",
-  "why": "Government allocation of drought relief impacts agrarian economies and state fiscal expenditure.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-criticises-tvk-led-government-for-announcing-drought-relief-without-doing-proper-homework/article71869154.ece",
-  "date": "2026-12-29",
-  "time": 1798566090,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "drought relief",
-    "meaning": "Financial and resource assistance provided by the government to regions suffering from a severe shortage of water and crop failure."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cuba defiant as Trump threatens more U.S. attacks",
-  "summary": "Cuba maintained a defiant stance as the United States threatened further attacks following a military facility destruction that the U.S. linked to national security.",
-  "why": "International tensions between major nations can influence global trade, oil prices, and market sentiment.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/cuba-defiant-as-trump-threatens-more-us-attacks/article71870104.ece",
-  "date": "2026-12-29",
-  "time": 1798566047,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "DRDO successfully tests advanced Pinaka long-range guided rocket at maximum range",
-  "summary": "DRDO successfully tested an advanced long-range guided rocket at its maximum range, marking a milestone for domestic defense manufacturing.",
-  "why": "Advancements in domestic defense production support the government's self-reliance goals and boost the domestic industrial manufacturing sector.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/drdo-successfully-tests-advanced-pinaka-long-range-guided-rocket-at-maximum-range/article71869755.ece",
-  "date": "2026-12-29",
-  "time": 1798566009,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Aatmanirbharta",
-    "meaning": "A policy initiative emphasizing self-reliance and domestic production in India."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Opposition flags ‘privatisation’ during debate on Railways (Amendment) Bill",
-  "summary": "Lawmakers debated the Railways Amendment Bill in parliament while the Railway Minister defended it as vital for safety and modernization. He explained the law creates rules for high-speed trains and new technologies while working to prevent sabotage.",
-  "why": "Changes to railway laws can impact national infrastructure investment and transport logistics.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/railways-amendment-bill-parliament-debate-december-29-2026/article71869988.ece",
-  "date": "2026-12-29",
-  "time": 1798565797,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "legislation",
-    "meaning": "A law or set of laws made by a government."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "PM e-Drive scheme: Heavy Industries Ministry sanctions ₹1,177 crore for installation of 11,864 EV chargers",
-  "summary": "The Ministry of Heavy Industries approved funding of over one thousand crore rupees to install thousands of electric vehicle chargers nationwide under a specific e-drive scheme.",
-  "why": "Government spending on EV charging networks supports the adoption of electric vehicles and clean energy growth.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
-  "date": "2026-12-29",
-  "time": 1798564975,
-  "weight": 3,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "infrastructure",
-    "meaning": "The basic physical systems and structures needed for a country or organization to function."
    }
   ],
   "check_figures": false
