@@ -1,22 +1,22 @@
 {
  "date": "2026-12-31",
- "time": 1798690902,
+ "time": 1798703516,
  "themes": [
   {
-   "title": "Indian Stock Markets and Economic Outlook",
-   "text": "Indian stock markets are seeing cautious openings and potential trend shifts as winning streaks face pressure from profit-taking, oil price increases, and high interest rates. Meanwhile, consumer price inflation in India rose to 6.17 percent in November, staying above the central bank's preferred limit, and the Indian rupee faces pressure from hawkish US Federal Reserve signals."
+   "title": "US Tariffs and Global Copper Rally",
+   "text": "The United States announced a 15 percent import tax on refined copper starting January 1, 2027. This tariff announcement caused global and domestic copper prices, along with shares of companies like Hindustan Copper and Polycab, to surge significantly."
   },
   {
-   "title": "Global Commodities and Precious Metals Volatility",
-   "text": "Gold prices are heading for their largest annual drop since 2013 due to expectations of US Federal Reserve rate hikes, a stronger dollar, and geopolitical conflicts, leading to margin calls for gold loan borrowers. Concurrently, crude oil prices rose following Houthi strikes in Riyadh, while aluminum prices dropped to an 18-month low as expected supply increases shift the market from shortage to surplus."
+   "title": "Federal Reserve Outlook and Bond Market Pressures",
+   "text": "Hawkish minutes from the US Federal Reserve raised expectations of continued interest rate hikes in 2027. Consequently, US benchmark bond yields reached a 25-year peak, and Indian government bonds declined on the final trading day of the year."
+  },
+  {
+   "title": "Indian Inflation and Reserve Bank Operations",
+   "text": "Consumer price inflation in India increased to 6.17 percent in November, staying above the Reserve Bank of India's preferred limit. Meanwhile, the RBI conducted an overnight variable rate repo auction and utilized foreign exchange swaps to manage liquidity and ease cash shortages."
   },
   {
    "title": "Corporate Developments and Market Movements in India",
-   "text": "NTPC Green Energy plans to raise about 30 billion rupees through a 10-year bond sale in January for its second debt issuance of the financial year. Patanjali Foods shares dropped sharply by 23 percent in a single day after the company put its buyback plan on hold, while other firms like Reliance and Adani led wealth creation in 2026."
-  },
-  {
-   "title": "US Monetary Policy and Global Trade Regulations",
-   "text": "U.S. Federal Reserve meeting minutes indicate that policymakers are considering more interest rate increases next year due to persistent inflation and robust economic growth, pushing the US benchmark yield above five percent. Additionally, the U.S. enacted a law to prohibit Chinese vehicles until at least 2042 and announced a 15 percent import tax on refined copper starting January 1, 2027."
+   "text": "Yes Bank shares dropped after profit booking following a deal where Japan's SMBC will acquire a majority stake. Additionally, SpiceJet will miss its deadline to release Q1 financial results and extended flight cancellations, while Patanjali Foods shares crashed after putting its buyback plan on hold."
   }
  ]
 }

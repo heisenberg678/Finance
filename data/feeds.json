@@ -1,5 +1,207 @@
 [
  {
+  "headline": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
+  "summary": "The Reserve Bank of India introduced a structured customer service interface mechanism for cross-border and foreign exchange services.",
+  "why": "It improves the handling of international financial transactions and customer service.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "RBI",
+  "official": true,
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294",
+  "date": "2026-12-31",
+  "time": 1798703100,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Foreign Exchange",
+    "meaning": "The conversion of one currency into another for global trade and financial transactions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Raymond acquires Germany’s Deharde, an Airbus supplier, to expand aerospace business",
+  "summary": "Raymond acquired Deharde, a German aerospace supplier, to expand its precision engineering capabilities.",
+  "why": "Cross-border takeovers expand global market access and capabilities for Indian business groups.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/companies/raymond-acquires-germanys-deharde-an-airbus-supplier-to-expand-aerospace-business/article71875646.ece",
+  "date": "2026-12-31",
+  "time": 1798702654,
+  "weight": 3,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Raymond",
+   "detail": "Acquisition of Germany's Deharde"
+  },
+  "terms": [
+   {
+    "term": "Precision Engineering",
+    "meaning": "The manufacturing of parts and components with extremely tight tolerances and high accuracy."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Jeena Sikho Lifecare shares rally 18% after recent crash, biggest 1-day surge since June. What triggered the turnaround?",
+  "summary": "Jeena Sikho Lifecare shares rose after a recent crash despite a decline in net profit and narrowing margins.",
+  "why": "Sharp stock price movements and fluctuating earnings are crucial for assessing small-cap market valuations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/jeena-sikho-lifecare-shares-rally-18-after-recent-crash-biggest-1-day-surge-since-june-what-triggered-the-turnaround-11798701615958.html",
+  "date": "2026-12-31",
+  "time": 1798702648,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "EBITDA",
+    "meaning": "Earnings before interest, taxes, depreciation, and amortization, used as a measure of a company's overall financial performance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Small-cap stock falls 7% today after 23% fall in 2026; nears 52-week low | Brokerages remain bullish | Target, SL",
+  "summary": "A small-cap stock fell near its 52-week low despite bullish outlooks from brokerages.",
+  "why": "Tracking small-cap lows and broker targets helps investors gauge risk and sentiment in volatile segments.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-motherson-sumi-wiring-falls-7-today-after-23-fall-in-2026-brokerages-remain-bullish-11798701022040.html",
+  "date": "2026-12-31",
+  "time": 1798702571,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Small-cap",
+    "meaning": "A company with a relatively small market capitalization, typically associated with higher volatility."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Who is Sriram Venkataraman? Flipkart to retain him as CFO months after quitting Walmart-owned giant",
+  "summary": "Flipkart retained Sriram Venkataraman as Chief Financial Officer a month after he quit as CEO.",
+  "why": "Top management changes at major e-commerce firms signal shifts in internal leadership and corporate strategy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/sriram-venkataraman-returns-as-walmart-owned-flipkart-cfo-a-month-after-quitting-as-ceo-report-11798702474674.html",
+  "date": "2026-12-31",
+  "time": 1798702529,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "CFO",
+    "meaning": "The senior executive responsible for managing the financial actions of a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Maharashtra FDA suspends licences of 39 food establishments; Burger King, Zepto, Blinkit outlets among those facing action in Mumbai",
+  "summary": "The Maharashtra FDA suspended food establishment licences and seized stock during a crackdown on prohibited items in Mumbai.",
+  "why": "Regulatory enforcement impacts compliance costs and operations for quick-commerce and food service companies.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-fda-suspends-licences-of-39-food-establishments-burger-king-zepto-blinkit-outlets-among-those-facing-action-in-mumbai/article71875560.ece",
+  "date": "2026-12-31",
+  "time": 1798702360,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "FDA",
+    "meaning": "A regulatory agency responsible for protecting public health through the control and supervision of food safety."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Polycab India vs KEI Industries vs Havells India vs RR Kabel vs Finolex Cables: Best cable stocks to buy? Target, SL",
+  "summary": "Analysts compared cable manufacturing stocks, noting that RR Kabel offers a strong balance of valuation multiples and capital efficiency.",
+  "why": "Comparative sector analysis helps investors allocate capital across competing companies in the same industry.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/polycab-india-vs-kei-industries-vs-havells-india-vs-rr-kabel-vs-finolex-cables-best-cable-stocks-to-buy-target-sl-11798699100523.html",
+  "date": "2026-12-31",
+  "time": 1798702305,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Capital Efficiency",
+    "meaning": "A metric that measures how well a company uses its money to generate profitable growth."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Polycab shares jump 9% as US tariff lifts copper prices",
+  "summary": "Polycab shares increased following a US tariff proclamation that lifted copper prices.",
+  "why": "Global trade policies and commodity price fluctuations directly influence domestic industrial stock prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/polycab-shares-jump-9-as-us-tariff-lifts-copper-prices/article71875759.ece",
+  "date": "2026-12-31",
+  "time": 1798702230,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tariff",
+    "meaning": "A tax imposed by a government on imported goods and services from other countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold, silver price today: Why precious metals are rising? Check 24 carat gold rate in Delhi, Mumbai, Chennai, Kolkata",
+  "summary": "Gold and silver futures rallied in the final trading session of the year across major Indian cities.",
+  "why": "Precious metal price trends reflect investor sentiment, inflation expectations, and safe-haven demand.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/commodities/gold-silver-price-today-why-precious-metals-are-rising-check-24-carat-gold-rate-in-delhi-mumbai-chennai-kolkata-11798699496825.html",
+  "date": "2026-12-31",
+  "time": 1798701803,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Futures",
+    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission",
   "summary": "Justice Satish Chandra Sharma has moved to chair the Delimitation Commission. He brings his judicial experience to the panel.",
   "why": "Changes in electoral boundaries can impact national political dynamics and policy formulation.",
@@ -13142,231 +13344,6 @@
    {
     "term": "Portfolio",
     "meaning": "A collection of financial investments like stocks, bonds, and cash."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Match Group’s India business revives as Tinder takes dating offline",
-  "summary": "Match Group’s India revenue surged 89% in fiscal year 2026 as Tinder and Hinge increased marketing and offline events.",
-  "why": "Shows rapid growth in user monetization for digital subscription platforms in the Indian market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/company-results/match-group-s-india-business-revives-as-tinder-takes-dating-offline-11798514485927.html",
-  "date": "2026-12-29",
-  "time": 1798543524,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Revenue",
-    "meaning": "The total amount of income generated by the sale of goods or services related to the company's primary operations."
-   }
-  ],
-  "check_figures": true
- },
- {
-  "headline": "Solar Industries bags ₹3,400-crore defence export orders",
-  "summary": "Solar Industries has secured defence export orders worth ₹3,400 crore from unnamed international clients.",
-  "why": "Large export orders boost future revenue visibility and often positively impact the company's stock price.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/solar-industries-bags-3400-crore-defence-export-orders/article71868498.ece",
-  "date": "2026-12-29",
-  "time": 1798543432,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "State Government Securities - Full Auction Result",
-  "summary": "The Reserve Bank of India published the auction results for State Government Securities held on December 29, 2026, detailing notified amounts, bids received, and cut-off yields for various states.",
-  "why": "It reflects state borrowing costs and liquidity conditions in the government securities market.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277",
-  "date": "2026-12-29",
-  "time": 1798543200,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Tenor",
-    "meaning": "The amount of time left until a loan or bond reaches its maturity date."
-   },
-   {
-    "term": "Yield",
-    "meaning": "The earnings generated on an investment, usually expressed as a percentage of the invested amount."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "PSU dividend race: IRCTC vs IRCON vs RVNL - Which railway PSU stock to buy ahead of record date? Check technical targets",
-  "summary": "IRCTC, RVNL, and IRCON have announced upcoming dividend payouts for shareholders.",
-  "why": "Upcoming dividends directly impact the short-term returns for retail and institutional investors holding these stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/psu-dividend-battle-irctc-vs-ircon-vs-rvnl-which-railway-psu-stock-to-buy-ahead-of-upcoming-record-date-check-techni-11798538996206.html",
-  "date": "2026-12-29",
-  "time": 1798542284,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": {
-   "type": "Dividend",
-   "company": "IRCTC",
-   "detail": "IRCTC dividend of ₹6, IRCON dividend of ₹2, and RVNL dividend of ₹1 per share."
-  },
-  "terms": [
-   {
-    "term": "Dividend",
-    "meaning": "A portion of a company's profit paid out to its shareholders."
-   },
-   {
-    "term": "Record Date",
-    "meaning": "The cutoff date set by a company to determine which shareholders are eligible to receive a dividend."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "ASK Private Wealth urges greater selectivity in 2027",
-  "summary": "ASK Private Wealth released a report advising investors to focus on quality midcaps and select smallcaps.",
-  "why": "Wealth management reports influence investment strategies and capital allocation trends in equity markets.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/ask-private-wealth-urges-greater-selectivity-in-2027/article71868408.ece",
-  "date": "2026-12-29",
-  "time": 1798541857,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Midcaps",
-    "meaning": "Medium-sized companies in terms of market capitalization."
-   },
-   {
-    "term": "Smallcaps",
-    "meaning": "Companies with a relatively small market capitalization."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
-  "summary": "The Reserve Bank of India updated and consolidated rules regarding digital banking channels for various banks.",
-  "why": "It establishes updated compliance standards for digital banking services across different types of banks.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
-  "date": "2026-12-29",
-  "time": 1798541700,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Small Finance Banks",
-    "meaning": "Banks that provide basic financial services to sections of the economy that are not adequately served."
-   },
-   {
-    "term": "Payments Banks",
-    "meaning": "A type of bank that can accept restricted deposits but cannot issue loans or credit cards."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "El Nino | Telangana bets on mulching sheets to retain soil moisture; drip, sprinklers to conserve water",
-  "summary": "The Telangana government approved a special financial package for crop diversification and water conservation measures.",
-  "why": "State agricultural expenditure directly impacts rural incomes, farming productivity, and regional economic stability.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/el-nino-telangana-bets-on-mulching-sheets-to-retain-soil-moisture-drip-sprinklers-to-conserve-water/article71868272.ece",
-  "date": "2026-12-29",
-  "time": 1798541241,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Diversification",
-    "meaning": "The process of allocating capital in a way that reduces exposure to any one particular asset or risk."
-   },
-   {
-    "term": "Subsidy",
-    "meaning": "A sum of money granted by the government to assist an industry or business so that the price of a commodity or service may remain low."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rupee slides 2 paise to settle at 93.60 against US dollar",
-  "summary": "The Indian rupee declined slightly against the US dollar amid rising crude oil prices and global pressures.",
-  "why": "A weaker rupee increases the cost of imports like crude oil, impacting domestic inflation and macroeconomic stability.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms",
-  "date": "2026-12-29",
-  "time": 1798541212,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "FII",
-    "meaning": "Foreign Institutional Investors who invest in assets of other countries."
-   },
-   {
-    "term": "Dollar Index",
-    "meaning": "An index measuring the value of the United States dollar relative to a basket of foreign currencies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tailwinds return to Dalal Street",
-  "summary": "Foreign investors poured a record amount of money into Indian equities according to exchange data.",
-  "why": "Massive foreign capital inflows drive up stock market indices and strengthen domestic liquidity.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/tailwinds-return-to-dalal-street/article71868390.ece",
-  "date": "2026-12-29",
-  "time": 1798540835,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Equities",
-    "meaning": "Shares representing ownership interest in a corporation."
-   },
-   {
-    "term": "Inflow",
-    "meaning": "Money coming into a country or financial market from external sources."
    }
   ],
   "check_figures": false
