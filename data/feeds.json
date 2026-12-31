@@ -1,5 +1,92 @@
 [
  {
+  "headline": "TIDCO invites bids for feasibility study of elevated Aero-Link road to Chennai airport’s proposed T5",
+  "summary": "TIDCO is seeking bids to conduct a feasibility study for an elevated road connecting the city to the proposed T5 terminal at Chennai airport.",
+  "why": "It highlights infrastructure development that can improve transport efficiency and regional commerce.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/tidco-invites-bids-for-feasibility-study-of-elevated-aero-link-road-to-chennai-airports-proposed-t5/article71875227.ece",
+  "date": "2026-12-31",
+  "time": 1798688877,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "feasibility study",
+    "meaning": "An assessment of the practicality of a proposed project or plan."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+  "summary": "The NSA has identified cryptographic algorithms that are vulnerable to attacks, potentially risking digital security.",
+  "why": "Data security is critical for maintaining trust in the digital economy and protecting online financial transactions.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms/article71875218.ece",
+  "date": "2026-12-31",
+  "time": 1798688647,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "cryptographic algorithms",
+    "meaning": "Mathematical codes used to secure and protect digital information."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Dividend stocks today: IRCON, RVNL record date; check amount per share, history, yield, payment date",
+  "summary": "Railway companies IRCON and RVNL are trading ex-dividend today.",
+  "why": "Investors track dividend dates to know when they are eligible to receive payouts from their shareholdings.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/dividend-stocks-today-ircon-rvnl-record-date-check-amount-per-share-history-yield-payment-date-11798686255880.html",
+  "date": "2026-12-31",
+  "time": 1798688003,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "Dividend",
+   "company": "IRCON and RVNL",
+   "detail": "Ex-dividend date is December 31."
+  },
+  "terms": [
+   {
+    "term": "ex-dividend",
+    "meaning": "A status indicating that a stock no longer comes with the right to the most recently declared dividend."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US markets today: Anthropic, Nvidia, AMD shares under pressure? What's dragging AI stocks lower as Nasdaq slides",
+  "summary": "Major US artificial intelligence and technology stocks, including Nvidia, AMD, and Broadcom, experienced price declines.",
+  "why": "Trends in global technology stocks often influence investor sentiment in domestic IT and broader equity markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-amd-broadcom-shares-under-pressure-whats-dragging-ai-stocks-lower-as-nasdaq-slides-11798685044686.html",
+  "date": "2026-12-31",
+  "time": 1798687473,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "India’s inflation rises to 6.17% in November, stays above RBI’s comfort zone",
   "summary": "Consumer price inflation in the country increased to 6.17 percent in November and remained higher than the central bank's preferred limit.",
   "why": "Higher inflation creates pressure on the central bank to keep interest rates elevated.",
@@ -47,6 +134,32 @@
    {
     "term": "Stop loss",
     "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit losses."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
+  "summary": "The Indian rupee is expected to face pressure due to hawkish signals from the US Federal Reserve and rising oil prices.",
+  "why": "A weaker rupee increases the cost of imported goods and crude oil, impacting domestic inflation and macroeconomic stability.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
+  "date": "2026-12-31",
+  "time": 1798686608,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "hawkish",
+    "meaning": "A monetary policy stance focused on raising interest rates to control inflation."
+   },
+   {
+    "term": "Brent",
+    "meaning": "A major trading classification of sweet light crude oil that serves as a benchmark price for purchases worldwide."
    }
   ],
   "check_figures": false
@@ -2350,6 +2463,28 @@
   "sector": "Infrastructure & Realty",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Coffee Board steps up support for small exporters, growers to comply with EUDR",
+  "summary": "The Coffee Board is expanding its support for small exporters and growers to help them meet EUDR standards by adding digital traceability platforms.",
+  "why": "Helping growers comply with international regulations ensures uninterrupted agricultural exports to major markets like the EU.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/coffee-board-steps-up-support-for-small-exporters-growers-to-comply-with-eudr/article71873213.ece",
+  "date": "2026-12-30",
+  "time": 1798641035,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "traceability",
+    "meaning": "The capability to track the origin and journey of a product through the supply chain."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -13286,112 +13421,6 @@
   "time": 1798526144,
   "weight": 1,
   "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Bangladesh summons Indian envoy over Hasina's unsuccessful attempt to return home",
-  "summary": "Bangladesh summoned the Indian envoy following an attempt by Sheikh Hasina to return home.",
-  "why": "Diplomatic friction between neighboring nations can influence regional stability and bilateral relations.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/bangladesh-summons-indian-envoy-over-hasinas-unsuccessful-attempt-to-return-home/article71867721.ece",
-  "date": "2026-12-29",
-  "time": 1798526137,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
-  "summary": "Political violence and clashes erupted across several districts in Bangladesh after a political party announced a return attempt for Sheikh Hasina.",
-  "why": "Civil unrest in neighboring countries can disrupt cross-border trade and regional security.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
-  "date": "2026-12-29",
-  "time": 1798526125,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "NSE IX, Singapore’s IIX join hands to promote Orange Bonds for gender-focused investments",
-  "summary": "NSE IX and Singapore's IIX partnered to promote Orange Bonds for gender-focused and climate investments.",
-  "why": "It expands sustainable finance markets and channels global capital into impact investments in India.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/nse-ix-singapores-iix-join-hands-to-promote-orange-bonds-for-gender-focused-investments/article71867726.ece",
-  "date": "2026-12-29",
-  "time": 1798525982,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Down 59% in 2026! Inox Wind shares fall 6% today on profit booking | What should investors do?",
-  "summary": "Inox Wind shares declined due to profit booking after opening lower on the NSE.",
-  "why": "It shows short-term price movements and profit booking activity in renewable energy stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/down-59-in-2026-inox-wind-shares-fall-6-today-on-profit-booking-what-should-investors-do-11798522956249.html",
-  "date": "2026-12-29",
-  "time": 1798525826,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Platinum Equity eyes controlling stake in DifGen Pharma in $175 mn deal",
-  "summary": "Platinum Equity is considering acquiring a controlling stake in DifGen Pharma in a large transaction.",
-  "why": "Cross-border private equity deals indicate ongoing consolidation and investment interest in the pharmaceutical sector.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/platinum-equity-difgen-pharmaceuticals-175-million-deal-11798519256473.html",
-  "date": "2026-12-29",
-  "time": 1798525760,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "DifGen Pharma",
-   "detail": "Deal value of $175 million."
-  },
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "El Niño, warmer temperatures: Why climate risks may persist for India in 2027",
-  "summary": "Persistent El Niño conditions and above-normal temperatures threaten to keep climate and monsoon pressures high for India.",
-  "why": "Weak monsoons and climate risks directly impact agricultural output, rural demand, and food inflation.",
-  "category": "India",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/india-el-nino-climate-risks-heat-water-stress-2027-11798518251399.html",
-  "date": "2026-12-29",
-  "time": 1798525331,
-  "weight": 2,
-  "sector": "Agriculture",
   "action": null,
   "terms": [],
   "check_figures": false
