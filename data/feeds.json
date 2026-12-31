@@ -1,5 +1,31 @@
 [
  {
+  "headline": "Odisha’s coal town on shaky ground",
+  "summary": "A sinkhole appeared in an Odisha coal town due to old underground mines, threatening local families and property. Large empty spaces underground remain unfilled despite past safety efforts.",
+  "why": "It highlights safety and environmental challenges related to mining regions that can impact regional stability.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/odisha/odishas-coal-town-on-shaky-ground/article71873628.ece",
+  "date": "2027-01-01",
+  "time": 1798757262,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "sinkhole",
+    "meaning": "A depression or hole in the ground caused by some form of collapse of the surface layer."
+   },
+   {
+    "term": "subsidence",
+    "meaning": "The gradual caving in or sinking of an area of land."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Bihar to install one lakh biogas plants",
   "summary": "The state government of Bihar plans to set up one hundred thousand clean energy biogas units.",
   "why": "This green energy project impacts regional infrastructure development and rural economic support.",
@@ -91,6 +117,28 @@
    {
     "term": "funding crisis",
     "meaning": "A serious shortage of money required to run day-to-day operations or pay debts."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Railways (Amendment) Act gets presidential assent",
+  "summary": "The Railways Amendment Act has officially received approval from the president.",
+  "why": "Legislative changes to railways can affect national transport policy, logistics costs, and infrastructure development.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/railways-amendment-act-gets-presidential-assent/article71877824.ece",
+  "date": "2027-01-01",
+  "time": 1798748229,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "assent",
+    "meaning": "Official approval or agreement given by an authority."
    }
   ],
   "check_figures": false
@@ -287,6 +335,28 @@
    {
     "term": "broadcasting licence",
     "meaning": "Official permission granted by the government to transmit radio or television programs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Patnaik accuses Odisha’s BJP govt of legitimising Chhattisgarh’s ‘illegal’ barrages over Mahanadi",
+  "summary": "An opposition leader accused the state government of Odisha of accepting unauthorized barrages built by a neighboring state on a shared river.",
+  "why": "Interstate water disputes can impact regional resource management and agricultural policies.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/odisha/patnaik-accuses-odishas-bjp-govt-of-legitimising-chhattisgarhs-illegal-barrages-over-mahanadi/article71877772.ece",
+  "date": "2026-12-31",
+  "time": 1798740616,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "barrage",
+    "meaning": "A type of low-head, dam-like structure that consists of a number of large gates that can be opened or closed to control water flow."
    }
   ],
   "check_figures": false
@@ -13196,84 +13266,6 @@
    {
     "term": "Geopolitical",
     "meaning": "Relating to politics, especially international relations, influenced by geographical factors."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Stock markets rebound sharply in early trade amid easing crude oil prices, foreign fund inflows",
-  "summary": "Domestic stock indices experienced a strong recovery in early trading sessions supported by lower crude oil prices and foreign investments.",
-  "why": "Broad market rallies reflect improving investor sentiment and capital inflows.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/stock-markets-rebound-sharply-in-early-trade-amid-easing-crude-oil-prices-foreign-fund-inflows/article71871329.ece",
-  "date": "2026-12-30",
-  "time": 1798606596,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Indices",
-    "meaning": "Statistical measures of changes in a representative portfolio of stocks."
-   },
-   {
-    "term": "Crude oil",
-    "meaning": "Unrefined petroleum that is extracted from the ground and used to produce various fuels."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "U.S. regulator expands Tesla door handle probe to 3.7 million vehicles",
-  "summary": "A U.S. auto safety regulator expanded its investigation into Tesla vehicle door handles covering millions of vehicles.",
-  "why": "Regulatory probes can lead to costly vehicle recalls and affect consumer confidence in the company.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/sci-tech/technology/us-regulator-expands-tesla-door-handle-probe-to-37-million-vehicles/article71871211.ece",
-  "date": "2026-12-30",
-  "time": 1798606526,
-  "weight": 2,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "regulator",
-    "meaning": "An official public body assigned with supervising and regulating activities in a certain field."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sagar Defence Engineering shares list at 7.1% premium over IPO price",
-  "summary": "Sagar Defence Engineering shares began trading on the National Stock Exchange at a price higher than their initial public offering rate.",
-  "why": "Positive listing gains indicate strong investor demand for newly listed companies.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sagar-defence-engineering-shares-list-at-71-premium-over-ipo-price/article71871289.ece",
-  "date": "2026-12-30",
-  "time": 1798606383,
-  "weight": 2,
-  "sector": "None",
-  "action": {
-   "type": "IPO",
-   "company": "Sagar Defence Engineering",
-   "detail": "Listed at 7.1% premium over IPO price"
-  },
-  "terms": [
-   {
-    "term": "Premium",
-    "meaning": "An amount that is higher than the base price or face value of an asset."
-   },
-   {
-    "term": "Public offering",
-    "meaning": "The offering of shares of a company to the public for the first time."
    }
   ],
   "check_figures": false
