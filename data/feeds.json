@@ -1,5 +1,39 @@
 [
  {
+  "headline": "Coal India December production rises 8.6% to 82.2 mt; offtake jumps 16.1%",
+  "summary": "Coal India reported an increase in its December production and offtake figures.",
+  "why": "It indicates the operational performance and energy supply trends of the world's largest coal miner.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/coal-india-output-grows-86-in-december-as-coal-despatches-surge-161/article71879580.ece",
+  "date": "2027-01-01",
+  "time": 1798793431,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Railway Act amended: Stone-pelting, seat damage to attract ₹3,000 fine; linen theft ₹2,000",
+  "summary": "The Railway Act was amended to introduce specific fines for offences like stone-pelting and property damage.",
+  "why": "It strengthens security and deterrence against property damage on public transport networks.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/railway-act-amended-stone-pelting-seat-damage-to-attract-3000-fine-linen-theft-2000/article71879576.ece",
+  "date": "2027-01-01",
+  "time": 1798793035,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Down 37% in 6 months, up 1,147% in 5 years: Tejas Networks bags $77 million deal; can the stock bounce back?",
   "summary": "Tejas Networks secured an international contract worth about $77 million to provide network equipment and services.",
   "why": "Large international orders can impact the company's future revenue and stock performance.",
@@ -13091,50 +13125,6 @@
    {
     "term": "Stop loss",
     "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit an investor's loss."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Govt extends textile PLI application deadline by 2 months till Feb 28",
-  "summary": "The government extended the deadline to submit applications for the fourth round of the textile PLI scheme by two months. Companies now have until February 28 to apply.",
-  "why": "It gives textile manufacturers more time to avail government manufacturing incentives.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/govt-extends-textile-pli-application-deadline-by-2-months-till-feb-28/article71872614.ece",
-  "date": "2026-12-30",
-  "time": 1798631879,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "PLI",
-    "meaning": "Production-Linked Incentive scheme designed to boost domestic manufacturing and exports."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
-  "summary": "Indian stock indices closed lower as late selling erased early gains in the session. The BSE Sensex and NSE Nifty 50 both posted notable losses.",
-  "why": "Daily market movements reflect overall investor sentiment and economic health.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece",
-  "date": "2026-12-30",
-  "time": 1798631851,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Sensex",
-    "meaning": "The benchmark stock market index of the Bombay Stock Exchange comprising thirty well-established companies."
    }
   ],
   "check_figures": false
