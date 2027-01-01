@@ -1,5 +1,191 @@
 [
  {
+  "headline": "₹8.13 crore siphoned off from Graphic Era Educational Society accounts in Dehradun",
+  "summary": "A large sum of money was unauthorizedly withdrawn from an educational society bank account without generating any OTP.",
+  "why": "It highlights cybersecurity vulnerabilities and unauthorized access risks within institutional bank accounts.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/uttarakhand/813-crore-siphoned-off-from-graphic-era-educational-society-accounts-in-dehradun/article71879160.ece",
+  "date": "2027-01-01",
+  "time": 1798781695,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "OTP",
+    "meaning": "A sequence of numbers that automatically passes security verification for a single login session or transaction."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after Trump’s remark",
+  "summary": "The Taiwan President clarified that Taiwan and China are distinct entities following a foreign leader's remarks.",
+  "why": "Cross-strait geopolitical tensions can significantly affect global semiconductor supply chains and financial markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/taiwan-made-and-china-made-are-different-must-not-be-confused-president-lai-ching-te-after-trumps-remark/article71879005.ece",
+  "date": "2027-01-01",
+  "time": 1798781411,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+  "summary": "A world leader stated that no military strikes on Iran are imminent while regional talks are being sought.",
+  "why": "Developments in Middle Eastern geopolitics directly influence international crude oil prices and market sentiment.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece",
+  "date": "2027-01-01",
+  "time": 1798781357,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Steelmakers set for stronger earnings recovery in 2027 as domestic demand, import curbs support prices: Report",
+  "summary": "A report indicates that domestic demand and import restrictions will help steel manufacturers improve their earnings.",
+  "why": "It gives investors insight into the future financial health and earnings potential of the steel sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/steelmakers-set-for-stronger-earnings-recovery-in-2027-as-domestic-demand-import-curbs-support-prices-report/article71879116.ece",
+  "date": "2027-01-01",
+  "time": 1798781091,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "ferrous metal",
+    "meaning": "Metals that contain iron, such as steel and iron."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "No charges for email address updates through Aadhaar mobile app till December 2027: UIDAI",
+  "summary": "The regulatory authority announced that updating email addresses via its mobile app will remain free of charge until a specified future date.",
+  "why": "It informs citizens about cost waivers for essential identity document updates.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/no-charges-for-email-address-updates-through-aadhaar-mobile-app-till-december-2027-uidai/article71879105.ece",
+  "date": "2027-01-01",
+  "time": 1798780699,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Zepto raises ₹444 crore from existing backers in pre-IPO round, listing remains elusive",
+  "summary": "A quick-commerce company raised funds from existing investors through a pre-IPO round without immediate listing plans.",
+  "why": "It shows ongoing investor backing for unlisted consumer tech startups seeking capital before going public.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html",
+  "date": "2027-01-01",
+  "time": 1798780675,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "Fund raise",
+   "company": "Zepto",
+   "detail": "Rs 444 crore raised"
+  },
+  "terms": [
+   {
+    "term": "pre-IPO round",
+    "meaning": "A funding round conducted by a company shortly before it offers its shares to the public through an initial public offering."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SpiceJet to announce June quarter financial results on or before Jan 30",
+  "summary": "A budget airline facing financial difficulties announced plans to release its quarterly financial results while cancelling flights and seeking funds.",
+  "why": "It provides transparency on the financial distress and operational viability of a listed aviation company.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/spicejet-to-announce-june-quarter-financial-results-on-or-before-jan-30/article71879088.ece",
+  "date": "2027-01-01",
+  "time": 1798780422,
+  "weight": 3,
+  "sector": "Telecom & Media",
+  "action": {
+   "type": "Results",
+   "company": "SpiceJet",
+   "detail": "Financial results on or before Jan 30"
+  },
+  "terms": [
+   {
+    "term": "budget carrier",
+    "meaning": "An airline that generally offers low fares in exchange for eliminating traditional passenger services."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Two Indian seafarers missing after projectile hits VLCC MT AL FAYA near Strait of Hormuz",
+  "summary": "Two Indian crew members are missing after a tanker was hit by a projectile near a major maritime strait.",
+  "why": "Geopolitical disruptions in key shipping lanes can impact global oil supply routes and shipping costs.",
+  "category": "World News",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/two-indian-seafarers-missing-after-projectile-hits-vlcc-mt-al-faya-near-strait-of-hormuz/article71879113.ece",
+  "date": "2027-01-01",
+  "time": 1798780299,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Hyundai, Kia, Force Motors mark record growth in CY2026",
+  "summary": "Several automotive companies reported record growth driven by high domestic wholesale dispatches.",
+  "why": "It reflects consumer demand and sales performance within the domestic automobile manufacturing sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/companies/hyundai-kia-force-motors-mark-record-growth-in-cy2026/article71879041.ece",
+  "date": "2027-01-01",
+  "time": 1798779957,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "wholesale dispatches",
+    "meaning": "The number of vehicles sent by manufacturers to dealerships for retail sale."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "JBM Auto share price today jumps 7% on heavy volumes, stock defies 55% six-month slump - What’s driving the rally?",
   "summary": "Shares of JBM Auto rose by about 7 percent during intraday trading on high trading volumes.",
   "why": "Unusual volume spikes in a stock can indicate sudden institutional interest or trend reversals.",
@@ -100,6 +286,32 @@
    {
     "term": "Upside",
     "meaning": "An increase in the potential price of a security from its current market value."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top technical picks for new year",
+  "summary": "A brokerage firm has selected five Indian companies as its top technical stock picks for the year 2027.",
+  "why": "It provides stock market participants with specific recommendations and technical levels to watch for trading.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-pl-capital-selects-sona-blw-kei-industries-3-others-as-its-top-technical-picks-for-new-year/slideshow/137216183.cms",
+  "date": "2027-01-01",
+  "time": 1798779351,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "stop-loss",
+    "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit potential losses."
+   },
+   {
+    "term": "exponential moving average",
+    "meaning": "A type of moving average that places a greater weight and significance on the most recent data points."
    }
   ],
   "check_figures": false
@@ -12946,237 +13158,6 @@
    {
     "term": "El Nino",
     "meaning": "A climate pattern that can cause unusual weather changes, often bringing droughts to agricultural regions in India."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Softer oil, US yields buoy India bonds ahead of New Year",
-  "summary": "Indian government bond prices rose as declining crude oil prices and lower US Treasury yields improved market sentiment.",
-  "why": "Lower bond yields indicate cheaper borrowing costs for the government and broader financial markets.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/bonds/softer-oil-us-yields-buoy-india-bonds-ahead-of-new-year/articleshow/137164621.cms",
-  "date": "2026-12-30",
-  "time": 1798621208,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Benchmark yield",
-    "meaning": "The standard interest rate of a government security used to price other bonds and loans."
-   },
-   {
-    "term": "Basis points",
-    "meaning": "A unit of measure for interest rates, where one basis point equals 0.01 percent."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "YSRCP warns Andhra government against reviving bauxite mining in Agency areas",
-  "summary": "The YSRCP warned the Andhra Pradesh government against reviving bauxite mining in Agency areas, stating it will harm tribal populations.",
-  "why": "It highlights regional policy debates surrounding resource extraction and tribal welfare.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-warns-andhra-government-against-reviving-bauxite-mining-in-agency-areas/article71871723.ece",
-  "date": "2026-12-30",
-  "time": 1798621059,
-  "weight": 1,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Bauxite",
-    "meaning": "A rock that is the principal source of aluminium."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rupee dips 2 paise to 93.65 against US dollar in early trade",
-  "summary": "The Indian rupee weakened slightly against the US dollar in morning trade due to rising geopolitical tensions.",
-  "why": "Currency fluctuations impact import costs and overall macroeconomic stability in India.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-2-paise-to-93-65-against-us-dollar-in-early-trade/articleshow/137164467.cms",
-  "date": "2026-12-30",
-  "time": 1798620970,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "foreign inflows",
-    "meaning": "Money invested by foreign entities into domestic financial markets."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "MTF book flat as cash trade rebounds",
-  "summary": "The Margin Trading Facility book remained flat as cash trades rebounded, growing year-on-year but staying below its previous peak.",
-  "why": "It reflects retail investor leverage and participation levels in the stock market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/mtf-book-flat-as-cash-trade-rebounds/article71872003.ece",
-  "date": "2026-12-30",
-  "time": 1798620962,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Margin Trading Facility",
-    "meaning": "A facility where brokers lend money to investors to buy stocks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "China issues $6 billion in special bonds for goods trade-in funds",
-  "summary": "China issued special bonds to fund consumer goods replacement programs, equipment upgrades, and public projects.",
-  "why": "Fiscal stimulus in major economies influences global commodity demand and international trade.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/bonds/china-issues-6-billion-in-special-bonds-for-goods-trade-in-funds/articleshow/137164410.cms",
-  "date": "2026-12-30",
-  "time": 1798620923,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Special bonds",
-    "meaning": "Government debt instruments issued to finance specific public projects or economic stimulus measures."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gujarat, Uttar Pradesh, Maharashtra account for almost half of installations under PM Surya Ghar",
-  "summary": "Gujarat, Uttar Pradesh, and Maharashtra accounted for nearly half of all installations, capacity, and benefiting households under the PM Surya Ghar scheme.",
-  "why": "Shows the geographic concentration of adoption for a major national renewable energy initiative.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/policy/gujarat-uttar-pradesh-maharashtra-account-for-almost-half-of-installations-under-pm-surya-ghar/article71871958.ece",
-  "date": "2026-12-30",
-  "time": 1798620893,
-  "weight": 1,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Robert Ravi gets another six months at BSNL, MTNL amid leadership transition: What we know",
-  "summary": "The Centre extended A Robert J Ravi's tenure as CMD of BSNL and MTNL by six months ahead of a permanent leadership transition.",
-  "why": "Leadership stability is crucial for the ongoing operations of state-run telecom companies.",
-  "category": "India",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/people/a-robert-j-ravi-gets-another-six-months-at-bsnl-mtnl-amid-leadership-transition-what-we-know-11798619092781.html",
-  "date": "2026-12-30",
-  "time": 1798620665,
-  "weight": 1,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "CMD",
-    "meaning": "Chairman and Managing Director of a company."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
-  "summary": "South Korea's antitrust regulator blocked Naver Financial's acquisition of crypto exchange operator Dunamu over competition concerns.",
-  "why": "Regulatory blocks on large technology acquisitions shape competitive landscapes in digital finance.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
-  "date": "2026-12-30",
-  "time": 1798620653,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "Naver Financial",
-   "detail": "Announced at 15.1 trillion won ($11.34 billion)"
-  },
-  "terms": [
-   {
-    "term": "Antitrust regulator",
-    "meaning": "A government agency that enforces laws to prevent anti-competitive business practices and monopolies."
-   },
-   {
-    "term": "Stablecoin",
-    "meaning": "A type of cryptocurrency whose value is pegged to another asset, such as a fiat currency."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "HAL vs BEL vs Bharat Dynamics vs GRSE vs Mazagon Dock Shipbuilders: Best defence stock to buy? Experts views, target, SL",
-  "summary": "Market experts shared views, target prices, and valuations for prominent defence stocks like HAL, BEL, Bharat Dynamics, GRSE, and Mazagon Dock Shipbuilders.",
-  "why": "Helps investors compare valuations across a popular sector experiencing high government spending.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/hal-vs-bel-vs-bharat-dynamics-vs-grse-vs-mazagon-dock-shipbuilders-best-defence-stock-to-buy-experts-views-target-sl-11798616805848.html",
-  "date": "2026-12-30",
-  "time": 1798620606,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Valuation",
-    "meaning": "The process of determining the current worth of a company or asset."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IPO Listings Today: Sagar Defence vs Krishna Buildspace vs Supreet Chemicals - Check gains, discount vs share price band",
-  "summary": "Sagar Defence Engineering, Supreet Chemicals, and Krishna Buildspace all made positive stock market debuts above their IPO issue prices.",
-  "why": "Listing gains indicate investor appetite for newly issued shares in the primary market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-sagar-defence-vs-krishna-buildspace-vs-supreet-chemicals-check-gains-discount-vs-share-price-band-11798616761734.html",
-  "date": "2026-12-30",
-  "time": 1798620604,
-  "weight": 2,
-  "sector": "None",
-  "action": {
-   "type": "IPO",
-   "company": "Sagar Defence Engineering",
-   "detail": "Debuted above IPO prices on Wednesday"
-  },
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "Initial Public Offering, when a company sells shares to the public for the first time."
    }
   ],
   "check_figures": false
