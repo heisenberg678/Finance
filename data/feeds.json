@@ -1,5 +1,222 @@
 [
  {
+  "headline": "Centre gives nod to renew land lease for Kerala Forest Development Corporation",
+  "summary": "The central government has approved the renewal of a land lease for the Kerala Forest Development Corporation.",
+  "why": "This ensures long-term operational continuity for the state-run corporation's plantations.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/centre-gives-nod-to-renew-land-lease-for-kerala-forest-development-corporation/article71880568.ece",
+  "date": "2027-01-01",
+  "time": 1798813508,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
+  "summary": "Tomato wholesale prices have plunged significantly across various APMCs in Karnataka, leaving farmers struggling to recover cultivation costs.",
+  "why": "Sharp fluctuations in agricultural commodity prices impact rural incomes and headline food inflation metrics.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
+  "date": "2027-01-01",
+  "time": 1798813180,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "APMC",
+    "meaning": "Agricultural Produce Market Committee is a government-established market board for agricultural trade."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI appoints Reeny Ajith as executive director",
+  "summary": "The Reserve Bank of India has appointed Reeny Ajith as its new executive director to oversee specific departments.",
+  "why": "Senior central bank appointments influence monetary policy administration and financial market operations.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/rbi-appoints-reeny-ajith-as-executive-director/article71880591.ece",
+  "date": "2027-01-01",
+  "time": 1798813128,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Who is Surobhi Das? IIM graduate and former Zomato employee building aircraft with Deepinder Goyal",
+  "summary": "An IIM graduate and former Zomato employee has co-founded an aerospace startup called LAT Aerospace with Deepinder Goyal in 2025.",
+  "why": "It highlights new entrepreneurial ventures in the Indian aerospace sector by prominent founders.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/who-is-surobhi-das-iim-graduate-and-former-zomato-employee-building-aircraft-with-deepinder-goyal-11798810140091.html",
+  "date": "2027-01-01",
+  "time": 1798813030,
+  "weight": 1,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Startup",
+    "meaning": "A newly formed company designed to grow fast and develop an innovative product or service."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "BSE corners a third of index options premium turnover in 2026",
+  "summary": "The BSE captured a third of the index options premium turnover in 2026 as average daily turnover surged.",
+  "why": "It shows shifting market share in derivatives trading between major Indian stock exchanges.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/bse-corners-a-third-of-index-options-premium-turnover-in-2026/article71880439.ece",
+  "date": "2027-01-01",
+  "time": 1798812928,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Options",
+    "meaning": "Financial contracts that give the buyer the right to buy or sell an asset at a set price within a specific period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "BMRDA launches app to verify approved layouts, plots before purchase",
+  "summary": "BMRDA has launched an application that lets citizens verify approved layouts, plot dimensions, and developer details before making a purchase.",
+  "why": "Digital verification tools improve transparency in real estate transactions for retail property buyers.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/bmrda-launches-app-to-verify-approved-layouts-plots-before-purchase/article71880599.ece",
+  "date": "2027-01-01",
+  "time": 1798812782,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "CERT-In may ramp up hiring amid increase in AI-led cyberattacks",
+  "summary": "CERT-In plans to significantly increase its staff strength following an rise in AI-driven cyberattacks targeting Indian banks.",
+  "why": "Enhanced cybersecurity measures are critical to protect the digital infrastructure of financial institutions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/cert-in-may-ramp-up-hiring-amid-increase-in-ai-led-cyberattacks/article71879913.ece",
+  "date": "2027-01-01",
+  "time": 1798812775,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Cyberattacks",
+    "meaning": "Malicious attempts by hackers to damage, disrupt, or gain unauthorized access to computer systems."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Speed of Doing Business with policy backup gave fillip to industrial projects in A.P. in 2026, says report",
+  "summary": "An official report indicates that industrial projects in Andhra Pradesh received policy support that converted numerous project intents into grounded investments.",
+  "why": "Successful conversion of investment intents into grounded projects drives regional industrial output and employment.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/speed-of-doing-business-with-policy-backup-gave-fillip-to-industrial-projects-in-ap-in-2026-says-report/article71880354.ece",
+  "date": "2027-01-01",
+  "time": 1798812684,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "SEBI scraps additional disclosure norms for FPIs with immediate effect",
+  "summary": "SEBI has scrapped additional disclosure norms for foreign portfolio investors with immediate effect while granting relief to restricted investors.",
+  "why": "Easing disclosure rules can simplify compliance and potentially encourage greater foreign investment inflows.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sebi-scraps-additional-disclosure-norms-for-fpis-with-immediate-effect/article71880584.ece",
+  "date": "2027-01-01",
+  "time": 1798812557,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "FPI",
+    "meaning": "Foreign Portfolio Investment involves investors holding securities like stocks and bonds in another country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre close to finalising new National Civil Aviation Policy",
+  "summary": "The central government is close to finalising a new National Civil Aviation Policy focusing on airport development and transport hubs.",
+  "why": "Policy changes in aviation impact infrastructure investments, connectivity, and regional economic growth.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/centre-close-to-finalising-new-national-civil-aviation-policy/article71880601.ece",
+  "date": "2027-01-01",
+  "time": 1798812246,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India's forex kitty jumps $1.56 bn to $702.43 bn",
+  "summary": "India's foreign exchange reserves increased by a notable amount, moving closer to prior historic highs.",
+  "why": "Higher foreign exchange reserves provide a robust cushion for the economy against external external currency shocks.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/indias-forex-kitty-jumps-156-bn-to-70243-bn/article71880456.ece",
+  "date": "2027-01-01",
+  "time": 1798812005,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Forex reserves",
+    "meaning": "Foreign currency assets held by a central bank to back liabilities and influence monetary policy."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak",
   "summary": "IRCON International's joint venture has secured a large infrastructure contract for the Gujarat Metro. Despite this win, the company's stock has dropped significantly from its previous high due to slowing railway orders and lower earnings.",
   "why": "It highlights how major contract wins can impact the stock performance and market focus of infrastructure companies facing sector-wide slowdowns.",
@@ -22,6 +239,23 @@
   "check_figures": false
  },
  {
+  "headline": "Ration distribution resumes after Aadhaar server issue resolved in Keralam; December ration supply extended until January 5",
+  "summary": "Ration distribution resumed following the resolution of Aadhaar server issues that had temporarily disrupted supplies across multiple states.",
+  "why": "Digital public infrastructure failures can temporarily impact welfare distribution mechanisms for citizens.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/ration-distribution-resumes-after-aadhaar-server-issue-resolved-in-keralam-december-ration-supply-extended-until-january-5/article71880498.ece",
+  "date": "2027-01-01",
+  "time": 1798811902,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "SCTIMST tops national ranking for translating research into technology",
   "summary": "SCTIMST secured the top national ranking from NITI Aayog and FAST India for successfully translating its research into commercial technology and leading in patents.",
   "why": "Technological innovation and patent generation are key drivers of long-term economic growth and industrial competitiveness.",
@@ -39,6 +273,32 @@
    {
     "term": "Patent",
     "meaning": "A government authority conferring a right or title for a set period, especially the sole right to exclude others from making, using, or selling an invention."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Waking up dormant demat a/cs: A lighter touch, not a looser one",
+  "summary": "Suggestions have been made for SEBI to consider longer inactivity periods for dormant demat accounts and expedite a single KYC framework.",
+  "why": "Streamlining KYC and account rules reduces friction for retail investors entering financial markets.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/waking-up-dormant-demat-acs-a-lighter-touch-not-a-looser-one/article71880188.ece",
+  "date": "2027-01-01",
+  "time": 1798811494,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Demat account",
+    "meaning": "An account that holds financial securities in electronic form."
+   },
+   {
+    "term": "KYC",
+    "meaning": "Know Your Customer is the process where financial institutions verify the identity of their clients."
    }
   ],
   "check_figures": false
@@ -75,6 +335,28 @@
   "sector": "None",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
+  "summary": "Wall Street major indices recorded their fourth straight year of gains in 2026 despite a weak finish.",
+  "why": "Global market trends influence investor sentiment and foreign capital flows into Indian markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
+  "date": "2027-01-01",
+  "time": 1798811073,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Indices",
+    "meaning": "Statistical measures of the changes in a portfolio of stocks representing a market or a portion of it."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -262,6 +544,23 @@
     "meaning": "Insurance purchased by agricultural producers to protect against the loss of crops due to natural disasters."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "How Nifty, Sensex and 12 other major global indices performed in 2026",
+  "summary": "Global stock indices experienced mixed returns in 2026, with some leading gains while Indian and Chinese indices declined.",
+  "why": "Comparative global index performance helps investors gauge the relative strength of Indian equities.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms",
+  "date": "2027-01-01",
+  "time": 1798810152,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -4693,6 +4992,23 @@
     "meaning": "A type of private debt where a fund provides loans directly to a business without intermediaries."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Conviction by the Special Court in the prosecution cases",
+  "summary": "A special court has passed convictions in prosecution cases brought by the market regulator.",
+  "why": "It demonstrates regulatory enforcement and legal action against market offenders.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html",
+  "date": "2027-01-01",
+  "time": 1798741800,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -12831,345 +13147,6 @@
    {
     "term": "Culling",
     "meaning": "The process of killing selected animals from a group, often to prevent disease spread."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "2026: SEBI loosens the reins for easier business",
-  "summary": "SEBI focused its 2026 agenda on making it easier to do business, though enforcement and implementation remained concerns. The regulator worked on loosening rules to simplify processes.",
-  "why": "Regulatory changes by SEBI directly impact how companies operate and comply with market rules in India.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/2026-sebi-loosens-the-reins-for-easier-business/article71873304.ece",
-  "date": "2026-12-30",
-  "time": 1798647488,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Regulatory agenda",
-    "meaning": "A plan or list of rules and policies that a regulatory body intends to work on or implement."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bird flu: Health department issues alert in Kozhikode",
-  "summary": "The health department issued an alert in Kozhikode due to bird flu. Officials noted that the infection could potentially transmit to humans.",
-  "why": "Health alerts regarding zoonotic diseases can affect public health readiness and regional economic activity.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/bird-flu-health-department-issues-alert-in-kozhikode/article71873112.ece",
-  "date": "2026-12-30",
-  "time": 1798647271,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Infosys stock to be in focus as company may announce 4-6% salary hikes in January 2027: Report. Stock down 33% in 2026",
-  "summary": "Infosys is reportedly planning to give salary hikes between four and six percent in January 2027. Employees might also receive nine months of arrears.",
-  "why": "Employee wage revisions affect operational costs and profit margins for major IT firms.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/infosys-stock-to-be-in-focus-as-company-may-announce-4-6-salary-hikes-in-january-2027-report-stock-down-33-in-2026-11798643251017.html",
-  "date": "2026-12-30",
-  "time": 1798647236,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Arrears",
-    "meaning": "Money that is owed and should have been paid earlier."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "BSNL pensioners’ body holds protest in Thiruvananthapuram",
-  "summary": "A BSNL pensioners' association held a protest in Thiruvananthapuram. They accused the Union government of ignoring their demands for a fair pension revision.",
-  "why": "Retirement benefit disputes involving public sector undertakings highlight fiscal obligations of the government.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/bsnl-pensioners-body-holds-protest-in-thiruvananthapuram/article71873509.ece",
-  "date": "2026-12-30",
-  "time": 1798647152,
-  "weight": 2,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "Pension revision",
-    "meaning": "An adjustment made to the regular retirement payments received by former employees."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Stock market outlook, 2027: Motilal Oswal's Sandipan Roy on top sectors, contrarian opportunity and top commodity pick",
-  "summary": "An analyst from Motilal Oswal shared his outlook for Indian stocks in 2027 following a difficult previous year. He favors sectors like financial services, healthcare, and infrastructure while preferring gold for diversification.",
-  "why": "Market forecasts from major brokerages help investors identify potential growth sectors for the coming year.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-motilal-oswals-sandipan-roy-on-top-sectors-contrarian-opportunity-and-top-commodity-pick-11798633926687.html",
-  "date": "2026-12-30",
-  "time": 1798647024,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Diversification",
-    "meaning": "Spreading investments across various assets to reduce overall risk."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bengal mine explosion | Coal mine accidents went up as safety inspections dropped",
-  "summary": "Coal mine accidents increased alongside a drop in safety inspections, as highlighted by an explosion at the Chinakauri mine in Asansol. This raises concerns over enforcement and risks to workers.",
-  "why": "Lapses in regulatory safety enforcement in heavy industries can lead to tragic accidents and operational shutdowns.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/data/bengal-mine-explosion-coal-mine-accidents-went-up-as-safety-inspections-dropped/article71824495.ece",
-  "date": "2026-12-30",
-  "time": 1798646643,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Safety inspections",
-    "meaning": "Official examinations to ensure that a workplace follows safety rules and regulations."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Who is Krishna Kumar Chaudhary? PESB recommends SAIL executive for Director (Finance) at Cement Corporation of India",
-  "summary": "The PESB recommended a SAIL executive for the role of Director of Finance at Cement Corporation of India. The decision followed interviews held with six candidates in New Delhi.",
-  "why": "Top-level executive appointments influence the financial management and strategic direction of public sector companies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/people/who-is-krishna-kumar-chaudhary-pesb-recommends-sail-executive-for-director-finance-at-cement-corporation-of-india-11798640942119.html",
-  "date": "2026-12-30",
-  "time": 1798646446,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Public sector enterprise",
-    "meaning": "A business corporation owned and operated by the government."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SpiceJet revival: Now, Centre engages with prospective investors, say sources",
-  "summary": "The Central government is talking with potential investors to revive SpiceJet. Discussions involve a possible fund infusion of at least three thousand crore rupees.",
-  "why": "A major capital infusion could determine whether the airline survives and stabilizes its operations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-revival-now-centre-engages-with-prospective-investors-say-sources/article71873116.ece",
-  "date": "2026-12-30",
-  "time": 1798646420,
-  "weight": 2,
-  "sector": "None",
-  "action": {
-   "type": "Fund raise",
-   "company": "SpiceJet",
-   "detail": "At least ₹3,000 crore"
-  },
-  "terms": [
-   {
-    "term": "Fund infusion",
-    "meaning": "The injection of new capital or money into a business to improve its financial health."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Indian economy, financial system remain exposed to geopolitical shocks, emerging cyber, AI-related risks: RBI’s Financial Stability Report",
-  "summary": "The Reserve Bank of India reported that the national economy remains vulnerable to global geopolitical tensions and digital security threats.",
-  "why": "It highlights key macro risks that could impact the entire banking and economic ecosystem.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/indian-economy-financial-system-remain-exposed-to-geopolitical-shocks-emerging-cyber-ai-related-risks-rbis-financial-stability-report/article71873781.ece",
-  "date": "2026-12-30",
-  "time": 1798646330,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Financial Stability Report",
-    "meaning": "A periodic publication by the central bank assessing the health and resilience of the financial system."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Maoist incidents reported from only 16 police stations in 2026: MHA",
-  "summary": "The Ministry of Home Affairs reported a significant drop in Maoist-related violent incidents across police stations over the decade.",
-  "why": "Improved internal security can enhance regional economic development and investor confidence.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/maoist-incidents-reported-from-only-16-police-stations-in-2026-mha/article71873144.ece",
-  "date": "2026-12-30",
-  "time": 1798645766,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Oswal Cables, Shriram Food, Transline IPOs get good response",
-  "summary": "Multiple initial public offerings saw strong demand from investors, with several issues heavily oversubscribed.",
-  "why": "Strong subscription numbers show high investor appetite for new stock market listings.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/oswal-cables-shriram-food-transline-ipos-get-good-response/article71873553.ece",
-  "date": "2026-12-30",
-  "time": 1798645687,
-  "weight": 2,
-  "sector": "None",
-  "action": {
-   "type": "IPO",
-   "company": "Shriram Food Industry",
-   "detail": "Shriram Food subscribed 12.5 times, Transline Tech 12.2 times, and Oswal Cable 5.9 times."
-  },
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "When a private company sells shares to the public for the first time to raise capital."
-   },
-   {
-    "term": "Oversubscribed",
-    "meaning": "When investors apply for more shares than the company has offered in an initial public offering."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Academia must reinvent itself to harness AI revolution, says Cyient chief",
-  "summary": "The head of Cyient stated that educational institutions need to adapt to take advantage of the artificial intelligence revolution.",
-  "why": "It highlights industry expectations for workforce readiness in emerging technology sectors.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/academia-must-reinvent-itself-to-harness-ai-revolution-says-cyient-chief/article71869375.ece",
-  "date": "2026-12-30",
-  "time": 1798645496,
-  "weight": 1,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Drone-related drug seizures in Punjab fell sharply in 2026, says goverment",
-  "summary": "Drug seizures involving drones decreased in Punjab during 2026, amid political debates over drug availability ahead of assembly polls.",
-  "why": "State-level security issues can influence political stability and regional governance outcomes.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/drone-related-drug-seizures-in-punjab-fell-sharply-in-2026-says-goverment/article71873018.ece",
-  "date": "2026-12-30",
-  "time": 1798645392,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Broker’s Call: Solar Industries (Add)",
-  "summary": "Brokerage firms are positive on Solar Industries due to its ongoing expansion of explosives manufacturing to meet growing demand.",
-  "why": "Analyst recommendations can influence investor sentiment and trading volume in a stock.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/brokers-call-solar-industries-add/article71872842.ece",
-  "date": "2026-12-30",
-  "time": 1798645189,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Broker’s Call: Jio Platforms (Buy)",
-  "summary": "Analysts issued a buy call on Jio Platforms as the company expands its market reach using proprietary technology.",
-  "why": "It indicates growth potential for a major player in the telecom and digital services sector.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/brokers-call-jio-platforms-buy/article71872875.ece",
-  "date": "2026-12-30",
-  "time": 1798645124,
-  "weight": 2,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "Proprietary technology",
-    "meaning": "Technology owned exclusively by a company that others are not legally allowed to use without permission."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Health & pharma: Resilience, in an action-packed year",
-  "summary": "The Indian pharmaceutical industry managed to overcome international uncertainties and local difficulties over the past year. These challenges involved regulatory pricing limits and drug patent expirations.",
-  "why": "It highlights the overall strength and adaptability of India's key pharmaceutical sector amidst global challenges.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/year-ender-health-amp-pharma-resilience-in-an-action-packed-year/article71872217.ece",
-  "date": "2026-12-30",
-  "time": 1798644977,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "patent",
-    "meaning": "A government license giving an inventor the exclusive right to make or sell an invention for a set period."
    }
   ],
   "check_figures": false
