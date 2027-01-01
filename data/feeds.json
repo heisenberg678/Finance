@@ -1,5 +1,156 @@
 [
  {
+  "headline": "Tamil Nadu govt. model schools in 10 districts to be upgraded as Perunthalaivar Kamarajar School of Excellence",
+  "summary": "The Tamil Nadu government approved ₹555 crore to upgrade model schools across ten districts into schools of excellence.",
+  "why": "It shows large government capital allocation towards public educational infrastructure.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-model-schools-in-10-districts-to-be-upgraded-as-perunthalaivar-kamarajar-school-of-excellence/article71879285.ece",
+  "date": "2027-01-01",
+  "time": 1798785460,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Vigilance summons CPI(M) leader P.P. Divya in corruption case",
+  "summary": "Anti-corruption authorities summoned a political leader regarding a municipal infrastructure contract awarded without open tenders.",
+  "why": "It highlights legal accountability and vigilance probes in public sector projects.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/vigilance-summons-cpim-leader-pp-divya-in-corruption-case/article71879287.ece",
+  "date": "2027-01-01",
+  "time": 1798785253,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "UPI transactions hit record high of ₹32.4 lakh crore in December",
+  "summary": "Unified Payments Interface transactions reached record volume and value totals in December.",
+  "why": "It reflects the rapid growth and widespread adoption of digital payments in the economy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/upi-transactions-hit-record-high-of-324-lakh-crore-in-december/article71879279.ece",
+  "date": "2027-01-01",
+  "time": 1798784771,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "UPI",
+    "meaning": "An instant real-time payment system developed in India for financial transactions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee drifts lower in muted trading, oil prices and surging dollar in focus",
+  "summary": "The Indian rupee weakened against the US dollar in a quiet trading session influenced by rising crude oil prices and a stronger dollar.",
+  "why": "Currency depreciation makes imports like oil more expensive for the country.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/forex/rupee-drifts-lower-in-muted-trading-oil-prices-and-surging-dollar-in-focus/article71879281.ece",
+  "date": "2027-01-01",
+  "time": 1798784668,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Rupee",
+    "meaning": "The official currency used in India."
+   },
+   {
+    "term": "Dollar",
+    "meaning": "The official currency of the United States."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
+  "summary": "City Gas Distribution entities will face penalties for failing to meet domestic piped gas connection targets.",
+  "why": "Regulatory penalties impact the operational costs and rollout obligations of utility companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/cgds-to-pay-750-penalty-for-every-domestic-piped-gas-connection-short-of-stipulated-target/article71879191.ece",
+  "date": "2027-01-01",
+  "time": 1798784115,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?",
+  "summary": "An industry expert anticipates further interest rate hikes by the central bank before a prolonged pause.",
+  "why": "Anticipating interest rate trends helps investors position their fixed income portfolios.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-rate-cuts-what-will-shape-indias-fixed-income-markets-in-2027/articleshow/137217277.cms",
+  "date": "2027-01-01",
+  "time": 1798784031,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Repo rate",
+    "meaning": "The interest rate at which the central bank lends money to commercial banks."
+   },
+   {
+    "term": "Corporate bonds",
+    "meaning": "Debt securities issued by companies to raise capital from investors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "GST legislation gets Presidential assent, scraps arrest powers of tax officers",
+  "summary": "New tax legislation received presidential assent to remove arrest powers for tax officers and raise prosecution thresholds.",
+  "why": "It changes the compliance and legal environment for businesses operating under indirect tax laws.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece",
+  "date": "2027-01-01",
+  "time": 1798783915,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "GST",
+    "meaning": "An indirect tax applied on the supply of goods and services across the country."
+   },
+   {
+    "term": "Show cause notices",
+    "meaning": "Formal documents asking a person or entity to explain why legal action should not be taken against them."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "49,800% rally in 3 years! This small-cap power stock hits 20% upper circuit today; should you add it to your portfolio?",
   "summary": "Shares of Ujaas Energy surged significantly, hitting a 20 percent upper circuit on the exchange.",
   "why": "Sharp movements in small-cap stocks highlight shifting retail investor appetite and volatility in secondary markets.",
@@ -91,6 +242,32 @@
    {
     "term": "Benchmark",
     "meaning": "A standard against which the performance of a security or market can be measured."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
+  "summary": "Several major defensive stocks declined significantly over the course of the year despite prior gains in commodities.",
+  "why": "It demonstrates that traditionally stable equity sectors can also suffer substantial declines.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-wasnt-the-only-safe-haven-to-disappoint-in-2026-these-6-defensive-stocks-also-fell-up-to-24/slideshow/137216990.cms",
+  "date": "2027-01-01",
+  "time": 1798782600,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Defensive stocks",
+    "meaning": "Shares of companies that provide steady earnings regardless of the overall economic cycle."
+   },
+   {
+    "term": "Safe haven",
+    "meaning": "An asset expected to retain or gain in value during market turbulence."
    }
   ],
   "check_figures": false
@@ -13010,157 +13187,6 @@
   "time": 1798624366,
   "weight": 2,
   "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "SEBI tightens rules on employees’ property transactions",
-  "summary": "SEBI has updated its employee conduct regulations to introduce stricter approval and reporting requirements for property transactions.",
-  "why": "It strengthens internal governance and prevents conflicts of interest for regulatory staff.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sebi-tightens-rules-on-employees-property-transactions/article71872021.ece",
-  "date": "2026-12-30",
-  "time": 1798624053,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Indian stocks set for muted start to New Year as earnings take focus",
-  "summary": "Indian stock markets are expected to begin the new year cautiously as corporate earnings remain the primary focus.",
-  "why": "It sets investor expectations for upcoming market movements based on company results.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/indian-stocks-set-for-muted-start-to-new-year-as-earnings-take-focus/article71871851.ece",
-  "date": "2026-12-30",
-  "time": 1798623950,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Muted start",
-    "meaning": "A slow or flat beginning to trading activity without major price movements."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Curbs on borewell drilling relaxed in ₹6,000-crore rural development scheme in Karnataka",
-  "summary": "Karnataka has relaxed borewell drilling restrictions within a rural development scheme worth 6,000 crore rupees to address drought conditions.",
-  "why": "It directs public capital into critical rural water supply infrastructure during dry spells.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/borewell-drilling-permitted-under-6000-crore-rural-development-scheme-in-karnataka/article71872110.ece",
-  "date": "2026-12-30",
-  "time": 1798623797,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Jio Financial Services reports cyber incident at payments bank unit",
-  "summary": "Jio Financial Services reported a cyber incident affecting its payments bank division. The company stated that the issue was identified quickly and the compromised system was shut down.",
-  "why": "Operational and cybersecurity risks in fintech companies can affect customer trust and regulatory compliance.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/sci-tech/technology/jio-financial-services-reports-cyber-incident-at-payments-bank-unit/article71871925.ece",
-  "date": "2026-12-30",
-  "time": 1798623517,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Cyber incident",
-    "meaning": "An unauthorized attempt to access, disrupt, or compromise computer systems or digital data."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "How IIT Madras is turning atomic defects in diamonds into quantum technology opportunities",
-  "summary": "Researchers at IIT Madras are studying atomic defects in diamonds to develop specialized materials for quantum technology.",
-  "why": "It represents early-stage scientific research that could eventually influence high-tech manufacturing.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/gold/how-iit-madras-is-turning-atomic-defects-in-diamonds-into-quantum-technology-opportunities/article71872064.ece",
-  "date": "2026-12-30",
-  "time": 1798623495,
-  "weight": 1,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "44% down in a year! Small-cap IT stock skyrockets 17% amid huge trading volume | Do you own? Check stock returns",
-  "summary": "A small-cap IT stock surged 17 percent during Wednesday's trading session despite having fallen 44 percent over the past year.",
-  "why": "It highlights high volatility in smaller technology stocks during market rallies.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/smallcap-it-stock-genesys-international-skyrockets-17-amid-huge-trading-volume-do-you-own-check-stock-returns-11798620982740.html",
-  "date": "2026-12-30",
-  "time": 1798623213,
-  "weight": 1,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Small-cap",
-    "meaning": "Companies with a relatively small total market capitalization compared to larger firms."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India opens path to Tata listing vote by easing curbs on trusts",
-  "summary": "The Maharashtra Charity Commissioner has allowed the Sir Ratan Tata Trust to appoint three new trustees by January 15, easing curbs on Tata listings.",
-  "why": "It clears governance hurdles for major trusts holding controlling stakes in the Tata group.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/india-opens-path-to-tata-listing-vote-by-easing-curbs-on-trusts/article71871929.ece",
-  "date": "2026-12-30",
-  "time": 1798623200,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Brent softens, but OMCs are not out of the woods",
-  "summary": "Lower crude oil prices could improve earnings for oil marketing companies, though various risks continue to threaten their outlook.",
-  "why": "Crude prices directly impact the profit margins and stock valuations of fuel retailers.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/mark-to-market/crude-oil-price-outlook-india-omc-earnings-11798617061444.html",
-  "date": "2026-12-30",
-  "time": 1798623132,
-  "weight": 2,
-  "sector": "Energy & Oil",
   "action": null,
   "terms": [],
   "check_figures": false
