@@ -1,5 +1,92 @@
 [
  {
+  "headline": "Air India appoints Sajin Mangalathu as Chief Digital and Technology Officer",
+  "summary": "Air India has chosen a new Chief Digital and Technology Officer to lead its technology strategy.",
+  "why": "Leadership changes at major airlines reflect their strategic focus on digital transformation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-appoints-sajin-mangalathu-as-chief-digital-and-technology-officer/article71878225.ece",
+  "date": "2027-01-01",
+  "time": 1798762486,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "After Shoffr, can debt-backed mobility fleets make the math work?",
+  "summary": "The closure of a mobility startup shows that asset-heavy vehicle fleets struggle with high vehicle expenses and expensive loans.",
+  "why": "It highlights the financial difficulties and sustainability issues faced by debt-backed mobility businesses.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/after-shoffr-can-debt-backed-mobility-fleets-make-the-math-work-11798617556996.html",
+  "date": "2027-01-01",
+  "time": 1798762213,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "depreciation",
+    "meaning": "The decrease in the value of an asset over time due to use and wear."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Crisis-hit SpiceJet pushes June quarter earnings deadline to January 30",
+  "summary": "SpiceJet delayed releasing its June quarter financial results until late January following a change in its audit firm.",
+  "why": "Delayed financial reporting creates uncertainty for investors regarding the airline's financial health.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/crisis-hit-spicejet-pushes-june-quarter-earnings-deadline-to-january-30/article71878026.ece",
+  "date": "2027-01-01",
+  "time": 1798762207,
+  "weight": 2,
+  "sector": "None",
+  "action": {
+   "type": "Results",
+   "company": "SpiceJet",
+   "detail": "January 30"
+  },
+  "terms": [
+   {
+    "term": "statutory auditors",
+    "meaning": "Independent accountants hired by a company to officially check and report on its financial accounts."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Adani Power’s ₹2 trillion expansion sparks bonanza for L&T, Bhel, other vendors",
+  "summary": "A massive expansion plan by Adani Power is generating large equipment manufacturing contracts for heavy engineering companies.",
+  "why": "Large infrastructure investments directly boost the order books and revenues of capital goods manufacturers.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/adani-power-45gw-expansion-bhel-lt-btg-orders-kirloskar-brothers-thermal-capex-11798613730484.html",
+  "date": "2027-01-01",
+  "time": 1798761913,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "vendors",
+    "meaning": "Businesses that supply goods or services to other companies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
   "summary": "An oil tanker was attacked in the Strait of Hormuz, leaving two Indian crew members missing.",
   "why": "Security threats in key oil routes can disrupt global crude supplies and impact oil import costs for India.",
@@ -13144,102 +13231,6 @@
    {
     "term": "refinery",
     "meaning": "An industrial plant where crude oil is processed into useful petroleum products."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Telangana Assembly adopts resolution against Centre's delimitation legislation",
-  "summary": "The Telangana Assembly passed a resolution opposing central legislation on constituency delimitation. The Chief Minister stated that this move harms the rights and representation of southern states.",
-  "why": "Political friction between states and the central government over governance and representation affects national policy stability.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation/article71871452.ece",
-  "date": "2026-12-30",
-  "time": 1798609064,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "delimitation",
-    "meaning": "The process of redrawing boundaries of electoral constituencies based on population changes."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cement makers eye January price hikes of up to ₹30 per bag",
-  "summary": "Cement manufacturers are planning to raise prices by up to thirty rupees per bag in January. This comes despite weak demand in certain market segments.",
-  "why": "Price increases can help cement companies improve their profit margins despite weak demand.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/cement-makers-eye-january-price-hikes-of-up-to-30-per-bag/article71871287.ece",
-  "date": "2026-12-30",
-  "time": 1798608519,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "non-trade segment",
-    "meaning": "Direct sales of cement to large builders or infrastructure projects rather than retail buyers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Ambuja Cement shares jump 4% today after 40% fall in 2026 | Experts remain bullish; check target, returns",
-  "summary": "Ambuja Cement shares rose four percent after experiencing a significant decline. Market experts continue to maintain a positive outlook on the stock.",
-  "why": "Tracking stock price movements and expert targets helps investors make informed decisions about cement sector stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/ambuja-cement-shares-jump-4-today-after-40-fall-in-2026-experts-remain-bullish-check-target-returns-11798605177799.html",
-  "date": "2026-12-30",
-  "time": 1798608243,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "bullish",
-    "meaning": "Expecting share prices to rise in the future."
-   },
-   {
-    "term": "intraday high",
-    "meaning": "The highest price a stock reached during a single trading day."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "China blames Taiwan for betraying its own interests over U.S. chip bill",
-  "summary": "China criticized Taiwan regarding a United States semiconductor bill that is set to become law. Beijing warned that the legislation will harm the global chip industry and promised retaliatory measures.",
-  "why": "Geopolitical tensions over technology supply chains can disrupt global trade and impact tech sector investments.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/article71871361.ece",
-  "date": "2026-12-30",
-  "time": 1798608027,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "semiconductor",
-    "meaning": "A material used to make computer chips that power electronic devices."
-   },
-   {
-    "term": "countermeasures",
-    "meaning": "Actions taken in response to another action, typically by a rival government."
    }
   ],
   "check_figures": false
