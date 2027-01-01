@@ -1,5 +1,145 @@
 [
  {
+  "headline": "Tata Trusts deadlock: Mumbai Charity Commissioner sets January 15 deadline to appoint three trustees",
+  "summary": "The Mumbai Charity Commissioner directed Tata Trusts to appoint three new trustees by January 15.",
+  "why": "Leadership appointments at major philanthropic trusts affect governance and strategic direction.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/tata-trusts-deadlock-mumbai-charity-commissioner-sets-january-15-deadline-to-appoint-three-trustees-11798775861638.html",
+  "date": "2027-01-01",
+  "time": 1798776218,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Trustees",
+    "meaning": "People chosen to manage property or assets for the benefit of others."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Oil regulator proposes separate bourse for fuel oil, naphtha, bitumen, pet coke and base oils",
+  "summary": "The oil regulator suggested creating a separate exchange platform to trade various petroleum products.",
+  "why": "A dedicated exchange could improve pricing transparency and trading efficiency for petroleum products.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/oil-regulator-proposes-separate-bourse-for-fuel-oil-naphtha-bitumen-pet-coke-and-base-oils/article71878966.ece",
+  "date": "2027-01-01",
+  "time": 1798775411,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Bourse",
+    "meaning": "Another word for a stock exchange or marketplace where commodities and securities are traded."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "President gives assent to National Anti-Doping (Amendment) Bill; supply of PEDs criminalised",
+  "summary": "The President approved the National Anti-Doping Amendment Bill, making the supply of performance-enhancing drugs a criminal offense.",
+  "why": "Legislative changes establish stricter legal frameworks and penalties for offenses.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/president-gives-assent-to-national-anti-doping-amendment-bill-supply-of-peds-criminalised/article71878956.ece",
+  "date": "2027-01-01",
+  "time": 1798775194,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Assent",
+    "meaning": "Official approval given by the head of state to a bill passed by the legislature."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Epiq Capital to launch $225 million third fund later this year",
+  "summary": "Epiq Capital plans to launch its third fund worth $225 million after deploying most of its second fund.",
+  "why": "New venture capital funds supply capital to growing startups in sectors like artificial intelligence.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/epiq-capital-rishi-navani-chinmay-katdare-indian-startups-venture-capital-growth-equity-lenskart-zepto-giva-ai-11798771730059.html",
+  "date": "2027-01-01",
+  "time": 1798775102,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Fund raise",
+   "company": "Epiq Capital",
+   "detail": "Fund size of $225 million to be launched later this year"
+  },
+  "terms": [
+   {
+    "term": "Growth investor",
+    "meaning": "An investment firm that provides capital to fast-growing companies with strong expansion potential."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Markets are closed in Asia, set to reopen next week for new year",
+  "summary": "Asian stock markets are closed and will reopen next week, with regional sentiment driven by inflation, oil prices, and US presidential policies.",
+  "why": "Global market trends and commodity prices influence investor sentiment and domestic equities.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/markets-are-closed-in-asia-set-to-reopen-next-week-for-new-year/article71878941.ece",
+  "date": "2027-01-01",
+  "time": 1798774601,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Inflation",
+    "meaning": "The general increase in prices over time, which reduces the purchasing power of money."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence",
+  "summary": "The Indian rupee is expected to open lower in 2027 while traders watch for central bank intervention near the 94 level. Rising oil prices and capital outflows contributed to the currency's depreciation over the past year.",
+  "why": "Movements in the rupee affect import costs, inflation, and monetary policy decisions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/forex/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence/articleshow/137214900.cms",
+  "date": "2027-01-01",
+  "time": 1798774358,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Capital flight",
+    "meaning": "A large and sudden outflow of funds from a country due to political or economic uncertainty."
+   },
+   {
+    "term": "Forward-premium",
+    "meaning": "The extra cost or rate associated with buying or selling a currency for future delivery compared to the spot rate."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "SpiceJet to announce Q1 results by January 30",
   "summary": "SpiceJet announced it will release its first quarter financial results by January 30, while trading in its shares remains suspended due to the delay.",
   "why": "Suspension of trading and delayed results create high uncertainty for investors holding the stock.",
@@ -13053,150 +13193,6 @@
    {
     "term": "Retail price",
     "meaning": "The final price paid by a consumer for goods purchased from a store or bullion dealer."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Today’s Gold Rate in India December 30: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
-  "summary": "Gold prices for 22-carat and 24-carat categories declined across various non-metro cities in India.",
-  "why": "Tracks regional pricing trends for precious metals across the country.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-30-2026/article71871912.ece",
-  "date": "2026-12-30",
-  "time": 1798618314,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Bullion",
-    "meaning": "Gold or silver in the form of bars or ingots valued by weight."
-   },
-   {
-    "term": "Carat",
-    "meaning": "A measure of the purity of gold alloys."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Nexus Ventures, Qualcomm-backed MoveInSync Technology Solutions files IPO papers",
-  "summary": "The technology company filed initial papers with regulators to launch an initial public offering.",
-  "why": "It provides new investment opportunities in the tech sector and offers an exit for early backers.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/nexus-ventures-qualcomm-backed-moveinsync-technology-solutions-files-ipo-papers/article71871770.ece",
-  "date": "2026-12-30",
-  "time": 1798618165,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": {
-   "type": "IPO",
-   "company": "MoveInSync Technology Solutions",
-   "detail": "Fresh issue worth Rs 320 crore and an Offer For Sale of up to 2.85 crore shares"
-  },
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "When a private company sells stock to the public for the first time."
-   },
-   {
-    "term": "Offer For Sale",
-    "meaning": "An arrangement allowing existing shareholders to sell their shares to the public."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Jio Platforms shares up 22.6% from IPO price - HDFC Sec sees 18% upside in Reliance Industries arm | Should you buy?",
-  "summary": "The shares of the Reliance Industries subsidiary traded below their recent highs but remained above their issue price.",
-  "why": "Tracking major subsidiary performance helps investors gauge the value of the parent company.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/jio-platforms-shares-up-22-6-from-ipo-price-hdfc-sec-sees-18-upside-in-reliance-industries-arm-should-you-buy-11798614815879.html",
-  "date": "2026-12-30",
-  "time": 1798617986,
-  "weight": 2,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "Issue price",
-    "meaning": "The price at which shares are first offered to investors during an IPO."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tata Motors PV and TCS among 6 Tata group stocks that fell over 20% in 2026. How many do you own?",
-  "summary": "Several Tata group stocks experienced significant declines in 2026, contributing to a drop in the conglomerate's combined market capitalization.",
-  "why": "Declines in major index heavyweights affect broader stock market benchmarks and investor wealth.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-pv-and-tcs-among-6-tata-group-stocks-that-fell-over-20-in-2026-how-many-do-you-own/slideshow/137164791.cms",
-  "date": "2026-12-30",
-  "time": 1798617328,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Market capitalization",
-    "meaning": "The total dollar market value of a company's outstanding shares of stock."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Indian Condom Maker Erases $1.4 Billion on Derivatives Debut",
-  "summary": "Cupid Ltd. lost over a quarter of its market value after the introduction of derivatives allowed traders to bet against the healthcare stock.",
-  "why": "It shows how new trading instruments can cause heavy selling pressure and volatility in individual company stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/indian-condom-maker-erases-1-4-billion-on-derivatives-debut-11798617170388.html",
-  "date": "2026-12-30",
-  "time": 1798617169,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "Derivatives",
-    "meaning": "Financial contracts whose value depends on an underlying asset like a stock."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "House panel flags India’s ‘absent’ capacity in key solar inputs, calls for new scheme",
-  "summary": "A parliamentary panel highlighted that India still lacks domestic manufacturing capacity for key solar components like polysilicon, ingots, and wafers.",
-  "why": "Gaps in domestic supply chains can make India reliant on imports for its renewable energy targets.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/the-specific-concern-regarding-the-absence-of-domestic-manufacturing-capacity-in-polysilicon-and-the-limited-capacity-in-ingots-and-wafers-remains-unaddressed-the-panel-stated/article71871727.ece",
-  "date": "2026-12-30",
-  "time": 1798617057,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Polysilicon",
-    "meaning": "A high-purity form of silicon used mainly in solar panels and semiconductors."
    }
   ],
   "check_figures": false
