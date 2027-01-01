@@ -1,10 +1,18 @@
 {
  "date": "2027-01-02",
- "time": 1798830129,
+ "time": 1798842111,
  "themes": [
   {
-   "title": "Governance and Public Funds",
-   "text": "A politician criticized the state government for poor governance and accused the Chief Minister of avoiding responsibilities regarding water supply. This highlights concerns over administrative accountability and the management of public funds."
+   "title": "Banking and Financial Sector Crime",
+   "text": "Authorities arrested individuals in connection with a data theft involving stolen bank customer information distributed through an app and a bribery case involving bank officials. These events highlight governance and cybersecurity risks within the banking sector that can impact institutional trust and operations."
+  },
+  {
+   "title": "Investment and Economic Development",
+   "text": "Assam plans to become a rare earth minerals hub with exploration underway, while Tamil Nadu experienced a slight decrease in private equity and venture capital investments alongside continued funding for new startups. These developments indicate shifting regional economic opportunities and capital flows."
+  },
+  {
+   "title": "Infrastructure and Public Utilities",
+   "text": "Regulatory delays caused missed opportunities to buy cheaper electricity according to the state electricity board, and various government proposals approved budgets for infrastructure projects including street makeovers and cold-chain medicine warehouses. Such projects and utility management affect state spending and resource efficiency."
   }
  ]
 }

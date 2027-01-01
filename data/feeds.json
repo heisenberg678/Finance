@@ -1,5 +1,31 @@
 [
  {
+  "headline": "Karnataka gets new Chief Justice",
+  "summary": "The sitting Chief Justice of the Karnataka High Court was moved to lead the Jharkhand High Court.",
+  "why": "Judicial leadership changes impact the administration of regional legal systems.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
+  "date": "2027-01-02",
+  "time": 1798840939,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Chief Justice",
+    "meaning": "The highest-ranking judge in a court."
+   },
+   {
+    "term": "High Court",
+    "meaning": "A top-level court for a state in India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
   "summary": "Maharashtra plans to build medical storage units equipped with cooling systems across multiple districts, along with upgrading digital health systems and procurement processes.",
   "why": "It affects public healthcare infrastructure spending and pharmaceutical logistics in the state.",
@@ -13197,23 +13223,6 @@
     "meaning": "An increase in the benchmark interest set by a central bank."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "Home Centre targets double-digit growth, bets on store expansion and local sourcing",
-  "summary": "Home Centre plans to open new stores and increase local sourcing to achieve fast growth.",
-  "why": "It shows retail expansion and supply chain shifts in the domestic market.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/home-centre-targets-double-digit-growth-bets-on-store-expansion-and-local-sourcing-11798628192511.html",
-  "date": "2026-12-31",
-  "time": 1798677008,
-  "weight": 1,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
