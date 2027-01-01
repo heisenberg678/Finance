@@ -1,49 +1,49 @@
 {
- "updated": "2027-01-01T13:01:22+05:30",
+ "updated": "2027-01-01T13:11:03+05:30",
  "items": {
   "SENSEX": {
-   "value": 82315.35,
-   "asof": 1798787772,
+   "value": 82361.22,
+   "asof": 1798788354,
    "source": "Yahoo Finance",
-   "change": 66.16,
-   "pct": 0.0804,
+   "change": 112.03,
+   "pct": 0.1362,
    "label": "SENSEX",
    "prefix": "",
    "decimals": 0
   },
   "NIFTY": {
-   "value": 25299.3,
-   "asof": 1798788674,
+   "value": 25310.75,
+   "asof": 1798789255,
    "source": "Yahoo Finance",
-   "change": -10.6,
-   "pct": -0.0419,
+   "change": 0.85,
+   "pct": 0.0034,
    "label": "NIFTY 50",
    "prefix": "",
    "decimals": 2
   },
   "BANKNIFTY": {
-   "value": 62822.35,
-   "asof": 1798788675,
+   "value": 62839.3,
+   "asof": 1798789256,
    "source": "Yahoo Finance",
-   "change": -137.2,
-   "pct": -0.2179,
+   "change": -120.25,
+   "pct": -0.191,
    "label": "NIFTY BANK",
    "prefix": "",
    "decimals": 2
   },
   "NIFTYIT": {
-   "value": 31945.0,
-   "asof": 1798788677,
+   "value": 31946.7,
+   "asof": 1798789258,
    "source": "Yahoo Finance",
-   "change": -152.05,
-   "pct": -0.4737,
+   "change": -150.35,
+   "pct": -0.4684,
    "label": "NIFTY IT",
    "prefix": "",
    "decimals": 2
   },
   "USDINR": {
    "value": 93.68,
-   "asof": 1798788657,
+   "asof": 1798789240,
    "source": "Yahoo Finance",
    "change": 0.1,
    "pct": 0.1069,
@@ -62,11 +62,11 @@
    "decimals": 2
   },
   "BTC": {
-   "value": 49258.09,
-   "asof": 1798788674,
+   "value": 49282.58,
+   "asof": 1798789259,
    "source": "Yahoo Finance",
-   "change": -64.348,
-   "pct": -0.1305,
+   "change": -39.858,
+   "pct": -0.0808,
    "label": "BITCOIN",
    "prefix": "$",
    "decimals": 0
