@@ -1,5 +1,160 @@
 [
  {
+  "headline": "SpiceJet to announce Q1 results by January 30",
+  "summary": "SpiceJet announced it will release its first quarter financial results by January 30, while trading in its shares remains suspended due to the delay.",
+  "why": "Suspension of trading and delayed results create high uncertainty for investors holding the stock.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/companies/spicejet-to-announce-q1-results-by-january-30/article71878934.ece",
+  "date": "2027-01-01",
+  "time": 1798774218,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": {
+   "type": "Results",
+   "company": "SpiceJet",
+   "detail": "Q1 results by January 30"
+  },
+  "terms": [
+   {
+    "term": "quarterly results",
+    "meaning": "A financial report published by a company every three months to show its earnings and expenses."
+   },
+   {
+    "term": "suspended",
+    "meaning": "Temporarily stopped from being bought or sold on the stock exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee to start 2027 on weak note; RBI likely to step in at 94",
+  "summary": "The Indian rupee is expected to start the year weakly against the United States dollar, prompting expectations of central bank intervention.",
+  "why": "A weakening local currency makes imports costlier and can influence domestic inflation and monetary policy decisions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/forex/rupee-to-start-2027-on-weak-note-rbi-likely-to-step-in-at-94/article71878901.ece",
+  "date": "2027-01-01",
+  "time": 1798774217,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "rupee",
+    "meaning": "The official currency of India used in financial transactions."
+   },
+   {
+    "term": "intervention",
+    "meaning": "Actions taken by a central bank to influence the value of its currency in the foreign exchange market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cotton import duty waiver extension a New Year gift for textile industry; offers relief ahead of FTAs",
+  "summary": "The extension of the cotton import duty waiver provides relief to the textile industry as sourcing demand outpaces domestic production.",
+  "why": "Lower import taxes help textile companies manage raw material costs when domestic supply falls short of demand.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/cotton-import-duty-waiver-extension-a-new-year-gift-for-textile-industry-offers-relief-ahead-of-ftas/article71878931.ece",
+  "date": "2027-01-01",
+  "time": 1798774072,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "import duty",
+    "meaning": "A tax collected on imports and some goods by customs authorities."
+   },
+   {
+    "term": "sourcing",
+    "meaning": "The process of finding and purchasing raw materials or products needed for manufacturing."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Dividend, buyback record date today, 1st January 2027: IRCTC, Kama Holdings; check details, history",
+  "summary": "IRCTC and Kama Holdings reached their record date for an interim dividend and a share buyback respectively on January 1, 2027.",
+  "why": "Record dates are crucial for investors seeking to capture dividends or participate in corporate buybacks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-1st-january-2027-irctc-kama-holdings-check-details-history-11798771642865.html",
+  "date": "2027-01-01",
+  "time": 1798774003,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Dividend",
+   "company": "IRCTC",
+   "detail": "IRCTC dividend of ₹6 per share, Kama Holdings buyback of ₹350 crore, record date January 1, 2027"
+  },
+  "terms": [
+   {
+    "term": "record date",
+    "meaning": "The cut-off date set by a company to determine which shareholders are eligible to receive a dividend or participate in a corporate action."
+   },
+   {
+    "term": "buyback",
+    "meaning": "A program where a company purchases its own shares from the open market to reduce the total number of shares available."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Britain enacts groundbreaking law to create a smoke-free generation",
+  "summary": "Britain passed a new law aimed at creating a smoke-free generation by phasing out smoking.",
+  "why": "Major public health regulations in large economies can set global precedents for tobacco and healthcare sectors.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation/article71878935.ece",
+  "date": "2027-01-01",
+  "time": 1798773738,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Oil, US yield surge to weigh on India bonds at 2027 start",
+  "summary": "Rising oil prices and higher United States bond yields are expected to put negative pressure on Indian government bond prices.",
+  "why": "Rising bond yields lead to higher borrowing costs for the government and corporate sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/article71878894.ece",
+  "date": "2027-01-01",
+  "time": 1798773613,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "benchmark",
+    "meaning": "A standard against which the performance of other bonds or securities can be measured."
+   },
+   {
+    "term": "yield",
+    "meaning": "The earnings generated on an investment, usually expressed as a percentage."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "China’s new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? | Full list",
   "summary": "China will lower import tariffs on many product categories starting in 2027, which could impact various Indian exporters.",
   "why": "Changes in international trade rules can directly impact the export revenues of Indian companies.",
@@ -39,6 +194,32 @@
    {
     "term": "sell-off",
     "meaning": "A rapid selling of securities resulting in falling prices."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Patanjali Foods among 3 stocks that closed above VWAP",
+  "summary": "Three stocks from the Nifty500 index finished the trading session more than 3 percent higher than their volume-weighted average prices.",
+  "why": "Closing significantly above the VWAP indicates strong buying interest and positive price momentum for the mentioned stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-3-stocks-that-closed-above-vwap/slideshow/137214810.cms",
+  "date": "2027-01-01",
+  "time": 1798773417,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "VWAP",
+    "meaning": "The average price a security has traded at throughout the day, based on both volume and price."
+   },
+   {
+    "term": "momentum",
+    "meaning": "The speed or strength of a stock price movement in a particular direction."
    }
   ],
   "check_figures": false
@@ -13016,145 +13197,6 @@
    {
     "term": "Polysilicon",
     "meaning": "A high-purity form of silicon used mainly in solar panels and semiconductors."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "T.N. govt. coordinating with Indian Embassy to repatriate seafarer’s mortal remains: CM Vijay",
-  "summary": "The Tamil Nadu government is coordinating with the Indian Embassy to bring back the body of a seafarer killed in an attack in the Strait of Hormuz.",
-  "why": "Geopolitical conflicts can disrupt shipping lanes and endanger international workers.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-coordinating-with-indian-embassy-to-repatriate-seafarers-mortal-remains-cm-vijay/article71871615.ece",
-  "date": "2026-12-30",
-  "time": 1798616937,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "This Aditya Birla group stock jumps 6% after 5% fall in a month | Buy, sell or hold? Check target price, returns",
-  "summary": "An Aditya Birla group stock rose after experiencing a decline over the previous month.",
-  "why": "Tracking daily price movements helps traders assess short-term momentum in conglomerate stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/aditya-birla-group-stock-aditya-birla-sun-life-amc-jumps-6-after-5-fall-in-a-month-buy-sell-or-hold-11798614635006.html",
-  "date": "2026-12-30",
-  "time": 1798616869,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Sensex falls 277 points, Nifty slips below 25,200 as markets reverse morning gains",
-  "summary": "Indian benchmark indices fell as selling pressure spread broadly across sectors and many stocks touched their 52-week lows.",
-  "why": "Widespread declines indicate weak market sentiment and broad capital outflows.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sensex-falls-277-points-nifty-slips-below-25200-as-markets-reverse-morning-gains/article71871841.ece",
-  "date": "2026-12-30",
-  "time": 1798616658,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Sensex",
-    "meaning": "A benchmark index of thirty well-established companies on the Bombay Stock Exchange."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "BSE shares plunge 4% to one-week low, but remain on track for fourth annual gain, up 55% in 2026: What drove the rally?",
-  "summary": "BSE shares dropped to a one-week low due to profit booking but remain on course for a strong annual gain.",
-  "why": "Profit booking is a normal part of market cycles after prolonged rallies in exchange stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/bse-shares-plunge-4-to-one-week-low-but-remain-on-track-for-fourth-annual-gain-up-55-in-2026-what-drove-the-rally-11798615909006.html",
-  "date": "2026-12-30",
-  "time": 1798616628,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Profit booking",
-    "meaning": "Selling an asset that has increased in price to lock in realized gains."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Pavan Kapoor assumes charge as new Foreign Secretary",
-  "summary": "Pavan Kapoor took charge as the new Foreign Secretary, succeeding Vikram Misri.",
-  "why": "Changes in key bureaucratic positions shape India's foreign policy and diplomatic engagements.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/pavan-kapoor-assumes-charge-as-new-foreign-secretary/article71871831.ece",
-  "date": "2026-12-30",
-  "time": 1798616534,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Govt preparing guidelines for ₹2,814-crore scheme to promote critical mineral processing: Reddy",
-  "summary": "The government is preparing guidelines for a scheme to promote critical mineral processing plants through capital subsidies.",
-  "why": "State incentives can accelerate domestic processing capabilities for critical minerals essential for technology and energy.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/govt-preparing-guidelines-for-2814-crore-scheme-to-promote-critical-mineral-processing-reddy/article71871804.ece",
-  "date": "2026-12-30",
-  "time": 1798616521,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Capital subsidy",
-    "meaning": "Financial assistance provided by the government to help cover the cost of setting up fixed assets."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Laurus Labs shares crash 9%: What's driving pharma stock lower today after multibagger return of 135% in 2026?",
-  "summary": "Laurus Labs shares dropped after being placed under the Long-Term Additional Surveillance Measure framework by exchanges.",
-  "why": "Regulatory surveillance measures often increase caution among investors and dampen near-term stock liquidity.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/laurus-labs-shares-crash-9-whats-driving-pharma-stock-lower-today-after-multibagger-return-of-135-in-2026-11798615613659.html",
-  "date": "2026-12-30",
-  "time": 1798616377,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "Surveillance measure",
-    "meaning": "Regulatory actions taken by stock exchanges to monitor excessive volatility in specific shares."
    }
   ],
   "check_figures": false
