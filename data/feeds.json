@@ -1,5 +1,185 @@
 [
  {
+  "headline": "Erode MP seeks T.N. govt.’s help to expedite Centre’s funding for Kalingarayan Anicut tourism project",
+  "summary": "A local representative asked the state administration to help follow up on central funds for a local tourism feasibility study.",
+  "why": "It shows how local infrastructure projects seek financial approvals between state and central authorities.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Coimbatore/erode-mp-seeks-tn-govts-help-to-expedite-centres-funding-for-kalingarayan-anicut-tourism-project/article71879444.ece",
+  "date": "2027-01-01",
+  "time": 1798797902,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "feasibility study",
+    "meaning": "An initial assessment to check if a proposed project is practical and likely to succeed."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India's beer industry expects highest growth in Q4 2026: Brewers Association of India",
+  "summary": "Industry bodies reported that the domestic beer sector has seen consistent volume growth over the quarters of 2026.",
+  "why": "It indicates rising consumer demand which directly impacts the revenues of beverage companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/indias-beer-industry-expects-highest-growth-in-q4-2026-brewers-association-of-india/article71879744.ece",
+  "date": "2027-01-01",
+  "time": 1798797402,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "volume growth",
+    "meaning": "An increase in the actual quantity of goods sold rather than just revenue growth from higher prices."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Iran to host regional summit as U.S. weighs new attacks",
+  "summary": "Iran announced it will host a regional diplomatic summit amidst ongoing military tensions and U.S. threats.",
+  "why": "Geopolitical conflicts and regional summits can cause volatility in global oil prices and financial markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece",
+  "date": "2027-01-01",
+  "time": 1798797244,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "diplomatic summit",
+    "meaning": "A high-level meeting between government leaders to discuss political or regional issues."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Waaree Energies vs Acme Solar vs Vikram Solar: Best solar stock to buy? Govt notifies PM Surya Sarovar Yojana (PM-SSY)",
+  "summary": "Market experts expect solar energy companies to benefit from a newly notified government solar scheme.",
+  "why": "Government policy announcements often drive stock performance and investments in renewable energy sectors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/waaree-energies-vs-acme-solar-vs-vikram-solar-best-solar-stock-to-buy-govt-notifies-pm-surya-sarovar-yojana-pmssy-11798791874743.html",
+  "date": "2027-01-01",
+  "time": 1798797164,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "solar stock",
+    "meaning": "Shares of companies that manufacture solar panels or generate solar power."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tamil Nadu government announces Pongal bonus for employees, teachers, and pensioners",
+  "summary": "A state government announced a festive bonus for specific categories of state employees and pensioners.",
+  "why": "State government payouts increase disposable income and consumer spending locally during festivals.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-announces-pongal-bonus-for-employees-teachers-and-pensioners/article71879656.ece",
+  "date": "2027-01-01",
+  "time": 1798796706,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "pensioner",
+    "meaning": "A person who receives a regular payment from an employer or government after retiring."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Syncom Formulations (India) shares jump 10% after two-day losing streak. What's driving the pharma stock higher?",
+  "summary": "The pharmaceutical company's share price increased after it reported strong quarterly revenue and net profit growth.",
+  "why": "Strong financial results usually lead to positive investor sentiment and higher stock prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/syncom-formulations-india-shares-jump-10-after-two-day-losing-streak-whats-driving-the-pharma-stock-higher-11798794792806.html",
+  "date": "2027-01-01",
+  "time": 1798796687,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": {
+   "type": "Results",
+   "company": "Syncom Formulations (India)",
+   "detail": "Q2FY27 revenue grew by 13.23% and net profit grew by 60.54%."
+  },
+  "terms": [
+   {
+    "term": "net profit",
+    "meaning": "The total earnings of a company after all expenses and taxes have been deducted from total revenue."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock to buy in 2027: Brokerage gives a buy rating on this midcap stock, sees up to 28% returns; check target price",
+  "summary": "A brokerage issued a buy rating for a midcap alcohol beverage company anticipating recovery in sales volume.",
+  "why": "Brokerage recommendations influence investor buying patterns and short-term stock movements.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-to-buy-in-2027-buy-rating-midcap-stock-28-percent-returns-united-spirits-share-price-target-11798789704569.html",
+  "date": "2027-01-01",
+  "time": 1798796649,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "midcap stock",
+    "meaning": "Shares of a medium-sized company based on total market capitalization."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tamil Nadu’s Vettri Thiruvizha festival a diplomatic move to defuse bitterness with Karnataka: Durai Vaiko",
+  "summary": "A political leader described a state festival as a diplomatic effort to improve relations with a neighboring state.",
+  "why": "Interstate relations often impact collaborative infrastructure and resource-sharing projects.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadus-vettri-thiruvizha-festival-a-diplomatic-move-to-defuse-bitterness-with-karnataka-durai-vaiko/article71879632.ece",
+  "date": "2027-01-01",
+  "time": 1798796227,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "diplomatic move",
+    "meaning": "An action taken by officials to improve relations and resolve disputes between different regions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "HDFC Bank shares trade lower on first trading day of 2027",
   "summary": "HDFC Bank shares traded lower on the first trading day of 2027 following the retirement of two senior executives.",
   "why": "Management changes and stock price movements in a major lender can impact broader market sentiment.",
@@ -12954,180 +13134,6 @@
   "sector": "Agriculture",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Domestic LPG cylinder prices remain unchanged, Govt dismisses reports of price hike",
-  "summary": "The government clarified that domestic LPG cylinder prices have not changed, dismissing rumors of a hike.",
-  "why": "Stable cooking gas prices help manage household inflation expectations.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/commodities/domestic-lpg-cylinder-prices-remain-unchanged-govt-dismisses-reports-of-price-hike/article71872544.ece",
-  "date": "2026-12-30",
-  "time": 1798634339,
-  "weight": 1,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "PIL challenges T.N. government’s move to establish bars within 100 metres of Tasmac liquor shops",
-  "summary": "The Madras High Court sought responses regarding a public interest litigation challenging bars near liquor shops.",
-  "why": "Court challenges can alter state excise retail policy and revenue models.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/pil-challenges-tn-governments-move-to-establish-bars-within-100-metres-of-tasmac-liquor-shops/article71872597.ece",
-  "date": "2026-12-30",
-  "time": 1798634320,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "public interest litigation",
-    "meaning": "A legal action initiated in a court for the protection of public interest."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "₹9,000 crore Rythu Bharosa assistance for 71 lakh Telangana farmers on February 8: CM Revanth",
-  "summary": "The Telangana Chief Minister announced financial assistance distribution for farmers along with a new development program.",
-  "why": "Direct state welfare disbursements impact rural liquidity and agricultural spending.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/9000-crore-rythu-bharosa-assistance-for-71-lakh-telangana-farmers-on-february-8-cm-revanth/article71872692.ece",
-  "date": "2026-12-30",
-  "time": 1798634309,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Indian economy shows resilience; remains exposed to AI-related risks: RBI",
-  "summary": "The RBI reported that the Indian economy remains resilient against global headwinds but faces artificial intelligence-related risks.",
-  "why": "The central bank's assessment highlights systemic economic strengths and emerging technological threats.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/indian-economy-shows-resilience-remains-exposed-to-ai-related-risks-rbi/article71872531.ece",
-  "date": "2026-12-30",
-  "time": 1798634189,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "financial stability report",
-    "meaning": "A periodic publication assessing the health and resilience of a country's financial system."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "MTF book growth slows to 13-month low of 33.3% in November",
-  "summary": "Growth in margin trading facility books slowed to a multi-month low despite a rebound in cash market turnover.",
-  "why": "A slowdown in leveraged positions indicates cooling retail risk appetite in the stock market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/mtf-book-growth-slows-to-13-month-low-of-333-in-november/article71872384.ece",
-  "date": "2026-12-30",
-  "time": 1798633906,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "margin trading facility",
-    "meaning": "A funding arrangement where brokers lend money to investors to buy stocks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "What is PhysicsWallah building in Noida on a 19 acre plot? Inside its ₹330 crore UP government-backed expansion",
-  "summary": "An education company received a state government subsidy worth over three billion rupees to construct a large technology and artificial intelligence campus.",
-  "why": "It highlights large-scale investments and government backing in the educational technology sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/what-is-physicswallah-building-in-noida-on-a-19-acre-plot-inside-its-330-crore-up-government-backed-expansion-11798631677947.html",
-  "date": "2026-12-30",
-  "time": 1798633723,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Subsidy",
-    "meaning": "Financial support given by the government to help an organization or industry."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India's 10-year bond posts best day in a week as oil retreats",
-  "summary": "Indian government bonds rose as oil prices and US Treasury yields declined, leading to a drop in benchmark yields.",
-  "why": "Lower bond yields mean cheaper borrowing costs for the government and broader financial markets.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
-  "date": "2026-12-30",
-  "time": 1798633681,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "basis point",
-    "meaning": "A unit equal to one-hundredth of a percentage point, often used for interest rates and bond yields."
-   },
-   {
-    "term": "Treasury bill",
-    "meaning": "A short-term debt instrument issued by the government to raise money."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal",
-  "summary": "Japan's SMBC is set to become Yes Bank's promoter through a multi-billion rupee deal.",
-  "why": "A major foreign bank taking a controlling stake alters India's banking competitive landscape.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
-  "date": "2026-12-30",
-  "time": 1798633149,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "Yes Bank",
-   "detail": "Rs 69,928 crore deal to raise stake to 62%"
-  },
-  "terms": [
-   {
-    "term": "promoter",
-    "meaning": "The main controlling shareholder or entity that holds management control over a company."
-   }
-  ],
   "check_figures": false
  }
 ]
