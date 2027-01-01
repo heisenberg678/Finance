@@ -1,5 +1,310 @@
 [
  {
+  "headline": "Water crisis threatens paddy cultivation across Thrissur as drought-like conditions intensify",
+  "summary": "A shortage of water caused by weak rainfall and high temperatures is threatening farming in Thrissur. Farmers are facing severe financial trouble as paddy fields dry up.",
+  "why": "Crop failures can impact local food supply and farmers' income.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/water-crisis-threatens-paddy-cultivation-across-thrissur-as-drought-like-conditions-intensify/article71880684.ece",
+  "date": "2027-01-01",
+  "time": 1798815292,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Paddy",
+    "meaning": "Rice before it is threshed or harvested."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise ₹1,500 cr; key details of both issues",
+  "summary": "SEBI approved two companies to launch public share sales to raise a combined amount of money. Their shares are planned to list on major domestic exchanges.",
+  "why": "New share sales provide investment opportunities and help companies raise capital.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html",
+  "date": "2027-01-01",
+  "time": 1798815187,
+  "weight": 3,
+  "sector": "None",
+  "action": {
+   "type": "IPO",
+   "company": "Royal Chain and Shreejikrupa Project",
+   "detail": "₹1,500 crore total raise to list on BSE and NSE"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "Initial Public Offering, when a private company sells shares to the public for the first time."
+   },
+   {
+    "term": "SEBI",
+    "meaning": "Securities and Exchange Board of India, the regulator for the securities market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "GST mop-up jumps 24%, UPI hits new peak; auto sales send mixed signals",
+  "summary": "Tax collections under GST increased significantly and digital payment transactions reached a high point. Meanwhile, vehicle sales showed mixed performance.",
+  "why": "Higher tax collections and digital payments indicate strong domestic economic activity.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/gst-mop-up-jumps-24-upi-hits-new-peak-auto-sales-send-mixed-signals/article71880827.ece",
+  "date": "2027-01-01",
+  "time": 1798815033,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "GST",
+    "meaning": "Goods and Services Tax levied on the supply of goods and services."
+   },
+   {
+    "term": "UPI",
+    "meaning": "Unified Payments Interface used for instant real-time payment transfers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tata, M&M, Škoda report double-digit growth in December wholesales, Maruti slips on output loss",
+  "summary": "Several major automobile manufacturers reported double-digit growth in monthly vehicle dispatches. However, one major manufacturer experienced a decline due to production losses.",
+  "why": "Monthly auto numbers serve as a key gauge of consumer demand in the economy.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/tata-mm-skoda-report-double-digit-growth-maruti-slides-on-production-loss/article71880852.ece",
+  "date": "2027-01-01",
+  "time": 1798814782,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "Wholesales",
+    "meaning": "Number of vehicles dispatched by manufacturers to dealerships."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "From AI to aircraft, Adani charts growth path; Mahindra calls for bold bets in 2027",
+  "summary": "Major business leaders shared their growth plans and goals for the year in messages. The remarks covered sectors ranging from technology to heavy industry.",
+  "why": "Strategic goals of large conglomerates give insights into future capital expenditure.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/companies/from-ai-to-aircraft-adani-charts-growth-path-mahindra-calls-for-bold-bets-in-2027/article71880243.ece",
+  "date": "2027-01-01",
+  "time": 1798814650,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Telangana targets alternative crops on 10 lakh acres this rabi",
+  "summary": "A state government announced a financial package to encourage alternative crops on a large area of farmland. The package provides subsidies for seeds and irrigation.",
+  "why": "Agricultural support packages influence rural incomes and crop diversification.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/telangana-targets-alternative-crops-on-10-lakh-acres-this-rabi/article71880448.ece",
+  "date": "2027-01-01",
+  "time": 1798814436,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Rabi",
+    "meaning": "Agricultural crops sown in winter and harvested in the spring in India."
+   },
+   {
+    "term": "Subsidy",
+    "meaning": "A sum of money granted by the government to help an industry or business."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "A.P. government launches tanker-based water scheme to save orchards amid drought",
+  "summary": "The state government launched a water supply scheme using tankers to protect orchards during drought conditions. Small farmers cultivating horticultural crops will receive water at government expense.",
+  "why": "Relief measures help protect agricultural livelihoods during extreme weather events.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-government-launches-tanker-based-water-scheme-to-save-orchards-amid-drought/article71880484.ece",
+  "date": "2027-01-01",
+  "time": 1798814383,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Horticulture",
+    "meaning": "The branch of agriculture that deals with garden crops, generally fruits, vegetables, and ornamental plants."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "IRDAI proposes product, claim, grievance redressal reforms",
+  "summary": "The insurance regulator proposed sweeping reforms to standardize policy wordings, enable real-time claim tracking, and speed up grievance redressal.",
+  "why": "Regulatory changes protect consumers and improve transparency in the insurance industry.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/irdai-proposes-product-claim-grievance-redressal-reforms/article71880581.ece",
+  "date": "2027-01-01",
+  "time": 1798814066,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "IRDAI",
+    "meaning": "Insurance Regulatory and Development Authority of India, the regulator of the insurance sector."
+   },
+   {
+    "term": "Redressal",
+    "meaning": "The remedy or setting right of what is wrong."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Textile industry gets relief with extension of Customs Duty exemption for cotton",
+  "summary": "The government extended the exemption of customs duty on cotton to provide relief to the textile industry.",
+  "why": "Duty exemptions lower raw material costs for domestic textile manufacturers.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-gets-relief-with-extension-of-customs-duty-exemption-for-cotton/article71880515.ece",
+  "date": "2027-01-01",
+  "time": 1798813991,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Customs Duty",
+    "meaning": "A tax imposed on goods when imported across international borders."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "EU ban on Russian LNG imports comes into effect",
+  "summary": "A ban by the EU on imports of Russian liquefied natural gas has officially taken effect. The policy aims to cut Europe's reliance on Russian energy supplies.",
+  "why": "Shifts in major regional energy flows can alter global commodity prices and trade routes.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/eu-ban-on-russian-lng-imports-comes-into-effect/article71880752.ece",
+  "date": "2027-01-01",
+  "time": 1798813898,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "LNG",
+    "meaning": "Liquefied Natural Gas, natural gas converted to liquid form for ease of storage or transport."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "QSF pays ₹27.63 lakh to settle FPI disclosure case with SEBI",
+  "summary": "A foreign investor paid a settlement amount to the regulator to resolve a disclosure case. The investor had allegedly failed to report changes in its portfolio and ownership details.",
+  "why": "Regulatory enforcement actions uphold market integrity and transparency for foreign inflows.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/qsf-pays-2763-lakh-to-settle-fpi-disclosure-case-with-sebi/article71880547.ece",
+  "date": "2027-01-01",
+  "time": 1798813840,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "FPI",
+    "meaning": "Foreign Portfolio Investor holding securities in another country."
+   },
+   {
+    "term": "Settlement",
+    "meaning": "An official agreement to resolve a legal or regulatory dispute without a full trial."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka raises diesel subsidy for fishermen to ₹60 a litre for three months",
+  "summary": "The state government increased the diesel subsidy amount provided to fishermen for a period of three months.",
+  "why": "Fuel subsidies lower operational expenses for commercial fishing.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-raises-diesel-subsidy-for-fishermen-to-60-a-litre-for-three-months/article71880619.ece",
+  "date": "2027-01-01",
+  "time": 1798813756,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Subsidy",
+    "meaning": "Financial assistance given by the government to support a specific sector."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Deepinder Goyal’s LAT Aerospace tests ‘blown wing’ aircraft that takes off in under 10 metres",
+  "summary": "An aerospace startup tested an aircraft that requires a very short runway to take off. The company aims to operate regional flights from short airstrips.",
+  "why": "Advances in aviation technology can improve regional connectivity.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/deepinder-goyal-s-lat-aerospace-tests-blown-wing-aircraft-that-takes-off-in-under-10-metres-11798812563949.html",
+  "date": "2027-01-01",
+  "time": 1798813724,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Startup",
+    "meaning": "A newly emerged business enterprise designed to grow rapidly."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Centre gives nod to renew land lease for Kerala Forest Development Corporation",
   "summary": "The central government has approved the renewal of a land lease for the Kerala Forest Development Corporation.",
   "why": "This ensures long-term operational continuity for the state-run corporation's plantations.",
@@ -12867,288 +13172,6 @@
   "sector": "Banking & Finance",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
-  "summary": "The regulator enacted amendments concerning stock exchanges and clearing corporations.",
-  "why": "It affects the operational and governance rules of market infrastructure institutions.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
-  "date": "2026-12-31",
-  "time": 1798655400,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Securities and Exchange Board of India (Depositories and Participants) (Amendment) Regulations, 2026​",
-  "summary": "New amendments were introduced regarding depositories and participants.",
-  "why": "It governs how securities are held in electronic form and handled by market participants.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-depositories-and-participants-amendment-regulations-2026-_106550.html",
-  "date": "2026-12-31",
-  "time": 1798655400,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Medical condition of three Indians injured in Saudi missile attack improves: Embassy",
-  "summary": "The embassy reported that the health of three Indian citizens hurt in a missile incident in Saudi Arabia is getting better.",
-  "why": "It matters for bilateral relations and the safety of expatriate workers abroad.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/medical-condition-of-three-indians-injured-in-saudi-missile-attack-improves-embassy/article71874048.ece",
-  "date": "2026-12-30",
-  "time": 1798654130,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Adani rejects Congress claim of 1.5 lakh acres of Adivasi land gift, says 42,455 acres in list linked to projects it has no role in",
-  "summary": "A major corporate group denied political accusations regarding land allocation, stating that a significant portion of the listed land is connected to projects it does not handle.",
-  "why": "It matters because corporate governance and land acquisition controversies can significantly affect investor confidence and share prices.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/adani-rejects-congress-claim-of-15-lakh-acres-of-adivasi-land-gift-says-42455-acres-in-list-linked-to-projects-it-has-no-role-in/article71874049.ece",
-  "date": "2026-12-30",
-  "time": 1798653730,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia",
-  "summary": "An artificial intelligence startup co-founded by a former Indian tech intern has agreed to a major buyout by a US technology giant.",
-  "why": "It shows massive capital movement and growth trends within the global artificial intelligence sector.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html",
-  "date": "2026-12-30",
-  "time": 1798653217,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "Nvidia",
-   "detail": "$12.9 billion buyout"
-  },
-  "terms": [
-   {
-    "term": "buyout",
-    "meaning": "The purchase of a controlling interest in a company."
-   },
-   {
-    "term": "startup",
-    "meaning": "A newly established business, typically one with high growth potential."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Infosys new salary structure: How FY27 hikes, 50% basic pay rule may affect employees' salaries – what we know",
-  "summary": "A major Indian technology company is modifying its employee compensation framework and appraisal processes for upcoming financial years to comply with regulatory standards.",
-  "why": "It highlights how regulatory labour changes impact the cost structures and employee benefits of major listed firms.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/infosys-new-salary-structure-how-fy27-hikes-50-basic-pay-rule-may-affect-employees-salaries-what-we-know-11798650170989.html",
-  "date": "2026-12-30",
-  "time": 1798652678,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "gratuity",
-    "meaning": "A lump sum amount paid by an employer to an employee for services rendered upon retirement or resignation."
-   },
-   {
-    "term": "provident fund",
-    "meaning": "A government-managed retirement savings scheme funded by contributions from both employer and employee."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
-  "summary": "Cuba stated it will not surrender to the United States following an airstrike, while Donald Trump warned of potential future attacks unless the communist regime ends.",
-  "why": "Geopolitical tensions involving the U.S. can impact global oil prices, trade flows, and market sentiment.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece",
-  "date": "2026-12-30",
-  "time": 1798651191,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "airstrike",
-    "meaning": "An attack carried out by military aircraft dropping bombs or firing missiles."
-   },
-   {
-    "term": "communist",
-    "meaning": "A system where the government owns all property and controls the economy."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Centre to campaign on benefits of free trade pacts among farmers",
-  "summary": "Agriculture Minister Shivraj Singh Chouhan announced that the central government will run a campaign to educate farmers about the advantages of free trade agreements.",
-  "why": "Trade agreements directly impact agricultural exports, farmer incomes, and India's overall trade balance.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/centre-to-campaign-on-benefits-of-free-trade-pacts-among-farmers/article71873426.ece",
-  "date": "2026-12-30",
-  "time": 1798651009,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "free trade pacts",
-    "meaning": "Agreements between countries to reduce or remove barriers to trade and tariffs."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Karnataka told to ensure flows to T.N. as per Tribunal award and SC order till January 19",
-  "summary": "The CWRC directed Karnataka to maintain water releases to Tamil Nadu according to previous orders, while Karnataka stated it lacks sufficient water for its own needs.",
-  "why": "Water sharing disputes can affect regional agricultural output, local economies, and industrial operations.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka-told-to-ensure-flows-to-tn-as-per-tribunal-award-and-sc-order-till-january-19/article71873350.ece",
-  "date": "2026-12-30",
-  "time": 1798650154,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "riparian",
-    "meaning": "Relating to or located on the banks of a natural watercourse such as a river."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "China’s push to bring robots into everyday life",
-  "summary": "Beijing is creating a large ecosystem to integrate automated and driverless technologies into daily public life. This includes large retail spaces for robots and autonomous vehicles operating on public roads.",
-  "why": "It shows how technological advancements in robotics are moving into mainstream consumer markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece",
-  "date": "2026-12-30",
-  "time": 1798649589,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "automation",
-    "meaning": "The use of machines and computers to do tasks without needing human workers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Helping citizens resolve grievances is at core of online safety consultation: Ashwini Vaishnaw",
-  "summary": "The IT Minister stated that an online safety consultation paper aims to make digital platforms accountable without direct government intervention. Additionally, virtual private network providers are required to store user data and provide it to law enforcement when asked.",
-  "why": "It sets compliance standards and data retention rules for technology and internet service providers in India.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/helping-citizens-resolve-grievances-is-at-core-of-online-safety-consultation-ashwini-vaishnaw/article71873123.ece",
-  "date": "2026-12-30",
-  "time": 1798648247,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "VPN",
-    "meaning": "A service that encrypts internet traffic and hides online identity."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "From severance to sudden exits: How Meta and Oracle told employees ‘today is your last working day’",
-  "summary": "Tech companies like Meta and Oracle laid off workers by sending sudden termination emails without prior warning. This reflects a harsh trend of abrupt layoffs in the technology sector.",
-  "why": "It shows ongoing employment instability and cost-cutting measures within major global technology firms.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/from-severance-to-sudden-exits-how-meta-and-oracle-told-employees-today-is-your-last-working-day-11798645554717.html",
-  "date": "2026-12-30",
-  "time": 1798648153,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Severance",
-    "meaning": "Compensation given to an employee when they lose their job through no fault of their own."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Preventive measures stepped up after bird flu hits Kozhikode again",
-  "summary": "Authorities in Kozhikode stepped up preventive measures after a bird flu outbreak. Over twelve thousand birds will be culled starting January first.",
-  "why": "Disease outbreaks in poultry impact local agricultural livelihoods and food supply safety.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/preventive-measures-stepped-up-after-bird-flu-hits-kozhikode-again/article71872719.ece",
-  "date": "2026-12-30",
-  "time": 1798647584,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Culling",
-    "meaning": "The process of killing selected animals from a group, often to prevent disease spread."
-   }
-  ],
   "check_figures": false
  }
 ]
