@@ -1,5 +1,209 @@
 [
  {
+  "headline": "49,800% rally in 3 years! This small-cap power stock hits 20% upper circuit today; should you add it to your portfolio?",
+  "summary": "Shares of Ujaas Energy surged significantly, hitting a 20 percent upper circuit on the exchange.",
+  "why": "Sharp movements in small-cap stocks highlight shifting retail investor appetite and volatility in secondary markets.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/after-33-rally-in-week-small-cap-power-stock-ujaas-energy-hits-20-upper-circuit-today-check-target-returns-11798781258383.html",
+  "date": "2027-01-01",
+  "time": 1798783571,
+  "weight": 1,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Small-cap",
+    "meaning": "A company with a relatively small total market capitalization."
+   },
+   {
+    "term": "Upper circuit",
+    "meaning": "The maximum price limit a stock can reach in a single trading session."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Waaree Renewable Technologies stock jumps 13.6%, after 40% decline in six months - What's sparking sudden rebound?",
+  "summary": "Waaree Renewable Technologies shares rebounded strongly following reports of a large government allocation for a rooftop solar scheme.",
+  "why": "Policy announcements and government budget allocations can trigger rapid rerating of stocks in clean energy sectors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/waaree-renewable-technologies-stock-jumps-13-6-after-40-decline-in-six-months-whats-sparking-sudden-rebound-11798781620101.html",
+  "date": "2027-01-01",
+  "time": 1798783479,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Intraday",
+    "meaning": "Trading activity that takes place during regular market hours on a single day."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India's steel demand to grow 7% in 2027, outpace production growth: BigMint",
+  "summary": "India's domestic steel demand is projected to grow by seven percent and outpace production growth.",
+  "why": "Rising domestic steel consumption points to robust industrial activity and infrastructure demand.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/indias-steel-demand-to-grow-7-in-2027-outpace-production-growth-bigmint/article71879188.ece",
+  "date": "2027-01-01",
+  "time": 1798783211,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "Consumption",
+    "meaning": "The total amount of a commodity used by domestic end-users."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "NSE market cap rises by 6% to ₹501 lakh crore in 2026 despite Nifty's 3% fall: Key highlights",
+  "summary": "The total market capitalization of the NSE increased over the year even though the benchmark Nifty index declined.",
+  "why": "Growth in overall market capitalization despite a falling index indicates breadth in smaller stocks outside the top index components.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/nse-market-cap-rises-by-6-to-rs-501-lakh-crore-in-2026-despite-niftys-3-fall-key-highlights-11798781285337.html",
+  "date": "2027-01-01",
+  "time": 1798782995,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Market capitalization",
+    "meaning": "The total dollar market value of a company's or exchange's outstanding shares of stock."
+   },
+   {
+    "term": "Benchmark",
+    "meaning": "A standard against which the performance of a security or market can be measured."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Shares of Polycab have corrected 25-30% from recent peak, what lies ahead for investors",
+  "summary": "Polycab shares experienced a price correction due to valuation adjustments, copper destocking, and rising competition.",
+  "why": "Sector competition and inventory cycles can create entry or exit points for investors in manufacturing firms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/shares-of-polycab-have-corrected-25-30-from-recent-peak-what-lies-ahead-for-investors-11798697637947.html",
+  "date": "2027-01-01",
+  "time": 1798782389,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Valuation compression",
+    "meaning": "A reduction in the price-to-earnings multiple investors are willing to pay for a stock."
+   },
+   {
+    "term": "Destocking",
+    "meaning": "The process of selling off existing inventory rather than manufacturing or purchasing new goods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "China vows countermeasures over U.S. law banning Chinese cars",
+  "summary": "China announced plans for countermeasures after the United States passed a law banning Chinese cars.",
+  "why": "Trade tensions and vehicle import bans affect global supply chains and automotive manufacturing competitiveness.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
+  "date": "2027-01-01",
+  "time": 1798782338,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "US stock markets prediction: Will Dow Jones, S&P 500, Nasdaq face more selling in 2027? Forecast by experts on New Year",
+  "summary": "US stock indices finished the prior year weakly as rising crude oil prices and Treasury yields drove selling pressure.",
+  "why": "Commodity price spikes and rising bond yields in major economies impact international risk sentiment.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-dow-jones-sp-500-nasdaq-2027-experts-11798779466854.html",
+  "date": "2027-01-01",
+  "time": 1798782168,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Ashok Leyland vs Maruti Suzuki vs Bajaj Auto vs Hero MotoCorp: Best auto stock to buy? Experts' views, target, stop-loss",
+  "summary": "Market experts analyzed major auto stocks and highlighted that one particular manufacturer trades at a relatively low earnings multiple.",
+  "why": "Comparative valuations help investors identify potentially undervalued stocks within the automobile sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/ashok-leyland-vs-maruti-suzuki-vs-bajaj-auto-vs-hero-motocorp-best-auto-stock-to-buy-experts-views-target-stoploss-11798778132070.html",
+  "date": "2027-01-01",
+  "time": 1798782103,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "Earnings multiple",
+    "meaning": "The ratio of a company's share price to its per-share earnings."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "2027 US Markets Outlook: 10 factors Indian investors cannot afford to ignore",
+  "summary": "Analysts project moderate profit growth for US markets in the coming year while highlighting key risks like AI spending and interest rates.",
+  "why": "Global market trends and US interest rate policies heavily influence foreign portfolio flows into India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/2027-us-markets-outlook-10-factors-indian-investors-cannot-afford-to-ignore/articleshow/137216468.cms",
+  "date": "2027-01-01",
+  "time": 1798781739,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Yield",
+    "meaning": "The income return on an investment, such as the interest received from holding a bond."
+   },
+   {
+    "term": "Tariffs",
+    "meaning": "Taxes imposed by a government on imported goods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "₹8.13 crore siphoned off from Graphic Era Educational Society accounts in Dehradun",
   "summary": "A large sum of money was unauthorizedly withdrawn from an educational society bank account without generating any OTP.",
   "why": "It highlights cybersecurity vulnerabilities and unauthorized access risks within institutional bank accounts.",
@@ -159,6 +363,23 @@
   "time": 1798780299,
   "weight": 2,
   "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Stocks to buy: Top recommendations by brokerages to light up your portfolio in 2027",
+  "summary": "Brokerages remain optimistic about Indian equities for the upcoming year despite prior volatility and global uncertainties.",
+  "why": "Brokerage recommendations guide institutional and retail capital allocation across different stock sectors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-top-recommendations-by-brokerages-to-light-up-your-portfolio-in-2027/slideshow/137216394.cms",
+  "date": "2027-01-01",
+  "time": 1798780136,
+  "weight": 2,
+  "sector": "Banking & Finance",
   "action": null,
   "terms": [],
   "check_figures": false
@@ -12942,224 +13163,6 @@
   "sector": "Energy & Oil",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Yes Bank shares: How fundraise plan and SMFG stake hike are impacting the stock and what’s next for investors? Decoded",
-  "summary": "Yes Bank shares dropped prior to a board meeting called to evaluate raising capital through shares or other eligible securities.",
-  "why": "Capital raising can dilute existing shareholders while strengthening the bank's financial position.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/yes-bank-shares-how-fundraise-plan-and-smfg-stake-hike-are-impacting-the-stock-and-what-s-next-for-investors-decoded-11798622475657.html",
-  "date": "2026-12-30",
-  "time": 1798622766,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Fund raise",
-   "company": "Yes Bank",
-   "detail": "Capital raise consideration discussed at board meeting"
-  },
-  "terms": [
-   {
-    "term": "Capital raise",
-    "meaning": "The process of obtaining new funds from investors by issuing equity or debt."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Ukraine miners trapped by blackout, rescue efforts underway",
-  "summary": "Miners in Ukraine became trapped following total power outages in Kharkiv and surrounding areas caused by attacks on nearby infrastructure.",
-  "why": "Disruptions to energy infrastructure impact industrial production and regional economic activity.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/ukraine-miners-trapped-by-blackout-rescue-efforts-underway/article71872049.ece",
-  "date": "2026-12-30",
-  "time": 1798622737,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Infrastructure",
-    "meaning": "The basic physical and organizational structures needed for the operation of a society or enterprise."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Textile PLI application deadline extended to February 28",
-  "summary": "The application deadline for the textile production-linked incentive scheme has been pushed back to February 28.",
-  "why": "Extension of policy deadlines affects corporate investment decisions in targeted manufacturing sectors.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/textile-pli-application-deadline-extended-to-february-28/article71872099.ece",
-  "date": "2026-12-30",
-  "time": 1798622670,
-  "weight": 1,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Production-linked incentive",
-    "meaning": "A government scheme that offers financial rewards to companies for increasing domestic manufacturing output."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gujarat Fluorochemicals shares jump 7%, eye biggest single-day gain in 8 months: What triggered the surge?",
-  "summary": "Gujarat Fluorochemicals shares reached record highs and saw a sharp increase in a single trading session with high trading volumes.",
-  "why": "Unusual volume surges signal strong investor interest and potential price momentum in specific equities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/gujarat-fluorochemicals-shares-jump-7-eye-biggest-single-day-gain-in-8-months-what-triggered-the-surge-11798620312399.html",
-  "date": "2026-12-30",
-  "time": 1798622541,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Trading volume",
-    "meaning": "The total number of shares or contracts traded during a specified time period."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Four UTs to have separate Election Commission for local body polls",
-  "summary": "New regulations provide for a single Election Commissioner to be appointed by the President across four Union Territories for local body polls.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/four-uts-to-have-separate-election-commission-for-local-body-polls/article71871712.ece",
-  "date": "2026-12-30",
-  "time": 1798622380,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Gold could rally 20% or tumble 15% in 2027: World Gold Council",
-  "summary": "The World Gold Council stated that interest rates, currency movements, geopolitical tensions, and central bank buying will drive gold prices in the coming year.",
-  "why": "Global commodity forecasts influence investment flows into safe-haven assets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/gold/gold-could-rally-20-or-tumble-15-in-2027-world-gold-council/article71871867.ece",
-  "date": "2026-12-30",
-  "time": 1798622252,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Geopolitical tensions",
-    "meaning": "Political friction and disputes between countries that can create uncertainty in global markets."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Ration distribution across Keralam hit by network glitch; services resume by noon",
-  "summary": "A network failure temporarily disrupted operations at ration shops across Kerala on the day a special rice distribution scheme was set to begin.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/ration-distribution-across-keralam-hit-by-network-glitch-services-resume-by-noon/article71871972.ece",
-  "date": "2026-12-30",
-  "time": 1798622160,
-  "weight": 1,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Treasury Bills: Full Auction Result",
-  "summary": "The central bank published the auction results for treasury bills of 91-day, 182-day, and 364-day maturities, showing notified amounts, bids received, and yields.",
-  "why": "Treasury bill auctions reflect short-term interest rates and government borrowing costs in the economy.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287",
-  "date": "2026-12-30",
-  "time": 1798622100,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Treasury Bills",
-    "meaning": "Short-term debt instruments issued by the government to manage its short-term cash flow needs."
-   },
-   {
-    "term": "Yield",
-    "meaning": "The earnings generated on an investment over a certain period of time, expressed as a percentage."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Silver outlook for 2027: Why do analysts expect volatility?",
-  "summary": "Analysts expect volatility in silver prices due to central bank policy decisions, industrial demand, and supply dynamics.",
-  "why": "Precious metals volatility affects industrial manufacturing costs and investor hedging strategies.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/gold/silver-outlook-for-2027-why-do-analysts-expect-volatility/article71871896.ece",
-  "date": "2026-12-30",
-  "time": 1798622050,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Volatility",
-    "meaning": "The degree of variation of a trading price series over time, measuring market risk."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Contingency plans prepared for 263 districts across 15 states for El Nino-related drought risk, says Agriculture Minister",
-  "summary": "The agriculture ministry prepared contingency plans for hundreds of districts across multiple states to address potential drought risks related to El Nino.",
-  "why": "Drought risks and agricultural planning directly affect crop yields, food inflation, and rural incomes.",
-  "category": "India",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/agriculture/contingency-plans-prepared-for-263-districts-across-15-states-for-el-nino-related-drought-risk-says-agriculture-minister/articleshow/137164667.cms",
-  "date": "2026-12-30",
-  "time": 1798621275,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "El Nino",
-    "meaning": "A climate pattern that can cause unusual weather changes, often bringing droughts to agricultural regions in India."
-   }
-  ],
   "check_figures": false
  }
 ]
