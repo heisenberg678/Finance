@@ -1,5 +1,22 @@
 [
  {
+  "headline": "UN force begins ‘orderly’ withdrawal from Lebanon",
+  "summary": "A United Nations force started an orderly withdrawal from Lebanon after the UN Security Council previously approved some mission extensions.",
+  "why": "Geopolitical shifts in the Middle East can influence global security and international markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
+  "date": "2027-01-01",
+  "time": 1798824880,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "IFSCA notifies IPO-free direct listing framework for unlisted firms at GIFT City",
   "summary": "A new framework allows unlisted companies to list directly without an IPO inside GIFT City.",
   "why": "It opens new alternative pathways for companies to raise international capital from GIFT City.",
@@ -13206,32 +13223,6 @@
    {
     "term": "Cabinet",
     "meaning": "A group of senior ministers responsible for government policy and major administrative decisions."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
-  "summary": "Gold prices fell slightly because the Federal Reserve indicated that it might raise interest rates further in future years.",
-  "why": "Expectations of higher interest rates make gold less attractive to investors, impacting commodity markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/gold-dips-as-fed-minutes-signal-more-interest-rate-hikes-in-2027-11798663102077.html",
-  "date": "2026-12-31",
-  "time": 1798663101,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Federal Reserve",
-    "meaning": "The central bank of the United States that manages monetary policy and interest rates."
-   },
-   {
-    "term": "interest-rate hikes",
-    "meaning": "Increases in the cost of borrowing money set by a central bank."
    }
   ],
   "check_figures": false
