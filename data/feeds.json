@@ -1,5 +1,275 @@
 [
  {
+  "headline": "African raw cashew export curbs put Indian processors in a fix",
+  "summary": "African countries have introduced new export curbs and fees on raw cashews. This has created difficulties for processing units in India.",
+  "why": "Higher raw material costs from Africa can squeeze profit margins for Indian cashew processors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/african-raw-cashew-export-curbs-put-indian-processors-in-a-fix/article71880218.ece",
+  "date": "2027-01-01",
+  "time": 1798810050,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "export duty",
+    "meaning": "A tax collected by a government on goods leaving the country."
+   },
+   {
+    "term": "surcharge",
+    "meaning": "An extra fee or charge added to the usual cost."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and select consumption stocks",
+  "summary": "Analysts suggest investors focus on capital expenditure, defense, industrials, and certain consumer stocks for 2027. They point out that domestic growth will support equities, while global factors may cause market swings.",
+  "why": "It helps investors identify promising sectors and anticipate market fluctuations for the year 2027.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-where-to-invest-experts-favour-capex-defence-industrials-and-select-consumption-stocks-11798805146628.html",
+  "date": "2027-01-01",
+  "time": 1798809785,
+  "weight": 3,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "capex",
+    "meaning": "Money spent by a company to acquire or upgrade physical assets like buildings and equipment."
+   },
+   {
+    "term": "volatility",
+    "meaning": "Frequent and significant price changes in the stock market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Pulse of the Street: Benchmarks end week flat as West Asia tensions push oil above $90",
+  "summary": "Indian benchmark indices ended the week flat as rising crude oil prices due to West Asia tensions offset foreign investments. Auto stocks performed well while capital goods sectors lagged.",
+  "why": "Rising oil prices driven by geopolitical tensions can negatively impact India's import costs and stock market sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-benchmarks-end-week-flat-as-west-asia-tensions-push-oil-above-90-11798805836611.html",
+  "date": "2027-01-01",
+  "time": 1798809769,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "benchmark",
+    "meaning": "A standard index used to measure the overall performance of the stock market."
+   },
+   {
+    "term": "foreign investor",
+    "meaning": "An individual or institution from outside a country that invests in its financial markets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Nigeria recalls UN envoy over Cuba remarks",
+  "summary": "Nigeria has recalled its UN envoy following comments regarding strikes on Havana. Local reports indicated the diplomat condemned the action as a violation of international law.",
+  "why": "Diplomatic friction between member states can influence broader international relations and multilateral bodies.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/nigeria-recalls-un-envoy-over-cuba-remarks/article71880257.ece",
+  "date": "2027-01-01",
+  "time": 1798809490,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "envoy",
+    "meaning": "A diplomatic representative sent by one country to represent it in another place or international body."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Who is Jay Chaudhry? IIT graduate who built Zscaler, $43.9 billion cybersecurity empire",
+  "summary": "CrowdStrike acquired Jay Chaudhry's cybersecurity company Zscaler for a massive sum. Chaudhry will continue leading his company and joined the board of CrowdStrike.",
+  "why": "Large cross-border technology acquisitions reflect ongoing consolidation and high valuations in the global tech sector.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/who-is-jay-chaudhry-iit-graduate-who-built-zscaler-43-9-billion-cybersecurity-empire-11798805360901.html",
+  "date": "2027-01-01",
+  "time": 1798808909,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Zscaler",
+   "detail": "Acquired for $43.9 billion"
+  },
+  "terms": [
+   {
+    "term": "acquisition",
+    "meaning": "When one company takes over another by purchasing a controlling stake in its shares."
+   },
+   {
+    "term": "cybersecurity",
+    "meaning": "The practice of protecting systems and programs from digital attacks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "CPCL, Chennai Port Authority discuss ship-to-ship crude transfer",
+  "summary": "Chennai Petroleum Corporation and the Chennai Port Authority held discussions about transferring crude oil directly between ships. The managing director stated this could decrease waiting times for vessels.",
+  "why": "Improving logistics and reducing port waiting times can lower operational costs for oil companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/cpcl-chennai-port-authority-discuss-ship-to-ship-crude-transfer/article71879923.ece",
+  "date": "2027-01-01",
+  "time": 1798808844,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "crude oil",
+    "meaning": "Unprocessed petroleum extracted from the ground before it is refined into usable fuels."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "BSE tops global IPO listings again",
+  "summary": "The Bombay Stock Exchange led global IPO listings on its SME platform. It recorded numerous listings and raised billions of rupees.",
+  "why": "Strong SME listings indicate active capital raising and robust entrepreneurial activity in the financial markets.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/bse-tops-global-ipo-listings-again/article71880108.ece",
+  "date": "2027-01-01",
+  "time": 1798808791,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "IPO",
+   "company": "BSE",
+   "detail": "138 listings raising ₹5,952 crore"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "When a private company sells shares to the public for the first time."
+   },
+   {
+    "term": "SME",
+    "meaning": "Small and medium-sized enterprises that operate on a smaller scale than large corporations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
+  "summary": "Pakistan reported killing multiple terrorists in targeted strikes inside Afghanistan. These actions followed allegations of Afghan involvement in a previous attack on a mine.",
+  "why": "Cross-border security tensions in mineral-rich regions can impact geopolitical stability and local economic activities.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
+  "date": "2027-01-01",
+  "time": 1798808733,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "copper-gold mine",
+    "meaning": "An industrial site extracted for valuable metal ores like copper and gold."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Announce special scheme to improve T.N. government-run schools: Anbumani",
+  "summary": "A political leader urged the introduction of a special scheme to reverse declining student enrollment in Tamil Nadu government schools. Government data indicates enrollment dropped over recent years.",
+  "why": "Shifts in student enrollment reflect public spending priorities and confidence in state-run educational infrastructure.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/announce-special-scheme-to-improve-tn-government-run-schools-anbumani/article71879684.ece",
+  "date": "2027-01-01",
+  "time": 1798808589,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "enrollment",
+    "meaning": "The act of officially registering as a student in a school or educational program."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Andhra Pradesh Revenue Minister Satya Prasad promises faster reforms this year",
+  "summary": "An Andhra Pradesh minister highlighted welfare and development achievements and promised faster reforms. He confirmed government commitment to finishing the Polavaram project.",
+  "why": "Timely completion of major infrastructure projects like Polavaram influences regional economic growth and resource management.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-revenue-minister-satya-prasad-promises-faster-reforms-this-year/article71880055.ece",
+  "date": "2027-01-01",
+  "time": 1798808565,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "reforms",
+    "meaning": "Changes made to laws, systems, or institutions to improve their functioning."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SCR earns ₹200 cr from sale of scrap so far in FY27",
+  "summary": "The South Central Railway earned revenue from selling scrap materials in the current fiscal year. This is part of their initiative to eliminate unused scrap.",
+  "why": "Efficient disposal of scrap generates alternative non-fare revenue for public railway operations.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/scr-earns-200-cr-from-sale-of-scrap-so-far-in-fy27/article71880240.ece",
+  "date": "2027-01-01",
+  "time": 1798808367,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "fiscal year",
+    "meaning": "A one-year period that companies and governments use for financial reporting and budgeting."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "India cuts windfall tax on diesel exports to zero",
   "summary": "The government has reduced the windfall tax on diesel exports down to zero.",
   "why": "It impacts the export earnings and profitability of domestic oil refiners.",
@@ -12894,249 +13164,6 @@
   "sector": "Pharma & Health",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "27 debt mutual fund schemes with ₹4.18 lakh crore AUM breach risk thresholds: RBI",
-  "summary": "According to the Reserve Bank of India, numerous debt mutual fund schemes holding large assets have breached risk thresholds, and mid-cap and small-cap equity schemes face liquidity risks.",
-  "why": "It highlights potential systemic vulnerabilities in mutual funds that could impact investor safety and market stability.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/27-debt-mutual-fund-schemes-with-418-lakh-crore-aum-breach-risk-thresholds-rbi/article71872718.ece",
-  "date": "2026-12-30",
-  "time": 1798641789,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "AUM",
-    "meaning": "Assets Under Management represents the total market value of investments that a fund manages on behalf of investors."
-   },
-   {
-    "term": "Liquidity risk",
-    "meaning": "The risk that an investor or fund cannot quickly buy or sell an asset without drastically affecting its price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Andhra Pradesh restructures MSME councils to expedite resolution of payment disputes",
-  "summary": "Andhra Pradesh has reorganized its councils to handle MSME payment disputes, setting different jurisdictions based on claim amounts.",
-  "why": "Faster resolution of payment disputes helps improve cash flow for small businesses.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-restructures-msme-councils-to-expedite-resolution-of-payment-disputes/article71873232.ece",
-  "date": "2026-12-30",
-  "time": 1798641789,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "MSME",
-    "meaning": "Micro, Small, and Medium Enterprises represent the smaller businesses in the economy that drive employment and manufacturing."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Code got cheap in 2026. Caring for it did not",
-  "summary": "The proliferation of artificial intelligence has increased the number of software creators in India, raising questions about long-term maintenance.",
-  "why": "Shifts in software development economics impact India's massive IT sector and employment market.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/code-got-cheap-in-2026-caring-for-it-did-not/article71870170.ece",
-  "date": "2026-12-30",
-  "time": 1798641331,
-  "weight": 1,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "MP seeks funds for Kovvur-Bhadrachalam railway line project in 2027-28 budget",
-  "summary": "A Member of Parliament requested fund allocation for a railway line project to ease congestion on a major transport corridor.",
-  "why": "Infrastructure funding proposals impact regional development and logistics efficiency.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/mp-seeks-funds-for-kovvur-bhadrachalam-railway-line-project-in-2027-28-budget/article71873048.ece",
-  "date": "2026-12-30",
-  "time": 1798641163,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Coffee Board steps up support for small exporters, growers to comply with EUDR",
-  "summary": "The Coffee Board is expanding its support for small exporters and growers to help them meet EUDR standards by adding digital traceability platforms.",
-  "why": "Helping growers comply with international regulations ensures uninterrupted agricultural exports to major markets like the EU.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/coffee-board-steps-up-support-for-small-exporters-growers-to-comply-with-eudr/article71873213.ece",
-  "date": "2026-12-30",
-  "time": 1798641035,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "traceability",
-    "meaning": "The capability to track the origin and journey of a product through the supply chain."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Shares of Sagar Defence, Supreet Chem, Krishna Buildspace end flat on listing day",
-  "summary": "Several companies finished their first day of trading flat or slightly lower than their issue prices. Some had initially shown positive gains during the trading session.",
-  "why": "It reflects investor sentiment and initial listing performance for newly public companies.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/shares-of-sagar-defence-supreet-chem-krishna-buildspace-end-flat-on-listing-day/article71873212.ece",
-  "date": "2026-12-30",
-  "time": 1798640791,
-  "weight": 2,
-  "sector": "None",
-  "action": {
-   "type": "IPO",
-   "company": "Sagar Defence",
-   "detail": "Issue price ₹98, closed at ₹97.11 on BSE."
-  },
-  "terms": [
-   {
-    "term": "Listing day",
-    "meaning": "The first day a company's shares are publicly traded on a stock exchange after an initial public offering."
-   },
-   {
-    "term": "Issue price",
-    "meaning": "The price at which shares are offered to investors during an initial public offering."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Russia, Ukraine swap 350 prisoners of war each in U.S.-brokered exchange: Moscow",
-  "summary": "Russia and Ukraine exchanged hundreds of prisoners of war in a major deal mediated by the United States. The large swap took place following talks in Abu Dhabi.",
-  "why": "It is a significant geopolitical development involving major nations currently in conflict.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/russia-ukraine-final-stage-prisoner-of-war-swap/article71873195.ece",
-  "date": "2026-12-30",
-  "time": 1798640711,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Prisoners of war",
-    "meaning": "Combatants captured by enemy forces during an armed conflict."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Karnataka Power Corporation Limited partners with JSW to establish 1,600 MW thermal power plant in Chhattisgarh’s Godhna",
-  "summary": "A state power corporation partnered with a private company to build a large thermal power plant in Chhattisgarh. The massive project involves multiple power generation units.",
-  "why": "Large infrastructure investments boost capital expenditure and impact sectoral growth.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-power-corporation-limited-partners-with-jsw-to-establish-1600-mw-thermal-power-plant-in-chhattisgarhs-godhna/article71873090.ece",
-  "date": "2026-12-30",
-  "time": 1798640702,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Thermal power plant",
-    "meaning": "A power station that generates electricity by burning fossil fuels to convert water into steam."
-   },
-   {
-    "term": "Supercritical technology",
-    "meaning": "Advanced power plant design that operates at very high pressures and temperatures to burn less coal and reduce emissions."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Yaduveer seeks crash barriers on Bengaluru-Mysuru highway",
-  "summary": "A political representative urged a union minister to install crash barriers and expedite a highway ring road project. The request aims to improve infrastructure connectivity and safety.",
-  "why": "Infrastructure development projects directly impact regional economic growth and connectivity.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/yaduveer-seeks-crash-barriers-on-bengaluru-mysuru-highway/article71873165.ece",
-  "date": "2026-12-30",
-  "time": 1798640689,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Caste-wise data of officers appointed through lateral entry not maintained, government tells Lok Sabha",
-  "summary": "The government informed the Lok Sabha that caste-wise data for officers appointed through lateral entry is not maintained. The statement was given in response to queries about reservation categories among these entrants.",
-  "why": "It touches upon public policy and administrative appointments within government machinery.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/caste-wise-data-of-officers-appointed-through-lateral-entry-not-maintained-government-tells-lok-sabha/article71873117.ece",
-  "date": "2026-12-30",
-  "time": 1798640528,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Lateral entry",
-    "meaning": "The appointment of specialists and experts from the private sector into government civil services positions."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Vedanta Aluminium, Vedanta, Tata Steel, SAIL, Jindal Steel: Best metal socks to buy for long term; check targets",
-  "summary": "A brokerage firm has recommended buying stocks of several major metal companies in India for the long term. These recommendations include prominent steel and aluminium producers.",
-  "why": "Analyst recommendations can influence investor decisions and sway sector stock prices.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vedanta-tata-steel-sail-jindal-steel-best-metal-socks-to-buy-for-long-term-check-targets-11798639797770.html",
-  "date": "2026-12-30",
-  "time": 1798640428,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Brokerage",
-    "meaning": "A financial firm that buys and sells securities on behalf of clients and provides investment research."
-   }
-  ],
   "check_figures": false
  }
 ]
