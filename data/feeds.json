@@ -1,5 +1,118 @@
 [
  {
+  "headline": "Indian shares to open lower as Mideast worries push oil above $90",
+  "summary": "Indian stock markets are expected to open lower due to rising tensions in the Middle East pushing crude oil prices above ninety dollars.",
+  "why": "Higher oil prices and negative market sentiment can increase import costs for India and cause domestic stock prices to fall.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/indian-shares-to-open-lower-as-mideast-worries-push-oil-above-90-11798771479402.html",
+  "date": "2027-01-01",
+  "time": 1798771596,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Brent",
+    "meaning": "A major trading classification of crude oil that serves as a benchmark price for purchases worldwide."
+   },
+   {
+    "term": "Risk sentiment",
+    "meaning": "The attitude of investors towards taking on risk when investing in financial markets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "ATF price cut by ₹19.68 per litre; no change in LPG rates",
+  "summary": "The price of aviation turbine fuel has been lowered by nearly twenty rupees per litre, while liquefied petroleum gas rates remain unchanged.",
+  "why": "Lower jet fuel prices reduce operating expenses for airlines and can improve their financial performance.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/atf-price-cut-by-1968-per-litre-no-change-in-lpg-rates/article71878866.ece",
+  "date": "2027-01-01",
+  "time": 1798771326,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "ATF",
+    "meaning": "A type of specialized aviation fuel used for powering aircraft-turbine engines."
+   },
+   {
+    "term": "LPG",
+    "meaning": "A flammable mixture of hydrocarbon gases used as fuel in heating appliances and cooking."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses?",
+  "summary": "US stock market shares for technology companies like Nvidia and AMD experienced declines at the end of the year.",
+  "why": "Movements in major US technology stocks often influence global technology sector trends and investor sentiment in India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-broadcom-to-anthropic-which-ai-stocks-ended-2026-with-biggest-gains-and-losses-11798769272104.html",
+  "date": "2027-01-01",
+  "time": 1798771031,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "USTR Greer lists trade deal with India among concrete wins in 2026",
+  "summary": "The United States Trade Representative highlighted the completion of interim bilateral trade agreement negotiations with India as a key accomplishment.",
+  "why": "Trade agreements can boost exports and economic cooperation between India and the United States.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece",
+  "date": "2027-01-01",
+  "time": 1798770867,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Bilateral trade agreement",
+    "meaning": "An exchange between two nations to promote trade and eliminate barriers like tariffs."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Central banks sensitive to gold prices, but 2027 buying may beat 10-year average: WGC’s Kavita Chacko",
+  "summary": "A World Gold Council official stated that despite price sensitivities, central bank gold purchases for the year are expected to exceed the ten-year average.",
+  "why": "High gold purchasing by central banks affects global bullion demand and influences international gold prices.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/mark-to-market/central-banks-gold-buying-2027-gold-prices-india-world-gold-council-11798704953310.html",
+  "date": "2027-01-01",
+  "time": 1798770600,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Central banks",
+    "meaning": "National banks that manage a country's currency, money supply, and interest rates."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Maharashtra Census 2027: self-registration from January 10, enumerator visits from January 25",
   "summary": "The state of Maharashtra announced dates for self-registration and home visits for the upcoming census.",
   "why": "Official demographic data is critical for government policy planning, resource allocation, and market research.",
@@ -13065,124 +13178,6 @@
    {
     "term": "Quick-commerce",
     "meaning": "A retail model focused on extremely fast delivery of goods, typically within minutes."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "RoDTEP, RoSCTL export benefits set to expire on December 31, government yet to decide",
-  "summary": "Government export benefit schemes are nearing expiration without a decision on extension, raising concerns from trade groups.",
-  "why": "Uncertainty over export incentives can negatively impact the competitiveness and order books of Indian exporters.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/rodtep-rosctl-export-benefits-set-to-expire-on-december-31-government-yet-to-decide/article71871720.ece",
-  "date": "2026-12-30",
-  "time": 1798614682,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Export benefits",
-    "meaning": "Government financial incentives or tax remissions provided to companies that sell goods abroad."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bird flu confirmed in Kochi after crow carcasses found",
-  "summary": "Bird flu has been detected in Kochi following laboratory tests on dead crows found in the area.",
-  "why": "Outbreaks of avian flu can severely disrupt the poultry industry and affect local agricultural markets.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/bird-flu-confirmed-in-kochi-after-crow-carcasses-found/article71871632.ece",
-  "date": "2026-12-30",
-  "time": 1798614649,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Avian influenza",
-    "meaning": "A contagious viral disease primarily affecting birds that can sometimes spread to humans."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India’s tech workforce net additions fall 13.5% to 2.57 lakh in 2026",
-  "summary": "Net additions to India's technology workforce declined as traditional IT services hiring dropped while GCCs continued to expand.",
-  "why": "Shifts in tech hiring trends indicate structural changes in employment demand within India's vital IT sector.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/indias-tech-workforce-net-additions-fall-135-to-257-lakh-in-2026/article71871677.ece",
-  "date": "2026-12-30",
-  "time": 1798614499,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "GCC",
-    "meaning": "Global Capability Centers established by multinational corporations to handle operations overseas."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Dixon shares trim sharp losses after HKC venture ends",
-  "summary": "Dixon Technologies shares recovered from initial heavy losses after the termination of a joint venture.",
-  "why": "Business partnership changes in major electronics manufacturers can cause immediate volatility in their share prices.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/dixon-shares-trim-sharp-losses-after-hkc-venture-ends/article71871685.ece",
-  "date": "2026-12-30",
-  "time": 1798614456,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Intraday",
-    "meaning": "Refers to price movements and trading activity that occur during a single trading day."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Krishna Buildspace shares list at nearly 3% premium over IPO price on BSE",
-  "summary": "Krishna Buildspace shares made their market debut with a nearly three percent gain above the issue price. The public issue saw healthy demand from investors, getting subscribed over six times.",
-  "why": "It shows current investor appetite for new equity offerings in the market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/krishna-buildspace-shares-list-at-nearly-3-premium-over-ipo-price-on-bse/article71871647.ece",
-  "date": "2026-12-30",
-  "time": 1798614029,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": {
-   "type": "IPO",
-   "company": "Krishna Buildspace",
-   "detail": "Listed at nearly 3% premium, subscription 6.52 times"
-  },
-  "terms": [
-   {
-    "term": "IPO",
-    "meaning": "An initial public offering is when a private company sells shares to the public for the first time to raise money."
-   },
-   {
-    "term": "Subscription",
-    "meaning": "The total number of applications and money received from investors for a share offering."
    }
   ],
   "check_figures": false
