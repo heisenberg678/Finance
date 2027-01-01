@@ -1,5 +1,27 @@
 [
  {
+  "headline": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
+  "summary": "Farmers in Tiruvannamalai are asking for water to be released from the Kuppanatham dam to save their current crops.",
+  "why": "It affects local agricultural output and farmers' incomes.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece",
+  "date": "2027-01-02",
+  "time": 1798831560,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Standing crops",
+    "meaning": "Crops that are currently growing in the field and have not yet been harvested."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Opportunities to buy electricity at lower prices lost, says KSEB",
   "summary": "The state electricity board claims that regulatory delays caused missed opportunities to buy cheaper power.",
   "why": "Delays in power procurement approvals can increase operational costs for utility providers and impact consumer tariffs.",
@@ -65,6 +87,28 @@
   "sector": "None",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "U.S.-Iran Islamabad MoU not a ‘dead’ pact: Pakistan",
+  "summary": "Pakistan stated that its memorandum of understanding between the US and Iran signed in June 2026 remains active and is not dead.",
+  "why": "It provides insight into international diplomatic relations and foreign policy developments.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-iran-islamabad-mou-not-a-dead-pact-pakistan/article71881460.ece",
+  "date": "2027-01-01",
+  "time": 1798827781,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "MoU",
+    "meaning": "An agreement between two or more parties outlining a shared plan or understanding."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -13163,45 +13207,6 @@
   "url": "https://www.livemint.com/economy/standing-tall-on-thin-ice-inside-india-s-roller-coaster-2026-and-what-follows-in-20-charts-11798518901641.html",
   "date": "2026-12-31",
   "time": 1798675201,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Trump has formally notified Congress of Cuba strikes, calls attack ’limited, measured, planned’",
-  "summary": "The US President informed Congress about military airstrikes carried out against a naval shipyard in Cuba.",
-  "why": "Geopolitical conflicts and military actions can heavily impact global markets and commodity prices.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece",
-  "date": "2026-12-31",
-  "time": 1798674445,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "airstrikes",
-    "meaning": "An attack carried out by military aircraft using bombs or missiles."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bangladesh to open private visa application centre in Agartala from January 1",
-  "summary": "A foreign mission announced the opening of a new private facility for handling visa requests.",
-  "why": "Cross-border travel facilities affect international mobility and bilateral engagement.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/bangladesh-to-open-private-visa-application-centre-in-agartala-from-january-1/article71874047.ece",
-  "date": "2026-12-31",
-  "time": 1798671414,
   "weight": 1,
   "sector": "None",
   "action": null,
