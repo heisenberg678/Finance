@@ -1,5 +1,157 @@
 [
  {
+  "headline": "Centre proposes discounts on motor insurance premiums for safe driving",
+  "summary": "The government proposed draft rules to reward drivers with no traffic violations with a discount on third-party motor insurance, while penalizing repeat offenders with higher rates.",
+  "why": "This policy links driver behavior directly to insurance costs, affecting personal finance and motor insurance profitability.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/centre-proposes-discounts-on-motor-insurance-premiums-for-safe-driving/article71880947.ece",
+  "date": "2027-01-01",
+  "time": 1798822477,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Third-party insurance",
+    "meaning": "An insurance policy that protects the policyholder against liability arising from injuries or damage to third parties."
+   },
+   {
+    "term": "Premium",
+    "meaning": "The amount of money paid regularly to an insurance company for coverage."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Adani Group bets $100 billion on AI data centres, energy and manufacturing",
+  "summary": "Adani Group announced a massive multi-billion-dollar investment plan focused on artificial intelligence data centers, energy, and manufacturing, backed by partnerships with global technology firms.",
+  "why": "Such large-scale capital expenditure shapes infrastructure development, energy demand, and market valuations of the conglomerate's listed entities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+  "date": "2027-01-01",
+  "time": 1798822174,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Data centre",
+    "meaning": "A physical facility used to house organizations' IT operations and equipment for storing and processing data."
+   },
+   {
+    "term": "Green-powered",
+    "meaning": "Energy derived from renewable, environmentally friendly sources such as solar or wind power."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Maldives has important place in India’s Neighbourhood First policy: MEA",
+  "summary": "The Ministry of External Affairs reaffirmed the Maldives' significance to India's foreign policy following critical remarks made by the Maldivian president.",
+  "why": "Geopolitical relations in the neighborhood impact regional security, trade, and economic cooperation.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/maldives-has-important-place-in-indias-neighbourhood-first-policy-mea/article71881170.ece",
+  "date": "2027-01-01",
+  "time": 1798821260,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Foreign policy",
+    "meaning": "A government's strategy in dealing with other nations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Two Pune brothers quit corporate jobs for organic farming—now Akshay Kumar and Sehwag back their ₹12 crore brand",
+  "summary": "Two brothers left their corporate careers to start an organic farming venture that has secured backing from celebrities and expanded globally.",
+  "why": "It highlights the growing growth and investment potential in India's agricultural and startup sectors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/two-pune-brothers-quit-corporate-jobs-for-organic-farming-now-akshay-kumar-and-sehwag-back-their-12-crore-brand-11798818259985.html",
+  "date": "2027-01-01",
+  "time": 1798820968,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Organic farming",
+    "meaning": "A method of crop and livestock production without using artificial fertilizers or pesticides."
+   },
+   {
+    "term": "Exports",
+    "meaning": "Goods and services produced in one country and sold to buyers in another country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gucci-owner Kering recycles 1.57 lakh unsold luxury goods, including 53,600 handbags and 67,500 shoes",
+  "summary": "Luxury goods company Kering recycled a large quantity of unsold products, including handbags and shoes.",
+  "why": "Disposal of luxury inventory reflects corporate inventory management and sustainability practices in the global retail sector.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/gucciowner-kering-recycles-1-57-lakh-unsold-luxury-goods-including-53-600-handbags-and-67-500-shoes-11798819129461.html",
+  "date": "2027-01-01",
+  "time": 1798820901,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Recycles",
+    "meaning": "Converting waste materials into new materials and objects to prevent waste."
+   },
+   {
+    "term": "Retail value",
+    "meaning": "The recommended price at which a product is sold to consumers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Commerce and textiles ministries working on revamped RoDTEP after scheme expiry",
+  "summary": "The commerce and textiles ministries are redesigning an export incentive scheme after its expiration, reducing the financial allocation for the 2027 fiscal year.",
+  "why": "Changes to export incentives directly impact the competitiveness and profit margins of Indian manufacturing and export companies.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/commerce-and-textiles-ministries-working-on-revamped-rodtep-after-scheme-expiry/article71881111.ece",
+  "date": "2027-01-01",
+  "time": 1798820704,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "MSME",
+    "meaning": "Micro, Small, and Medium Enterprises, which form the backbone of India's manufacturing and business sector."
+   },
+   {
+    "term": "Allocation",
+    "meaning": "The amount of money set aside for a specific purpose or budget."
+   }
+  ],
+  "check_figures": true
+ },
+ {
   "headline": "Mumbai-Ahmedabad bullet train project first stretch to be opened for public in 2027 second half",
   "summary": "The first section of the Mumbai-Ahmedabad bullet train project is scheduled to open in the second half of 2027.",
   "why": "It marks a major milestone in India's high-speed railway infrastructure development.",
@@ -13085,123 +13237,6 @@
    {
     "term": "cooperative federalism",
     "meaning": "A system of government where the national and state governments share power and work together."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Corn and soybean futures dip as dollar firms, crude sags",
-  "summary": "Futures prices for corn and soybean decreased because the US dollar strengthened and crude oil prices dropped.",
-  "why": "It affects global agricultural commodity prices and inflation trends.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
-  "date": "2026-12-31",
-  "time": 1798658444,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Futures",
-    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Quarry and crusher plant owners’ meet with Karnataka Chief Minister remains inconclusive, strike to continue",
-  "summary": "Talks between quarry and crusher owners and the Karnataka Chief Minister failed, meaning their ongoing strike will continue.",
-  "why": "The continued strike could disrupt construction material supply and impact real estate projects.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/quarry-and-crusher-plant-owners-meet-with-karnataka-chief-minister-remains-inconclusive-strike-to-continue/article71873917.ece",
-  "date": "2026-12-31",
-  "time": 1798658215,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Karnataka Chief Minister D.K. Shivakumar chairs meeting on Harohalli as fourth site for Bengaluru’s second airport",
-  "summary": "The Karnataka Chief Minister led a meeting to discuss Harohalli as a potential fourth location for Bengaluru's new airport.",
-  "why": "Major infrastructure projects like airports influence regional economic development and real estate values.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-dk-shivakumar-chairs-meeting-on-harohalli-as-fourth-site-for-bengalurus-second-airport/article71873984.ece",
-  "date": "2026-12-31",
-  "time": 1798658206,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "U.S. working on new round of Russia-Ukraine peace talks in January, Kremlin says",
-  "summary": "The Kremlin announced that the United States is preparing a new set of peace talks between Russia and Ukraine for January.",
-  "why": "Geopolitical peace talks can significantly influence global commodity prices and market sentiment.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says/article71874046.ece",
-  "date": "2026-12-31",
-  "time": 1798657982,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Kremlin",
-    "meaning": "The official office and government center of the Russian president."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders",
-  "summary": "The Tamil Nadu government announced a cash handout and gift hampers for rice ration card holders for Pongal 2027.",
-  "why": "Welfare spending affects state fiscal deficits and consumer purchasing power.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-announces-1000-cash-gift-hampers-for-pongal-2027-to-rice-ration-card-holders/article71872879.ece",
-  "date": "2026-12-31",
-  "time": 1798657871,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "T.N. govt. may not favour another crop loan waiver despite State-wide drought",
-  "summary": "The Tamil Nadu government may resist issuing another crop loan waiver despite prevailing drought conditions.",
-  "why": "Decisions on loan waivers impact the fiscal health of state governments and the repayment discipline of agricultural borrowers.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-may-not-favour-another-crop-loan-waiver-despite-state-wide-drought/article71873237.ece",
-  "date": "2026-12-31",
-  "time": 1798657834,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Loan waiver",
-    "meaning": "Forgiving or cancelling the repayment obligation of a borrower."
    }
   ],
   "check_figures": false
