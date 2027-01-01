@@ -1,5 +1,57 @@
 [
  {
+  "headline": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
+  "summary": "Maharashtra plans to build medical storage units equipped with cooling systems across multiple districts, along with upgrading digital health systems and procurement processes.",
+  "why": "It affects public healthcare infrastructure spending and pharmaceutical logistics in the state.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece",
+  "date": "2027-01-02",
+  "time": 1798838512,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "cold-chain",
+    "meaning": "A temperature-controlled supply chain used to preserve the quality of perishable goods like medicines."
+   },
+   {
+    "term": "procurement",
+    "meaning": "The process of finding and purchasing goods or services."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
+  "summary": "State authorities arrested a young student in connection with a cyber crime involving the distribution of stolen bank customer information through a messaging app.",
+  "why": "Cyber security breaches can impact customer trust and regulatory compliance for major financial institutions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece",
+  "date": "2027-01-02",
+  "time": 1798838302,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "cybercrime",
+    "meaning": "Criminal activities carried out via computers or the internet."
+   },
+   {
+    "term": "data theft",
+    "meaning": "The unauthorized stealing of information stored on computers or servers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
   "summary": "The Chief Minister of Assam announced plans to develop the state into a hub for rare earth minerals within ten years. Exploration is underway in multiple locations, with one block already chosen for a potential auction.",
   "why": "This initiative could boost regional industrial growth and increase the supply of critical minerals for the domestic market.",
@@ -13162,50 +13214,6 @@
   "sector": "FMCG & Retail",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Will 2027 be a year of tailwinds for India’s economy?",
-  "summary": "India remains a fast-growing economy with positive outlooks expected for the upcoming year.",
-  "why": "Economic growth projections influence investment decisions and market sentiment.",
-  "category": "India",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/india-2027-economy-outlook-inflation-trade-deals-capex-11798620645420.html",
-  "date": "2026-12-31",
-  "time": 1798677008,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "tailwinds",
-    "meaning": "Conditions that help improve economic growth or business performance."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rooftop solar plan set for a ₹1.2 trillion push, battery storage mandate",
-  "summary": "The government is planning a large financial push for rooftop solar power including subsidies and storage requirements.",
-  "why": "Government spending impacts the renewable energy sector and fiscal deficit.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/pm-suryaghar-2-0-allocation-budget-renewable-energy-bess-11798620063677.html",
-  "date": "2026-12-31",
-  "time": 1798677007,
-  "weight": 3,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "subsidies",
-    "meaning": "Financial support given by the government to help lower costs for certain sectors."
-   }
-  ],
   "check_figures": false
  }
 ]
