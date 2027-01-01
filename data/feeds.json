@@ -1,5 +1,195 @@
 [
  {
+  "headline": "Down 37% in 6 months, up 1,147% in 5 years: Tejas Networks bags $77 million deal; can the stock bounce back?",
+  "summary": "Tejas Networks secured an international contract worth about $77 million to provide network equipment and services.",
+  "why": "Large international orders can impact the company's future revenue and stock performance.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/down-37-in-6-months-up-1-147-in-5-years-tejas-networks-bags-77-million-international-deal-can-the-stock-bounce-bac-11798791907420.html",
+  "date": "2027-01-01",
+  "time": 1798792233,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "4G base station",
+    "meaning": "Hardware equipment that enables wireless communication for mobile devices."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Three IT corridor routes to get additional Telangana RTC buses",
+  "summary": "The state transport corporation is adding 31 new buses across three routes in the IT corridor.",
+  "why": "Better public transport improves commuting for workers in major business hubs.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/three-it-corridor-routes-to-get-additional-telangana-rtc-buses/article71877111.ece",
+  "date": "2027-01-01",
+  "time": 1798792174,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Newly listed small-cap pharma stock rebounds 18% after 10% crash in previous session | What's driving the rally today?",
+  "summary": "A small-cap pharmaceutical stock recovered some of its recent losses during the trading session.",
+  "why": "High volatility in small-cap stocks indicates speculative trading activity.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/newly-listed-small-cap-pharma-stock-ujin-pharma-rebounds-18-after-10-crash-in-previous-session-11798790483633.html",
+  "date": "2027-01-01",
+  "time": 1798792147,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "Small-cap",
+    "meaning": "A company with a relatively small total market capitalization."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "The India-Bangladesh dispute over Sheikh Hasina’s extradition | Explained",
+  "summary": "The International Crimes Tribunal of Bangladesh sentenced former leader Sheikh Hasina to death.",
+  "why": "Geopolitical developments in neighboring countries can influence diplomatic and economic relations.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/in-november-2025-the-international-crimes-tribunal-of-bangladesh-sentenced-ms-hasina-to-death-holding-her-responsible-for-the-killing-of-nearly-1400-people-in-the-crackdown-of-july-august-2024/article71879367.ece",
+  "date": "2027-01-01",
+  "time": 1798791987,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Visakhapatnam region to get ₹6.75 crore in job incentives at Rozgar Mela on January 2",
+  "summary": "Job incentives worth millions will be distributed to beneficiaries at a Rozgar Mela event.",
+  "why": "Employment initiatives reflect government efforts to boost local job creation.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Visakhapatnam/visakhapatnam-region-to-get-675-crore-in-job-incentives-at-rozgar-mela-on-january-2/article71877005.ece",
+  "date": "2027-01-01",
+  "time": 1798791857,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Health insurance fails to shield rural households from catastrophic medical expenses",
+  "summary": "A study reveals that health insurance often fails to protect rural families from high medical expenses.",
+  "why": "It highlights gaps in rural financial security and the effectiveness of current insurance products.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/money-and-banking/health-insurance-fails-to-shield-rural-households-from-catastrophic-medical-expenses/article71879538.ece",
+  "date": "2027-01-01",
+  "time": 1798791689,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Catastrophic medical expenses",
+    "meaning": "Healthcare costs that threaten a household's ability to maintain its basic standard of living."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Air India made meaningful improvements in customer experience; still much to accomplish: CEO",
+  "summary": "Air India's CEO noted improvements in customer experience while emphasizing the need for continued investments.",
+  "why": "Operational updates from major airlines provide insight into the aviation sector's service standards.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/air-india-made-meaningful-improvements-in-customer-experience-still-much-to-accomplish-ceo/article71879555.ece",
+  "date": "2027-01-01",
+  "time": 1798791656,
+  "weight": 1,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Did U.S. strikes on Cuba cross the line under International Law | Explained",
+  "summary": "An analysis discusses the legal implications of United States strikes on Cuba under international law.",
+  "why": "International legal disputes involving major global powers can create geopolitical uncertainty.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/did-us-strikes-on-cuba-cross-the-line-under-international-law-explained/article71879514.ece",
+  "date": "2027-01-01",
+  "time": 1798791465,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Left leaders, KUWJ condemn Union govt’s broadcast ban on Reporter TV",
+  "summary": "Opposition leaders and press bodies condemned the central government's broadcast ban on a news channel.",
+  "why": "Regulatory actions against media houses raise questions about freedom of the press and regulatory overreach.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/left-leaders-kuwj-condemn-union-govts-broadcast-ban-on-reporter-tv/article71879472.ece",
+  "date": "2027-01-01",
+  "time": 1798791417,
+  "weight": 1,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex, Nifty erase early losses as auto stocks gain",
+  "summary": "Benchmark indices recovered early losses as buying in auto, FMCG, and other sectoral stocks picked up.",
+  "why": "Sectoral movement shows where investor money is flowing during a trading session.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-erase-early-losses-as-auto-stocks-gain/article71879534.ece",
+  "date": "2027-01-01",
+  "time": 1798791206,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "A stock index tracking thirty well-established companies on the Bombay Stock Exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "BSE shares rise as new fees kick in",
   "summary": "BSE stock prices increased following the introduction of new exchange fees, with substantial trading volume recorded.",
   "why": "Higher fees can boost exchange revenues and impact investor sentiment.",
@@ -70,6 +260,28 @@
   "sector": "Infrastructure & Realty",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "ATF prices cut ₹19.68/litre; petrol, diesel and LPG remain unchanged",
+  "summary": "Aviation turbine fuel prices were reduced for the second consecutive month while other fuel rates remained unchanged.",
+  "why": "Lower fuel prices reduce operating expenses for airlines and can influence transport costs.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/atf-price-cut-no-change-in-lpg-rates/article71878892.ece",
+  "date": "2027-01-01",
+  "time": 1798789616,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "ATF",
+    "meaning": "Aviation turbine fuel used to power aircraft engines."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -12923,241 +13135,6 @@
    {
     "term": "Sensex",
     "meaning": "The benchmark stock market index of the Bombay Stock Exchange comprising thirty well-established companies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Despite El Nino impacting crops, no shortage of foodgrains: Shivraj Singh Chouhan",
-  "summary": "The government stated that despite El Nino affecting crops, there is no threat of a foodgrain shortage. Authorities are implementing state-specific drought plans and export-ready agricultural strategies.",
-  "why": "Food security and agricultural output directly impact inflation and rural economic stability.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/despite-el-nino-impacting-crops-no-shortage-of-foodgrains-shivraj-singh-chouhan/article71872618.ece",
-  "date": "2026-12-30",
-  "time": 1798631736,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "El Nino",
-    "meaning": "A climate pattern that describes the unusual warming of surface waters in the eastern tropical Pacific Ocean, affecting global weather."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Minus Zero to shut down after five years: Co-founder explains what went wrong with India's self-driving car startup",
-  "summary": "Autonomous vehicle startup Minus Zero is closing down after five years of operations. The co-founder cited the difficulty of turning technological advances into a sustainable commercial business.",
-  "why": "It highlights the challenges deep-tech startups face in achieving commercial viability in India.",
-  "category": "India",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/minus-zero-to-shut-down-after-five-years-co-founder-explains-what-went-wrong-with-indias-self-driving-car-startup-11798630567670.html",
-  "date": "2026-12-30",
-  "time": 1798631593,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Startup",
-    "meaning": "A newly emerged business enterprise designed to rapidly grow and scale."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "ED moves against assets worth ₹4,248.63 crore in 48 crypto-related PMLA cases",
-  "summary": "The Enforcement Directorate took action against assets linked to various cryptocurrency cases under the PMLA. Authorities have arrested multiple individuals and filed several prosecution complaints.",
-  "why": "It indicates tighter regulatory scrutiny on digital asset transactions and illicit financial flows.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/ed-moves-against-assets-worth-424863-crore-in-48-crypto-related-pmla-cases/article71872182.ece",
-  "date": "2026-12-30",
-  "time": 1798631422,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "PMLA",
-    "meaning": "Prevention of Money Laundering Act, a law enacted to prevent money laundering and confiscate proceeds of crime."
-   },
-   {
-    "term": "ED",
-    "meaning": "Enforcement Directorate, an Indian law enforcement agency investigating economic offences."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Judges have bounden duty to ensure accuracy and accountability while using AI tools: Delhi HC",
-  "summary": "The Delhi High Court emphasized that judges must ensure accuracy and accountability when utilizing artificial intelligence tools. The court recommended a supervised and verified approach for using such technology.",
-  "why": "It sets legal standards for the adoption of artificial intelligence in sensitive institutional processes.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/Delhi/judges-have-bounden-duty-to-ensure-accuracy-and-accountability-while-using-ai-tools-delhi-hc/article71872573.ece",
-  "date": "2026-12-30",
-  "time": 1798631337,
-  "weight": 1,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Arrow Greentech share price ends 1.4% higher despite market sell-off; 453% return in 5 years | Check technical targets",
-  "summary": "Arrow Greentech shares closed higher despite a broader market downturn. The stock traded above its weekly average volume.",
-  "why": "It shows selective stock outperformance during overall bearish market trends.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/arrow-greentech-share-price-ends-higher-despite-market-sell-off-453-return-in-5-years-check-technical-targets-11798619291670.html",
-  "date": "2026-12-30",
-  "time": 1798631303,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "China to proceed with Brahmaputra mega dam despite new concerns",
-  "summary": "China intends to proceed with its major dam project on the Brahmaputra River under its renewable energy plan. The project has raised environmental and downstream water flow concerns for India.",
-  "why": "Cross-border water management projects can impact regional geopolitical stability and downstream water availability in India.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/china-to-proceed-with-brahmaputra-mega-dam-despite-new-concerns/article71432282.ece",
-  "date": "2026-12-30",
-  "time": 1798631026,
-  "weight": 3,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
-  "summary": "A minister stated in Parliament that India's space economy has reached $9 billion and the space agency plans 14 launches in 2027.",
-  "why": "It highlights the growth of India's space sector and its economic contribution.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece",
-  "date": "2026-12-30",
-  "time": 1798629783,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "space economy",
-    "meaning": "The full range of activities and the use of resources that create value and benefits to human beings in the course of exploring, researching, understanding, managing, and utilizing space."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rupee falls 5 paise to close at 93.68 against U.S. dollar",
-  "summary": "The Indian rupee fell further against the US dollar by the end of the trading session.",
-  "why": "Continuous depreciation of the rupee increases the cost of imported goods and energy.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/rupee-falls-5-paise-to-close-at-9368-against-us-dollar/article71872495.ece",
-  "date": "2026-12-30",
-  "time": 1798629756,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "interbank foreign exchange",
-    "meaning": "A market where banks buy and sell foreign currencies from each other."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Suzlon Energy among 9 stocks hitting 52-week low; slipped up to 17% in a month",
-  "summary": "Several major Indian stocks, including Suzlon Energy, reached their lowest prices in a year after dropping significantly over the past month.",
-  "why": "It shows weak investor sentiment and falling valuations for these specific companies.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-among-9-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/137168734.cms",
-  "date": "2026-12-30",
-  "time": 1798629496,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "52-week low",
-    "meaning": "The lowest price a stock has traded at over the past year."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Air Ayodhya targets March 2027 launch; plans flights to Ayodhya, Varanasi, Gaya and other religious destinations",
-  "summary": "Megamax Group's leader announced that a new airline named Air Ayodhya aims to launch in March 2027 to connect religious destinations.",
-  "why": "New aviation entrants can increase regional connectivity and impact sector competition.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/air-ayodhya-targets-march-2027-launch-plans-flights-to-ayodhya-varanasi-gaya-and-other-religious-destinations-11798628683629.html",
-  "date": "2026-12-30",
-  "time": 1798629368,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": {
-   "type": "IPO",
-   "company": "Megamax Group",
-   "detail": "Target launch in March 2027"
-  },
-  "terms": [
-   {
-    "term": "strategic roadmap",
-    "meaning": "A plan that matches short-term and long-term goals with specific technology and business solutions."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Up 155% in 2026! Multibagger defence stock jumps 5% from today's low despite weak trends on Dalal Street; buy or sell?",
-  "summary": "A defense stock gained 5% from its daily low and recorded a 155% increase despite a weak market trend.",
-  "why": "Shows pockets of strong investor interest in specific defense stocks despite overall market weakness.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/up-155-in-2026-multibagger-defence-stock-jumps-5-from-todays-low-despite-weak-trends-on-dalal-street-buy-or-sell-11798625655491.html",
-  "date": "2026-12-30",
-  "time": 1798629267,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "multibagger",
-    "meaning": "A stock that gives returns that are multiple times its initial investment cost."
    }
   ],
   "check_figures": false

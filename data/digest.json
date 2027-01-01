@@ -1,22 +1,18 @@
 {
  "date": "2027-01-01",
- "time": 1798780321,
+ "time": 1798792896,
  "themes": [
   {
-   "title": "Indian Stock and Bond Markets Open Lower",
-   "text": "Indian stock indices and bond markets started the first trading session of 2027 in the red. A sharp surge in global crude oil prices and higher US Treasury yields negatively impacted market sentiment and increased pressure on government bond yields."
+   "title": "Indian Financial Markets and Currency React to Rising Oil Prices",
+   "text": "Indian stock indices and the rupee opened lower as rising crude oil prices and higher US Treasury yields negatively impacted market sentiment. Geopolitical tensions around Iran and the Middle East pushed global oil prices higher, driving selling pressure across equity and bond markets."
   },
   {
-   "title": "Rupee Weakens Amid Surging Oil Prices",
-   "text": "The Indian rupee depreciated against the US dollar at the start of 2027, driven by geopolitical tensions around Iran that pushed global oil prices higher. Traders are closely monitoring the 94 support level in anticipation of central bank intervention."
+   "title": "Strong GST Revenue and Recent Tax and Regulatory Updates",
+   "text": "Gross Goods and Services Tax collections registered significant year-over-year growth, rising 24 percent to over ₹2.16 lakh crore in December. Meanwhile, the Finance Ministry notified GST amendment laws that remove arrest powers for tax officers and raise prosecution thresholds."
   },
   {
-   "title": "Fiscal Deficit and Economic Projections for India",
-   "text": "A recent report indicates that India's fiscal shortfall for financial year 2027 may exceed the budgeted target by 0.3 percent of GDP due to higher spending. Meanwhile, another report projects that India's economic growth will moderate to 7 percent while inflation eases."
-  },
-  {
-   "title": "Corporate and Regulatory Developments in India",
-   "text": "The Reserve Bank of India imposed a fine on Belagavi DCC Bank for violations regarding director-related loans and commercial real estate exposure, while new central bank customer liability regulations also came into effect. Additionally, Adani Power launched a massive expansion plan that is generating large equipment manufacturing contracts for heavy engineering companies."
+   "title": "Corporate Expansion Plans and Sectoral Stock Movements",
+   "text": "Adani Power launched a massive expansion plan that generates large equipment manufacturing contracts for heavy engineering companies like L&T and Bhel. At the same time, various companies experienced notable stock price fluctuations driven by earnings expectations, new orders, and sector-specific developments."
   }
  ]
 }
