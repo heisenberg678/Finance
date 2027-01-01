@@ -1,5 +1,158 @@
 [
  {
+  "headline": "Why is the government seeking citizens’ inputs on online safety? | Explained",
+  "summary": "The government wants public opinions on whether a new legal framework is needed to deal with online safety issues and digital harms.",
+  "why": "Changes in digital laws can impact technology companies and how digital services operate in India.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/sci-tech/technology/why-is-the-government-seeking-citizens-inputs-on-online-safety-explained/article71879375.ece",
+  "date": "2027-01-01",
+  "time": 1798787270,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "statutory framework",
+    "meaning": "A set of rules and laws created by a government body."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "CAZRI’s climate-resilient moth bean varieties beat 38-day dry spell in Thar Desert",
+  "summary": "New climate-resilient moth bean varieties developed by CAZRI survived a long dry spell, supporting a government scheme to increase pulse production.",
+  "why": "Agricultural developments and government spending affect rural incomes and food supply stability.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/cazris-climate-resilient-moth-bean-varieties-beat-38-day-dry-spell-in-thar-desert/article71879374.ece",
+  "date": "2027-01-01",
+  "time": 1798787184,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "outlay",
+    "meaning": "The amount of money spent on a particular project or initiative."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gross GST collection rises 24% to over ₹2.16 lakh crore",
+  "summary": "India's gross Goods and Services Tax revenue grew compared to the previous period, reflecting economic activity from the prior month.",
+  "why": "Tax collection figures are a key indicator of consumer spending and overall economic health.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/gross-gst-collection-rises-24-to-over-216-lakh-crore/article71879363.ece",
+  "date": "2027-01-01",
+  "time": 1798786903,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "GST",
+    "meaning": "A single indirect tax applied on the supply of goods and services across the country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Hirect shares jump 18% on massive volumes; multibagger stock up 436% in 5 years - should you buy?",
+  "summary": "Hirect's stock price and trading volumes rose sharply, though the stock remains below its highest price over the past year.",
+  "why": "Sudden spikes in trading volume and price help investors gauge market interest in specific technology stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/hirect-shares-jump-18-on-massive-volumes-multibagger-stock-up-436-in-5-years-should-you-buy-11798785640881.html",
+  "date": "2027-01-01",
+  "time": 1798786839,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "multibagger",
+    "meaning": "A stock that gives several times its initial investment as a return over time."
+   },
+   {
+    "term": "upper circuit",
+    "meaning": "The maximum price limit a stock can reach during a single trading session."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Escorts Kubota's December tractor sales decline 16.5% to 6,324 units",
+  "summary": "Escorts Kubota reported a drop in total tractor sales for December due to lower domestic numbers and a sharper decline in exports.",
+  "why": "Tractor sales figures reflect rural demand and the economic health of the agricultural sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/escorts-kubotas-december-tractor-sales-decline-165-to-6324-units/article71879276.ece",
+  "date": "2027-01-01",
+  "time": 1798786636,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Mrs Bectors Food Specialities Shares: Motilal Oswal sees 17% returns in FMCG stock as firm targets 2x revenue by 2031",
+  "summary": "A brokerage firm expects positive returns from Mrs Bectors Food Specialities as the company plans to grow its revenue significantly over the next few years.",
+  "why": "Long-term revenue targets help investors evaluate the growth potential of consumer goods companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/mrs-bectors-food-specialities-shares-motilal-oswal-sees-17-returns-in-fmcg-stock-as-firm-targets-2x-revenue-by-2031-11798785339335.html",
+  "date": "2027-01-01",
+  "time": 1798786075,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "CAGR",
+    "meaning": "The annual growth rate of an investment over a specified period longer than one year."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tea trade seeks return to NUSUMIT platform amid glitches in new auction system",
+  "summary": "Tea traders want to return to a previous auction system because technical problems with the current platform have created bidding difficulties.",
+  "why": "Operational disruptions in commodity trading platforms can affect price discovery and supply chain efficiency.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/tea-trade-seeks-return-to-nusumit-platform-amid-glitches-in-new-auction-system/article71879317.ece",
+  "date": "2027-01-01",
+  "time": 1798785942,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "auction system",
+    "meaning": "A marketplace platform where goods are sold through competitive bidding."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Tamil Nadu govt. model schools in 10 districts to be upgraded as Perunthalaivar Kamarajar School of Excellence",
   "summary": "The Tamil Nadu government approved ₹555 crore to upgrade model schools across ten districts into schools of excellence.",
   "why": "It shows large government capital allocation towards public educational infrastructure.",
@@ -216,6 +369,28 @@
    {
     "term": "Consumption",
     "meaning": "The total amount of a commodity used by domestic end-users."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Why are Anthropic shares falling? 10 things investors need to know",
+  "summary": "Anthropic shares are experiencing a decline driven by concerns over cybersecurity, valuation, and intense competition in the artificial intelligence sector.",
+  "why": "Shifting investor sentiment in major artificial intelligence firms can influence global technology investments.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-are-anthropic-shares-falling-10-things-investors-need-to-know/slideshow/137217659.cms",
+  "date": "2027-01-01",
+  "time": 1798783016,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "valuation",
+    "meaning": "The process of determining the current worth of a company or asset."
    }
   ],
   "check_figures": false
@@ -13031,162 +13206,6 @@
   "time": 1798625650,
   "weight": 1,
   "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Aluminium makers' body says zero duty on primary metal to cut input costs",
-  "summary": "An aluminium manufacturers' body has asked for the removal of the 7.5% import duty on primary metal. The group states that the current tariff increases manufacturing costs and disadvantages domestic value addition.",
-  "why": "Changes to metal import tariffs affect raw material expenses and operating margins for downstream manufacturers.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/commodities/aluminium-makers-body-says-zero-duty-on-primary-metal-to-cut-input-costs/article71872295.ece",
-  "date": "2026-12-30",
-  "time": 1798625397,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "customs duty",
-    "meaning": "A tax imposed on goods when they are transported across international borders."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Kitex to shut down fabric processing unit in Keralam’s Kizhakkambalam as part of phased relocation to Telangana",
-  "summary": "Kitex is shutting down its fabric processing facility in Kizhakkambalam, Kerala, as it begins shifting production to Telangana. The company plans to consolidate operations within the Kakatiya Mega Textile Park in Warangal.",
-  "why": "Operational relocations between states highlight shifting regional business climates and industrial incentives in India.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/kitex-to-shut-down-fabric-processing-unit-in-keralams-kizhakkambalam-as-part-of-phased-relocation-to-telangana/article71872166.ece",
-  "date": "2026-12-30",
-  "time": 1798624812,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Corp affairs ministry extends deadline for cos to submit annual financial statements till Jan 31",
-  "summary": "The Ministry of Corporate Affairs has postponed the filing deadline for companies to submit their annual financial statements to January 31. The extension follows representations from industry stakeholders seeking additional compliance time.",
-  "why": "The extension gives companies more time to comply with statutory corporate reporting requirements without penalties.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/corp-affairs-ministry-extends-deadline-for-cos-to-submit-annual-financial-statements-till-jan-31/article71872244.ece",
-  "date": "2026-12-30",
-  "time": 1798624646,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "financial statements",
-    "meaning": "Formal written records that summarize the financial activities and position of a business."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SEBI's new advertisement code for online bond platforms explained - What it means for retail investors; key takeaways",
-  "summary": "SEBI has announced that online bond platforms must include mandatory risk warnings in their advertisements starting April 8, 2027.",
-  "why": "It helps retail investors understand fixed-income risks better before investing.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/bonds/sebi-issues-new-advertisement-code-for-online-bond-platforms-explained-what-it-means-for-retail-investors-key-takeaways-11798620717252.html",
-  "date": "2026-12-30",
-  "time": 1798624453,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Yield",
-    "meaning": "The earnings generated from an investment, typically expressed as a percentage of the invested amount."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India proposes 1% sustainable aviation fuel blending by 2027, rising to 20% by 2040",
-  "summary": "India has proposed a mandatory sustainable aviation fuel blending target starting at 1 percent in 2027 and increasing to 20 percent by 2040.",
-  "why": "It aligns the aviation sector with national net-zero emission goals.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/india-proposes-1-sustainable-aviation-fuel-blending-by-2027-rising-to-20-by-2040/article71872205.ece",
-  "date": "2026-12-30",
-  "time": 1798624447,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Blending",
-    "meaning": "The practice of mixing biofuels or alternative fuels with conventional petroleum-based fuels."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Labour shortage hits MSMEs in Tiruppur and Coimbatore",
-  "summary": "Micro, small, and medium enterprises located in Tiruppur and Coimbatore are facing a shortage of workers.",
-  "why": "Labor shortages can reduce production and impact small business revenues.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/Coimbatore/labour-shortage-hits-msmes-in-tiruppur-and-coimbatore/article71871764.ece",
-  "date": "2026-12-30",
-  "time": 1798624417,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Cyberattacks on banks: How to ensure safety while banking online?",
-  "summary": "Recent cyber attacks on banks have increased concerns regarding the security of digital banking transactions.",
-  "why": "It emphasizes the rising threat of cybercrime to financial institutions and digital payments.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/bank-fraud-cyber-attacks-how-to-be-safe-online/article71871986.ece",
-  "date": "2026-12-30",
-  "time": 1798624370,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Govt bars sensitive data uploads to unapproved AI platforms, permits indigenous models on secure networks: MeitY",
-  "summary": "The IT ministry has prohibited departments from feeding sensitive state data into unapproved artificial intelligence services. Instead, officials are permitted to use approved domestic models developed under the IndiaAI Mission on secured networks.",
-  "why": "It establishes official boundaries for government technology adoption and bolsters home-grown artificial intelligence initiatives.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/policy/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/articleshow/137165988.cms",
-  "date": "2026-12-30",
-  "time": 1798624366,
-  "weight": 2,
-  "sector": "IT & Technology",
   "action": null,
   "terms": [],
   "check_figures": false
