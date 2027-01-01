@@ -1,5 +1,179 @@
 [
  {
+  "headline": "India asks Pakistan to expedite release of Indian prisoners in its custody",
+  "summary": "India requested Pakistan to expedite the release of Indian prisoners under an existing bilateral framework.",
+  "why": "Diplomatic exchanges reflect ongoing geopolitical relations between neighbouring countries.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/india-asks-pakistan-to-expedite-release-of-indian-prisoners-in-its-custody/article71879777.ece",
+  "date": "2027-01-01",
+  "time": 1798799289,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "bilateral",
+    "meaning": "Involving two countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Vaishnodevi shrine records highest pilgrim footfall in 14 years; 96.6 lakh devotees visit in 2026",
+  "summary": "The Vaishnodevi shrine recorded its highest pilgrim footfall in fourteen years during the year 2026.",
+  "why": "High religious tourism drives local business revenue and hospitality sector activity.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/vaishnodevi-shrine-records-highest-pilgrim-footfall-in-14-years-966-lakh-devotees-visit-in-2026/article71879848.ece",
+  "date": "2027-01-01",
+  "time": 1798799138,
+  "weight": 1,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Why Sai Silks Kalamandir shares are on blockbuster rally? Stock price jump 19% - know reason and key details",
+  "summary": "Sai Silks Kalamandir shares rallied after the retailer announced strong quarterly turnover and new store openings.",
+  "why": "Strong sales growth can boost investor confidence and drive up share prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/why-sai-silks-kalamandir-shares-are-on-blockbuster-rally-stock-price-jump-19-know-reason-and-key-details-11798792071554.html",
+  "date": "2027-01-01",
+  "time": 1798798802,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "turnover",
+    "meaning": "The total amount of goods or services sold by a business during a specific period."
+   },
+   {
+    "term": "intraday",
+    "meaning": "Refers to price movements of a stock that occur during the normal trading day."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Dixon Technologies share price target: How to trade the stock after China HKC JV called off?",
+  "summary": "Dixon Technologies shares declined after its joint venture with HKC was called off, leading to a target price cut.",
+  "why": "Cancelled partnerships can negatively impact investor sentiment and stock valuations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/dixon-technologies-share-price-target-how-to-trade-the-stock-after-china-hkc-joint-venture-setback-11798797180692.html",
+  "date": "2027-01-01",
+  "time": 1798798599,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "joint venture",
+    "meaning": "A business arrangement where two or more parties agree to pool their resources for a specific task."
+   },
+   {
+    "term": "target price",
+    "meaning": "An analyst's projection of the future price of a stock."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Pilgrim from Tamil Nadu dies as heavy rush continues at Sabarimala",
+  "summary": "Authorities increased crowd control measures at Sabarimala following a heavy rush of devotees and a pilgrim's death.",
+  "why": "",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/pilgrim-from-tamil-nadu-dies-as-heavy-rush-continues-at-sabarimala/article71879703.ece",
+  "date": "2027-01-01",
+  "time": 1798798596,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Kochi Metro records highest-ever single-day ridership on New Year’s Eve",
+  "summary": "Kochi Metro achieved record single-day ridership and revenue on New Year's Eve due to extended operating hours.",
+  "why": "High ridership reflects strong public transit usage and seasonal economic activity.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/kochi-metro-records-highest-ever-single-day-ridership-on-new-years-eve/article71879792.ece",
+  "date": "2027-01-01",
+  "time": 1798798361,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "ridership",
+    "meaning": "The number of people who use a public transportation system."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee starts 2027 on the defensive, slips to ₹93.55/$ on oil and dollar worries",
+  "summary": "The Indian rupee weakened against the US dollar at the start of the year amid worries over oil prices.",
+  "why": "A weaker currency makes imports like oil more expensive and can impact inflation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/forex/rupee-starts-2027-on-the-defensive-slips-to-9355-on-oil-and-dollar-worries/article71879805.ece",
+  "date": "2027-01-01",
+  "time": 1798798226,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "rupee",
+    "meaning": "The official currency of India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "CRPF withdraws anti-Naxal battalion from Chhattisgarh for Manipur duties",
+  "summary": "The CRPF withdrew an anti-Naxal battalion from Chhattisgarh to deploy them for duties in Manipur.",
+  "why": "Security force redeployments indicate strategic shifts in managing domestic law and order.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/crpf-withdraws-anti-naxal-battalion-from-chhattisgarh-for-manipur-duties/article71705006.ece",
+  "date": "2027-01-01",
+  "time": 1798798012,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "battalion",
+    "meaning": "A large body of military troops."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Erode MP seeks T.N. govt.’s help to expedite Centre’s funding for Kalingarayan Anicut tourism project",
   "summary": "A local representative asked the state administration to help follow up on central funds for a local tourism feasibility study.",
   "why": "It shows how local infrastructure projects seek financial approvals between state and central authorities.",
@@ -12976,162 +13150,6 @@
   "time": 1798635729,
   "weight": 1,
   "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "RBL Bank shares to be in focus after Delhi tax authorities drop ₹164 crore GST demand; stock up 30% in 2026",
-  "summary": "RBL Bank shares will be in focus after tax authorities dropped a large GST demand for the financial year.",
-  "why": "Removing a large tax liability relieves financial pressure and is positive for the bank's stock.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/rbl-bank-shares-to-be-in-focus-after-delhi-tax-authorities-drop-rs-164-crore-gst-demand-stock-up-30-in-2026-11798634900172.html",
-  "date": "2026-12-30",
-  "time": 1798635481,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "GST demand",
-    "meaning": "An official notice or claim by tax authorities asking a business to pay pending Goods and Services Tax."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rahul Ghose stock picks: Will Nifty fall to 24,700? HFCL, Netweb Technologies, Black Box top buys for short-term",
-  "summary": "Market experts analyzed crucial support levels for the Nifty index and recommended short-term stock picks.",
-  "why": "Technical levels guide short-term traders and investors on potential market movements.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/rahul-ghose-stock-picks-will-nifty-fall-to-24-700-hfcl-netweb-technologies-black-box-top-buys-for-shortterm-11798634532289.html",
-  "date": "2026-12-30",
-  "time": 1798635481,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "support",
-    "meaning": "A price level where a falling stock or index tends to find buying interest and stop dropping."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Earlier U.P. youth carried firearms; now they hold tablets: Adityanath",
-  "summary": "The Chief Minister noted that Uttar Pradesh has transitioned toward digital tools and manufacturing initiatives while expanding educational institutions.",
-  "why": "State-level industrial and educational developments influence regional economic growth.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/uttar-pradesh/earlier-up-youth-carried-firearms-now-they-hold-tablets-adityanath/article71872816.ece",
-  "date": "2026-12-30",
-  "time": 1798635439,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Improving quality of agri produce will be India’s major focus in 2027, says Shivraj Singh Chouhan",
-  "summary": "India will focus on improving agricultural produce quality by holding awareness meetings and live demonstrations for farmers.",
-  "why": "Agricultural quality initiatives can improve export competitiveness and farmers' incomes over time.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/improving-quality-of-agri-produce-will-be-indias-major-focus-in-2027-says-shivraj-singh-chouhan/article71872703.ece",
-  "date": "2026-12-30",
-  "time": 1798635112,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Government steps in to stabilise tomato, onion prices in Andhra Pradesh",
-  "summary": "The Andhra Pradesh government started market intervention to stabilize tomato and onion prices.",
-  "why": "Direct procurement and sales help control retail food inflation and protect consumers.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/government-steps-in-to-stabilise-tomato-onion-prices-in-andhra-pradesh/article71872203.ece",
-  "date": "2026-12-30",
-  "time": 1798634845,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Nifty 50 prediction for tomorrow, 31 December: Can bulls stage a last-minute comeback before 2026 ends? Expert weigh in",
-  "summary": "Market analysts warn that the Nifty 50 index faces a crucial test as it approaches the final trading session of the year.",
-  "why": "Index levels dictate market sentiment and heavily influence retail and institutional trading strategies.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-31-december-can-bulls-stage-a-last-minute-comeback-before-2026-ends-expert-weigh-in-11798632565086.html",
-  "date": "2026-12-30",
-  "time": 1798634552,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "bulls",
-    "meaning": "Investors who believe that stock prices will go up."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Kering shares dip after CEO calls top-spending Gucci clients ‘crazies’, says company ‘milks them like cows’",
-  "summary": "Kering shares dipped after the CEO made controversial remarks about top-spending Gucci clients.",
-  "why": "Public executive comments can damage brand reputation and impact luxury goods stock valuations.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/kering-shares-dip-after-ceo-calls-top-spending-gucci-clients-crazies-says-company-milks-them-like-cows-11798630876892.html",
-  "date": "2026-12-30",
-  "time": 1798634546,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "parent company",
-    "meaning": "A company that owns enough voting stock in another firm to control its management and operations."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Chhattisgarh’s tilapia exports to US may get a boost from trade deal",
-  "summary": "A trade deal may boost exports of tilapia produced by tribal communities to the US.",
-  "why": "Increased exports can boost local rural incomes and international trade volumes.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/chhattisgarhs-tilapia-exports-to-us-may-get-a-boost-from-trade-deal/article71872239.ece",
-  "date": "2026-12-30",
-  "time": 1798634506,
-  "weight": 1,
-  "sector": "Agriculture",
   "action": null,
   "terms": [],
   "check_figures": false
