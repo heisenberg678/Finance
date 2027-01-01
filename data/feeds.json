@@ -1,5 +1,122 @@
 [
  {
+  "headline": "2026 Foreign capital floods Indian lenders; liquidity and cyber risks test 2027",
+  "summary": "Foreign capital has increased significantly in Indian lending institutions while cyber threats and liquidity challenges remain. Additionally, regulators have relaxed rules for large financial companies and rolled out fresh consumer guidelines.",
+  "why": "Changes in regulatory oversight and foreign capital inflows directly impact the growth and stability of Indian lenders.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/money-and-banking/2026-foreign-capital-floods-indian-lenders-liquidity-and-cyber-risks-test-2027/article71880024.ece",
+  "date": "2027-01-01",
+  "time": 1798803483,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "NBFCs",
+    "meaning": "Non-Banking Financial Companies provide banking services without holding a formal banking license."
+   },
+   {
+    "term": "liquidity",
+    "meaning": "The ease with which an asset can be converted into cash without affecting its market price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee closes first trading session of 2027 down 10 paise at 93.56",
+  "summary": "The Indian rupee weakened against the US dollar in the first trading session of the year. This depreciation was linked to rising crude oil prices driven by geopolitical tensions involving the United States and Iran.",
+  "why": "A weaker rupee and higher oil prices increase import costs and inflation pressures in India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece",
+  "date": "2027-01-01",
+  "time": 1798803133,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Forex",
+    "meaning": "Foreign exchange market where currencies are traded globally."
+   },
+   {
+    "term": "Brent crude",
+    "meaning": "A major trading classification of sweet light crude oil that serves as a global benchmark."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Dividend stocks: 6 firms that increased amount by up to 1640% in 2026; Chennai Petroleum, Indo Borax, Jeena Sikho, more",
+  "summary": "Several corporations significantly raised their dividend payouts in 2026 compared to the previous year. Chennai Petroleum Corporation recorded the highest increase.",
+  "why": "Higher dividend payouts indicate strong cash flows and reward equity investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/dividend-stocks-6-firms-that-increased-amount-by-up-to-1640-in-2026-chennai-petroleum-indo-borax-jeena-sikho-lifecare-11798802289763.html",
+  "date": "2027-01-01",
+  "time": 1798802555,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": {
+   "type": "Dividend",
+   "company": "Chennai Petroleum Corporation",
+   "detail": "Chennai Petroleum raised dividend by 1,640% to 87 rupees per share"
+  },
+  "terms": [
+   {
+    "term": "dividend",
+    "meaning": "A portion of a company's profit paid out to its shareholders."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Indian stock market in New Year 2027: Can Nifty 50 index break the 8-year 'January Jinx'? Here's what experts predict",
+  "summary": "The Nifty 50 index opened the year in the negative, sparking discussions on whether it will continue its historical trend of January losses.",
+  "why": "Market trends at the start of the year are closely watched by traders for directional sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html",
+  "date": "2027-01-01",
+  "time": 1798802079,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Nifty 50",
+    "meaning": "The flagship stock market index of the National Stock Exchange of India representing fifty major companies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+  "summary": "Ongoing military conflicts between Russia and Ukraine resulted in casualties and mutual accusations of ceasefire violations, accompanied by a public address from the Ukrainian president.",
+  "why": "Geopolitical conflicts in Europe affect global commodity supplies and international financial stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece",
+  "date": "2027-01-01",
+  "time": 1798802065,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Coal India output rises 9% to 82.2 MT in December",
   "summary": "Coal India increased its production by nine percent in December compared to the previous year. The state-owned miner is working towards its annual target.",
   "why": "Higher production by the country's top coal producer impacts energy supply and company revenue.",
@@ -17,6 +134,36 @@
    {
     "term": "fiscal",
     "meaning": "The financial year used by a company or government for accounting purposes."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Zepto raises ₹444 crore in pre-IPO placement ahead of IPO",
+  "summary": "Zepto raised funds through a pre-IPO share allotment at a discount compared to its previous funding round.",
+  "why": "Pre-IPO funding rounds provide crucial valuation benchmarks for upcoming public offerings.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/zepto-raises-444-crore-in-pre-ipo-placement-ahead-of-ipo/article71879952.ece",
+  "date": "2027-01-01",
+  "time": 1798801499,
+  "weight": 3,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "Fund raise",
+   "company": "Zepto",
+   "detail": "Raised 444 crore rupees at 30.63 rupees per share in a pre-IPO placement"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "Initial Public Offering is when a private company sells shares to the public for the first time."
+   },
+   {
+    "term": "pre-IPO placement",
+    "meaning": "Selling shares to select investors just before launching a public stock offering."
    }
   ],
   "check_figures": false
@@ -105,6 +252,28 @@
    {
     "term": "cryptocurrency",
     "meaning": "A digital currency that uses cryptography for security and operates independently of a central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex today | Stock Market Highlights: Markets end first trading session of 2027 on bearish note",
+  "summary": "Indian benchmark indices closed the first trading session of the year with minor losses.",
+  "why": "Benchmark index movements reflect overall investor sentiment in the domestic equity market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-1st-january-2027/article71877680.ece",
+  "date": "2027-01-01",
+  "time": 1798799375,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "bearish",
+    "meaning": "Market conditions characterized by falling prices and negative investor sentiment."
    }
   ],
   "check_figures": false
@@ -12979,170 +13148,6 @@
    {
     "term": "Immune disorder",
     "meaning": "A dysfunction of the body's immune system."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
-  "summary": "Global Capability Centres drove a large portion of tech jobs in India despite an overall decrease in hiring volumes and startup jobs.",
-  "why": "Employment trends in the technology sector reflect broader macroeconomic and corporate spending patterns.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/gccs-drive-one-third-of-tech-jobs-as-indias-workforce-grows-43/article71872644.ece",
-  "date": "2026-12-30",
-  "time": 1798637274,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Global Capability Centre",
-    "meaning": "Offshore units of multinational companies handling business operations."
-   },
-   {
-    "term": "Workforce",
-    "meaning": "The people engaged in or available for work."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SIR deleted voters must not be deprived of welfare benefits: Mamata",
-  "summary": "Mamata stated that voters whose names were deleted should not be deprived of welfare benefits.",
-  "why": "Public welfare distribution policies affect state fiscal allocations.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/west-bengal/sir-deleted-voters-must-not-be-deprived-of-welfare-benefits-mamata/article71872985.ece",
-  "date": "2026-12-30",
-  "time": 1798637222,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Regulator seeks full records of meeting that made Noel Tata's son a trustee",
-  "summary": "A regulator requested meeting records regarding the appointment of Noel Tata's son as a trustee amid ongoing disputes at Tata trusts.",
-  "why": "Governance issues at major business houses can impact shareholding stability and market confidence.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/sdtt-neville-tata-appointment-records-charity-commissioner-tata-sons-agm-11798634404747.html",
-  "date": "2026-12-30",
-  "time": 1798637082,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Trustee",
-    "meaning": "A person or firm that holds and administers property or assets for the benefit of a third party."
-   },
-   {
-    "term": "Regulator",
-    "meaning": "An official body supervising a particular industry or business activity."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bhatti refutes Opposition charges, says no delay in declaring drought-hit mandals",
-  "summary": "The Deputy Chief Minister refuted opposition claims regarding delays in declaring drought-affected mandals.",
-  "why": "Drought declarations determine the timing and release of agricultural relief funds.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/telangana/bhatti-refutes-opposition-charges-says-no-delay-in-declaring-drought-hit-mandals/article71872851.ece",
-  "date": "2026-12-30",
-  "time": 1798636971,
-  "weight": 1,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
-  "summary": "The Commerce Ministry clarified that a trade deal with the US carries no penalty if India fails to purchase a specific target of goods.",
-  "why": "Bilateral trade terms affect national import-export dynamics and commercial agreements.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
-  "date": "2026-12-30",
-  "time": 1798636826,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Tariff",
-    "meaning": "A tax or duty to be paid on a particular class of imports or exports."
-   },
-   {
-    "term": "Concession",
-    "meaning": "A reduction in price or a special advantage granted."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Borrow from Broadcom, lease to OpenAI: Oracle’s up to $15.7 billion loop to buy the ChatGPT maker’s own chips",
-  "summary": "Oracle is planning to borrow funds to purchase custom chips from Broadcom and lease them back to OpenAI.",
-  "why": "Large infrastructure transactions in AI hardware dictate revenue growth for tech giants.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html",
-  "date": "2026-12-30",
-  "time": 1798636719,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Lease",
-    "meaning": "A contract by which one party conveys land, property, or services to another for a specified time."
-   },
-   {
-    "term": "Chip",
-    "meaning": "A small semiconductor circuit used in electronic devices."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "A billion-dollar cybersecurity business takes shape at Infosys",
-  "summary": "Infosys disclosed details about its cybersecurity business, indicating it is larger than its competitor Tata Consultancy Services.",
-  "why": "It demonstrates segment-specific growth and competitive positioning among major IT firms.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/infosys-cybersecurity-revenue-nomura-tcs-wipro-hcltech-accenture-ai-deflation-11798615629181.html",
-  "date": "2026-12-30",
-  "time": 1798636610,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Cybersecurity",
-    "meaning": "The state of being protected against the criminal or unauthorized use of electronic data."
-   },
-   {
-    "term": "Disclosure",
-    "meaning": "The action of making new or secret information known."
    }
   ],
   "check_figures": false
