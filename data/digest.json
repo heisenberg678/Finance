@@ -1,18 +1,18 @@
 {
  "date": "2027-01-01",
- "time": 1798817520,
+ "time": 1798828312,
  "themes": [
   {
-   "title": "Stock Markets and Economy",
-   "text": "Indian benchmark indices ended the week flat or lower as rising crude oil prices due to West Asia tensions offset foreign investments and pushed bond yields up. Meanwhile, gross Goods and Services Tax collections grew significantly, and India's economic growth is projected to moderate while inflation eases."
+   "title": "Indian Stock Markets and Rupee Pressure",
+   "text": "Indian stock market indices and the rupee faced downward pressure at the start of the year due to rising global crude oil prices, US Treasury yields, and geopolitical tensions. Meanwhile, the NSE market capitalization increased over the prior year despite a decline in the Nifty index."
   },
   {
-   "title": "Corporate IPOs and Funding",
-   "text": "Regulators approved public share sales for multiple companies to raise funds, while other startups secured capital through pre-IPO placements. These developments reflect active fundraising and expansion activities within the domestic business landscape."
+   "title": "Corporate Investments and Public Offerings",
+   "text": "Several major companies announced large capital expenditure and investment plans, while regulators approved initial public offerings and removed additional disclosure norms for foreign portfolio investors. Additionally, firms like Zepto raised pre-IPO funding and tech giants implemented layoffs."
   },
   {
-   "title": "Regulatory and Policy Updates",
-   "text": "The Securities and Exchange Board of India scrapped additional disclosure norms for foreign portfolio investors with immediate effect. Additionally, new central bank regulations came into effect, introducing a revised customer liability framework for bank users and borrowers."
+   "title": "Macroeconomic Indicators and Government Policies",
+   "text": "India's gross Goods and Services Tax collections and UPI transactions reached record values, while the government reduced the windfall tax on diesel exports to zero. Furthermore, new central bank rules, tax reforms, and trade agreements came into effect."
   }
  ]
 }

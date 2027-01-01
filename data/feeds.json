@@ -1,5 +1,31 @@
 [
  {
+  "headline": "Imported Scotch whisky, vodka, & gin to cost less? India slashes duties on UK liquor as Phase 2 of trade deal kicks in",
+  "summary": "India reduced import duties on spirits from the UK following the implementation of a new trade agreement phase.",
+  "why": "This reduction in trade barriers can lower consumer prices and affect import volumes in the beverage sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/imported-scotch-whisky-vodka-gin-to-cost-less-india-slashes-duties-on-uk-liquor-as-phase-2-of-trade-deal-kicks-in-11798823831043.html",
+  "date": "2027-01-01",
+  "time": 1798826626,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "tariff",
+    "meaning": "A tax or duty imposed by a government on imported goods."
+   },
+   {
+    "term": "tranche",
+    "meaning": "A specific part or segment of a larger financial deal or agreement."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "UN force begins ‘orderly’ withdrawal from Lebanon",
   "summary": "A United Nations force started an orderly withdrawal from Lebanon after the UN Security Council previously approved some mission extensions.",
   "why": "Geopolitical shifts in the Middle East can influence global security and international markets.",
@@ -13203,28 +13229,6 @@
   "sector": "None",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Bihar Cabinet gives nod for Licchavi University in Vaishali",
-  "summary": "The Bihar cabinet approved the establishment of a new university, two luxury hotels, a resort, and significant funding for an industrial area.",
-  "why": "Large state-level investments in land and industrial infrastructure can boost regional economic growth and business activity.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/bihar/bihar-cabinet-gives-nod-for-licchavi-university-in-vaishali/article71872696.ece",
-  "date": "2026-12-31",
-  "time": 1798663250,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "Cabinet",
-    "meaning": "A group of senior ministers responsible for government policy and major administrative decisions."
-   }
-  ],
   "check_figures": false
  }
 ]
