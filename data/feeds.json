@@ -1,5 +1,56 @@
 [
  {
+  "headline": "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
+  "summary": "Petronet LNG invoked force majeure due to supply uncertainties from Qatar, impacting India's natural gas import outlook.",
+  "why": "It raises concerns about the stability and cost of natural gas imports for India's energy sector.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html",
+  "date": "2027-01-01",
+  "time": 1798805775,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Bangladesh PM Tarique Rahman calls for reset in ties with India amid tensions over Sheikh Hasina’s return",
+  "summary": "The Prime Minister of Bangladesh proposed a reset in bilateral relations with India amid diplomatic tensions.",
+  "why": "Diplomatic shifts between neighboring nations can influence trade relations and regional economic stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece",
+  "date": "2027-01-01",
+  "time": 1798805601,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Kerala State Electricity Board creates dedicated team for speedy BESS development",
+  "summary": "Kerala State Electricity Board established a dedicated team to accelerate the development of battery energy storage systems.",
+  "why": "",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/kerala-state-electricity-board-creates-dedicated-team-for-speedy-bess-development/article71880047.ece",
+  "date": "2027-01-01",
+  "time": 1798805387,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Mahanadi Water Disputes Tribunal completes hearing, reserves order",
   "summary": "The Mahanadi Water Disputes Tribunal has finished its hearings and will soon announce its final verdict.",
   "why": "Interstate water disputes affect regional economies, agriculture, and industrial development.",
@@ -19,6 +70,23 @@
     "meaning": "A written statement confirmed by oath or affirmation for use as evidence in court."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month",
+  "summary": "Five BSE 200 stocks, including Eternal and Eicher Motors, dropped to new 52-week low prices.",
+  "why": "It highlights weakening investor confidence in specific equities within the broader market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-5-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137224171.cms",
+  "date": "2027-01-01",
+  "time": 1798804997,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13070,84 +13138,6 @@
   "date": "2026-12-30",
   "time": 1798638787,
   "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "High Malaysian stocks will likely rein in palm oil prices in 2027",
-  "summary": "Analysts predict that high Malaysian stock levels will help control palm oil prices in 2027. Meanwhile, potential El Niño risks and steady underlying demand are expected to prevent prices from falling too low.",
-  "why": "Edible oil price trends affect consumer inflation and agricultural commodity trading.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/high-malaysian-stocks-will-likely-rein-in-palm-oil-prices-in-2027/article71872935.ece",
-  "date": "2026-12-30",
-  "time": 1798638448,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "El Niño",
-    "meaning": "A climate pattern involving warming surface waters in the Pacific Ocean that often disrupts global weather and agricultural yields."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Financial irregularities: Kitex Group files appeal before Kerala HC to set aside Single Bench order",
-  "summary": "Kitex Group has filed an appeal in the Kerala High Court against a Single Bench order regarding financial irregularities. A shareholder had previously asked the court to direct SEBI to review complaints about financial reporting and related-party transactions.",
-  "why": "Corporate governance and regulatory scrutiny of listed companies are vital for protecting investor interests.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/financial-irregularities-kitex-group-files-appeal-before-kerala-hc-to-set-aside-single-bench-order/article71871947.ece",
-  "date": "2026-12-30",
-  "time": 1798638340,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "related-party transactions",
-    "meaning": "Business deals or arrangements between two parties who share a preexisting commercial or personal relationship."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Karnataka Tourism Department plans premium dining cruises on Gurupura and Netravathi rivers",
-  "summary": "The Karnataka Tourism Department is planning premium dining cruises along the Gurupura and Netravathi rivers. The project will feature daily high-tea and dinner cruises alongside private rentals for events.",
-  "why": "Regional tourism infrastructure developments can boost local service sector activity.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-tourism-department-plans-premium-dining-cruises-on-gurupura-and-netravathi-rivers/article71872762.ece",
-  "date": "2026-12-30",
-  "time": 1798637935,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Ballari MP urges Centre to expedite Krishna-Pennar river-linking project",
-  "summary": "A Member of Parliament from Ballari has urged the central government to speed up the Krishna-Pennar river-linking project. This project is part of a broader river interlinking system proposal.",
-  "why": "Large-scale infrastructure and water projects involve substantial public capital expenditure and regional economic impact.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/ballari-mp-urges-centre-to-expedite-krishna-pennar-river-linking-project/article71872734.ece",
-  "date": "2026-12-30",
-  "time": 1798637664,
-  "weight": 2,
   "sector": "Infrastructure & Realty",
   "action": null,
   "terms": [],
