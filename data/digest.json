@@ -1,22 +1,18 @@
 {
  "date": "2027-01-01",
- "time": 1798805521,
+ "time": 1798817520,
  "themes": [
   {
-   "title": "Indian Stock Markets and Rupee Pressure",
-   "text": "Indian stock market indices and the rupee opened lower at the start of 2027. Rising global crude oil prices, driven by Middle East geopolitical tensions involving the US and Iran, negatively impacted market sentiment and increased pressure on the currency."
+   "title": "Stock Markets and Economy",
+   "text": "Indian benchmark indices ended the week flat or lower as rising crude oil prices due to West Asia tensions offset foreign investments and pushed bond yields up. Meanwhile, gross Goods and Services Tax collections grew significantly, and India's economic growth is projected to moderate while inflation eases."
   },
   {
-   "title": "Economic Indicators and Tax Collections",
-   "text": "India's gross Goods and Services Tax collections grew by 24 percent year-over-year in December to over 2.16 lakh crore rupees. Meanwhile, reports indicated that the fiscal deficit for the 2027 financial year may slightly exceed the budgeted target."
+   "title": "Corporate IPOs and Funding",
+   "text": "Regulators approved public share sales for multiple companies to raise funds, while other startups secured capital through pre-IPO placements. These developments reflect active fundraising and expansion activities within the domestic business landscape."
   },
   {
-   "title": "Corporate Funding and Public Offerings",
-   "text": "Zepto raised 444 crore rupees in a pre-IPO share placement at a discount, which caused Swiggy shares to drop 8 percent. Additionally, various companies reported quarterly financial updates, corporate actions, and new contract wins."
-  },
-  {
-   "title": "Banking and Regulatory Updates",
-   "text": "New central bank regulations and tax legislations came into effect, including revised customer liability frameworks and the removal of arrest powers for tax officers. The Reserve Bank of India also penalized a co-operative bank for loan and real estate violations."
+   "title": "Regulatory and Policy Updates",
+   "text": "The Securities and Exchange Board of India scrapped additional disclosure norms for foreign portfolio investors with immediate effect. Additionally, new central bank regulations came into effect, introducing a revised customer liability framework for bank users and borrowers."
   }
  ]
 }
