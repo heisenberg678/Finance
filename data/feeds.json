@@ -1,5 +1,56 @@
 [
  {
+  "headline": "Opportunities to buy electricity at lower prices lost, says KSEB",
+  "summary": "The state electricity board claims that regulatory delays caused missed opportunities to buy cheaper power.",
+  "why": "Delays in power procurement approvals can increase operational costs for utility providers and impact consumer tariffs.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/opportunities-to-buy-electricity-at-lower-prices-lost-says-kseb/article71881248.ece",
+  "date": "2027-01-02",
+  "time": 1798831095,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
+  "summary": "Private equity and venture capital investments in Tamil Nadu experienced a slight decrease, though new startups continued to secure funds.",
+  "why": "Funding trends indicate the health of the startup ecosystem and investor confidence in regional emerging businesses.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-sees-marginal-dip-in-pe-vc-investment-deals-but-emerging-ventures-attract-funding/article71881094.ece",
+  "date": "2027-01-02",
+  "time": 1798831080,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "22 streets in Perambur, Vyasarpadi to get a ₹42-cr. makeover in six months",
+  "summary": "A government proposal approved a budget to upgrade several streets with better infrastructure and facilities over a six-month period.",
+  "why": "Public infrastructure spending stimulates local economic activity and urban development.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/chennai/22-streets-in-tamil-nadu-cm-joseph-vijays-perambur-constituency-to-get-42-crore-makeover-with-new-footpaths-parking-zones/article71878017.ece",
+  "date": "2027-01-02",
+  "time": 1798830997,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Murugan criticises TVK-led government over governance issues, accuses it of wasting taxpayers’ money",
   "summary": "A politician criticized the state government for poor governance and accused the Chief Minister of avoiding responsibilities regarding water supply.",
   "why": "",
@@ -13155,80 +13206,6 @@
   "sector": "None",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Odisha Cabinet approves agreement reached between Odisha, Chhattisgarh CMs on Mahanadi water sharing",
-  "summary": "The state government approved a pact regarding water sharing with a neighboring state and set a deadline for an official legal filing.",
-  "why": "Inter-state resource agreements can impact regional infrastructure and agricultural economies.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/odisha/odisha-cabinet-approves-agreement-reached-between-odisha-chhattisgarh-cms-on-mahanadi-water-sharing/article71873993.ece",
-  "date": "2026-12-31",
-  "time": 1798669128,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Tribunal",
-    "meaning": "An official body set up to settle legal disputes."
-   },
-   {
-    "term": "Affidavit",
-    "meaning": "A written statement confirmed by oath for use in a court."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Naveen Patnaik again warns against compromising Odisha interest in Mahanadi water sharing",
-  "summary": "A political leader raised concerns about a water-sharing agreement and demanded specific flow volumes and a halt to upstream construction.",
-  "why": "Disputes over water resources can affect regional planning and agricultural investments.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/odisha/naveen-patnaik-again-warns-against-compromising-odisha-interest-in-mahanadi-water-sharing/article71873631.ece",
-  "date": "2026-12-31",
-  "time": 1798668704,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Barrages",
-    "meaning": "Low dams built across rivers to control water flow."
-   },
-   {
-    "term": "Non-monsoon flow",
-    "meaning": "The volume of water moving through a river during drier months."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Over 5.2 Lakh women receive ₹10,000 each, under Uttarakhand self-reliance scheme",
-  "summary": "The Uttarakhand government distributed ten thousand rupees each to over five lakh women under a self-reliance program.",
-  "why": "Direct benefit transfers like this affect regional economic activity and government welfare spending.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/uttarakhand/over-52-lakh-women-receive-10000-each-under-uttarakhand-self-reliance-scheme/article71873928.ece",
-  "date": "2026-12-31",
-  "time": 1798668529,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "self-help groups",
-    "meaning": "Small financial cooperatives formed by local people to help each other save money and get loans."
-   }
-  ],
   "check_figures": false
  }
 ]
