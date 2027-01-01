@@ -1,5 +1,138 @@
 [
  {
+  "headline": "BSE shares rise as new fees kick in",
+  "summary": "BSE stock prices increased following the introduction of new exchange fees, with substantial trading volume recorded.",
+  "why": "Higher fees can boost exchange revenues and impact investor sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/bse-shares-rise-as-new-fees-kick-in/article71879509.ece",
+  "date": "2027-01-01",
+  "time": 1798790652,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Deep-sea fishing access pass move triggers protest in fisheries sector",
+  "summary": "Fisheries representatives in Kerala are protesting against a proposed plan concerning deep-sea fishing access passes.",
+  "why": "Policy changes affecting fishing sectors can impact local livelihoods and food supply chains.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/deep-sea-fishing-access-pass-move-triggers-protest-in-fisheries-sector/article71879481.ece",
+  "date": "2027-01-01",
+  "time": 1798790414,
+  "weight": 1,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Budget FY28 may skip broad tariff overhaul, stick to input duty cuts",
+  "summary": "The upcoming national budget may avoid comprehensive tariff changes in favor of targeted input duty cuts to support trade talks.",
+  "why": "Budget tax policies directly influence manufacturing costs, import duties, and international trade agreements.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/budget-fy28-may-skip-broad-tariff-overhaul-stick-to-input-duty-cuts/article71879473.ece",
+  "date": "2027-01-01",
+  "time": 1798790137,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "tariff",
+    "meaning": "A tax imposed by a government on imported goods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Star Cement shares rally 14% after recent crash, biggest 1-day surge in over 5 years. What triggered the turnaround?",
+  "summary": "Star Cement shares experienced a strong single-day rally, marking their largest gain in over five years after a prior annual decline.",
+  "why": "Sharp stock rebounds highlight sudden shifts in investor sentiment for sector stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/star-cement-shares-rally-14-after-recent-crash-biggest-1-day-surge-in-over-5-years-what-triggered-the-turnaround-11798788731286.html",
+  "date": "2027-01-01",
+  "time": 1798789624,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Upcoming dividend, bonus, split in January 2027: TCS, Sheetal Cool Products, Shukra Medtech, more - Check record dates",
+  "summary": "Several listed companies have announced upcoming record dates for corporate payouts and structural actions in January 2027.",
+  "why": "Record dates dictate investor eligibility for dividends and stock splits, influencing short-term trading.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-buyback-split-in-january-2027-tcs-sheetal-cool-products-shukra-medtech-more-check-record-dates-11798785769204.html",
+  "date": "2027-01-01",
+  "time": 1798789408,
+  "weight": 2,
+  "sector": "None",
+  "action": {
+   "type": "Dividend",
+   "company": "TCS",
+   "detail": "Shukra Medtech interim dividend record date January 11, TCS record date January 16"
+  },
+  "terms": [
+   {
+    "term": "record date",
+    "meaning": "The cut-off date established by a company to determine which shareholders are eligible to receive a dividend or corporate action."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RVNL edges up, but stays near 52-week low",
+  "summary": "Rail Vikas Nigam shares saw a slight increase despite nearing annual lows, even after the company became the lowest bidder for a railway project.",
+  "why": "Securing new infrastructure bids signals potential revenue growth for engineering and construction firms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/rvnl-edges-up-but-stays-near-52-week-low/article71879470.ece",
+  "date": "2027-01-01",
+  "time": 1798789315,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Will implement UCC in Assam in 2027 as President gives nod to legislation: Himanta",
+  "summary": "Assam will proceed to implement the Uniform Civil Code following presidential approval of the legislation.",
+  "why": "Major legislative implementations shape national legal frameworks and social policies.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/assam/will-implement-ucc-in-assam-in-2027-as-president-gives-nod-to-legislation-himanta/article71879466.ece",
+  "date": "2027-01-01",
+  "time": 1798789207,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "India brings 255 iron and steel entities under carbon credit trading scheme",
   "summary": "The government has included 255 iron and steel companies in a carbon credit trading scheme.",
   "why": "It forces emission-intensive industries to meet environmental targets, potentially impacting their operating costs.",
@@ -39,6 +172,28 @@
    {
     "term": "IPTV",
     "meaning": "Internet Protocol Television, a service that delivers television programming using internet technology."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Gross GST collections up 24% to over ₹2.16 lakh crore in December",
+  "summary": "Gross Goods and Services Tax collections registered significant year-over-year growth during December and the broader fiscal period.",
+  "why": "Strong tax collections serve as a key indicator of domestic economic activity and government revenue health.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece",
+  "date": "2027-01-01",
+  "time": 1798788934,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "GST collections",
+    "meaning": "The total tax revenue collected by the government from the Goods and Services Tax."
    }
   ],
   "check_figures": false
@@ -367,6 +522,28 @@
   "sector": "None",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Can Nvidia regain investor confidence and reclaim its record valuation in 2027?",
+  "summary": "Nvidia shares faced a major drop in market value over the past year despite solid finances, due to regulatory challenges and competition.",
+  "why": "Declines in mega-cap tech stocks can sway broader global market trends.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-nvidia-regain-investor-confidence-and-reclaim-its-record-valuation-in-2027/slideshow/137218824.cms",
+  "date": "2027-01-01",
+  "time": 1798784917,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "market value",
+    "meaning": "The total dollar value of a company's shares of stock."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -12981,193 +13158,6 @@
    {
     "term": "multibagger",
     "meaning": "A stock that gives returns that are multiple times its initial investment cost."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Chennai Port achieves all-time record in pig iron export handling",
-  "summary": "Chennai Port handled a record shipment of pig iron, beating a previous high set in September.",
-  "why": "It reflects cargo handling efficiency and industrial export activity at domestic ports.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/chennai-port-achieves-all-time-record-in-pig-iron-export-handling/article71872405.ece",
-  "date": "2026-12-30",
-  "time": 1798629123,
-  "weight": 1,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "pig iron",
-    "meaning": "The intermediate product of smelting iron ore with a high carbon content, destined for further processing."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Markets fall for second day amid bank stock sell-off, U.S. Fed rate hike fears; Sensex down 635 points",
-  "summary": "Indian stock markets dropped for the second consecutive day due to a sell-off in bank stocks and worries over U.S. rate hikes.",
-  "why": "Broader market declines impact investor portfolio values and signal negative sentiment.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/markets-fall-for-second-day-amid-bank-stock-sell-off-us-fed-rate-hike-fears-sensex-down-635-points/article71872502.ece",
-  "date": "2026-12-30",
-  "time": 1798629064,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "benchmark",
-    "meaning": "A standard against which the performance of a security or market can be measured."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "China’s support to Pakistan, Yarlung Tsangpo dam undercut efforts to improve ties with India: U.S. report",
-  "summary": "A U.S. report stated that China's support for Pakistan and building of the Yarlung Tsangpo dam hinder efforts to improve ties with India.",
-  "why": "Geopolitical tensions can impact regional stability and economic policies.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/chinas-support-to-pakistan-yarlung-tsangpo-dam-undercut-efforts-to-improve-ties-with-india-us-report/article71872406.ece",
-  "date": "2026-12-30",
-  "time": 1798629042,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Banking Stocks to Buy: Nuvama prefers banks over NBFCs, bets on ICICI Bank, HDFC Bank and Kotak Bank | Here's why",
-  "summary": "An advisory firm prefers large private banks like ICICI Bank, HDFC Bank, and Kotak Mahindra Bank over NBFCs due to better growth and margins.",
-  "why": "Guidance from major brokerages can influence institutional investments in Indian banking stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/banking-stocks-to-buy-nuvama-prefers-banks-over-nbfcs-bets-on-icici-bank-hdfc-bank-and-kotak-bank-heres-why-11798625798939.html",
-  "date": "2026-12-30",
-  "time": 1798628581,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "NBFC",
-    "meaning": "Non-Banking Financial Company providing banking services without holding a banking license."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sensex today | Stock Market Highlights: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most",
-  "summary": "Domestic equity benchmarks ended lower following a volatile trading session. Financial and exchange-related stocks experienced some of the steepest losses.",
-  "why": "Tracking sectoral drops helps investors understand where capital is flowing out of the market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-30th-december-2026/article71869139.ece",
-  "date": "2026-12-30",
-  "time": 1798628355,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Stock market today: Sensex falls 635 points, Nifty slips 0.78%; Dalal Street stares at first annual loss in a decade",
-  "summary": "Indian benchmark indices declined as investors remained cautious ahead of the release of the US central bank meeting minutes.",
-  "why": "Market drops reflect changing investor sentiment and can impact overall portfolio values.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/stock-market-today-sensex-falls-635-points-nifty-slips-0-78-dalal-street-stares-at-first-annual-loss-in-a-decade-11798625199955.html",
-  "date": "2026-12-30",
-  "time": 1798628023,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Sensex",
-    "meaning": "A stock market index representing thirty well-established companies listed on the Bombay Stock Exchange."
-   },
-   {
-    "term": "Nifty",
-    "meaning": "An index that tracks the fifty largest stocks listed on the National Stock Exchange of India."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Centre sets up panel to review National Mineral Policy",
-  "summary": "The central government established a committee to examine and update the rules governing the mining sector.",
-  "why": "Policy reviews can change operational rules and future growth prospects for mining companies.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Economy/centre-sets-up-panel-to-review-national-mineral-policy/article71872364.ece",
-  "date": "2026-12-30",
-  "time": 1798627790,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Cyber fraud network busted in Delhi, 23 arrested; ₹8,000-crore cryptocurrency trail exposed",
-  "summary": "Law enforcement uncovered a major financial fraud operation involving cryptocurrency transactions worth billions of rupees.",
-  "why": "Large cyber frauds highlight regulatory and security challenges within digital asset networks.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/cyber-fraud-network-busted-in-delhi-23-arrested-8000-crore-cryptocurrency-trail-exposed/article71872233.ece",
-  "date": "2026-12-30",
-  "time": 1798627288,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Cryptocurrency",
-    "meaning": "A digital currency secured by cryptography, making it nearly impossible to counterfeit."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Chinese share in India's 4.9-MT finished steel imports rises 10% in Apr-Oct",
-  "summary": "China's portion of finished steel imported into India increased significantly over a several-month period.",
-  "why": "Rising imports from a single country can affect domestic metal producers and trade balances.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/commodities/chinese-share-in-indias-49-mt-finished-steel-imports-rises-10-in-apr-oct/article71872322.ece",
-  "date": "2026-12-30",
-  "time": 1798627183,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Finished steel",
-    "meaning": "Steel products that have completed all manufacturing processes and are ready for end-use."
    }
   ],
   "check_figures": false
