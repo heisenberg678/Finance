@@ -1,5 +1,115 @@
 [
  {
+  "headline": "Coal India output rises 9% to 82.2 MT in December",
+  "summary": "Coal India increased its production by nine percent in December compared to the previous year. The state-owned miner is working towards its annual target.",
+  "why": "Higher production by the country's top coal producer impacts energy supply and company revenue.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece",
+  "date": "2027-01-01",
+  "time": 1798801576,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "fiscal",
+    "meaning": "The financial year used by a company or government for accounting purposes."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "‘Today is your last working day’: Early-morning layoff emails shock thousands at Meta and Oracle during AI push",
+  "summary": "Tech giants Meta and Oracle laid off thousands of employees as part of a shift toward artificial intelligence. Affected staff received different treatments regarding severance and immediate access removal.",
+  "why": "It shows how major technology investments in artificial intelligence are reshaping corporate workforces.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/today-is-your-last-working-day-early-morning-layoff-emails-shock-thousands-at-meta-and-oracle-during-ai-push-11798799802703.html",
+  "date": "2027-01-01",
+  "time": 1798801326,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "severance",
+    "meaning": "Money and benefits paid by an employer to an employee when losing their job."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI to issue ₹10 and ₹20 denomination notes with enhanced security features",
+  "summary": "The Reserve Bank of India announced plans to release ten and twenty rupee notes with better security features and increased thickness for durability.",
+  "why": "New currency designs help combat counterfeiting and improve the lifespan of physical money in circulation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/rbi-to-issue-10-and-20-denomination-notes-with-enhanced-security-features/article71879918.ece",
+  "date": "2027-01-01",
+  "time": 1798800833,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "denomination",
+    "meaning": "The face value of a banknote or coin."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "ITC Hotels, Indian Hotels, Leela Palaces, Lemon Tree: Elara Capital sets target prices for hospitality stocks - Details",
+  "summary": "Elara Capital gave buy ratings and positive target prices for several major hotel companies. The brokerage maintains a favorable view of the hospitality sector for the upcoming year.",
+  "why": "Analyst ratings can influence investor sentiment and share prices in the hospitality sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/itc-hotels-indian-hotels-leela-palaces-lemon-tree-elara-capital-sets-target-prices-for-hospitality-stocks-details-11798799554074.html",
+  "date": "2027-01-01",
+  "time": 1798800282,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "brokerage",
+    "meaning": "A firm that buys and sells securities on behalf of investors and provides market research."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bank of Maharashtra fraud: Cops find Chinese link; woman accused ‘converted’ crypto into cash",
+  "summary": "Police investigating a Bank of Maharashtra fraud found a connection to China involving the conversion of cryptocurrency into cash. Stolen funds were moved through multiple financial accounts.",
+  "why": "It highlights emerging cross-border cyber fraud risks involving digital assets within the Indian banking system.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-cops-find-chinese-link-woman-accused-converted-crypto-into-cash/article71879852.ece",
+  "date": "2027-01-01",
+  "time": 1798799937,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "cryptocurrency",
+    "meaning": "A digital currency that uses cryptography for security and operates independently of a central bank."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "India asks Pakistan to expedite release of Indian prisoners in its custody",
   "summary": "India requested Pakistan to expedite the release of Indian prisoners under an existing bilateral framework.",
   "why": "Diplomatic exchanges reflect ongoing geopolitical relations between neighbouring countries.",
@@ -13035,123 +13145,6 @@
     "meaning": "The action of making new or secret information known."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "As severe drought affects livelihoods, Maharashtra readies relief package, water conservation measures",
-  "summary": "The Maharashtra government is preparing a relief package and conservation measures following severe drought conditions.",
-  "why": "It impacts agricultural output and rural incomes in the state.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/as-severe-drought-affects-livelihoods-maharashtra-readies-relief-package-water-conservation-measures/article71872889.ece",
-  "date": "2026-12-30",
-  "time": 1798636317,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Drought",
-    "meaning": "A prolonged period of abnormally low rainfall leading to a shortage of water."
-   },
-   {
-    "term": "Taluka",
-    "meaning": "An administrative district for taxation and administrative purposes in India."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "NMC proposes raising age limit for medical faculty to 75",
-  "summary": "The National Medical Commission proposed raising the age limit for medical faculty members.",
-  "why": "Regulatory changes in medical education affect workforce availability in the healthcare sector.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/sci-tech/health/nmc-proposes-raising-age-limit-for-medical-faculty-to-75/article71872741.ece",
-  "date": "2026-12-30",
-  "time": 1798636187,
-  "weight": 1,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "Faculty",
-    "meaning": "The teaching and administrative staff of an educational institution."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US Stock Market live: Nasdaq, S&P 500 futures edge higher as chip stocks recover; Fed minutes in focus",
-  "summary": "US stock futures rose as chip stocks recovered while market participants awaited Federal Reserve minutes.",
-  "why": "Global market movements influence investor sentiment and equity flows in India.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
-  "date": "2026-12-30",
-  "time": 1798636007,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Futures",
-    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
-   },
-   {
-    "term": "Fed",
-    "meaning": "The Federal Reserve, which is the central bank of the United States."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SGOU signs MoU with MG University Innovation Foundation for skill-based courses",
-  "summary": "SGOU signed an MoU with MG University Innovation Foundation to offer skill-based vocational training and startup support.",
-  "why": "Skill development partnerships foster employment opportunities and startup ecosystems.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/sgou-signs-mou-with-mg-university-innovation-foundation-for-skill-based-courses/article71872333.ece",
-  "date": "2026-12-30",
-  "time": 1798635730,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Incubation",
-    "meaning": "Services designed to support startup companies during the early stages of business development."
-   },
-   {
-    "term": "Vocational",
-    "meaning": "Relating to an occupation or employment."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "T.N. govt. fixes ₹10,000 limit on personal cash carried by government staff; register mandatory for higher amounts",
-  "summary": "The Tamil Nadu government restricted the amount of personal cash government employees can carry without a mandatory register.",
-  "why": "State administrative guidelines regulate public servant expense transparency.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-fixes-10000-limit-on-personal-cash-carried-by-government-staff-register-mandatory-for-higher-amounts/article71872302.ece",
-  "date": "2026-12-30",
-  "time": 1798635729,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
