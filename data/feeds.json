@@ -1,5 +1,88 @@
 [
  {
+  "headline": "India cuts windfall tax on diesel exports to zero",
+  "summary": "The government has reduced the windfall tax on diesel exports down to zero.",
+  "why": "It impacts the export earnings and profitability of domestic oil refiners.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/india-cuts-windfall-tax-on-diesel-exports-to-zero/article71880012.ece",
+  "date": "2027-01-01",
+  "time": 1798807677,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Windfall tax",
+    "meaning": "A high tax levied by governments on companies that suddenly benefit from unexpected market conditions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Pakistan warns Afghan Taliban of 'retribution' if it continues to harbour terrorist groups",
+  "summary": "Pakistan issued a warning to the Afghan Taliban following recent terrorist attacks.",
+  "why": "Geopolitical tensions in the region can influence regional security and stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/pakistan-warns-afghan-taliban-of-retribution-if-it-continues-to-harbour-terrorist-groups/article71880205.ece",
+  "date": "2027-01-01",
+  "time": 1798807469,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI receives $166.88 billion under concessional foreign-exchange swap facility",
+  "summary": "The central bank received billions under a foreign-exchange swap facility to support the local currency.",
+  "why": "It indicates central bank interventions to stabilize the exchange rate of the rupee.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/forex/rbi-receives-16688-billion-under-concessional-foreign-exchange-swap-facility/article71880046.ece",
+  "date": "2027-01-01",
+  "time": 1798807077,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Foreign-exchange swap",
+    "meaning": "An agreement to exchange currencies between two parties for a specific period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US Treasury selloff drags India bonds to 2-month low",
+  "summary": "Rising US Treasury yields and higher oil prices pushed Indian government bond yields to a two-month high.",
+  "why": "Higher bond yields raise borrowing costs for the government and corporate sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms",
+  "date": "2027-01-01",
+  "time": 1798806461,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Benchmark yield",
+    "meaning": "The standard interest rate on government debt used as a reference to price other loans and bonds."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
   "summary": "Petronet LNG invoked force majeure due to supply uncertainties from Qatar, impacting India's natural gas import outlook.",
   "why": "It raises concerns about the stability and cost of natural gas imports for India's energy sector.",
@@ -155,6 +238,28 @@
    {
     "term": "Bench time",
     "meaning": "The period when employees are not assigned to any active client projects."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Quick commerce, food delivery platforms clock record orders as India rings in 2027",
+  "summary": "Quick commerce and food delivery platforms recorded high order volumes during New Year celebrations.",
+  "why": "It reflects consumer demand trends for digital retail and delivery platforms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027/article71879964.ece",
+  "date": "2027-01-01",
+  "time": 1798803522,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "Quick commerce",
+    "meaning": "A type of e-commerce focused on extremely fast delivery of small quantities of goods."
    }
   ],
   "check_figures": false
@@ -4014,6 +4119,67 @@
     "meaning": "A type of private debt where a fund provides loans directly to a business without intermediaries."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Removal of Additional Disclosure Framework",
+  "summary": "The market regulator has removed the additional disclosure framework for certain entities.",
+  "why": "Changes compliance rules for listed companies and market participants.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+  "date": "2027-01-01",
+  "time": 1798741800,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Disclosure",
+    "meaning": "The release of all relevant information about a company so investors can make informed decisions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Settlement Order in the matter of delay in intimation change by FPI QSF",
+  "summary": "A settlement order was issued by SEBI regarding a delay in intimation change by an FPI.",
+  "why": "It highlights regulatory enforcement regarding timely reporting by foreign investors.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/settlement-order-in-the-matter-of-delay-in-intimation-change-by-fpi-qsf_106605.html",
+  "date": "2027-01-01",
+  "time": 1798741800,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "FPI",
+    "meaning": "Foreign Portfolio Investor who invests in financial assets like stocks and bonds in another country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Adjudication Order in the matter of Thematic Inspection of Finvasia Securities Private Limited",
+  "summary": "An adjudication order was passed following a thematic inspection of a specific securities firm.",
+  "why": "It shows regulatory scrutiny on stock brokers and financial intermediaries.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/adjudication-order-in-the-matter-of-thematic-inspection-of-finvasia-securities-private-limited_106603.html",
+  "date": "2027-01-01",
+  "time": 1798741800,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -11498,6 +11664,23 @@
   "check_figures": false
  },
  {
+  "headline": "Appeal No. 7215 of 2026 filed by Dhiraj Pal",
+  "summary": "An appeal was filed by an individual before the securities market authorities.",
+  "why": "It reflects ongoing legal challenges in the securities appellate system.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "SEBI",
+  "official": true,
+  "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7215-of-2026-filed-by-dhiraj-pal_106600.html",
+  "date": "2026-12-31",
+  "time": 1798655400,
+  "weight": 1,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
   "summary": "SEBI issued a final order following an inspection regarding an individual.",
   "why": "Regulatory orders help maintain market integrity and compliance.",
@@ -12954,193 +13137,6 @@
     "meaning": "A financial firm that buys and sells securities on behalf of clients and provides investment research."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "Tejas Networks: Tata Group stock to be in focus after signing $77 million international 4G equipment deal",
-  "summary": "A Tata Group network company secured a large international deal to supply 4G equipment and services. The multi-year supply agreement will be executed over several financial years starting in the future.",
-  "why": "International order wins provide revenue visibility and impact corporate valuations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/tejas-networks-tata-group-stock-to-be-in-focus-after-signing-77-million-international-4g-equipment-deal-11798637443783.html",
-  "date": "2026-12-30",
-  "time": 1798640368,
-  "weight": 2,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "Base station",
-    "meaning": "Fixed communication equipment that connects wireless devices to a cellular network."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Infra push, conservation and early summer preparedness in focus for Hyderabad water board",
-  "summary": "A municipal water board prioritized infrastructure enhancement, environmental conservation, and seasonal preparedness. These measures focus on improving urban resource management.",
-  "why": "Urban utility governance affects municipal service delivery and civic infrastructure costs.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/Hyderabad/infra-push-conservation-and-early-summer-preparedness-in-focus-for-hyderabad-water-board/article71872834.ece",
-  "date": "2026-12-30",
-  "time": 1798640367,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "12 units of lower Sileru hydro electric project to become operational in phases in two years",
-  "summary": "Units of a hydroelectric project are scheduled to become operational in phases over two years. Meanwhile, the energy department reduced distribution losses and lowered power procurement costs.",
-  "why": "Lower power procurement costs improve the financial health of state utilities.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/12-units-of-lower-sileru-hydro-electric-project-to-become-operational-in-phases-in-two-years/article71873113.ece",
-  "date": "2026-12-30",
-  "time": 1798640354,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Distribution losses",
-    "meaning": "Electrical energy lost in the distribution network before it reaches end consumers, often due to technical issues or theft."
-   },
-   {
-    "term": "Power procurement",
-    "meaning": "The process by which electricity distribution companies buy power from generators to supply customers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Mysuru hotels opt out of New Year celebrations over excise fees",
-  "summary": "Hotel owners in a city decided not to participate in New Year celebrations due to heavy excise fees. They stated that these restrictions negatively impact local tourism and business operations.",
-  "why": "Hospitality sector revenues are sensitive to local taxation and regulatory restrictions.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/mysuru-hotels-opt-out-of-new-year-celebrations-over-excise-fees/article71873012.ece",
-  "date": "2026-12-30",
-  "time": 1798639500,
-  "weight": 1,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Excise fees",
-    "meaning": "Taxes levied by the government on the manufacture, sale, or consumption of specific goods like alcohol."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Environmental Audit Committee assesses effluent units in Vellore, Ranipet, Tirupattur",
-  "summary": "An environmental audit committee inspected pollution control units in specific districts. The inspection followed the previous closure of numerous leather tanneries that caused river pollution.",
-  "why": "Environmental compliance impacts industrial operations and regulatory penalties for manufacturing sectors.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/environmental-audit-committee-assesses-effluent-units-in-vellore-ranipet-tirupattur/article71872908.ece",
-  "date": "2026-12-30",
-  "time": 1798639379,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Effluent",
-    "meaning": "Liquid waste or sewage discharged into a river or the sea from an industrial or manufacturing facility."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sikkim to launch integrated online permit system for tourists from January 1",
-  "summary": "A state government is launching an integrated online permit system for tourists to streamline approvals. Designated authorities will handle processing under this digital governance initiative.",
-  "why": "Digital platforms improve administrative efficiency and boost regional tourism management.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/sikkim/sikkim-to-launch-integrated-online-permit-system-for-tourists-from-january-1/article71873164.ece",
-  "date": "2026-12-30",
-  "time": 1798639342,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Andhra Pradesh govt. launches sale of toor dal at ₹100 per kg through fair-price shops",
-  "summary": "A state government initiated subsidized sales of essential food items and cooking oil through fair-price shops. The welfare scheme aims to cover millions of families across the state.",
-  "why": "Subsidized food distribution affects public expenditure and impacts inflation management for households.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-govt-launches-sale-of-toor-dal-at-100-per-kg-through-fair-price-shops/article71872157.ece",
-  "date": "2026-12-30",
-  "time": 1798639337,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Fair-price shops",
-    "meaning": "Government-regulated ration shops that distribute essential commodities at subsidized prices to the public."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Google, Microsoft and Meta turn away from Nvidia? How Jensen Huang's chip empire is losing its grip",
-  "summary": "Major tech companies like Google, Microsoft, and Meta are reducing their reliance on Nvidia by developing their own artificial intelligence chips. This shift is starting to challenge Nvidia's strong market dominance in AI hardware.",
-  "why": "Changes in chip demand can significantly impact the stock prices and market value of major technology giants.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/google-microsoft-and-meta-turn-away-from-nvidia-how-jensen-huangs-chip-empire-is-losing-its-grip-11798636694473.html",
-  "date": "2026-12-30",
-  "time": 1798638881,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "AI chip",
-    "meaning": "A specialized computer processor designed to efficiently run artificial intelligence and machine learning tasks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Kollam Corporation council takes up drinking water projects, public space upgrades",
-  "summary": "The Kollam Corporation council has approved drinking water projects and public space upgrades. As part of this, the division development fund was increased from ₹30 lakh to ₹50 lakh.",
-  "why": "Local civic body budget increases highlight regional public spending priorities.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/kerala/kollam-corporation-council-takes-up-drinking-water-projects-public-space-upgrades/article71872306.ece",
-  "date": "2026-12-30",
-  "time": 1798638787,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
