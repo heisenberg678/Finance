@@ -1,5 +1,105 @@
 [
  {
+  "headline": "Mumbai-Ahmedabad bullet train project first stretch to be opened for public in 2027 second half",
+  "summary": "The first section of the Mumbai-Ahmedabad bullet train project is scheduled to open in the second half of 2027.",
+  "why": "It marks a major milestone in India's high-speed railway infrastructure development.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/mumbai-ahmedabad-bullet-train-project-first-stretch-to-be-opened-for-public-in-2027-second-half/article71880692.ece",
+  "date": "2027-01-01",
+  "time": 1798820124,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
+  "summary": "A US copper tariff has raised global prices, which may cause margin pressure and higher input costs for cable manufacturers.",
+  "why": "It directly affects the profitability and manufacturing costs of major wire and cable companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html",
+  "date": "2027-01-01",
+  "time": 1798819687,
+  "weight": 3,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "margin pressure",
+    "meaning": "A situation where rising costs reduce the profit percentage a company makes on its sales."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka government will act against private finance companies that harass farmers: Minister",
+  "summary": "The Karnataka government announced it will take action against private finance companies that harass farmers.",
+  "why": "It protects vulnerable agricultural borrowers from predatory lending practices.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-will-act-against-private-finance-companies-that-harass-farmers-minister/article71880660.ece",
+  "date": "2027-01-01",
+  "time": 1798819354,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "After petrol and ATF, diesel to attract nil windfall gain levy",
+  "summary": "The government removed the windfall gain levy on diesel starting January 1.",
+  "why": "It removes an extra tax burden on fuel producers and refiners.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/after-petrol-and-atf-diesel-to-attract-nil-windfall-gain-levy/article71880434.ece",
+  "date": "2027-01-01",
+  "time": 1798819284,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "windfall gain levy",
+    "meaning": "A special tax charged by the government on unexpected high profits earned by companies."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre revives fortnightly sugar quota, allocates 13 lakh tonnes for first half of January",
+  "summary": "The government brought back the fortnightly sugar quota and allocated 13 lakh tonnes for early January.",
+  "why": "It regulates sugar supply in the domestic market, impacting commodity prices.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/centre-revives-fortnightly-sugar-quota-allocates-13-lakh-tonnes-for-first-half-of-january/article71880562.ece",
+  "date": "2027-01-01",
+  "time": 1798819240,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "quota",
+    "meaning": "A fixed share or limit of something that is allowed to be produced or supplied."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "New Year celebrations push up liquor sales in Andhra Pradesh by 58% on Zero Night",
   "summary": "Liquor sales in Andhra Pradesh surged by 58% on December 31, 2026, driven by New Year celebrations. The state recorded single-day sales of ₹272.20 crore.",
   "why": "Spikes in festive retail sales indicate consumer spending patterns and contribute significantly to state government revenues.",
@@ -274,6 +374,28 @@
    {
     "term": "Offer for sale",
     "meaning": "A mechanism for existing shareholders to sell their shares to the public."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI asks regional offices to explore restructuring agri-gold loans in drought-hit States",
+  "summary": "The RBI directed regional offices to examine the restructuring of agricultural gold loans in drought-affected regions.",
+  "why": "It provides financial relief to farmers facing distress due to droughts.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-asks-regional-offices-to-explore-restructuring-agri-gold-loans-in-drought-hit-states/article71879961.ece",
+  "date": "2027-01-01",
+  "time": 1798816444,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "loan restructuring",
+    "meaning": "Changing the terms of an existing loan to make it easier for a struggling borrower to repay."
    }
   ],
   "check_figures": false
@@ -13080,142 +13202,6 @@
    {
     "term": "Loan waiver",
     "meaning": "Forgiving or cancelling the repayment obligation of a borrower."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Centre forms Delimitation Commission; former SC judge ‌Satish Chandra Sharma to chair, CEC Gyanesh is Kumar ex-officio member",
-  "summary": "The central government has constituted a new Delimitation Commission headed by a former Supreme Court judge.",
-  "why": "Changes to electoral constituencies can influence political stability and national policy direction.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
-  "date": "2026-12-31",
-  "time": 1798656755,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "ex officio",
-    "meaning": "Holding a position because of the holding of another office."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Aluminum Slumps With Market Moving From Shortage to Surplus",
-  "summary": "Aluminum prices dropped to an 18-month low as expected supply increases are projected to end previous shortages.",
-  "why": "Changes in commodity prices affect manufacturing costs and inflation globally.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/aluminum-slumps-with-market-moving-from-shortage-to-surplus-11798656351584.html",
-  "date": "2026-12-31",
-  "time": 1798656351,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "shortage",
-    "meaning": "A situation where the demand for a good is greater than the available supply."
-   },
-   {
-    "term": "surplus",
-    "meaning": "An amount of something left over when requirements have been met; excess supply."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Anglo American establishes $100 million fund for those directly affected by toxic spills in Chile",
-  "summary": "Anglo American has set up a financial fund to support people impacted by toxic spills in Chile.",
-  "why": "Environmental liabilities can create significant financial and legal costs for mining corporations.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/anglo-american-establishes-100-million-fund-for-those-directly-affected-by-toxic-spills-in-chile-11798655923717.html",
-  "date": "2026-12-31",
-  "time": 1798655923,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "toxic spills",
-    "meaning": "The accidental release of hazardous substances into the environment."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Anthropic Pulls Hidden Tracking Code After User Backlash",
-  "summary": "Anthropic removed a hidden tracking feature from its desktop application following negative user reactions.",
-  "why": "Data privacy issues can damage user trust and impact technology company valuations.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/anthropic-pulls-hidden-tracking-code-after-user-backlash-11798655802834.html",
-  "date": "2026-12-31",
-  "time": 1798655802,
-  "weight": 1,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "spyware",
-    "meaning": "Software that enables a user to obtain covert information about another's computer activities."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-  "summary": "According to sources, Anthropic experienced failed cyberattack attempts around the same period as a Google AI security breach.",
-  "why": "Cybersecurity threats can compromise intellectual property and disrupt operations for tech companies.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html",
-  "date": "2026-12-31",
-  "time": 1798655746,
-  "weight": 1,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "cyberattack",
-    "meaning": "An attempt to damage, disrupt, or gain unauthorized access to computer systems."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
-  "summary": "The Securities and Exchange Board of India has introduced amendments to its listing regulations.",
-  "why": "Changes in listing rules impact corporate compliance and governance standards for listed companies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "SEBI",
-  "official": true,
-  "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html",
-  "date": "2026-12-31",
-  "time": 1798655400,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Listing Regulations",
-    "meaning": "Rules set by market regulators that companies must follow when their shares are traded on a stock exchange."
    }
   ],
   "check_figures": false
