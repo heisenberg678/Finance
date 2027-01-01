@@ -1,5 +1,31 @@
 [
  {
+  "headline": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+  "summary": "The Chief Minister of Assam announced plans to develop the state into a hub for rare earth minerals within ten years. Exploration is underway in multiple locations, with one block already chosen for a potential auction.",
+  "why": "This initiative could boost regional industrial growth and increase the supply of critical minerals for the domestic market.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
+  "date": "2027-01-02",
+  "time": 1798835008,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [
+   {
+    "term": "rare earth minerals",
+    "meaning": "A group of seventeen chemical elements used in modern technologies like electronics and defense equipment."
+   },
+   {
+    "term": "auction",
+    "meaning": "A public sale where goods or properties are sold to the highest bidder."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "1.69 lakh commute on Kochi Metro, Water Metro, electric feeder buses on New Year",
   "summary": "Public transport services in Kochi saw significant ridership on New Year's Day.",
   "why": "It indicates public transit usage and urban mobility trends.",
@@ -90,6 +116,32 @@
   "check_figures": false
  },
  {
+  "headline": "CBI arrests three Union Bank of India officials in bribery case",
+  "summary": "The Central Bureau of Investigation arrested three officials from Union Bank of India following allegations of bribery. The accused officials allegedly demanded a large sum of money from a complainant to close a disciplinary and vigilance matter.",
+  "why": "Incidents of fraud and bribery highlight governance risks and affect the reputation of public sector banks.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/cbi-arrests-three-union-bank-of-india-officials-in-bribery-case/article71881457.ece",
+  "date": "2027-01-02",
+  "time": 1798830233,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "vigilance",
+    "meaning": "An internal department in organizations responsible for preventing corruption and ensuring integrity."
+   },
+   {
+    "term": "complainant",
+    "meaning": "A person who makes a formal charge or complaint against someone in court or to the authorities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Murugan criticises TVK-led government over governance issues, accuses it of wasting taxpayers’ money",
   "summary": "A politician criticized the state government for poor governance and accused the Chief Minister of avoiding responsibilities regarding water supply.",
   "why": "",
@@ -104,6 +156,28 @@
   "sector": "None",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Cuba says drones built at bombed military site were strictly for defense",
+  "summary": "Cuba stated that drones manufactured at a recently bombed military site were intended solely for defensive purposes. This statement follows remarks by the U.S. President claiming the targeted site was developing offensive weapons.",
+  "why": "Geopolitical tensions involving the United States can impact global security and international trade markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece",
+  "date": "2027-01-02",
+  "time": 1798829903,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "offensive",
+    "meaning": "Designed or used for attacking rather than defending."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -13130,76 +13204,6 @@
    {
     "term": "subsidies",
     "meaning": "Financial support given by the government to help lower costs for certain sectors."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Large-caps may offer better value than small-caps going into 2027",
-  "summary": "Fund managers prefer large-cap stocks because small-cap prices already reflect their expected earnings growth.",
-  "why": "Asset allocation preferences affect market valuations across different stock categories.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/largecaps-may-offer-better-value-than-small-caps-going-into-2027-11797415082804.html",
-  "date": "2026-12-31",
-  "time": 1798677005,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "large-caps",
-    "meaning": "Shares of very large, well-established companies with high market value."
-   },
-   {
-    "term": "small-caps",
-    "meaning": "Shares of smaller companies that typically carry higher risk and growth potential."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "After losing out to Taiwan and South Korea, can Indian equities reclaim global investor interest in 2027?",
-  "summary": "Indian stocks have recovered momentum after facing competition from other Asian markets earlier.",
-  "why": "Foreign investor flows directly influence domestic stock market indices.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/after-losing-out-to-taiwan-and-south-korea-can-indian-equities-reclaim-global-investor-interest-in-2027-11797228826791.html",
-  "date": "2026-12-31",
-  "time": 1798677001,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "valuations",
-    "meaning": "An estimate of how much a company or market is worth based on its financial performance."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
-  "summary": "Chinese stocks finished the year poorly due to economic sluggishness and regional competition.",
-  "why": "Global market trends in major economies influence international investor sentiment.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags-11798676618039.html",
-  "date": "2026-12-31",
-  "time": 1798676617,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "geopolitical",
-    "meaning": "Relating to politics and international relations influenced by geographic factors."
    }
   ],
   "check_figures": false
