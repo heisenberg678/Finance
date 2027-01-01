@@ -1,5 +1,97 @@
 [
  {
+  "headline": "HDFC Bank shares trade lower on first trading day of 2027",
+  "summary": "HDFC Bank shares traded lower on the first trading day of 2027 following the retirement of two senior executives.",
+  "why": "Management changes and stock price movements in a major lender can impact broader market sentiment.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-trade-lower-on-first-trading-day-of-2027/article71879687.ece",
+  "date": "2027-01-01",
+  "time": 1798796159,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Deputy Managing Director",
+    "meaning": "A high-ranking corporate officer who helps the managing director run the company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Why is Swiggy share price falling today? Stock falls 8% as rival Zepto makes key IPO move - Key details to know",
+  "summary": "Swiggy shares dropped after its competitor Zepto secured funds through a pre-IPO placement.",
+  "why": "Funding rounds by competitors can shift market share and investor valuations in the quick-commerce sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/why-is-swiggy-share-price-falling-today-stock-falls-8-as-rival-zepto-makes-key-ipo-move-key-details-to-know-11798794756994.html",
+  "date": "2027-01-01",
+  "time": 1798795101,
+  "weight": 3,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "IPO",
+   "company": "Swiggy",
+   "detail": "Zepto raised ₹444.36 crore in the first tranche"
+  },
+  "terms": [
+   {
+    "term": "pre-IPO placement",
+    "meaning": "Selling shares to specific investors before offering them to the general public through an initial public offering."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India, Pakistan exchange list of nuclear installations",
+  "summary": "India and Pakistan officially exchanged lists of their nuclear installations as per a bilateral agreement.",
+  "why": "Diplomatic exchanges between neighboring countries can influence geopolitical stability and market confidence.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/india-pakistan-exchange-list-of-nuclear-installations/article71879648.ece",
+  "date": "2027-01-01",
+  "time": 1798794660,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "nuclear installations",
+    "meaning": "Facilities that handle nuclear material, such as power plants or research reactors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Jeena Sikho Lifecare shares surge 38% in 2 days - What's behind jump in ayurvedic healthcare JSLL stock price?",
+  "summary": "Shares of Jeena Sikho Lifecare experienced a significant two-day rally despite experiencing heavy losses earlier in the year.",
+  "why": "Sudden spikes in small-cap stocks highlight shifting investor interest in healthcare segments.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/jeena-sikho-lifecare-shares-surge-38-in-2-days-whats-behind-jump-in-ayurvedic-healthcare-jsll-stock-price-11798793478380.html",
+  "date": "2027-01-01",
+  "time": 1798794582,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "year to date",
+    "meaning": "The period from the beginning of the current calendar year up to the present time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Coal India December production rises 8.6% to 82.2 mt; offtake jumps 16.1%",
   "summary": "Coal India reported an increase in its December production and offtake figures.",
   "why": "It indicates the operational performance and energy supply trends of the world's largest coal miner.",
@@ -13034,97 +13126,6 @@
    {
     "term": "promoter",
     "meaning": "The main controlling shareholder or entity that holds management control over a company."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cupid shares plunge 23% to a 3-month low, down 39% from recent peak. What led to the sell-off in multibagger stock?",
-  "summary": "A company's share price dropped significantly over a short period following regulatory framework changes and its addition to the derivatives segment.",
-  "why": "It demonstrates how regulatory surveillance and derivatives entry can impact stock volatility.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-plunge-23-to-a-3-month-low-down-39-from-recent-peak-what-led-to-the-sell-off-in-multibagger-stock-11798631873441.html",
-  "date": "2026-12-30",
-  "time": 1798632904,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Multibagger",
-    "meaning": "A stock that generates multiple times its initial investment."
-   },
-   {
-    "term": "F&O",
-    "meaning": "Futures and Options, a type of derivative financial contract."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tainted Public Services Commissions sully faith in the Civil Services, Supreme Court says",
-  "summary": "The Supreme Court ruled that inquiries into misconduct by public service commission members must continue despite retirement or resignation.",
-  "why": "It impacts governance standards and accountability in key public institutions.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tainted-public-services-commissions-sully-faith-in-the-civil-services-supreme-court-says/article71872517.ece",
-  "date": "2026-12-30",
-  "time": 1798632684,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "NLCIL signs MoU with Paradip Port for captive coal berth",
-  "summary": "A state-owned corporation signed an agreement to develop a dedicated coal berth for transporting fuel across states.",
-  "why": "It improves logistics and fuel supply chains for power and industrial sectors.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/nlcil-signs-mou-with-paradip-port-for-captive-coal-berth/article71871513.ece",
-  "date": "2026-12-30",
-  "time": 1798632473,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "MoU",
-    "meaning": "Memorandum of Understanding, a formal agreement between two or more parties."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Lodha, Bharat Dynamics shares: Top 2 stocks to buy or sell in near term; check target price, stop loss by Nagaraj Shetti",
-  "summary": "Indian benchmark indices declined due to weakness in financial shares and cautious market sentiment. Analysts provided near-term trading strategies and target levels for specific equities.",
-  "why": "It shows current market trends and technical levels that guide short-term investor decisions.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/lodha-bharat-dynamics-shares-top-2-stocks-to-buy-or-sell-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11798628814712.html",
-  "date": "2026-12-30",
-  "time": 1798631947,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Nifty 50",
-    "meaning": "An index representing the fifty largest and most liquid stocks listed on the National Stock Exchange of India."
-   },
-   {
-    "term": "Stop loss",
-    "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit an investor's loss."
    }
   ],
   "check_figures": false
