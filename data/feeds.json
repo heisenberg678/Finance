@@ -1,5 +1,87 @@
 [
  {
+  "headline": "Maharashtra Census 2027: self-registration from January 10, enumerator visits from January 25",
+  "summary": "The state of Maharashtra announced dates for self-registration and home visits for the upcoming census.",
+  "why": "Official demographic data is critical for government policy planning, resource allocation, and market research.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-census-2027-self-registration-from-january-10-enumerator-visits-from-january-25/article71875943.ece",
+  "date": "2027-01-01",
+  "time": 1798768844,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Census",
+    "meaning": "An official count of a population along with details about demographics and living conditions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
+  "summary": "Cuba indicated a willingness to talk after U.S. military strikes while maintaining heightened security.",
+  "why": "Geopolitical tensions in key regions can influence international relations and global commodity markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece",
+  "date": "2027-01-01",
+  "time": 1798768800,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Sensex Today | Nifty 50 | Stock Market Live Updates: Dalal Street likely to open lower as GIFT Nifty signals weak start",
+  "summary": "Indian stock market indices are expected to open in the red based on weak global indicators.",
+  "why": "It gives investors an early indication of market sentiment and potential price movements at the opening bell.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
+  "date": "2027-01-01",
+  "time": 1798768666,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "A benchmark index of thirty well-established companies on the Bombay Stock Exchange."
+   },
+   {
+    "term": "GIFT Nifty",
+    "meaning": "A financial derivatives index that trades international versions of the Nifty 50."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday, Jan 1 | Full list here",
+  "summary": "Certain listed company stocks are highlighted by analysts to be monitored closely by investors.",
+  "why": "It helps traders identify equities that may experience higher trading volumes and volatility.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-cupid-axis-bank-rvnl-adani-energy-shares-in-focus-on-friday-jan-1-full-list-here-11798767135754.html",
+  "date": "2027-01-01",
+  "time": 1798768226,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Over 7,000 youths provided jobs in NTR District in 2026",
   "summary": "A district official reported that over 7,000 young people received jobs and highlighted the district's strong economic output.",
   "why": "Regional employment and output data indicate local economic health and growth.",
@@ -13101,105 +13183,6 @@
    {
     "term": "Subscription",
     "meaning": "The total number of applications and money received from investors for a share offering."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "GIFT City’s treasury business surges 131% in a year; Bosch, AdaniConneX, NMDC among fresh entrants",
-  "summary": "Treasury operations at GIFT City grew significantly over the past year, attracting several new corporate participants.",
-  "why": "It demonstrates the growing adoption of GIFT City as a preferred financial hub for large corporations.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/gift-citys-treasury-business-surges-131-in-a-year-bosch-adaniconnex-nmdc-among-fresh-entrants/article71871282.ece",
-  "date": "2026-12-30",
-  "time": 1798613991,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Treasury operations",
-    "meaning": "Managing a company's money, cash flow, and financial risks."
-   },
-   {
-    "term": "SEZ",
-    "meaning": "A special economic zone is an area with business and trade laws different from the rest of the country to promote investments."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Srisailam temple gets record hundi collection of more than ₹8.44 crore in 33 days",
-  "summary": "The Srisailam temple registered a record amount in its donation box over a 33-day period.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-temple-gets-record-hundi-collection-of-more-than-844-crore-in-33-days/article71871248.ece",
-  "date": "2026-12-30",
-  "time": 1798613905,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
-  "summary": "Ashok Leyland has finished combining its subsidiary Hinduja Leyland Finance into NDL Ventures Limited. As a result, the subsidiary has been dissolved without formal winding up.",
-  "why": "Corporate restructuring events like mergers impact company structure and shareholder value.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html",
-  "date": "2026-12-30",
-  "time": 1798613295,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "Ashok Leyland",
-   "detail": ""
-  },
-  "terms": [
-   {
-    "term": "amalgamation",
-    "meaning": "The combining of two or more companies into a single new entity."
-   },
-   {
-    "term": "dissolved",
-    "meaning": "The official closure or termination of a company's legal existence."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Last stock split of 2026! This small-cap multibagger stock hits 5% lower circuit on record date | Check ratio, returns",
-  "summary": "A small-cap stock hit its lower circuit on its stock split record date after opening higher on the BSE.",
-  "why": "Stock splits alter share prices and liquidity, directly affecting retail investor trading.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/stock-split-alert-small-cap-multibagger-stock-hypersoft-technologies-hits-5-lower-circuit-today-check-record-date-11798610453282.html",
-  "date": "2026-12-30",
-  "time": 1798613214,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "lower circuit",
-    "meaning": "A limit set by stock exchanges on how much a stock's price can fall in a single day."
-   },
-   {
-    "term": "multibagger",
-    "meaning": "A stock that generates multiple times its initial investment."
    }
   ],
   "check_figures": false
