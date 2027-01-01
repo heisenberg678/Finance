@@ -1,5 +1,87 @@
 [
  {
+  "headline": "IFSCA notifies IPO-free direct listing framework for unlisted firms at GIFT City",
+  "summary": "A new framework allows unlisted companies to list directly without an IPO inside GIFT City.",
+  "why": "It opens new alternative pathways for companies to raise international capital from GIFT City.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/ifsca-notifies-ipo-free-direct-listing-framework-for-unlisted-firms-at-gift-city/article71881374.ece",
+  "date": "2027-01-01",
+  "time": 1798824153,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "An Initial Public Offering is when a private company sells shares to the public for the first time."
+   },
+   {
+    "term": "unlisted firms",
+    "meaning": "Companies whose shares are not traded on a public stock exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Amit Shah launches ‘e-Samanvay’ portal to monitor States’ compliance with Centre’s directions",
+  "summary": "A new online portal was launched to monitor state compliance with central government directions.",
+  "why": "It improves administrative coordination between the central government and states.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/amit-shah-launches-e-samanvay-portal-to-monitor-states-compliance-with-centres-directions/article71881282.ece",
+  "date": "2027-01-01",
+  "time": 1798823519,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Gucci VIPs boycott brand after Kering CEO Luca de Meo’s leaked remarks spark global backlash: ‘Milked like cows’",
+  "summary": "VIP customers are boycotting Gucci after leaked critical remarks by the Kering CEO.",
+  "why": "Customer backlash can negatively impact sales and brand value for major luxury groups.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/gucci-vips-boycott-brand-after-kering-ceo-luca-de-meo-s-leaked-remarks-spark-global-backlash-milked-like-cows-11798820724622.html",
+  "date": "2027-01-01",
+  "time": 1798823226,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "boycott",
+    "meaning": "A refusal to buy or use goods and services as a form of protest."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Train services resume on Benapole routes in Bangladesh after six-day suspension",
+  "summary": "Train services on specific routes resumed in Bangladesh after a temporary suspension.",
+  "why": "Restoring transport links helps normalize regional mobility and commerce.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/train-services-resume-on-benapole-routes-in-bangladesh-after-six-day-suspension/article71881324.ece",
+  "date": "2027-01-01",
+  "time": 1798823210,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Centre proposes discounts on motor insurance premiums for safe driving",
   "summary": "The government proposed draft rules to reward drivers with no traffic violations with a discount on third-party motor insurance, while penalizing repeat offenders with higher rates.",
   "why": "This policy links driver behavior directly to insurance costs, affecting personal finance and motor insurance profitability.",
@@ -13150,93 +13232,6 @@
    {
     "term": "interest-rate hikes",
     "meaning": "Increases in the cost of borrowing money set by a central bank."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
-  "summary": "Gold prices remained unstable as investors awaited the release of the United States central bank meeting notes to understand future borrowing costs.",
-  "why": "It matters because US interest rate expectations heavily influence global asset prices and currency flows.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/gold-wavers-as-traders-look-to-fed-minutes-for-clues-on-rates-11798660714031.html",
-  "date": "2026-12-31",
-  "time": 1798660713,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Federal Reserve",
-    "meaning": "The central banking system of the United States that sets monetary policy and interest rates."
-   },
-   {
-    "term": "interest-rate policy",
-    "meaning": "The decisions made by a central bank regarding the cost of borrowing money."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cuban government seeks to intimidate opposition figures in wake of U.S. strike",
-  "summary": "Following a U.S. strike, the Cuban government faced public protests and simultaneously tried to silence opposition figures and independent journalists.",
-  "why": "",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/cuban-government-seeks-to-intimidate-opposition-figures-in-wake-of-us-strike/article71874140.ece",
-  "date": "2026-12-31",
-  "time": 1798660353,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "World shares stay down after Fed minutes, oil drops as US inventories rise",
-  "summary": "International equity markets remained lower following central bank meeting disclosures, while crude petroleum prices declined due to an increase in American stockpiles.",
-  "why": "It matters because global equity trends and oil inventory levels directly impact commodity prices and investor sentiment.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/world-shares-stay-down-after-fed-minutes-oil-drops-as-us-inventories-rise-11798659797641.html",
-  "date": "2026-12-31",
-  "time": 1798659797,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "inventories",
-    "meaning": "Stocks of goods and raw materials held by a business or country."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Centre approves drought assistance of ₹3,957.83 crore to Karnataka, but deducts SDRF of ₹1,195.55 crore",
-  "summary": "The central government sanctioned financial aid for drought relief to Karnataka while subtracting a specific disaster response fund amount, leading to state opposition.",
-  "why": "It matters because fiscal federalism and center-state financial allocations impact state budgets and regional development.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/centre-approves-drought-assistance-of-395783-crore-to-karnataka-but-deducts-sdrf-of-119555-crore/article71873937.ece",
-  "date": "2026-12-31",
-  "time": 1798659670,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "cooperative federalism",
-    "meaning": "A system of government where the national and state governments share power and work together."
    }
   ],
   "check_figures": false
