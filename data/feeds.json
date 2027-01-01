@@ -1,5 +1,22 @@
 [
  {
+  "headline": "1.69 lakh commute on Kochi Metro, Water Metro, electric feeder buses on New Year",
+  "summary": "Public transport services in Kochi saw significant ridership on New Year's Day.",
+  "why": "It indicates public transit usage and urban mobility trends.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/169-lakh-commuteon-kochi-metro-water-metro-electric-feeder-buses-on-new-year/article71879623.ece",
+  "date": "2027-01-02",
+  "time": 1798833666,
+  "weight": 1,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
   "summary": "Farmers in Tiruvannamalai are asking for water to be released from the Kuppanatham dam to save their current crops.",
   "why": "It affects local agricultural output and farmers' incomes.",
@@ -85,6 +102,23 @@
   "time": 1798829989,
   "weight": 1,
   "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "24 Amrit Bharat train services will be introduced in next 12 months: Vaishnaw",
+  "summary": "The railway ministry announced the planned introduction of new train services over the next year to improve regional connectivity.",
+  "why": "Infrastructure expansion improves trade and passenger movement across states.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/24-amrit-bharat-train-services-will-be-introduced-in-next-12-months-vaishnaw/article71881459.ece",
+  "date": "2027-01-02",
+  "time": 1798828294,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
   "action": null,
   "terms": [],
   "check_figures": false
@@ -13168,49 +13202,6 @@
     "meaning": "Relating to politics and international relations influenced by geographic factors."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "SME to mainboard migrations slow, but larger issuers make the cut",
-  "summary": "Firms moving from small and medium enterprise platforms to main stock exchanges are facing a slowdown due to stricter regulations.",
-  "why": "It affects how smaller companies raise capital and transition into larger publicly traded firms.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/sme-to-mainboard-migrations-slow-larger-issuers-make-cut-11798603865105.html",
-  "date": "2026-12-31",
-  "time": 1798675201,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "mainboard",
-    "meaning": "The main trading platform of a stock exchange for larger and more established companies."
-   },
-   {
-    "term": "liquidity",
-    "meaning": "How easily an asset or security can be bought or sold in the market without affecting its price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Springboard 2027 | Standing tall on thin ice: Inside India’s roller-coaster 2026—and what follows, in 20 charts",
-  "summary": "A media publication released a data report reviewing economic events and challenges for the country.",
-  "why": "It helps students understand macroeconomic trends shaping the country's financial outlook.",
-  "category": "India",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/standing-tall-on-thin-ice-inside-india-s-roller-coaster-2026-and-what-follows-in-20-charts-11798518901641.html",
-  "date": "2026-12-31",
-  "time": 1798675201,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
