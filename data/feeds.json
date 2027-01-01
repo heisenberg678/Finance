@@ -1,5 +1,49 @@
 [
  {
+  "headline": "Sensex today | Stock Market Live Updates: Stock to buy today: Vijaya Diagnostic Centre (₹1,593) – BUY",
+  "summary": "Vijaya Diagnostic Centre shares rose by 3.9 percent, and analysts have a positive outlook for the stock in the short term.",
+  "why": "It provides stock market participants with short-term trading ideas and price movements for specific healthcare companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-january-2027/article71877680.ece",
+  "date": "2027-01-01",
+  "time": 1798766010,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "bullish",
+    "meaning": "Market conditions or outlooks that suggest prices are likely to rise."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Raja Venkatraman recommends three stocks for 1 January",
+  "summary": "A market expert has shared stock recommendations and trade strategies for January 1.",
+  "why": "Investors often follow expert stock picks to guide their trading decisions.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/raja-venkatraman-recommends-three-stocks-for-1-january-11798763762266.html",
+  "date": "2027-01-01",
+  "time": 1798764616,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "technical outlook",
+    "meaning": "An analysis of past price movements and trading volumes to predict future stock direction."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "With a string of FTAs, India plans a targeted push for farm exports",
   "summary": "The government is considering a specialized program to boost agricultural exports and help farmers earn higher income through new trade deals.",
   "why": "It matters for the agricultural sector and export-related businesses looking to expand globally.",
@@ -13172,49 +13216,6 @@
    {
     "term": "breakout",
     "meaning": "When a stock price moves above a resistance level with increased volume."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "At least 1.12 crore names added to U.P. voter list during claims and objections period: CEO",
-  "summary": "Millions of names were added to the Uttar Pradesh voter list during the revision period.",
-  "why": "",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/uttar-pradesh/at-least-112-crore-names-added-to-up-voter-list-during-claims-and-objections-period-ceo/article71871612.ece",
-  "date": "2026-12-30",
-  "time": 1798612322,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Gold prices crash over 36% from Jan 2026 record high: Can rates bounce back in 2027? Forecast by expert",
-  "summary": "Gold prices fell significantly from their record high due to rising interest rates, while traders watch for clues regarding future monetary policy.",
-  "why": "Global gold price movements influence domestic commodity markets and safe-haven investment flows.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/commodities/gold-prices-crash-over-36-from-jan-2026-record-high-can-rates-bounce-back-in-2027-forecast-by-expert-11798608474255.html",
-  "date": "2026-12-30",
-  "time": 1798611910,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "interest rates",
-    "meaning": "The amount charged by lenders for borrowing money."
-   },
-   {
-    "term": "Federal Reserve",
-    "meaning": "The central bank of the United States that sets monetary policy."
    }
   ],
   "check_figures": false
