@@ -1,18 +1,22 @@
 {
  "date": "2027-01-01",
- "time": 1798768328,
+ "time": 1798780321,
  "themes": [
   {
-   "title": "Indian Stock Market and Corporate Developments",
-   "text": "Indian benchmark indices are expected to open positively with support from global cues. Meanwhile, Adani Power's massive expansion plan is generating large equipment contracts for heavy engineering companies, and corporate challenges persist as Ola Electric faces declining sales and SpiceJet delays its financial results amid funding issues."
+   "title": "Indian Stock and Bond Markets Open Lower",
+   "text": "Indian stock indices and bond markets started the first trading session of 2027 in the red. A sharp surge in global crude oil prices and higher US Treasury yields negatively impacted market sentiment and increased pressure on government bond yields."
   },
   {
-   "title": "Global Financial Markets and Economic Trends",
-   "text": "US Treasury benchmark yields finished the year at their highest level since 1999 due to rising price worries, and the US dollar recorded its strongest annual performance in a decade. Additionally, fears of Federal Reserve rate hikes drove gold towards its worst annual loss since 2013, while Bitcoin temporarily topped fifty thousand dollars on security optimism."
+   "title": "Rupee Weakens Amid Surging Oil Prices",
+   "text": "The Indian rupee depreciated against the US dollar at the start of 2027, driven by geopolitical tensions around Iran that pushed global oil prices higher. Traders are closely monitoring the 94 support level in anticipation of central bank intervention."
   },
   {
-   "title": "Banking Regulations and Trade Policies",
-   "text": "New central bank regulations have come into effect introducing a revised customer liability framework for bank users and borrowers. In international trade, the United States raised import duties on passenger cars and car parts from Canada to thirty-five percent, while India plans a targeted program to boost agricultural exports through new trade deals."
+   "title": "Fiscal Deficit and Economic Projections for India",
+   "text": "A recent report indicates that India's fiscal shortfall for financial year 2027 may exceed the budgeted target by 0.3 percent of GDP due to higher spending. Meanwhile, another report projects that India's economic growth will moderate to 7 percent while inflation eases."
+  },
+  {
+   "title": "Corporate and Regulatory Developments in India",
+   "text": "The Reserve Bank of India imposed a fine on Belagavi DCC Bank for violations regarding director-related loans and commercial real estate exposure, while new central bank customer liability regulations also came into effect. Additionally, Adani Power launched a massive expansion plan that is generating large equipment manufacturing contracts for heavy engineering companies."
   }
  ]
 }

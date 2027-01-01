@@ -1,5 +1,219 @@
 [
  {
+  "headline": "JBM Auto share price today jumps 7% on heavy volumes, stock defies 55% six-month slump - What’s driving the rally?",
+  "summary": "Shares of JBM Auto rose by about 7 percent during intraday trading on high trading volumes.",
+  "why": "Unusual volume spikes in a stock can indicate sudden institutional interest or trend reversals.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/jbm-auto-share-price-today-jumps-7-on-heavy-volumes-stock-defies-55-six-month-slump-what-s-driving-the-rally-11798777229774.html",
+  "date": "2027-01-01",
+  "time": 1798779851,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "Intraday trading",
+    "meaning": "Buying and selling securities within the same trading day before the market closes."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
+  "summary": "The Indian rupee depreciated against the US dollar as geopolitical tensions around Iran pushed global oil prices higher.",
+  "why": "A weaker rupee makes imports like crude oil more expensive, widening the trade deficit and stoking inflation.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/markets/indian-rupee-us-dollar-forex-markets-on-january-1-20278/article71879054.ece",
+  "date": "2027-01-01",
+  "time": 1798779703,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Forex",
+    "meaning": "The decentralized global market where currencies are traded worldwide."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "T.N. drought relief: CM Vijay writes to PM Modi seeking ₹8,000 crore Central aid in first phase",
+  "summary": "The Chief Minister of Tamil Nadu wrote to the Prime Minister requesting central financial assistance for drought relief.",
+  "why": "State requests for disaster relief highlight fiscal pressures and rural economic distress.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-drought-relief-cm-vijay-writes-to-pm-modi-seeking-8000-crore-central-aid-in-first-phase/article71879048.ece",
+  "date": "2027-01-01",
+  "time": 1798779473,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "RBI imposes fine on Belagavi DCC Bank, cites director-related loans, real estate project",
+  "summary": "The Reserve Bank of India penalized a co-operative bank for violations regarding director-related loans and commercial real estate exposure.",
+  "why": "Regulatory penalties highlight strict central bank oversight on lending practices and corporate governance in financial institutions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/rbi-imposes-fine-on-belagavi-dcc-bank-cites-director-related-loans-real-estate-project/article71876951.ece",
+  "date": "2027-01-01",
+  "time": 1798779460,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Co-operative banks",
+    "meaning": "Financial entities formed on a co-operative basis to cater to local agricultural and urban communities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Real estate stock: Why does Motilal Oswal see 49% upside in this Aditya Birla Group company? Name changed in 2024",
+  "summary": "Motilal Oswal issued a buy recommendation for Aditya Birla Real Estate, noting its previous name change and the sale of its paper business.",
+  "why": "Analyst recommendations can influence investor sentiment and short-term trading volumes.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/real-estate-stock-why-does-motilal-oswal-see-49-upside-in-this-aditya-birla-group-company-name-changed-in-2024-11798778819042.html",
+  "date": "2027-01-01",
+  "time": 1798779384,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Upside",
+    "meaning": "An increase in the potential price of a security from its current market value."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
+  "summary": "Indian stock indices opened the first trading session of the year lower amid a sharp surge in global crude oil prices.",
+  "why": "Broad market sell-offs driven by macro factors can impact investor portfolios across all sectors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/markets/stock-markets-first-trading-day-of-2027/article71879052.ece",
+  "date": "2027-01-01",
+  "time": 1798779340,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sensex",
+    "meaning": "A benchmark stock market index of thirty well-established companies listed on the Bombay Stock Exchange."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "36% crash in a month! Patanjali Foods shares rebound after falling 6% today | Should you buy, sell or hold?",
+  "summary": "Patanjali Foods shares experienced intraday fluctuations after a sharp decline over the preceding month.",
+  "why": "High volatility in large consumer stocks reflects shifting sentiment among retail and institutional investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/36-crash-in-a-month-patanjali-foods-shares-rebound-after-falling-6-today-should-you-buy-sell-or-hold-11798776871347.html",
+  "date": "2027-01-01",
+  "time": 1798778849,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India bonds extend losses into 2027, track US Treasury yields, debt auction",
+  "summary": "Indian government bond yields rose further as global oil prices and US Treasury yields increased ahead of a debt auction.",
+  "why": "Higher bond yields raise borrowing costs for the government and broader economy.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms",
+  "date": "2027-01-01",
+  "time": 1798778386,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Treasury yields",
+    "meaning": "The return an investor expects to receive on government-issued debt securities."
+   },
+   {
+    "term": "Bond yield",
+    "meaning": "The amount of return an investor realizes on a bond."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "FinMin notifies GST amendment laws",
+  "summary": "The Finance Ministry has officially notified amendments to the Goods and Services Tax laws.",
+  "why": "Changes in tax laws impact corporate compliance and operational tax structures.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/finmin-notifies-gst-amendment-laws/article71879014.ece",
+  "date": "2027-01-01",
+  "time": 1798778282,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "GST",
+    "meaning": "A single indirect tax levied on the supply of goods and services across the country."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Bajaj Auto among 9 stocks showing White Marubozu Pattern. Do you own any?",
+  "summary": "Several Nifty500 stocks featured on a bullish technical scan indicating strong buying momentum throughout the session.",
+  "why": "Technical patterns help traders identify potential continuation or reversal trends in stock prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/bajaj-auto-among-9-stocks-showing-white-marubozu-pattern-do-you-own-any/slideshow/137215732.cms",
+  "date": "2027-01-01",
+  "time": 1798777776,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Candlestick pattern",
+    "meaning": "A graphical representation of price movements over a specific time period used in technical analysis."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "India's FY27 fiscal deficit may overshoot budget target by 0.3% of GDP: Report",
   "summary": "A report indicates that India's fiscal shortfall for the financial year 2027 could exceed the budgeted target by a small margin due to higher spending.",
   "why": "It affects government borrowing, bond yields, and overall macroeconomic stability.",
@@ -5551,6 +5765,23 @@
     "meaning": "A unit of measure for the purity of gold."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Today’s Gold Rate in India December 31: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+  "summary": "Retail gold prices for 22 and 24 carats increased across major metropolitan cities in India.",
+  "why": "Gold price movements affect domestic retail demand and household savings allocations.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-31-2026/article71875871.ece",
+  "date": "2026-12-31",
+  "time": 1798704408,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -12948,257 +13179,6 @@
     "meaning": "Initial Public Offering, when a company sells shares to the public for the first time."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "Yes Bank in middle of a genuine core-operating turnaround as Q2 FY27 PAT ₹1,080 cr, zooms 65% Y-o-Y",
-  "summary": "Yes Bank reported a 65 percent year-on-year jump in Q2 FY27 profit to ₹1,080 crore, though a Supreme Court ruling on AT-1 bonds reduced its pro forma CET-1 ratio.",
-  "why": "Core operating turnarounds alongside regulatory and judicial rulings on capital instruments deeply impact bank valuations.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/yes-bank-in-middle-of-a-genuine-core-operating-turnaround-as-q2-fy27-pat-1-080-cr-zooms-65-yoy-11798618850093.html",
-  "date": "2026-12-30",
-  "time": 1798620457,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Results",
-   "company": "Yes Bank",
-   "detail": "Q2 FY27 PAT ₹1,080 cr; Supreme Court ruling reversed ₹8,415 crore AT-1 bond write-down"
-  },
-  "terms": [
-   {
-    "term": "PAT",
-    "meaning": "Profit After Tax, the net income of a company."
-   },
-   {
-    "term": "AT-1 Bonds",
-    "meaning": "Additional Tier-1 bonds, a type of unsecured, perpetual bond issued by banks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Newly listed stock Ujin Pharma hits new record high amid market rally | Is it time to book profits? Expert views",
-  "summary": "Ujin Pharma reached a new record high during a market rally, touching an intraday high of ₹202.99 after opening higher than its previous close.",
-  "why": "Indicates strong buying momentum in recently listed pharmaceutical equities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/newly-listed-stock-ujin-pharma-hits-new-record-high-amid-market-rally-is-it-time-to-book-profits-expert-views-11798618820746.html",
-  "date": "2026-12-30",
-  "time": 1798620275,
-  "weight": 1,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Cupid wipes out $1.4 billion on derivatives debut",
-  "summary": "Cupid's stock tumbled up to 26 percent on its derivatives debut, marking its largest drop in 23 years.",
-  "why": "Sharp declines on derivatives debut highlight volatility and trading risks for newly introduced contracts.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/cupid-wipes-out-14-billion-on-derivatives-debut/article71871870.ece",
-  "date": "2026-12-30",
-  "time": 1798620196,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Derivatives",
-    "meaning": "Financial contracts whose value depends on an underlying asset."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Patanjali Foods shares: What's behind mega 27% stock crash? At 52-week low ahead of board meeting for buyback",
-  "summary": "Patanjali Foods shares crashed 27 percent in intraday trade to a 52-week low ahead of a board meeting to reconsider a buyback proposal.",
-  "why": "Massive single-day price drops in large-cap stocks affect investor wealth and market sentiment.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-whats-behind-mega-27-stock-crash-at-52-week-low-ahead-of-board-meeting-for-buyback-11798619562335.html",
-  "date": "2026-12-30",
-  "time": 1798619950,
-  "weight": 3,
-  "sector": "FMCG & Retail",
-  "action": {
-   "type": "Buyback",
-   "company": "Patanjali Foods",
-   "detail": "Crashed 27% to ₹219.70 ahead of January 4 board meeting"
-  },
-  "terms": [
-   {
-    "term": "Buyback",
-    "meaning": "When a company buys its own shares back from the marketplace."
-   },
-   {
-    "term": "Intraday",
-    "meaning": "Trading activity that occurs during a single trading day."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Turkey Tweaks Free-Float Rules to Appease MSCI, Protect Status",
-  "summary": "Turkey's market regulator introduced additional disclosure rules for listed companies to address MSCI Inc.'s concerns and protect its index status.",
-  "why": "Index inclusion rules dictate massive passive capital flows into and out of emerging market countries.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/turkey-tweaks-free-float-rules-to-appease-msci-protect-status-11798619890450.html",
-  "date": "2026-12-30",
-  "time": 1798619890,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Free-Float",
-    "meaning": "The proportion of shares of a company that are publicly owned and traded."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Govt may consider new bullet train corridor in Budget 2027",
-  "summary": "The Indian government may announce work on a high-speed rail corridor in the upcoming budget as part of a proposed 4,000-km network.",
-  "why": "Large infrastructure allocations stimulate capital expenditure, construction activity, and economic growth.",
-  "category": "India",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/railways-budget-2027-india-next-bullet-train-corridor-11798604974118.html",
-  "date": "2026-12-30",
-  "time": 1798619525,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "High-speed rail",
-    "meaning": "Passenger rail transport that operates significantly faster than traditional rail."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "FTA is not a trophy to be displayed; it's an instrument to be exploited: CRF",
-  "summary": "A report stated that free trade agreements should be actively utilized by businesses rather than viewed as mere trophies, highlighting compliance needs for MSMEs.",
-  "why": "Effective FTA utilization can significantly boost international trade and domestic manufacturing.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/fta-is-not-a-trophy-to-be-displayed-its-an-instrument-to-be-exploited-crf/articleshow/137163885.cms",
-  "date": "2026-12-30",
-  "time": 1798619466,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Free Trade Agreement",
-    "meaning": "A treaty between countries to reduce or eliminate barriers to trade."
-   },
-   {
-    "term": "MSME",
-    "meaning": "Micro, Small and Medium Enterprises."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "From West Asia war to weak rupee: Five factors that battered Indian markets in 2026",
-  "summary": "Analysts attributed the battering of Indian markets in 2026 to factors including the West Asia war and a weak rupee, while expecting recovery next year.",
-  "why": "Macroeconomic headwinds heavily influence foreign institutional flows and stock market direction.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/from-west-asia-war-to-weak-rupee-five-factors-that-battered-indian-markets-in-2026/article71871814.ece",
-  "date": "2026-12-30",
-  "time": 1798619428,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Equities",
-    "meaning": "Shares representing ownership interest in a corporation."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "HDFC Bank shares dip around 2%",
-  "summary": "HDFC Bank shares experienced a decline, sliding from an opening price of ₹855.05 down to ₹835 during the trading session.",
-  "why": "Movement in heavyweight banking stocks heavily sways broader index performance.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-dip-around-2/article71871943.ece",
-  "date": "2026-12-30",
-  "time": 1798619404,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-  "summary": "The Reserve Bank of India announced the auction results for 91-day, 182-day, and 364-day Treasury Bills, accepting total notified face values at specified cut-off prices and yields.",
-  "why": "T-bill yields act as a benchmark for short-term interest rates in the economy.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286",
-  "date": "2026-12-30",
-  "time": 1798619400,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Treasury Bill",
-    "meaning": "A short-term debt instrument issued by the government to raise money."
-   },
-   {
-    "term": "Yield to Maturity",
-    "meaning": "The total anticipated return on a bond if the bond is held until it matures."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Solar Industries wins ₹3,400 crore defence export orders: What investors need to know",
-  "summary": "Solar Industries India and its subsidiary secured ₹3,400 crore in defence export orders from international clients to be supplied over five years.",
-  "why": "Large export orders boost future revenue visibility and validate global competitiveness for domestic manufacturers.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/solar-industries-wins-3-400-crore-defence-export-orders-what-investors-need-to-know-11798617894062.html",
-  "date": "2026-12-30",
-  "time": 1798619353,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
