@@ -1,5 +1,97 @@
 [
  {
+  "headline": "Mahanadi Water Disputes Tribunal completes hearing, reserves order",
+  "summary": "The Mahanadi Water Disputes Tribunal has finished its hearings and will soon announce its final verdict.",
+  "why": "Interstate water disputes affect regional economies, agriculture, and industrial development.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/mahanadi-water-disputes-tribunal-completes-hearing-reserves-order/article71880098.ece",
+  "date": "2027-01-01",
+  "time": 1798805115,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Affidavit",
+    "meaning": "A written statement confirmed by oath or affirmation for use as evidence in court."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Government not serious about protecting India’s digital sovereignty: Congress on dominance of U.S. firms in UPI",
+  "summary": "The Congress party criticized the government after the deadline for capping UPI market share was extended to late 2027.",
+  "why": "Regulatory caps on digital payments influence competition and the dominance of foreign tech firms in India's fintech sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/government-not-serious-about-protecting-indias-digital-sovereignty-congress-on-dominance-of-us-firms-in-upi/article71879986.ece",
+  "date": "2027-01-01",
+  "time": 1798804628,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Digital sovereignty",
+    "meaning": "A country's control over its digital infrastructure, data, and electronic hardware."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Adroit Industries shares surge over 12%, snap 2-day losing streak; how far is the stock from its IPO price?",
+  "summary": "Adroit Industries shares saw a sharp increase of over twelve percent, recovering from a recent record low.",
+  "why": "It shows how volatile small-cap stocks can be after their initial public offering.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html",
+  "date": "2027-01-01",
+  "time": 1798804436,
+  "weight": 2,
+  "sector": "None",
+  "action": {
+   "type": "IPO",
+   "company": "Adroit Industries",
+   "detail": "Shares jumped 12.32% to ₹172."
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "An initial public offering is when a private company sells stock to the public for the first time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Long bench time costs Infosys staff dearly: More employees hit with low ratings, PIP risk as hikes average 4–6%",
+  "summary": "Infosys employees waiting on the bench for long periods are receiving lower performance ratings and entering risk programs, while salary increases average four to six percent.",
+  "why": "It highlights cost management strategies and utilization efficiency trends in India's major IT firms.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/long-bench-time-costs-infosys-staff-dearly-more-employees-hit-with-low-ratings-pip-risk-as-hikes-average-46-11798803353939.html",
+  "date": "2027-01-01",
+  "time": 1798804235,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Bench time",
+    "meaning": "The period when employees are not assigned to any active client projects."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "2026 Foreign capital floods Indian lenders; liquidity and cyber risks test 2027",
   "summary": "Foreign capital has increased significantly in Indian lending institutions while cyber threats and liquidity challenges remain. Additionally, regulators have relaxed rules for large financial companies and rolled out fresh consumer guidelines.",
   "why": "Changes in regulatory oversight and foreign capital inflows directly impact the growth and stability of Indian lenders.",
@@ -13059,97 +13151,6 @@
   "sector": "Infrastructure & Realty",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "No permission to revive bauxite mining in Agency area, asserts Agriculture Minister Atchannaidu",
-  "summary": "The Agriculture Minister stated that there is no permission to revive bauxite mining in the Agency area. He accused the opposition party of raising the issue to distract from recent electoral setbacks.",
-  "why": "Decisions on raw material mining policies directly impact the metals sector and regional industrial development.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/andhra-pradesh/no-permission-to-revive-bauxite-mining-in-agency-area-asserts-agriculture-minister-atchannaidu/article71872844.ece",
-  "date": "2026-12-30",
-  "time": 1798637609,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "AI boom running increasingly on debt; RBI report calls out emerging financial stability risks",
-  "summary": "The Reserve Bank of India warned in its Financial Stability Report that the boom in artificial intelligence is increasingly funded by debt. It highlighted risks from borrowing, off-balance-sheet structures, and circular deals that could spill over into credit and equity markets.",
-  "why": "Systemic debt risks identified by the central bank can affect overall credit availability and market valuations.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/ai-boom-running-increasingly-on-debt-rbi-report-calls-out-emerging-financial-stability-risks/article71873015.ece",
-  "date": "2026-12-30",
-  "time": 1798637534,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "off-balance-sheet",
-    "meaning": "Assets or liabilities that do not appear on a company's standard balance sheet, often used to keep debt levels hidden."
-   },
-   {
-    "term": "financial stability",
-    "meaning": "A state in which financial systems are resilient to economic shocks and able to efficiently allocate economic resources."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Women billionaires' wealth grew 11% annually in 5 years, beating men: Why inheritance isn't the only factor",
-  "summary": "A report by UBS shows that female billionaire wealth grew faster than male billionaire wealth over a five-year period.",
-  "why": "It highlights shifting trends in global wealth distribution and female entrepreneurship.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/people/women-billionaires-wealth-grew-11-per-cent-a-year-over-5-years-men-s-7-6-inheritance-is-only-part-of-it-ubs-survey-11798636847633.html",
-  "date": "2026-12-30",
-  "time": 1798637399,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Billionaire",
-    "meaning": "A person possessing assets worth at least a billion units of currency."
-   },
-   {
-    "term": "Inheritance",
-    "meaning": "Money or property gained from someone after their death."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "TIFR researchers’ study opens door to affordable treatment for rare immune disorder",
-  "summary": "Researchers at TIFR conducted a study that could lead to affordable treatments for a rare immune disorder.",
-  "why": "Scientific breakthroughs can lower long-term healthcare costs and improve public health.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/Hyderabad/tifr-researchers-study-opens-door-to-affordable-treatment-for-rare-immune-disorder/article71872550.ece",
-  "date": "2026-12-30",
-  "time": 1798637378,
-  "weight": 1,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "Immune disorder",
-    "meaning": "A dysfunction of the body's immune system."
-   }
-  ],
   "check_figures": false
  }
 ]

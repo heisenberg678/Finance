@@ -1,18 +1,22 @@
 {
  "date": "2027-01-01",
- "time": 1798792896,
+ "time": 1798805521,
  "themes": [
   {
-   "title": "Indian Financial Markets and Currency React to Rising Oil Prices",
-   "text": "Indian stock indices and the rupee opened lower as rising crude oil prices and higher US Treasury yields negatively impacted market sentiment. Geopolitical tensions around Iran and the Middle East pushed global oil prices higher, driving selling pressure across equity and bond markets."
+   "title": "Indian Stock Markets and Rupee Pressure",
+   "text": "Indian stock market indices and the rupee opened lower at the start of 2027. Rising global crude oil prices, driven by Middle East geopolitical tensions involving the US and Iran, negatively impacted market sentiment and increased pressure on the currency."
   },
   {
-   "title": "Strong GST Revenue and Recent Tax and Regulatory Updates",
-   "text": "Gross Goods and Services Tax collections registered significant year-over-year growth, rising 24 percent to over ₹2.16 lakh crore in December. Meanwhile, the Finance Ministry notified GST amendment laws that remove arrest powers for tax officers and raise prosecution thresholds."
+   "title": "Economic Indicators and Tax Collections",
+   "text": "India's gross Goods and Services Tax collections grew by 24 percent year-over-year in December to over 2.16 lakh crore rupees. Meanwhile, reports indicated that the fiscal deficit for the 2027 financial year may slightly exceed the budgeted target."
   },
   {
-   "title": "Corporate Expansion Plans and Sectoral Stock Movements",
-   "text": "Adani Power launched a massive expansion plan that generates large equipment manufacturing contracts for heavy engineering companies like L&T and Bhel. At the same time, various companies experienced notable stock price fluctuations driven by earnings expectations, new orders, and sector-specific developments."
+   "title": "Corporate Funding and Public Offerings",
+   "text": "Zepto raised 444 crore rupees in a pre-IPO share placement at a discount, which caused Swiggy shares to drop 8 percent. Additionally, various companies reported quarterly financial updates, corporate actions, and new contract wins."
+  },
+  {
+   "title": "Banking and Regulatory Updates",
+   "text": "New central bank regulations and tax legislations came into effect, including revised customer liability frameworks and the removal of arrest powers for tax officers. The Reserve Bank of India also penalized a co-operative bank for loan and real estate violations."
   }
  ]
 }
