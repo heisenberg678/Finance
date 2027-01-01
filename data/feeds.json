@@ -1,5 +1,144 @@
 [
  {
+  "headline": "China’s new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? | Full list",
+  "summary": "China will lower import tariffs on many product categories starting in 2027, which could impact various Indian exporters.",
+  "why": "Changes in international trade rules can directly impact the export revenues of Indian companies.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/chinas-new-trade-rules-from-january-1-2027-which-sectors-and-stocks-could-be-affected-check-winners-losers-l-11798772566055.html",
+  "date": "2027-01-01",
+  "time": 1798773486,
+  "weight": 3,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "import tariffs",
+    "meaning": "Taxes collected on goods coming into a country from abroad."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US markets today: Why did Nasdaq, Dow Jones and S&P 500 end 2026 in red? 3 key factors behind Wall Street's sell-off",
+  "summary": "Major US stock indices declined at the end of the year following a sell-off.",
+  "why": "Trends in global stock markets often influence investor sentiment in India.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-did-nasdaq-dow-jones-and-s-p-500-end-2026-in-red-3-key-factors-behind-wall-streets-selloff-11798771720439.html",
+  "date": "2027-01-01",
+  "time": 1798773419,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "sell-off",
+    "meaning": "A rapid selling of securities resulting in falling prices."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+  "summary": "The Awami League announced that Sheikh Hasina will return to Bangladesh.",
+  "why": "Political developments in neighboring countries can affect bilateral relations and regional stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
+  "date": "2027-01-01",
+  "time": 1798773371,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments",
+  "summary": "President Zelenskiy highlighted Ukraine's wartime technological achievements and attacks on Russian targets.",
+  "why": "Geopolitical conflicts and attacks on energy infrastructure can affect global oil supplies and prices.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/zelenskiy-tells-ukrainians-to-take-pride-in-wartime-accomplishments/article71878923.ece",
+  "date": "2027-01-01",
+  "time": 1798773369,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s growth seen moderating to 7% in 2027; inflation may ease to 4.5-5%",
+  "summary": "A report projected that India's economic growth will moderate while inflation is expected to ease.",
+  "why": "Macroeconomic forecasts guide investors and policymakers in making financial decisions.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/indias-growth-seen-moderating-to-7-in-2027-inflation-may-ease-to-45-5/article71878868.ece",
+  "date": "2027-01-01",
+  "time": 1798772960,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "inflation",
+    "meaning": "The rate at which the general level of prices for goods and services is rising."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Virginia Governor declares state of emergency in response to escalating cyber threats and attacks",
+  "summary": "The Virginia Governor declared a state of emergency in response to cyber threats.",
+  "why": "Cybersecurity emergencies can disrupt critical infrastructure and business operations.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks/article71877863.ece",
+  "date": "2027-01-01",
+  "time": 1798772501,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct",
+  "summary": "Several brokerage firms have shared their forecasts and target levels for the Indian stock market in 2027.",
+  "why": "Market forecasts by major institutions help shape investor expectations and portfolio strategies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-2027-predictions-outlook-nifty-sensex-forecast-by-jefferies-nomura-jpmorgan-macquarie-icici-direct-11798771176066.html",
+  "date": "2027-01-01",
+  "time": 1798772008,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "brokerage",
+    "meaning": "A firm that charges a fee to execute buy and sell orders submitted by an investor."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Indian shares to open lower as Mideast worries push oil above $90",
   "summary": "Indian stock markets are expected to open lower due to rising tensions in the Middle East pushing crude oil prices above ninety dollars.",
   "why": "Higher oil prices and negative market sentiment can increase import costs for India and cause domestic stock prices to fall.",
@@ -854,6 +993,28 @@
   "check_figures": false
  },
  {
+  "headline": "The changing role of the state in an era of growing demands for security and welfare",
+  "summary": "An analysis discussed the changing role of the state in security and welfare compared to free markets.",
+  "why": "Shifts in government economic policy influence business regulations and public expenditure.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/the-changing-role-of-the-state-in-an-era-of-growing-demands-for-security-and-welfare/article71876655.ece",
+  "date": "2027-01-01",
+  "time": 1798744100,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "neoliberal globalisation",
+    "meaning": "An economic policy model emphasizing free markets, deregulation, and privatization."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Fed rate hike fears drag gold towards worst annual loss since 2013",
   "summary": "Concerns regarding potential interest rate increases by the Federal Reserve are pushing gold prices down toward their biggest yearly drop in a decade.",
   "why": "Changes in US monetary policy affect global commodity prices and investor sentiment toward safe-haven assets.",
@@ -1101,6 +1262,23 @@
   "time": 1798737167,
   "weight": 2,
   "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "China’s long road to safer coal mines | Explained",
+  "summary": "China improved coal mine safety through stricter regulations and oversight, offering lessons for other nations.",
+  "why": "Industrial safety standards and regulations impact operational continuity in the energy sector.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/chinas-long-road-to-safer-coal-mines-explained/article71876500.ece",
+  "date": "2026-12-31",
+  "time": 1798736700,
+  "weight": 2,
+  "sector": "Energy & Oil",
   "action": null,
   "terms": [],
   "check_figures": false
@@ -12977,207 +13155,6 @@
    {
     "term": "Surveillance measure",
     "meaning": "Regulatory actions taken by stock exchanges to monitor excessive volatility in specific shares."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Mamaearth parent Honasa to take control of Fang Oral with ₹85-crore stake purchase",
-  "summary": "Honasa Consumer is acquiring a controlling stake in Fang Oral to make the business its subsidiary.",
-  "why": "Corporate acquisitions allow consumer brands to expand their product portfolios into new categories.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/companies/mamaearth-parent-honasa-to-take-control-of-fang-oral-with-85-crore-stake-purchase/article71871807.ece",
-  "date": "2026-12-30",
-  "time": 1798616253,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": {
-   "type": "Merger or acquisition",
-   "company": "Honasa Consumer",
-   "detail": "₹85-crore stake purchase for 51 percent ownership"
-  },
-  "terms": [
-   {
-    "term": "Subsidiary",
-    "meaning": "A company controlled by a larger parent company that owns more than half of its shares."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Kaynes Technology share price crashes 10% to 52-week low; stock down 40% in 2026 | What's weighing on the stock?",
-  "summary": "Kaynes Technology shares hit a 52-week low amid concerns regarding business growth, slowing smart-metering activity, and rising working-capital days.",
-  "why": "Rising working-capital requirements can strain a company's cash flow and weigh on its valuation.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/kaynes-technology-share-price-crashes-10-to-52-week-low-stock-down-40-in-2026-whats-weighing-on-the-stock-11798614755967.html",
-  "date": "2026-12-30",
-  "time": 1798615920,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Working capital",
-    "meaning": "The capital available for conducting day-to-day operations, calculated as current assets minus current liabilities."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cost disadvantage threatens India’s battery manufacturing ambitions",
-  "summary": "High capital expenditure requirements and upstream ecosystem gaps pose a cost disadvantage for India's battery manufacturing sector.",
-  "why": "High production costs can hinder domestic clean energy manufacturing goals against global competitors.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/cost-disadvantage-threatens-indias-battery-manufacturing-ambitions/article71869546.ece",
-  "date": "2026-12-30",
-  "time": 1798615742,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Capex",
-    "meaning": "Money spent by a company to acquire or upgrade physical assets."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "30 districts in T.N. severely drought-affected, eight moderately affected",
-  "summary": "Tamil Nadu has declared numerous districts severely or moderately affected by drought following a monsoon deficit.",
-  "why": "Severe agricultural droughts can depress rural incomes, increase food inflation, and impact the broader economy.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/30-districts-in-tn-severely-drought-affected-eight-moderately-affected/article71871697.ece",
-  "date": "2026-12-30",
-  "time": 1798615307,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Monsoon deficit",
-    "meaning": "A shortfall in rainfall compared to the historical average during the monsoon season."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "PM Modi describes 2026 as ‘year India delivered’, sets tone for new year",
-  "summary": "Prime Minister Narendra Modi highlighted India's economic and policy delivery during the past year and called for greater ambition.",
-  "why": "It signals government priorities and economic momentum for the upcoming fiscal period.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/pm-modi-describes-2026-as-year-india-delivered-sets-tone-for-new-year/article71871564.ece",
-  "date": "2026-12-30",
-  "time": 1798615155,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "IIFL Finance gets interim tax relief, but re-rating triggers remain scarce",
-  "summary": "IIFL Finance received temporary tax relief, though ongoing tax disputes and lower gold prices continue to weigh on its business recovery.",
-  "why": "It affects investor confidence and stock valuation for a prominent non-banking financial company.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/mark-to-market/iifl-finance-share-price-tax-dispute-blackstone-investment-11798610835342.html",
-  "date": "2026-12-30",
-  "time": 1798614996,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Re-rating",
-    "meaning": "An upward or downward adjustment in the valuation of a company by the market based on its future prospects."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Parliament Winter Session: Lok Sabha adjourned sine die, records over 141% productivity",
-  "summary": "The Lok Sabha concluded its winter session with high productivity, passing several key legislative amendments including GST and railway bills.",
-  "why": "The passage of major tax and infrastructure legislation directly impacts business compliance and economic regulation.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/lok-sabha-winter-session-parliament-adjourned-sine-die-productivity/article71871729.ece",
-  "date": "2026-12-30",
-  "time": 1798614991,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Sine die",
-    "meaning": "An adjournment of a legislative assembly without setting a day for reconvening."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Supreet Chemicals shares list at 9.15% premium on BSE after strong IPO subscription",
-  "summary": "Supreet Chemicals successfully listed its shares on the BSE at a premium following a heavily subscribed public issue.",
-  "why": "Strong public issue listings reflect healthy investor appetite for new equity offerings in the market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/supreet-chemicals-shares-list-at-915-premium-on-bse-after-strong-ipo-subscription/article71871680.ece",
-  "date": "2026-12-30",
-  "time": 1798614966,
-  "weight": 2,
-  "sector": "None",
-  "action": {
-   "type": "IPO",
-   "company": "Supreet Chemicals",
-   "detail": "₹400-crore public issue subscribed 42.69 times."
-  },
-  "terms": [
-   {
-    "term": "Subscription",
-    "meaning": "The total demand or number of shares applied for by investors during a public offering."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "DMart…the nation's largest supermarket chain is facing stiff competition from the emerging e-commerce players…",
-  "summary": "DMart is facing increased pressure from quick-commerce competitors, leading to slower profit growth and rising borrowing costs.",
-  "why": "It highlights how emerging e-commerce models are challenging traditional retail giants and affecting their market valuations.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/dmartthe-nations-largest-supermarket-chain-is-facing-stiff-competition-from-the-emerging-e-commerce-players-11798609406875.html",
-  "date": "2026-12-30",
-  "time": 1798614739,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Quick-commerce",
-    "meaning": "A retail model focused on extremely fast delivery of goods, typically within minutes."
    }
   ],
   "check_figures": false
