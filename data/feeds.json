@@ -1,5 +1,88 @@
 [
  {
+  "headline": "With a string of FTAs, India plans a targeted push for farm exports",
+  "summary": "The government is considering a specialized program to boost agricultural exports and help farmers earn higher income through new trade deals.",
+  "why": "It matters for the agricultural sector and export-related businesses looking to expand globally.",
+  "category": "India",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/farm-export-mission-budget-global-markets-11798721213359.html",
+  "date": "2027-01-01",
+  "time": 1798763419,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "FTA",
+    "meaning": "A free trade agreement between countries to reduce or remove trade barriers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock recommendations for 1 January from MarketSmith India",
+  "summary": "MarketSmith India published a list of top stock recommendations for investors.",
+  "why": "It provides retail investors with advisory insights for daily trading decisions.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-1-january-from-marketsmith-india-11798719603259.html",
+  "date": "2027-01-01",
+  "time": 1798763416,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Ola Electric's dealer bet fails to buoy, sales hit new lows",
+  "summary": "Ola Electric experienced declining sales and decreasing market share despite shifting to a dealer-led sales strategy, leading to rising financial losses.",
+  "why": "It highlights financial and operational challenges faced by major electric vehicle players in India.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/bhavish-aggarwal-ola-electric-sales-dealers-electric-twowheeler-11798707341520.html",
+  "date": "2027-01-01",
+  "time": 1798763414,
+  "weight": 3,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "Market share",
+    "meaning": "The portion of a market controlled by a particular company or product."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+  "summary": "The United States raised import duties on passenger cars and car parts coming from Canada.",
+  "why": "It impacts North American auto supply chains and international trade relations.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
+  "date": "2027-01-01",
+  "time": 1798763261,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "Tariff",
+    "meaning": "A tax imposed by a government on imported goods and services."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Air India appoints Sajin Mangalathu as Chief Digital and Technology Officer",
   "summary": "Air India has chosen a new Chief Digital and Technology Officer to lead its technology strategy.",
   "why": "Leadership changes at major airlines reflect their strategic focus on digital transformation.",
@@ -14,6 +97,28 @@
   "sector": "None",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Turkey expects U.S. to start lifting sanctions, restrictions as Russian-made S-400s removed",
+  "summary": "Turkey anticipates that the United States will remove sanctions after the removal of specific defense systems.",
+  "why": "It affects geopolitical stability and defense trade between allied nations.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/turkey-expects-us-to-start-lifting-sanctions-restrictions-as-russian-made-s-400s-removed/article71878823.ece",
+  "date": "2027-01-01",
+  "time": 1798762484,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Sanctions",
+    "meaning": "Penalties applied by one country on another to force political or policy changes."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -312,6 +417,28 @@
    {
     "term": "funding crisis",
     "meaning": "A serious shortage of money required to run day-to-day operations or pay debts."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "New RBI rules from January 1: Key changes for bank customers and borrowers",
+  "summary": "New central bank regulations came into effect, introducing a revised customer liability framework for bank users and borrowers.",
+  "why": "It alters the rights and responsibilities of bank customers regarding financial transactions and security.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
+  "date": "2027-01-01",
+  "time": 1798748498,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Liability",
+    "meaning": "A legal financial responsibility or debt owed by a person or entity."
    }
   ],
   "check_figures": false
@@ -764,6 +891,28 @@
    {
     "term": "Economic Corridor",
     "meaning": "An integrated network of transport and infrastructure to promote trade between regions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Oil and gas navigated ‘dire Straits’ in 2026 as import costs surge 48%",
+  "summary": "India altered its crude oil and natural gas import routes to avoid a specific maritime chokepoint while facing significantly higher import costs.",
+  "why": "It directly affects India's import bill and energy security management.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Economy/oil-and-gas-navigated-dire-straits-in-2026-as-import-costs-surge-48/article71873608.ece",
+  "date": "2026-12-31",
+  "time": 1798735612,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Import costs",
+    "meaning": "The total expenses incurred to purchase and bring goods from foreign countries."
    }
   ],
   "check_figures": false
@@ -13066,171 +13215,6 @@
    {
     "term": "Federal Reserve",
     "meaning": "The central bank of the United States that sets monetary policy."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Critical Metals stock jumps: Why the Greenland rare-earth developer is back in focus",
-  "summary": "Shares of Critical Metals rose sharply following geopolitical supply worries involving rare-earth materials. The company's mining venture drew attention despite ongoing financing and execution uncertainties.",
-  "why": "Geopolitical supply chain concerns can cause rapid volatility in critical mineral stocks.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/critical-metals-stock-jumps-why-the-greenland-rare-earth-developer-is-back-in-focus/slideshow/137161116.cms",
-  "date": "2026-12-30",
-  "time": 1798611543,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Rare-earth",
-    "meaning": "A group of seventeen metallic elements essential for making advanced electronics and green technologies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "U.S. envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-  "summary": "A U.S. envoy stated that no date has been set for future Syria-Israel talks while pushing for constructive dialogue following territorial changes.",
-  "why": "Geopolitical developments in the Middle East can impact global crude oil prices and international trade.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/us-envoy-says-theres-no-date-yet-for-next-syria-israel-talks-as-he-pushes-for-constructive-dialogue/article71871531.ece",
-  "date": "2026-12-30",
-  "time": 1798611490,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Trent share price: Tata group stock jumps 3%; trades above all key moving averages, signals fresh breakout, says analyst",
-  "summary": "The stock price of Trent increased by three percent and broke out of its previous trading range.",
-  "why": "It signals potential upward momentum for a major retail stock, which investors closely monitor for trading opportunities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/trent-share-price-tata-group-stock-jumps-3-trades-above-all-key-moving-averages-signals-fresh-breakout-says-analyst-11798607911909.html",
-  "date": "2026-12-30",
-  "time": 1798610286,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "moving average",
-    "meaning": "A financial indicator that calculates the average price of a security over a specific number of past periods to smooth out price data."
-   },
-   {
-    "term": "breakout",
-    "meaning": "A situation where a stock price moves above a resistance level or outside a consolidation range, often indicating a continuation of the trend."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cupid shares: Multibagger stock hits 20% lower circuit despite Sensex, Nifty rally | What should investors do?",
-  "summary": "Shares of Cupid hit the lower circuit limit after entering the derivatives segment.",
-  "why": "A sharp drop in a widely held stock can impact investor portfolios and trigger risk management limits.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-multibagger-stock-hits-20-lower-circuit-despite-sensex-nifty-rally-what-should-investors-do-11798608580009.html",
-  "date": "2026-12-30",
-  "time": 1798610211,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "lower circuit",
-    "meaning": "The lowest price a stock or index is allowed to trade at during a single trading session, set by the exchange to prevent excessive declines."
-   },
-   {
-    "term": "F&O",
-    "meaning": "Futures and Options, which are financial derivatives that derive their value from an underlying asset."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Expiring IPO Lockups Trigger 40% Drops for Three HK Stocks",
-  "summary": "Three technology companies listed in Hong Kong experienced steep stock price drops as initial investor lockup periods expired.",
-  "why": "It demonstrates how the release of restricted shares can create heavy selling pressure and impact technology valuations in global markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/expiring-ipo-lockups-trigger-40-drops-for-three-hk-stocks-11798609783919.html",
-  "date": "2026-12-30",
-  "time": 1798609783,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "lockup period",
-    "meaning": "A contractual restriction preventing insiders or early investors from selling their shares for a specified period after an IPO."
-   },
-   {
-    "term": "IPO",
-    "meaning": "Initial Public Offering, the process by which a private company offers its shares to the public for the first time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tata Trusts dispute: Charity Commissioner asks SRTT to expand board to six, drop two perpetual members",
-  "summary": "The Charity Commissioner directed SRTT to expand its board and remove two perpetual trustees following a dispute.",
-  "why": "Changes in governance at major philanthropic trusts can have significant ramifications for the corporate groups and entities they control.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/tata-trusts-dispute-charity-commissioner-asks-srtt-to-expand-board-to-six-drop-two-perpetual-members/article71871403.ece",
-  "date": "2026-12-30",
-  "time": 1798609696,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "trustee",
-    "meaning": "A person or organization that holds and manages property or assets for the benefit of a third party."
-   },
-   {
-    "term": "board",
-    "meaning": "A group of individuals elected to oversee the management and governance of an organization."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tanker at Saudi refinery hit by projectile: maritime agency",
-  "summary": "A maritime agency reported that a projectile struck a tanker at a Saudi Arabian refinery. Houthi rebels claimed responsibility for multiple attacks targeting Saudi energy facilities and an airport.",
-  "why": "Attacks on oil facilities in the Middle East can disrupt global crude supplies and push up oil prices.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency/article71871453.ece",
-  "date": "2026-12-30",
-  "time": 1798609531,
-  "weight": 3,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "refinery",
-    "meaning": "An industrial plant where crude oil is processed into useful petroleum products."
    }
   ],
   "check_figures": false
