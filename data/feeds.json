@@ -1,5 +1,71 @@
 [
  {
+  "headline": "Over 7,000 youths provided jobs in NTR District in 2026",
+  "summary": "A district official reported that over 7,000 young people received jobs and highlighted the district's strong economic output.",
+  "why": "Regional employment and output data indicate local economic health and growth.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/over-7000-youths-provided-jobs-in-ntr-district-in-2026/article71877132.ece",
+  "date": "2027-01-01",
+  "time": 1798767174,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "per capita income",
+    "meaning": "The average income earned by each person in a specific area."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cocoa prices fall, but craft chocolate stays premium",
+  "summary": "Cocoa prices have dropped, but makers of specialty chocolate are keeping their prices high by focusing on gifting and rapid delivery.",
+  "why": "It shows how consumer goods companies protect profit margins despite falling raw material costs.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/cocoa-prices-fall-but-craft-chocolate-stays-premium-11798710228179.html",
+  "date": "2027-01-01",
+  "time": 1798767018,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [
+   {
+    "term": "quick-commerce",
+    "meaning": "A type of e-commerce focused on extremely fast deliveries, usually within minutes."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock market outlook today, Jan 1: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty cues",
+  "summary": "Indian benchmark indices are predicted to start the trading session positively, supported by global market cues.",
+  "why": "Market outlooks help investors gauge sentiment and prepare for daily trading sessions.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-jan-1-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-cues-11798764324078.html",
+  "date": "2027-01-01",
+  "time": 1798766417,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "benchmark indices",
+    "meaning": "Standard portfolios of stocks used to measure the overall performance of a market."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Sensex today | Stock Market Live Updates: Stock to buy today: Vijaya Diagnostic Centre (₹1,593) – BUY",
   "summary": "Vijaya Diagnostic Centre shares rose by 3.9 percent, and analysts have a positive outlook for the stock in the short term.",
   "why": "It provides stock market participants with short-term trading ideas and price movements for specific healthcare companies.",
@@ -1039,6 +1105,28 @@
    {
     "term": "Buyback",
     "meaning": "When a company buys back its own shares from existing shareholders."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Regulatory resets mark India’s pursuit of insurance for all",
+  "summary": "Industry stakeholders continue working toward nationwide insurance goals despite worries from agents regarding proposed commission limits.",
+  "why": "Regulatory changes in the insurance sector affect distribution networks and penetration targets.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/regulatory-resets-mark-indias-pursuit-of-insurance-for-all/article71876400.ece",
+  "date": "2026-12-31",
+  "time": 1798734932,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "commission cap",
+    "meaning": "A regulatory limit on the maximum fee agents can earn for selling a product."
    }
   ],
   "check_figures": false
@@ -3193,6 +3281,28 @@
    {
     "term": "Wealth erosion",
     "meaning": "The decline in the market value of shares held by investors."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India’s AI scope: From outsourcing powerhouse to owner of intelligence, global problem-solver",
+  "summary": "Experts discuss how India can transition from an outsourcing provider to a creator of valuable artificial intelligence applications.",
+  "why": "Shifting into intellectual property ownership can significantly boost long-term national economic value.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/indias-ai-scope-from-outsourcing-powerhouse-to-owner-of-intelligence-global-problem-solver/article71869684.ece",
+  "date": "2026-12-31",
+  "time": 1798718180,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "IP",
+    "meaning": "Creations of the mind, such as inventions, that are protected by legal rights."
    }
   ],
   "check_figures": false
@@ -13090,132 +13200,6 @@
    {
     "term": "multibagger",
     "meaning": "A stock that generates multiple times its initial investment."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Micron shares fall 4.5% for seventh straight session: What's behind the decline?",
-  "summary": "Micron stock dropped for seven consecutive sessions due to worries about Chinese rivals, falling chip prices, and margin pressures despite high revenue.",
-  "why": "It highlights investor concerns regarding valuation and competition in the global technology hardware sector.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-shares-fall-4-5-for-seventh-straight-session-whats-behind-the-decline/slideshow/137161445.cms",
-  "date": "2026-12-30",
-  "time": 1798613150,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Profitability",
-    "meaning": "The ability of a business to earn a profit relative to its expenses."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sun TV Network share price surges 7%; stock still down 15% in a month | Can bulls regain control? What lies ahead?",
-  "summary": "Sun TV Network shares increased over seven percent during a trading session amid a broader small-cap recovery despite recent quarterly revenue declines.",
-  "why": "Share price fluctuations reflect investor sentiment and market expectations for media companies.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/sun-tv-network-share-price-surges-7-stock-still-down-15-in-a-month-can-bulls-regain-control-what-lies-ahead-11798610462505.html",
-  "date": "2026-12-30",
-  "time": 1798612872,
-  "weight": 2,
-  "sector": "Telecom & Media",
-  "action": null,
-  "terms": [
-   {
-    "term": "resistance",
-    "meaning": "A price level where a stock faces selling pressure that stops it from rising further."
-   },
-   {
-    "term": "support",
-    "meaning": "A price level where a stock tends to find buyer interest, preventing further decline."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "What awaits India’s aviation sector in 2027? New norms, airline launches give hope amid headwinds",
-  "summary": "India's aviation sector faces new regulations and airline launches amidst passenger traffic that remained lower than the previous year.",
-  "why": "Changes in passenger traffic and regulations affect the financial performance of aviation companies.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/what-awaits-indias-aviation-sector-in-2027-new-norms-airline-launches-give-hope-amid-headwinds/article71871435.ece",
-  "date": "2026-12-30",
-  "time": 1798612734,
-  "weight": 2,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "headwinds",
-    "meaning": "Situations that make progress or growth more difficult."
-   },
-   {
-    "term": "domestic passenger traffic",
-    "meaning": "The total number of people traveling on flights within the country."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IPOs must fund business growth, not merely pare debt: SEBI chief",
-  "summary": "The SEBI chief stated that initial public offerings should be used to fund business growth rather than just paying off debt. He also called for better governance and financial reporting.",
-  "why": "Regulatory guidance on IPOs shapes how companies raise funds and protects investor interests.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/ipos-must-fund-business-growth-not-merely-pare-debt-sebi-chief/article71871284.ece",
-  "date": "2026-12-30",
-  "time": 1798612671,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "governance",
-    "meaning": "The system of rules and practices by which a company is directed and controlled."
-   },
-   {
-    "term": "capital markets",
-    "meaning": "Financial markets where buyers and sellers trade debt and equity securities."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Avenue Supermarts share price rebounds 2% after 20% fall in 6 months: Is Radhakishan Damani's DMart set for comeback?",
-  "summary": "Avenue Supermarts shares recovered slightly after a sharp six-month fall, though analysts advise waiting for a sustained breakout above certain levels.",
-  "why": "Retail stock movements signal consumer spending trends and investor appetite for retail chains.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/avenue-supermarts-share-price-rebounds-2-after-20-fall-in-6-months-is-radhakishan-damanis-dmart-set-for-comeback-11798610466587.html",
-  "date": "2026-12-30",
-  "time": 1798612545,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "moving averages",
-    "meaning": "An indicator used to analyze price trends by smoothing out short-term price fluctuations."
-   },
-   {
-    "term": "breakout",
-    "meaning": "When a stock price moves above a resistance level with increased volume."
    }
   ],
   "check_figures": false

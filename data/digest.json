@@ -1,22 +1,18 @@
 {
  "date": "2027-01-01",
- "time": 1798756317,
+ "time": 1798768328,
  "themes": [
   {
-   "title": "Bond Yields and Currency Strength",
-   "text": "United States government bond yields finished the year at their highest point since nineteen ninety-nine due to worries about rising prices. At the same time, the United States dollar recorded its strongest annual performance in ten years."
+   "title": "Indian Stock Market and Corporate Developments",
+   "text": "Indian benchmark indices are expected to open positively with support from global cues. Meanwhile, Adani Power's massive expansion plan is generating large equipment contracts for heavy engineering companies, and corporate challenges persist as Ola Electric faces declining sales and SpiceJet delays its financial results amid funding issues."
   },
   {
-   "title": "Commodity and Crypto Market Pressures",
-   "text": "Concerns regarding potential interest rate increases by the Federal Reserve are pushing gold prices down toward their biggest yearly drop in a decade. Meanwhile, the price of the cryptocurrency Bitcoin temporarily reached fifty thousand dollars at the end of the year following positive developments regarding its security."
+   "title": "Global Financial Markets and Economic Trends",
+   "text": "US Treasury benchmark yields finished the year at their highest level since 1999 due to rising price worries, and the US dollar recorded its strongest annual performance in a decade. Additionally, fears of Federal Reserve rate hikes drove gold towards its worst annual loss since 2013, while Bitcoin temporarily topped fifty thousand dollars on security optimism."
   },
   {
-   "title": "Corporate Finance and Private Credit",
-   "text": "SpiceJet has postponed its financial results for the June quarter due to an ongoing shortage of funds. In another sector, private credit firms are increasingly investing in artificial intelligence following a difficult period in direct lending."
-  },
-  {
-   "title": "Infrastructure and Regional Initiatives",
-   "text": "The state government of Bihar plans to set up one hundred thousand clean energy biogas units. Additionally, Eastern Railway is scheduled to receive seven new electric multiple unit trains for its divisions in the year 2027."
+   "title": "Banking Regulations and Trade Policies",
+   "text": "New central bank regulations have come into effect introducing a revised customer liability framework for bank users and borrowers. In international trade, the United States raised import duties on passenger cars and car parts from Canada to thirty-five percent, while India plans a targeted program to boost agricultural exports through new trade deals."
   }
  ]
 }
