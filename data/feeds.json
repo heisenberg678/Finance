@@ -1,5 +1,27 @@
 [
  {
+  "headline": "The Iran war reignites. Markets face a rocky start to 2027.",
+  "summary": "A renewed conflict involving Iran is beginning, causing expectations of a difficult start for financial markets in the year 2027. Investors had already started preparing for the possibility of these hostilities returning.",
+  "why": "Geopolitical conflicts in oil-producing regions like Iran can disrupt global supply chains and trigger widespread market volatility.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/the-iran-war-reignites-markets-face-a-rocky-start-to-2027-11798855097578.html",
+  "date": "2027-01-02",
+  "time": 1798855244,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "hostilities",
+    "meaning": "Acts of warfare or active fighting between opposing sides."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
   "summary": "A military official stated that recent strikes on Iran aim to hit its nuclear capabilities and create long-term changes. This decision came after the U.S. president agreed that diplomatic efforts with Iran had failed.",
   "why": "Geopolitical conflicts in oil-producing regions can significantly impact global energy prices and market stability.",
@@ -13188,32 +13210,6 @@
    {
     "term": "money laundering",
     "meaning": "The process of making illegally obtained money appear legitimate."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gold set for worst year since 2013 as war and rate hikes bite",
-  "summary": "Gold prices are heading toward their largest annual drop since 2013 due to geopolitical conflicts and higher interest rates.",
-  "why": "It shows how global economic uncertainty and monetary policy impact safe-haven assets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/gold/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite/article71875108.ece",
-  "date": "2026-12-31",
-  "time": 1798683388,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "spot prices",
-    "meaning": "The current price for immediate delivery and payment of a commodity."
-   },
-   {
-    "term": "bull run",
-    "meaning": "A financial market condition where prices are rising or are expected to rise."
    }
   ],
   "check_figures": false
