@@ -1,5 +1,96 @@
 [
  {
+  "headline": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
+  "summary": "A series of severe avalanches in Jammu and Kashmir and Ladakh has left 72 people dead and 10 missing. Emergency services are struggling with heavy snow and communication failures to rescue isolated villagers.",
+  "why": "Natural disasters of this scale impact regional economic stability and require significant government disaster relief spending.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece",
+  "date": "2027-01-02",
+  "time": 1798869430,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Avalanche",
+    "meaning": "A large mass of snow sliding swiftly down a mountain slope."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "US markets: Anthropic’s 74% rally comes with 3 warning signs for OpenAI’s 2027 IPO | What investors should watch",
+  "summary": "Anthropic's recent financial performance and rising costs are setting key benchmarks for OpenAI as it prepares for an initial public offering in 2027. Investors are closely watching these indicators to gauge future market demand in the artificial intelligence sector.",
+  "why": "It sets pricing and sentiment expectations for major upcoming technology listings globally.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/ipo/us-markets-anthropics-74-rally-comes-with-3-warning-signs-for-openais-2027-ipo-what-investors-should-watch-11798865862286.html",
+  "date": "2027-01-02",
+  "time": 1798868978,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": {
+   "type": "IPO",
+   "company": "OpenAI",
+   "detail": "IPO expected in 2027"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "When a private company sells shares to the public for the first time on a stock exchange."
+   },
+   {
+    "term": "Valuation",
+    "meaning": "The process of determining the current worth of a company."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K",
+  "summary": "Rescue operations are being expanded in the avalanche-hit Gurez Valley where ten people are still unaccounted for. Bringing disaster response teams to remote locations is the main focus for authorities.",
+  "why": "It is an ongoing humanitarian situation with localized impact.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/army-intensifies-rescue-operations-in-avalanche-hit-gurez-valley-in-jk/article71882716.ece",
+  "date": "2027-01-02",
+  "time": 1798868955,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "What are the mitigation plans for drought-hit States? | Explained",
+  "summary": "According to the national crisis management plan, state governments are primarily responsible for handling droughts. The strategy outlines mitigation approaches for states facing water shortages.",
+  "why": "Drought management policies directly affect agricultural output, rural incomes, and food inflation.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/what-are-the-mitigation-plans-for-drought-hit-states-explained/article71882667.ece",
+  "date": "2027-01-02",
+  "time": 1798868774,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "Mitigation",
+    "meaning": "The action of reducing the severity or seriousness of something."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Weekly Winners! These 6 Nifty 500 stocks deliver double-digit gains; do you own any?",
   "summary": "A group of six stocks in the broader market index generated returns exceeding ten percent over the week even though the main market fell slightly.",
   "why": "It shows that certain equities can outperform the broader market trend during a given week.",
@@ -13132,84 +13223,6 @@
     "meaning": "An initial public offering is when a private company sells shares to the public for the first time."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "Gold prices set for biggest slump since 2013: Gold loan borrowers face margin calls; could you lose pledged jewellery?",
-  "summary": "Gold prices are facing a major slump, causing gold loan borrowers to face margin calls and potential risks of auctioned jewellery.",
-  "why": "It creates default risks for retail borrowers and credit stress for lenders offering gold-backed loans.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/economy/gold-prices-set-for-biggest-slump-since-2013-gold-loan-borrowers-face-margin-calls-could-you-lose-pledged-jewellery-11798688633593.html",
-  "date": "2026-12-31",
-  "time": 1798690366,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "margin call",
-    "meaning": "A demand by a lender for a borrower to deposit additional money or collateral."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sensex, Nifty open higher; Hindalco jumps nearly 4%",
-  "summary": "Sensex and Nifty opened higher with Hindalco rising nearly 4 percent as investors weighed various domestic and global factors.",
-  "why": "It reflects daily market movements and how investors assess current economic risks and opportunities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-open-higher-hindalco-jumps-nearly-4/article71875261.ece",
-  "date": "2026-12-31",
-  "time": 1798690216,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Paytm among 5 stocks flashing White Marubozu signal",
-  "summary": "Paytm is among five stocks showing a White Marubozu signal, which indicates strong upward price momentum during a trading session.",
-  "why": "It helps traders identify short-term price momentum and potential continuation of stock price trends.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/paytm-among-5-stocks-flashing-white-marubozu-signal/slideshow/137187815.cms",
-  "date": "2026-12-31",
-  "time": 1798690196,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "technical analysis",
-    "meaning": "Studying past price movements and market data to forecast future stock trends."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "South India tea output set for a sharper decline in Q1 2027 amid dry spell",
-  "summary": "South India tea production is expected to decline further in the first quarter of 2027 because of a dry spell and deficit rains.",
-  "why": "Lower agricultural output can reduce export revenues and raise domestic prices for the commodity.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/south-india-tea-output-set-for-a-sharper-decline-in-q1-2027-amid-dry-spell/article71853372.ece",
-  "date": "2026-12-31",
-  "time": 1798689673,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]
