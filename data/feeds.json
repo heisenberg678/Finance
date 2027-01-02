@@ -1,5 +1,70 @@
 [
  {
+  "headline": "Bitcoin Stalls Below $50,000 as Geopolitical Tensions Escalate",
+  "summary": "Bitcoin prices fell under $50,000 following a US airstrike in Cuba, which increased geopolitical risks for digital assets.",
+  "why": "It shows how international conflicts and security events can negatively impact cryptocurrency prices and investor confidence.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/bitcoin-stalls-below-50-000-as-geopolitical-tensions-escalate-11798858351525.html",
+  "date": "2027-01-02",
+  "time": 1798858351,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Geopolitical Tensions",
+    "meaning": "Disagreements or conflicts between countries that can affect global business and financial markets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cash-strapped SpiceJet delays June quarterly results to January 30 amid mounting challenges",
+  "summary": "SpiceJet postponed its financial results for the June quarter to January 30, 2027, because it changed its auditors while facing financial difficulties.",
+  "why": "Delays in reporting financial results raise concerns about a company's financial health and governance for investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/cashstrapped-spicejet-delays-june-quarterly-results-to-january-30-amid-mounting-challenges-11798856723186.html",
+  "date": "2027-01-02",
+  "time": 1798857204,
+  "weight": 3,
+  "sector": "Auto",
+  "action": {
+   "type": "Results",
+   "company": "SpiceJet",
+   "detail": "Deadline for June quarter results delayed to January 30, 2027"
+  },
+  "terms": [
+   {
+    "term": "Statutory Auditors",
+    "meaning": "Independent accountants hired by a company to check and verify its financial statements."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Trump’s renewed Iran attack sets up clash with Democratic Congress",
+  "summary": "Recent US and Israeli military strikes against Iran have created a political conflict between Donald Trump and the Democratic Congress.",
+  "why": "Escalating international conflicts can create instability in global energy supplies and financial markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trumps-renewed-iran-attack-sets-up-clash-with-democratic-congress/article71882538.ece",
+  "date": "2027-01-02",
+  "time": 1798856931,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "The Iran war reignites. Markets face a rocky start to 2027.",
   "summary": "A renewed conflict involving Iran is beginning, causing expectations of a difficult start for financial markets in the year 2027. Investors had already started preparing for the possibility of these hostilities returning.",
   "why": "Geopolitical conflicts in oil-producing regions like Iran can disrupt global supply chains and trigger widespread market volatility.",
@@ -13145,71 +13210,6 @@
    {
     "term": "buyback",
     "meaning": "When a company buys its own shares from the marketplace to reduce the number of shares available."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-  "summary": "Crude oil prices rose by over two percent following new Houthi strikes and warnings in Riyadh.",
-  "why": "Geopolitical conflicts in oil-producing regions can quickly drive up global energy prices.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/article71875136.ece",
-  "date": "2026-12-31",
-  "time": 1798684507,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Small-caps beat gold and bonds, but large-caps may lead in 2027",
-  "summary": "Small-cap stocks outperformed bonds and gold over the past year, though market leadership may shift toward large-caps next year.",
-  "why": "Asset class performance trends help investors decide where to allocate capital across market cycles.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/2026-asset-scorecard-small-caps-outshine-gold-and-bonds-large-caps-eye-2027-rebound-11797421167581.html",
-  "date": "2026-12-31",
-  "time": 1798684208,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "small-cap",
-    "meaning": "Publicly traded companies with a relatively small market capitalization."
-   },
-   {
-    "term": "large-caps",
-    "meaning": "Companies with very large market capitalizations, typically industry leaders."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Ex-Panama President hit with 10 year jail term for money laundering",
-  "summary": "A former Panama president was sentenced to ten years in prison for money laundering.",
-  "why": "",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/ex-panama-president-hit-with-10-year-jail-term-for-money-laundering/article71875121.ece",
-  "date": "2026-12-31",
-  "time": 1798683613,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "money laundering",
-    "meaning": "The process of making illegally obtained money appear legitimate."
    }
   ],
   "check_figures": false
