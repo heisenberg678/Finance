@@ -1,5 +1,131 @@
 [
  {
+  "headline": "Weekly Winners! These 6 Nifty 500 stocks deliver double-digit gains; do you own any?",
+  "summary": "A group of six stocks in the broader market index generated returns exceeding ten percent over the week even though the main market fell slightly.",
+  "why": "It shows that certain equities can outperform the broader market trend during a given week.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-6-nifty-500-stocks-deliver-double-digit-gains-do-you-own-any/slideshow/137240072.cms",
+  "date": "2027-01-02",
+  "time": 1798867366,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "benchmark index",
+    "meaning": "A standard measure used to evaluate the overall performance of the stock market."
+   },
+   {
+    "term": "double-digit gains",
+    "meaning": "Price increases that are ten percent or higher."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+  "summary": "International flights operated by certain Indian airlines connecting to the Middle East experienced disruptions due to ongoing regional conflicts.",
+  "why": "Flight disruptions can impact airline operational costs and travel schedules for passengers.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece",
+  "date": "2027-01-02",
+  "time": 1798867314,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "rerouted",
+    "meaning": "Sent along a different path than originally planned."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+  "summary": "Lawmakers discussed proposed modifications to intellectual property protection laws as part of ongoing trade negotiations with an international trade bloc.",
+  "why": "Trade agreements and intellectual property laws affect international commerce and the export of regional specialties.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
+  "date": "2027-01-02",
+  "time": 1798866450,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Geographical Indication",
+    "meaning": "A sign used on products that have a specific geographical origin and possess qualities or a reputation due to that place."
+   },
+   {
+    "term": "amendment",
+    "meaning": "A minor change or addition designed to improve a text or law."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Dubai airport says some flights are delayed or cancelled",
+  "summary": "Military strikes between nations in the Middle East led to flight disruptions at a major international airport.",
+  "why": "Geopolitical conflicts in key regions can create uncertainty in global transport and commodity markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/news/world/dubai-airport-says-some-flights-are-delayed-or-cancelled/article71882655.ece",
+  "date": "2027-01-02",
+  "time": 1798866393,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "hostilities",
+    "meaning": "Acts of warfare or armed conflict between opposing sides."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Merger News: ACC-Ambuja Cements amalgamation becomes effective; check share swap ratio, record date",
+  "summary": "Two cement companies completed their amalgamation, resulting in one of the entities stopping its existence as an independent listed firm.",
+  "why": "Corporate mergers reshape the balance of power and financial structures within a specific industry sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/merger-news-acc-ambuja-cements-amalgamation-becomes-effective-check-share-swap-ratio-record-date-11798865708540.html",
+  "date": "2027-01-02",
+  "time": 1798866305,
+  "weight": 3,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Ambuja Cements",
+   "detail": "Effective date is January 1, 2027, with a record date of January 13."
+  },
+  "terms": [
+   {
+    "term": "share swap ratio",
+    "meaning": "The proportion of shares shareholders of the acquired company receive in the new combined entity."
+   },
+   {
+    "term": "record date",
+    "meaning": "The cut-off date used to determine which shareholders are eligible for corporate actions."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Prime Ministers of Ireland, Armenia among global leaders expected at Vibrant Gujarat Summit 2027",
   "summary": "Global leaders, including the prime ministers of Ireland and Armenia, are scheduled to attend the Vibrant Gujarat Summit 2027, which Prime Minister Narendra Modi is expected to inaugurate.",
   "why": "High-level global business summits can attract international investments and boost economic growth.",
@@ -14,6 +140,32 @@
   "sector": "None",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "IT stocks to buy in 2027: Nomura’s top stock picks with up to 67% upside potential",
+  "summary": "A major financial firm selected specific technology companies as top investment recommendations with significant projected growth.",
+  "why": "Analyst recommendations can influence investor sentiment and trading volumes for targeted equities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-to-buy-in-2027-nomuras-top-stock-picks-with-up-to-67-upside-potential/slideshow/137239838.cms",
+  "date": "2027-01-02",
+  "time": 1798865772,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "upside potential",
+    "meaning": "The expected amount a stock price might rise from its current value."
+   },
+   {
+    "term": "target prices",
+    "meaning": "An analyst's prediction of a future stock price where the security should be bought or sold."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -38,6 +190,32 @@
    {
     "term": "Earnings",
     "meaning": "The total profit that a company makes over a specific period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Energy Markets in 2026: Geopolitical shocks, supply disruptions and the outlook for 2027",
+  "summary": "Regional political tensions caused crude oil prices to surge significantly over the year, though lower demand and rising supply may lower prices in the future.",
+  "why": "Changes in oil prices directly impact inflation, manufacturing costs, and consumer purchasing power.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/energy-markets-in-2026-geopolitical-shocks-supply-disruptions-and-the-outlook-for-2027/articleshow/137239384.cms",
+  "date": "2027-01-02",
+  "time": 1798865183,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "Brent crude",
+    "meaning": "A major trading classification of sweet light oil that serves as a benchmark price for purchases worldwide."
+   },
+   {
+    "term": "geopolitical shocks",
+    "meaning": "Sudden political events in one or more countries that affect global economic stability."
    }
   ],
   "check_figures": false
@@ -13032,168 +13210,6 @@
   "sector": "Agriculture",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "From monsoon shocks to shrinking farm share: How 2026 tested Indian agriculture and what must change in 2027",
-  "summary": "An assessment of Indian agriculture highlights the need for better support prices and procurement rules to encourage sustainable farming.",
-  "why": "Agricultural policies heavily influence rural incomes, inflation, and the broader domestic economy.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/from-monsoon-shocks-to-shrinking-farm-share-how-2026-tested-indian-agriculture-and-what-must-change-in-2027/article71857211.ece",
-  "date": "2026-12-31",
-  "time": 1798689622,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "procurement",
-    "meaning": "The process by which the government buys crops directly from farmers at predetermined prices."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Rabi onion acreage dips 3% amid drought, moisture stress in key producing States",
-  "summary": "Planting area for Rabi onions decreased due to drought conditions and moisture issues in major producer states.",
-  "why": "Lower crop acreage can lead to reduced supplies and higher food inflation.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/agri-business/rabi-onion-acreage-dips-3-amid-drought-moisture-stress-in-key-producing-states/article71869080.ece",
-  "date": "2026-12-31",
-  "time": 1798689545,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Acreage",
-    "meaning": "The total area of land planted with a specific crop."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
-  "summary": "NTPC Green Energy plans to raise about 30 billion rupees through a 10-year bond sale in January for its second debt issuance of the financial year.",
-  "why": "Large corporate debt issuances impact liquidity and benchmark yields in the domestic bond market.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms",
-  "date": "2026-12-31",
-  "time": 1798689509,
-  "weight": 3,
-  "sector": "Energy & Oil",
-  "action": {
-   "type": "Fund raise",
-   "company": "NTPC Green Energy",
-   "detail": "30 billion rupees in January for a 10-year bond sale"
-  },
-  "terms": [
-   {
-    "term": "bond",
-    "meaning": "A fixed-income instrument where an investor loans money to an entity for a defined period at a variable or fixed interest rate."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Lenskart among 6 stocks flashing RSI Trending Up signal",
-  "summary": "Lenskart is among six stocks showing a rising Relative Strength Index, pointing to strengthening price momentum.",
-  "why": "It signals shifts in buying and selling pressure for specific equities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/lenskart-among-6-stocks-flashing-rsi-trending-up-signal/slideshow/137187554.cms",
-  "date": "2026-12-31",
-  "time": 1798688999,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Relative Strength Index",
-    "meaning": "A momentum indicator used to measure the speed and change of price movements."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "TIDCO invites bids for feasibility study of elevated Aero-Link road to Chennai airport’s proposed T5",
-  "summary": "TIDCO is seeking bids to conduct a feasibility study for an elevated road connecting the city to the proposed T5 terminal at Chennai airport.",
-  "why": "It highlights infrastructure development that can improve transport efficiency and regional commerce.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/tidco-invites-bids-for-feasibility-study-of-elevated-aero-link-road-to-chennai-airports-proposed-t5/article71875227.ece",
-  "date": "2026-12-31",
-  "time": 1798688877,
-  "weight": 1,
-  "sector": "Infrastructure & Realty",
-  "action": null,
-  "terms": [
-   {
-    "term": "feasibility study",
-    "meaning": "An assessment of the practicality of a proposed project or plan."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-  "summary": "The NSA has identified cryptographic algorithms that are vulnerable to attacks, potentially risking digital security.",
-  "why": "Data security is critical for maintaining trust in the digital economy and protecting online financial transactions.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms/article71875218.ece",
-  "date": "2026-12-31",
-  "time": 1798688647,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "cryptographic algorithms",
-    "meaning": "Mathematical codes used to secure and protect digital information."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Dividend stocks today: IRCON, RVNL record date; check amount per share, history, yield, payment date",
-  "summary": "Railway companies IRCON and RVNL are trading ex-dividend today.",
-  "why": "Investors track dividend dates to know when they are eligible to receive payouts from their shareholdings.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/dividend-stocks-today-ircon-rvnl-record-date-check-amount-per-share-history-yield-payment-date-11798686255880.html",
-  "date": "2026-12-31",
-  "time": 1798688003,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": {
-   "type": "Dividend",
-   "company": "IRCON and RVNL",
-   "detail": "Ex-dividend date is December 31."
-  },
-  "terms": [
-   {
-    "term": "ex-dividend",
-    "meaning": "A status indicating that a stock no longer comes with the right to the most recently declared dividend."
-   }
-  ],
   "check_figures": false
  }
 ]
