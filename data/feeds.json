@@ -1,5 +1,114 @@
 [
  {
+  "headline": "India's trade deals mean markets abroad, jobs at home: PM Modi",
+  "summary": "The Prime Minister distributed financial incentives worth nearly ₹3,900 crore to promote employment under a government scheme.",
+  "why": "It impacts government spending and public employment generation.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece",
+  "date": "2027-01-02",
+  "time": 1798872777,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "incentives",
+    "meaning": "Financial rewards given to encourage people or businesses to do something."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "U.S. restricts China's access to AI chips following Nvidia scandal",
+  "summary": "The United States limited China's access to artificial intelligence chips following an investigation into Nvidia.",
+  "why": "It disrupts global technology supply chains and affects international trade relations.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882798.ece",
+  "date": "2027-01-02",
+  "time": 1798872611,
+  "weight": 3,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "semiconductor",
+    "meaning": "A material used to make computer chips that power electronic devices."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "BSE, Groww poised to benefit from stronger volumes, MTF expansion and retail participation: Siddhartha Khemka",
+  "summary": "Brokerages predict better earnings for financial platforms due to higher trading volumes and more retail investors.",
+  "why": "It highlights growth expectations for financial exchanges and investment platforms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-groww-poised-to-benefit-from-stronger-volumes-mtf-expansion-and-retail-participation-siddhartha-khemka/articleshow/137241329.cms",
+  "date": "2027-01-02",
+  "time": 1798872111,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "derivatives",
+    "meaning": "Financial contracts whose value depends on an underlying asset like stocks or commodities."
+   },
+   {
+    "term": "margin funding",
+    "meaning": "A loan provided by brokers to investors to buy more securities than they have cash for."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Trump cites threat of chemical weapons and aerosolised fentanyl in justifying new Iran strikes",
+  "summary": "US authorities justified new military strikes on Iran citing security threats and intelligence reports.",
+  "why": "Geopolitical tensions heavily influence global markets and commodity prices.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/article71882729.ece",
+  "date": "2027-01-02",
+  "time": 1798871767,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+  "summary": "Military strikes on Iran caused oil prices to rise sharply amid fears of supply disruptions.",
+  "why": "Higher oil prices can increase inflation and transportation costs globally.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms",
+  "date": "2027-01-02",
+  "time": 1798871406,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "futures",
+    "meaning": "Financial contracts to buy or sell an asset at a predetermined price on a future date."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Nepal records highest-ever foreign tourist arrivals in 2026, Indians top list",
   "summary": "Nepal experienced a record number of foreign visitors in the year 2026, with travelers from India making up the largest share.",
   "why": "It highlights strong regional tourism trends and economic ties between India and its neighbor.",
@@ -14,6 +123,28 @@
   "sector": "None",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "7 biggest IT stock losers of 2026: Are Infosys, LTM and others ripe for a turnaround? Check target prices",
+  "summary": "Most IT stocks suffered losses during the past year, though analysts see potential recovery for some laggards.",
+  "why": "It guides investor sentiment and valuation assessments for major technology firms.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/7-biggest-it-stock-losers-of-2026-are-infosys-ltm-and-others-ripe-for-a-turnaround-check-target-prices/slideshow/137241236.cms",
+  "date": "2027-01-02",
+  "time": 1798870880,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "target prices",
+    "meaning": "An analyst's projection of the future price of a stock."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -13075,146 +13206,6 @@
    {
     "term": "Outflows",
     "meaning": "The movement of money or capital out of a country or specific asset class."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
-  "summary": "China extended tariff suspensions on certain Canadian agricultural and seafood imports until 2028. This continuation applies exemptions originally put in place under anti-discrimination measures.",
-  "why": "Trade policy shifts between major nations can influence global commodity prices and supply chains.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028/article71875330.ece",
-  "date": "2026-12-31",
-  "time": 1798692271,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Tariff",
-    "meaning": "A tax imposed by a government on imported goods."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons",
-  "summary": "Yes Bank shares dropped after a prior rally following board approval for a major investment. Japan's SMBC is set to invest up to a specified amount to acquire a majority stake and control the lender.",
-  "why": "A foreign bank taking a controlling stake in a major Indian lender is a significant development for the banking sector.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-crashes-6-after-16-rally-in-2-weeks-check-key-reasons-11798690560527.html",
-  "date": "2026-12-31",
-  "time": 1798692055,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": {
-   "type": "Fund raise",
-   "company": "Yes Bank",
-   "detail": "Up to ₹53,180 crore"
-  },
-  "terms": [
-   {
-    "term": "Stake",
-    "meaning": "The percentage or share of ownership a person or company holds in a business."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
-  "summary": "The opposition Congress party criticized the newly constituted Delimitation Commission as a pre-planned exercise. The government set up the panel to redraw constituencies following legislation for a women's legislative quota.",
-  "why": "Constituency redrawing alters the political landscape and electoral representation across the country.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece",
-  "date": "2026-12-31",
-  "time": 1798691992,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Delimitation",
-    "meaning": "The act of redrawing boundaries of Lok Sabha and Assembly constituencies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Vedanta shares rise 5% as Anil Agarwal's group targets ₹4.70 lakh crore revenue in 2 years: Buy, sell or hold?",
-  "summary": "Vedanta shares rose after the parent group announced aggressive future revenue and profit targets. The group aims to reach specific financial milestones within a two-year period.",
-  "why": "Ambitious growth targets from major conglomerates can significantly impact investor sentiment and stock prices.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/vedanta-shares-rise-5-as-anil-agarwals-group-targets-rs-4-70-lakh-crore-revenue-in-2-years-buy-sell-or-hold-11798690912801.html",
-  "date": "2026-12-31",
-  "time": 1798691847,
-  "weight": 3,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Demerged",
-    "meaning": "A corporate action in which a company splits into two or more independent business entities."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "NALCO shares: Down 9% in one month! Navratna PSU stock jumps 5% despite Trump's tariff jolt; here's why",
-  "summary": "NALCO shares rose despite incoming US tariffs on refined copper. The public sector stock opened higher and traded up during the session.",
-  "why": "Trade actions by major economies can create volatility in metal stocks and related domestic PSUs.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/nalco-shares-down-9-in-one-month-navratna-psu-stock-jumps-5-despite-trumps-tariff-jolt-heres-why-11798689545441.html",
-  "date": "2026-12-31",
-  "time": 1798691444,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "PSU",
-    "meaning": "Public Sector Undertaking, a company owned by the government."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Smallcap stocks strike back! 10 multibaggers that doubled investors’ money in 2026",
-  "summary": "Smallcap stocks in India rebounded in 2026, outperforming larger indices with several companies doubling investor capital and recording substantial annual gains.",
-  "why": "It highlights shifting investor appetite toward smaller companies during the year.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-stocks-strike-back-10-multibaggers-that-doubled-investors-money-in-2026/slideshow/137188174.cms",
-  "date": "2026-12-31",
-  "time": 1798691041,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Multibagger",
-    "meaning": "A stock that gives returns manifold times its initial investment cost."
-   },
-   {
-    "term": "Smallcap",
-    "meaning": "Companies with a relatively small market capitalization compared to giant or mid-sized firms."
    }
   ],
   "check_figures": false
