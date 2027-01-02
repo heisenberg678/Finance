@@ -1,5 +1,53 @@
 [
  {
+  "headline": "U.S. allies, including Saudi Arabia, urged restraint before renewed strikes on Iran",
+  "summary": "Foreign leaders spoke with the American president to advise against escalating the military conflict in West Asia.",
+  "why": "Geopolitical tensions in oil-rich regions can disrupt global trade and energy supplies.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-allies-urged-restraint-before-strikes-on-iran/article71882521.ece",
+  "date": "2027-01-02",
+  "time": 1798853144,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "restraint",
+    "meaning": "Self-control or moderation to avoid making a situation worse."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Adani bets ₹2.5 lakh cr on nuclear energy, commits $100 bn to AI data centres in 5-pronged expansion: Details here",
+  "summary": "The conglomerate announced a major expansion strategy involving huge investments in nuclear power, artificial intelligence infrastructure, and other sectors.",
+  "why": "Massive capital expenditure by a leading business group signals significant growth trends in domestic infrastructure and technology sectors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/adani-bets-rs-2-5-lakh-cr-on-nuclear-energy-commits-100-bn-to-ai-data-centres-in-5-pronged-expansion-details-here-11798852253577.html",
+  "date": "2027-01-02",
+  "time": 1798852947,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": {
+   "type": "Fund raise",
+   "company": "Adani Group",
+   "detail": "₹2.5 lakh cr on nuclear energy and $100 bn to AI data centres"
+  },
+  "terms": [
+   {
+    "term": "conglomerate",
+    "meaning": "A large corporation made up of several different and independent business entities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Indian Railways to add 24 Amrit Bharat trains, boost ticket booking capacity six-fold",
   "summary": "The government plans to introduce more trains and significantly expand ticket booking capacity. Officials also highlighted ongoing developments in semiconductor production and electronics manufacturing.",
   "why": "It shows government efforts to improve transport infrastructure and boost high-tech manufacturing.",
@@ -13155,49 +13203,6 @@
     "meaning": "A major stock market index in India representing the weighted average of 50 large companies."
    }
   ],
-  "check_figures": false
- },
- {
-  "headline": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
-  "summary": "Gold prices are heading for their largest yearly drop since 2013 due to expectations of US Federal Reserve rate hikes and a stronger dollar.",
-  "why": "It reflects major shifts in global commodity prices driven by central bank monetary policies.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
-  "date": "2026-12-31",
-  "time": 1798682383,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "hawkish",
-    "meaning": "An economic stance favoring high interest rates to keep inflation in check."
-   },
-   {
-    "term": "futures",
-    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Top stocks to watch today: Yes Bank, BHEL, Adani Group, IRFC shares in focus on Thursday, Dec 31 | Full list here",
-  "summary": "Several prominent Indian companies including Yes Bank and Adani Group stocks are drawing trader attention.",
-  "why": "Tracking active stocks helps investors identify short-term momentum and trading opportunities.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-bhel-adani-group-irfc-shares-in-focus-on-thursday-dec-31-full-list-here-11798680584675.html",
-  "date": "2026-12-31",
-  "time": 1798681975,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [],
   "check_figures": false
  }
 ]

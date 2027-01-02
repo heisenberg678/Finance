@@ -1,18 +1,22 @@
 {
  "date": "2027-01-02",
- "time": 1798842111,
+ "time": 1798853385,
  "themes": [
   {
-   "title": "Banking and Financial Sector Crime",
-   "text": "Authorities arrested individuals in connection with a data theft involving stolen bank customer information distributed through an app and a bribery case involving bank officials. These events highlight governance and cybersecurity risks within the banking sector that can impact institutional trust and operations."
+   "title": "Adani Group Investments and Corporate Consolidation",
+   "text": "The Adani Group announced a major expansion strategy involving investments in nuclear power and artificial intelligence infrastructure. Additionally, the group successfully merged its cement subsidiaries following a recent amendment in mining regulations to reduce expenses and improve its market position."
   },
   {
-   "title": "Investment and Economic Development",
-   "text": "Assam plans to become a rare earth minerals hub with exploration underway, while Tamil Nadu experienced a slight decrease in private equity and venture capital investments alongside continued funding for new startups. These developments indicate shifting regional economic opportunities and capital flows."
+   "title": "Banking Sector Arrests and Cyber Crime",
+   "text": "The Central Bureau of Investigation arrested three officials from Union Bank of India following allegations of bribery regarding a disciplinary matter. Separately, state authorities arrested a student in connection with a cyber crime involving the distribution of stolen State Bank of India customer information."
   },
   {
-   "title": "Infrastructure and Public Utilities",
-   "text": "Regulatory delays caused missed opportunities to buy cheaper electricity according to the state electricity board, and various government proposals approved budgets for infrastructure projects including street makeovers and cold-chain medicine warehouses. Such projects and utility management affect state spending and resource efficiency."
+   "title": "Regional Economic Developments and Regulations",
+   "text": "The Karnataka government limited cab surge pricing to twenty percent and revised minimum fares across vehicle categories. Meanwhile, Private equity and venture capital investments in Tamil Nadu saw a slight decrease while emerging ventures continued to attract funding."
+  },
+  {
+   "title": "Geopolitical Conflicts and Military Strikes",
+   "text": "State media in Iran reported explosions following military attacks by the U.S. and Israel, while foreign leaders urged restraint against escalating the conflict. Additionally, media reports indicated that the Pentagon is positioning military equipment for a potential second wave of strikes against Cuba."
   }
  ]
 }
