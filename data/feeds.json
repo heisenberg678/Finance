@@ -1,5 +1,79 @@
 [
  {
+  "headline": "U.S.-Israeli strikes rekindle Iran war: What we know so far",
+  "summary": "Military strikes by the United States and Israel hit targets in Iran, causing casualties and triggering retaliatory drone attacks.",
+  "why": "Geopolitical conflicts in the Middle East can disrupt global oil supplies and cause volatility in financial markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-israel-attack-iran-trump-khamenei-january-2-key-updates/article71882829.ece",
+  "date": "2027-01-02",
+  "time": 1798879055,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "drone",
+    "meaning": "An unmanned aircraft that can fly and be controlled remotely."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Supply disruption in West Asia may see India lean towards Russia, Venezuela",
+  "summary": "Supply chain issues in West Asia may cause India to buy more oil from Russia and Venezuela.",
+  "why": "Shifting crude oil sourcing directly impacts India's import costs and foreign exchange reserves.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/supply-disruption-in-west-asia-may-see-india-lean-towards-russia-venezuela/article71882945.ece",
+  "date": "2027-01-02",
+  "time": 1798878737,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "procurement",
+    "meaning": "The process of finding and purchasing goods or services."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Tata Sons listing: RBI governor Sanjay Malhotra says ‘5 years is enough’ as Tata Trusts oppose IPO | What happens next?",
+  "summary": "The RBI Governor stated that a five-year window is adequate for upper-layer NBFCs to complete their mandatory stock market listing, despite opposition from Tata Trusts.",
+  "why": "Mandatory listings of major financial conglomerates can significantly increase market capitalization and liquidity.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/tata-sons-listing-rbi-governor-sanjay-malhotra-says-5-years-is-enough-as-tata-trusts-oppose-ipo-what-happens-next-11798875378506.html",
+  "date": "2027-01-02",
+  "time": 1798878503,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "IPO",
+   "company": "Tata Sons",
+   "detail": "5 years compliance period"
+  },
+  "terms": [
+   {
+    "term": "NBFC",
+    "meaning": "A company that provides banking services without holding a formal bank license."
+   },
+   {
+    "term": "IPO",
+    "meaning": "The process of offering shares of a private corporation to the public in a new stock issuance."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Indonesian President Prabowo to visit Ambani’s Jamnagar refinery for fuel talks",
   "summary": "The Indonesian President is scheduled to visit a major refinery in Jamnagar owned by Reliance for discussions regarding fuel supply.",
   "why": "This potential supply deal can expand the company's reach in the Asian energy market.",
@@ -13074,80 +13148,6 @@
    {
     "term": "Stock futures",
     "meaning": "Financial contracts obligating the buyer to purchase shares or an index at a predetermined future date and price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Oil top gainer among commodities in 2026, precious metals take a beating",
-  "summary": "Crude oil emerged as the top-performing commodity with substantial annual gains, while precious metals like gold and silver experienced sharp declines due to a stronger dollar and rising interest rates.",
-  "why": "Shifts in commodity prices affect inflation expectations, trade deficits, and sector-specific corporate earnings.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/article71875351.ece",
-  "date": "2026-12-31",
-  "time": 1798696145,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Precious metals",
-    "meaning": "Rare, naturally occurring metallic elements of high economic value, such as gold and silver."
-   },
-   {
-    "term": "Commodity",
-    "meaning": "A basic good used in commerce that is interchangeable with other goods of the same type, such as oil or metals."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Zoho reports data breach, says customer passwords not exposed",
-  "summary": "Zoho reported a data breach, confirming that customer passwords and data stored within applications remained safe and unaffected.",
-  "why": "Cybersecurity incidents can pose operational risks and impact brand trust for software-as-a-service providers.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece",
-  "date": "2026-12-31",
-  "time": 1798696113,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Data breach",
-    "meaning": "A security incident where information is accessed or stolen from a system without authorization."
-   },
-   {
-    "term": "Application",
-    "meaning": "A software program designed to perform specific functions for end users."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "‘Shut down within 32 minutes’: Jio Payments Bank flags cyber incident, says no ‘material impact’; RBI issues advisory",
-  "summary": "Jio Payments Bank faced a brief cyber incident and shut down temporarily, prompting an advisory from the central bank.",
-  "why": "Cybersecurity issues in digital banks highlight operational risks in financial technology.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/shut-down-within-32-minutes-jio-payments-bank-flags-cyber-incident-says-no-material-impact-rbi-issues-advisory-11798695053503.html",
-  "date": "2026-12-31",
-  "time": 1798696037,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Cyber incident",
-    "meaning": "An unauthorized event or attack on computer systems and digital networks."
    }
   ],
   "check_figures": false
