@@ -1,5 +1,93 @@
 [
  {
+  "headline": "India’s defence exports jump 63% to record ₹38,424 crore in FY2026; 80 countries covered: What drove the surge?",
+  "summary": "India achieved a significant increase in its defense exports and domestic production during the financial year. The expansion covers dozens of nations with substantial contributions from private manufacturing companies.",
+  "why": "It shows strong growth in domestic manufacturing and foreign exchange earnings for the country.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/economy/indias-defence-exports-jump-63-to-record-38-424-crore-in-fy2026-80-countries-covered-what-drove-the-surge-11798885671101.html",
+  "date": "2027-01-02",
+  "time": 1798891932,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "defense exports",
+    "meaning": "Weapons and military equipment sold by domestic companies to foreign countries."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Stocks to buy next week with up to 17% upside potential - Milky Mist, Urban Co, Bajaj Auto | Check target, stop loss",
+  "summary": "Indian benchmark indices closed relatively unchanged while an analyst suggested buying certain equities based on technical charts. The recommendations include names from the consumer and automotive sectors.",
+  "why": "It provides stock recommendations that can guide short-term trading strategies in the market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-next-week-with-up-to-17-upside-potential-milky-mist-urban-co-bajaj-auto-check-target-stop-loss-11798882592353.html",
+  "date": "2027-01-02",
+  "time": 1798891686,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "stop loss",
+    "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit an investor's loss."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Honasa nearly doubles; Lenskart, Meesho, Nykaa gain up to 64%: What’s next for new-age stocks in 2027? Jefferies decodes",
+  "summary": "A major brokerage firm predicts moderate gains for new-age internet enterprises in the coming year following a strong market rally. The report highlights profitability as the key factor that will separate successful companies from others.",
+  "why": "It helps investors understand the shifting valuation and performance outlook for newly listed technology businesses.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/honasa-nearly-doubles-lenskart-meesho-nykaa-gain-up-to-64-what-s-next-for-new-age-stocks-in-2027-jefferies-decodes-11798888550175.html",
+  "date": "2027-01-02",
+  "time": 1798891681,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "compounders",
+    "meaning": "Companies that consistently grow their earnings at above-average rates over long periods."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Nifty prediction for Monday: Experts see bearish trend continuing, flag downside risk to 24,300",
+  "summary": "Market analysts expect the Nifty index to maintain a downward trend with specific technical support and resistance levels. A drop below the primary support level could trigger further declines.",
+  "why": "It gives traders technical reference points to manage risk during adverse market movements.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-bearish-trend-continuing-flag-downside-risk-to-24300-11798890848009.html",
+  "date": "2027-01-02",
+  "time": 1798891560,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "bearish",
+    "meaning": "Market conditions or sentiment characterized by falling prices."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Karnataka sets vehicle-type taxi fares, capping surge at 20%",
   "summary": "The Karnataka government has introduced fixed taxi fares based on vehicle types and restricted price surges to twenty percent. Minimum rates per kilometer now depend on whether the vehicle is a hatchback, sedan, or SUV.",
   "why": "It affects urban transportation costs for commuters and earnings for cab drivers in the state.",
@@ -13010,94 +13098,6 @@
    {
     "term": "FDA",
     "meaning": "A regulatory agency responsible for protecting public health through the control and supervision of food safety."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Polycab India vs KEI Industries vs Havells India vs RR Kabel vs Finolex Cables: Best cable stocks to buy? Target, SL",
-  "summary": "Analysts compared cable manufacturing stocks, noting that RR Kabel offers a strong balance of valuation multiples and capital efficiency.",
-  "why": "Comparative sector analysis helps investors allocate capital across competing companies in the same industry.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/polycab-india-vs-kei-industries-vs-havells-india-vs-rr-kabel-vs-finolex-cables-best-cable-stocks-to-buy-target-sl-11798699100523.html",
-  "date": "2026-12-31",
-  "time": 1798702305,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Capital Efficiency",
-    "meaning": "A metric that measures how well a company uses its money to generate profitable growth."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Polycab shares jump 9% as US tariff lifts copper prices",
-  "summary": "Polycab shares increased following a US tariff proclamation that lifted copper prices.",
-  "why": "Global trade policies and commodity price fluctuations directly influence domestic industrial stock prices.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/polycab-shares-jump-9-as-us-tariff-lifts-copper-prices/article71875759.ece",
-  "date": "2026-12-31",
-  "time": 1798702230,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Tariff",
-    "meaning": "A tax imposed by a government on imported goods and services from other countries."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gold, silver price today: Why precious metals are rising? Check 24 carat gold rate in Delhi, Mumbai, Chennai, Kolkata",
-  "summary": "Gold and silver futures rallied in the final trading session of the year across major Indian cities.",
-  "why": "Precious metal price trends reflect investor sentiment, inflation expectations, and safe-haven demand.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/commodities/gold-silver-price-today-why-precious-metals-are-rising-check-24-carat-gold-rate-in-delhi-mumbai-chennai-kolkata-11798699496825.html",
-  "date": "2026-12-31",
-  "time": 1798701803,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Futures",
-    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission",
-  "summary": "Justice Satish Chandra Sharma has moved to chair the Delimitation Commission. He brings his judicial experience to the panel.",
-  "why": "Changes in electoral boundaries can impact national political dynamics and policy formulation.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece",
-  "date": "2026-12-31",
-  "time": 1798701467,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Delimitation Commission",
-    "meaning": "A high-level body appointed to redraw the boundaries of parliamentary and assembly constituencies."
    }
   ],
   "check_figures": false
