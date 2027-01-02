@@ -1,5 +1,31 @@
 [
  {
+  "headline": "US-Iran war, Dubai strike impact on Indian OMC Stocks: Indian Oil, BPCL, HPCL in focus on Monday; crude hits $90/barrel",
+  "summary": "State-owned oil companies in India are facing stock pressure as crude prices rise due to geopolitical tensions involving the US and Iran.",
+  "why": "Rising crude prices can hurt the profitability of Indian oil marketing companies and impact their stock prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/usiran-war-dubai-strike-impact-on-indian-omc-stocks-indian-oil-bpcl-hpcl-in-focus-on-monday-crude-hits-90barrel-11798877243282.html",
+  "date": "2027-01-02",
+  "time": 1798882404,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "crude oil",
+    "meaning": "Unprocessed petroleum extracted from the ground before it is refined into fuel and other products."
+   },
+   {
+    "term": "operating costs",
+    "meaning": "The expenses a business incurs as a result of carrying on its normal business operations."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Pakistan says troops kill 30 militants as violence flares in northwest",
   "summary": "Pakistan reported that its troops killed thirty militants in the northwest region. The authorities claimed these fighters belonged to the Pakistani Taliban and accused India of supporting them.",
   "why": "Geopolitical tensions between neighboring nuclear-armed nations can impact investor sentiment and regional stability.",
@@ -86,6 +112,28 @@
    {
     "term": "Tranche",
     "meaning": "A portion of something, usually money, released in stages."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Concurrent Gainers: 9 stocks that gain for 5 days in a row",
+  "summary": "Nine stocks from the BSE 500 index registered gains across five consecutive trading sessions.",
+  "why": "Consistent short-term price gains highlight stocks that currently have strong momentum in the market.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-that-gain-for-5-days-in-a-row/slideshow/137244292.cms",
+  "date": "2027-01-02",
+  "time": 1798880662,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "BSE 500",
+    "meaning": "An index representing the top 500 companies listed on the Bombay Stock Exchange."
    }
   ],
   "check_figures": false
@@ -13087,58 +13135,6 @@
    {
     "term": "Litigation",
     "meaning": "The process of taking legal action in a court."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Kering CEO apologises for saying Gucci's biggest spenders were milked 'like cows'",
-  "summary": "The CEO of Kering apologized after leaked footage showed him describing Gucci's top-tier luxury customers in a derogatory manner, sparking a public backlash.",
-  "why": "Public relations missteps can hurt luxury brand reputation and consumer loyalty among high-spending clientele.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/kering-ceo-apologises-for-saying-guccis-biggest-spenders-were-milked-like-cows/article71875380.ece",
-  "date": "2026-12-31",
-  "time": 1798696641,
-  "weight": 1,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Luxury consumers",
-    "meaning": "High-net-worth individuals who purchase high-end designer goods and exclusive services."
-   },
-   {
-    "term": "Backlash",
-    "meaning": "A strong public reaction against a controversial action, statement, or policy."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Hindustan Copper eyes Chilean mines, targets three-fold production increase by 2030",
-  "summary": "Hindustan Copper is exploring mining blocks in Chile and expanding domestic production to support national self-reliance goals and reduce import dependence.",
-  "why": "Strategic resource acquisition abroad helps secure critical raw material supplies for domestic industrial growth.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/companies/hindustan-copper-eyes-chilean-mines-targets-three-fold-production-increase-by-2030/article71875393.ece",
-  "date": "2026-12-31",
-  "time": 1798696591,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Import dependence",
-    "meaning": "A country's reliance on foreign nations to supply essential commodities or raw materials."
-   },
-   {
-    "term": "Self-reliance",
-    "meaning": "An economic policy or state of being where a nation produces all essential goods domestically without foreign assistance."
    }
   ],
   "check_figures": false
