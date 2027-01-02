@@ -77,6 +77,23 @@
   "check_figures": false
  },
  {
+  "headline": "Multiple people killed, injured by gunfire in U.S. during New Year’s celebrations",
+  "summary": "Gunfire incidents during New Year celebrations in the United States caused multiple casualties and injuries.",
+  "why": "It is a tragic international news event with limited direct impact on Indian financial markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/multiple-people-killed-injured-by-gunfire-in-us-during-new-years-celebrations/article71881529.ece",
+  "date": "2027-01-02",
+  "time": 1798843526,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Karnataka gets new Chief Justice",
   "summary": "The sitting Chief Justice of the Karnataka High Court was moved to lead the Jharkhand High Court.",
   "why": "Judicial leadership changes impact the administration of regional legal systems.",
@@ -215,6 +232,28 @@
    {
     "term": "Standing crops",
     "meaning": "Crops that are currently growing in the field and have not yet been harvested."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Karnataka caps cab surge pricing at 20%, revises minimum fares across vehicle categories",
+  "summary": "The Karnataka government has limited surge pricing for cabs to twenty percent and updated minimum fares for different vehicle types across Bengaluru and nearby areas.",
+  "why": "This pricing cap directly affects the operational economics and earnings of app-based taxi aggregators and drivers in the region.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-caps-cab-surge-pricing-at-20-revises-minimum-fares-across-vehicle-categories/article71880640.ece",
+  "date": "2027-01-02",
+  "time": 1798831491,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "surge pricing",
+    "meaning": "Raising the price of a service automatically when demand is much higher than supply."
    }
   ],
   "check_figures": false
@@ -398,6 +437,23 @@
     "meaning": "A specific part or segment of a larger financial deal or agreement."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "State government sanctions establishment of four Regional Directorates of Medical Education across Tamil Nadu",
+  "summary": "The Tamil Nadu government approved setting up four new regional directorates for medical education while creating new roles and surrendering older non-essential positions.",
+  "why": "It highlights administrative reallocations within state government health services.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/chennai/state-government-sanctions-establishment-of-four-regional-directorates-of-medical-education-across-tamil-nadu/article71880383.ece",
+  "date": "2027-01-01",
+  "time": 1798825427,
+  "weight": 1,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13140,76 +13196,6 @@
    {
     "term": "Strait of Hormuz",
     "meaning": "A crucial narrow waterway for global oil shipments connecting the Persian Gulf with the Gulf of Oman."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cannot afford a meal, medicines: Senior citizens, widows go months without social security pensions in Bengaluru",
-  "summary": "Eligible elderly individuals and widows in Bengaluru are facing long delays in receiving government social security pensions, despite a recent expansion of income eligibility limits.",
-  "why": "Operational delays in government welfare disbursements impact the financial well-being of vulnerable populations and reflect public administration efficiency.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/karnataka/cannot-afford-a-meal-medicines-senior-citizens-widows-go-months-without-social-security-pensions-in-bengaluru/article71873170.ece",
-  "date": "2026-12-31",
-  "time": 1798681005,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "social security pensions",
-    "meaning": "Regular welfare payments provided by the government to support vulnerable groups such as senior citizens and widows."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a muted start; Asian shares trade lower",
-  "summary": "The GIFT Nifty indicated a quiet start for the Indian stock market while Asian shares traded lower.",
-  "why": "It provides early cues on how the domestic stock market is likely to open.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-bhel-irfc-share-price-31-december-2026/liveblog/137185679.cms",
-  "date": "2026-12-31",
-  "time": 1798680927,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "GIFT Nifty",
-    "meaning": "A derivative index that lets investors trade Nifty futures outside traditional Indian market hours."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Where Will Tata Power stock be in the next five years?",
-  "summary": "Tata Power shows long-term promise through clean energy initiatives, but faces hurdles such as decelerating profits, squeezed margins, increased debt, and legal uncertainties.",
-  "why": "It outlines key financial risks and growth drivers that could impact investor returns for a major Indian power utility.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/tata-power-share-price-tata-power-stock-analysis-11798634203499.html",
-  "date": "2026-12-31",
-  "time": 1798680607,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "margin pressure",
-    "meaning": "A situation where a company's profit per unit of sales shrinks due to rising costs or lower selling prices."
-   },
-   {
-    "term": "debt",
-    "meaning": "Money that a company has borrowed and must repay in the future, usually with interest."
    }
   ],
   "check_figures": false
