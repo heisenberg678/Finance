@@ -1,5 +1,115 @@
 [
  {
+  "headline": "Karnataka sets vehicle-type taxi fares, capping surge at 20%",
+  "summary": "The Karnataka government has introduced fixed taxi fares based on vehicle types and restricted price surges to twenty percent. Minimum rates per kilometer now depend on whether the vehicle is a hatchback, sedan, or SUV.",
+  "why": "It affects urban transportation costs for commuters and earnings for cab drivers in the state.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/news/national/karnataka-sets-vehicle-type-taxi-fares-capping-surge-at-20/article71883378.ece",
+  "date": "2027-01-02",
+  "time": 1798890290,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "surge",
+    "meaning": "A temporary increase in prices during periods of high demand."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Enrolment in Tamil Nadu govt. schools dropped over four years as private institutions saw a rise",
+  "summary": "Student enrollment in Tamil Nadu government schools has decreased over a four-year period, while private schools experienced an increase. The state government stated that this shift is due to a declining birth rate.",
+  "why": "It highlights changing demographic trends and preferences in public versus private education.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/enrolment-in-tamil-nadu-govt-schools-dropped-over-four-years-as-private-institutions-saw-a-rise/article71883095.ece",
+  "date": "2027-01-02",
+  "time": 1798890209,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "enrolment",
+    "meaning": "The act of officially registering to join a school or institution."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Iran's supreme leader Mojtaba Khamenei targeted, Israeli Army confirms",
+  "summary": "The Israeli army has confirmed targeting Iran's supreme leader, Mojtaba Khamenei. Military officials are currently evaluating the strike to determine whether he survived.",
+  "why": "Major geopolitical conflicts in the Middle East can trigger volatility in global crude oil prices and financial markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/irans-supreme-leader-mojtaba-khamenei-targeted-us-israel-strikes-army-assessment/article71883341.ece",
+  "date": "2027-01-02",
+  "time": 1798889964,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "supreme leader",
+    "meaning": "The political and religious head of state in certain countries like Iran."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "India better prepared for fresh Gulf flare-up with oil stocks and higher domestic LPG output",
+  "summary": "India is better equipped to handle potential oil supply disruptions from the Gulf region. This resilience is due to higher domestic LPG production, diversified sourcing networks, and alternative import contracts.",
+  "why": "It protects the Indian economy from sudden global oil price shocks and inflation pressures.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/india-better-prepared-for-fresh-gulf-flare-up-with-oil-stocks-and-higher-domestic-lpg-output/article71883338.ece",
+  "date": "2027-01-02",
+  "time": 1798889822,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "import",
+    "meaning": "Bringing goods or services into a country from abroad for sale."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Centre proposes 24x7 doctor availability, transparent pricing in minimum standards draft",
+  "summary": "The central government has released a draft outlining minimum standards that include round-the-clock doctor availability and transparent pricing. Hospitals will be divided into four groups with mandatory rules for staffing, safety, and infrastructure.",
+  "why": "It could change healthcare operational costs and compliance requirements for hospital operators.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/sci-tech/health/centre-proposes-24x7-doctor-availability-transparent-pricing-in-minimum-standards-draft/article71883235.ece",
+  "date": "2027-01-02",
+  "time": 1798889577,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [
+   {
+    "term": "infrastructure",
+    "meaning": "The basic physical and organizational structures needed for a facility to operate."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "US-Iran war, Dubai strikes rattle oil markets: Will higher crude prices hurt OMC stocks? What do experts say?",
   "summary": "Rising crude oil prices due to US-Iran tensions may negatively impact the profit margins of state-run oil marketing companies.",
   "why": "Higher oil prices increase import costs and reduce profitability for fuel retailers, affecting their stock prices.",
@@ -12988,120 +13098,6 @@
    {
     "term": "Delimitation Commission",
     "meaning": "A high-level body appointed to redraw the boundaries of parliamentary and assembly constituencies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
-  "summary": "Seven tankers caught fire in Hormuz after hitting naval mines, according to Iranian reports. Additionally, the U.S. Military stated it destroyed an Iranian sea drone.",
-  "why": "Conflict in the Strait of Hormuz directly threatens global crude oil supply routes and energy prices.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/article71875716.ece",
-  "date": "2026-12-31",
-  "time": 1798701448,
-  "weight": 3,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Naval mines",
-    "meaning": "Explosive devices placed in water to damage or destroy ships."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SpiceJet to miss December 31 deadline for Q1 results",
-  "summary": "SpiceJet will miss the December 31 deadline to release its Q1 financial results. Meanwhile, the airline has extended its flight cancellations until January 21 as the government looks for potential investors.",
-  "why": "Delays in financial results and extended cancellations raise serious going-concern risks for the airline's investors.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-to-miss-december-31-deadline-for-q1-results/article71875675.ece",
-  "date": "2026-12-31",
-  "time": 1798701326,
-  "weight": 3,
-  "sector": "None",
-  "action": {
-   "type": "Results",
-   "company": "SpiceJet",
-   "detail": "Deadline: December 31 for Q1 results; Cancellations extended till January 21"
-  },
-  "terms": [
-   {
-    "term": "Q1 results",
-    "meaning": "Financial performance report for the first quarter of the fiscal year."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Former Maldivian President expresses concern over Maldivian Human Rights Commission’s statement on official denied entry into India",
-  "summary": "Former Maldivian President Mohamed Nasheed criticized the Maldivian Human Rights Commission's statement regarding an official denied entry into India. He stated the commission should not be used for geopolitical strategy.",
-  "why": "Diplomatic statements involving neighboring countries affect bilateral relations and regional stability.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/former-maldivian-president-expresses-concern-over-maldivian-human-rights-commissions-statement-on-official-denied-entry-into-india/article71875630.ece",
-  "date": "2026-12-31",
-  "time": 1798701041,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Geopolitical strategy",
-    "meaning": "Actions taken by countries to influence international relations and regional power."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
-  "summary": "Madhya Pradesh recorded 65 tiger deaths in 2026, the highest in the country, followed by Maharashtra and Tamil Nadu. Overall national tiger mortality was lower than the previous year.",
-  "why": "Wildlife conservation statistics reflect on environmental management and policy enforcement.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national//article71875600.ece",
-  "date": "2026-12-31",
-  "time": 1798700502,
-  "weight": 1,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "NTCA",
-    "meaning": "National Tiger Conservation Authority, a statutory body responsible for tiger conservation in India."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Is US stock market open on New Year's Eve, New Year's Day? What Indian & global investors should know | Holiday details",
-  "summary": "US stock markets fell due to technology shares and rate-hike expectations, with major indices dropping. Markets will operate normally on New Year's Eve but will close on January 1, 2027.",
-  "why": "Global market trends and US interest rate expectations heavily influence investor sentiment in Indian equity markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/is-us-stock-market-open-on-new-years-eve-new-years-day-what-indian-global-investors-should-know-holiday-deta-11798700033244.html",
-  "date": "2026-12-31",
-  "time": 1798700455,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Rate-hike expectations",
-    "meaning": "Anticipation by investors that the central bank will raise interest rates."
    }
   ],
   "check_figures": false
