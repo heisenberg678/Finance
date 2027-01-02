@@ -1,5 +1,109 @@
 [
  {
+  "headline": "Indian national killed in Dubai after missile debris fall on building",
+  "summary": "An Indian national died in Dubai after missile debris fell on a building. The Indian diplomatic missions in the UAE are monitoring the event.",
+  "why": "Geopolitical incidents abroad involving citizens can impact regional security and bilateral relations.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/indian-national-killed-in-dubai-after-missile-debris-fall-on-building/article71882845.ece",
+  "date": "2027-01-02",
+  "time": 1798874297,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "After India-EU FTA signing, focus shifts to investment pact and rules for investors",
+  "summary": "Following the India-EU free trade agreement signing, attention is turning toward an investment protection pact and foreign investor regulations in India.",
+  "why": "New investment pacts shape foreign direct investment flows and regulatory frameworks for international business.",
+  "category": "India",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules-for-investors/articleshow/137242024.cms",
+  "date": "2027-01-02",
+  "time": 1798874022,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "FTA",
+    "meaning": "An agreement between two or more countries to reduce or eliminate trade barriers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Air India CEO Tewolde Gebremariam admits ‘much to accomplish’ on customer experience | What you can expect in 2027",
+  "summary": "The CEO of Air India stated that the airline needs to do more to improve the overall customer experience. Improvements are targeted for 2027 despite current gains in punctuality.",
+  "why": "Operational efficiency and customer service standards influence a major airline's market position.",
+  "category": "India",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/people/air-india-ceo-tewolde-gebremariam-admits-much-to-accomplish-on-customer-experience-what-you-can-expect-in-2027-11798872849190.html",
+  "date": "2027-01-02",
+  "time": 1798873998,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "NSE Q3 Results 2027 date: Board meeting schedule announced; will shareholders get first dividend after IPO?",
+  "summary": "The National Stock Exchange has scheduled its board meeting for February 9 to declare its third-quarter results for 2027. It remains unconfirmed if a dividend will be announced.",
+  "why": "Earnings reports from major financial institutions provide key insights into market activity and profitability.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/nse-q3-results-2027-date-board-meeting-schedule-announced-will-shareholders-get-first-dividend-after-ipo-11798872344692.html",
+  "date": "2027-01-02",
+  "time": 1798873580,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Results",
+   "company": "National Stock Exchange",
+   "detail": "Board meeting on February 9, 2027"
+  },
+  "terms": [
+   {
+    "term": "Q3 Results",
+    "meaning": "Financial performance reports released by a company for the third quarter of the fiscal year."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Groww, MCX and Lenskart among 7 midcap stocks to gain over 60% in 2026. Check details",
+  "summary": "Several midcap stocks, including Groww, MCX and Lenskart, posted gains of over 60% in 2026. Laurus Labs led the group with a rally of over 140 percent.",
+  "why": "Tracking top-performing midcap stocks helps investors identify sector momentum and market trends.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/groww-mcx-and-lenskart-among-7-midcap-stocks-to-gain-over-60-in-2026-check-details/slideshow/137241873.cms",
+  "date": "2027-01-02",
+  "time": 1798873137,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "Midcap",
+    "meaning": "Companies with a medium market capitalization, typically ranking below large-cap firms."
+   }
+  ],
+  "check_figures": true
+ },
+ {
   "headline": "India's trade deals mean markets abroad, jobs at home: PM Modi",
   "summary": "The Prime Minister distributed financial incentives worth nearly ₹3,900 crore to promote employment under a government scheme.",
   "why": "It impacts government spending and public employment generation.",
@@ -1004,6 +1108,23 @@
     "meaning": "A material used in computer chips that is essential for electronics."
    }
   ],
+  "check_figures": false
+ },
+ {
+  "headline": "Retired SC judge Ranjana Prakash Desai to head Delhi UCC panel",
+  "summary": "A retired Supreme Court judge will head Delhi's uniform civil code panel. Three states have already implemented this legal framework.",
+  "why": "Changes in domestic legal frameworks and civil laws can have widespread regulatory and social implications.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Delhi/retired-sc-judge-ranjana-prakash-desai-to-head-delhi-ucc-panel/article71881307.ece",
+  "date": "2027-01-02",
+  "time": 1798851305,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
   "check_figures": false
  },
  {
@@ -13066,146 +13187,6 @@
    {
     "term": "Intraday",
     "meaning": "Trading activity that occurs during a single regular trading session."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Investment scams, account takeovers, UPI frauds dominate Delhi cybercrime crackdown; arrests rise 72% in 2026",
-  "summary": "Delhi Police intensified crackdowns against cybercrimes in 2026, successfully returning funds to victims and making thousands of arrests across major fraud categories.",
-  "why": "It underscores rising financial fraud risks and law enforcement measures within digital payment ecosystems.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/Delhi/investment-scams-account-takeovers-upi-frauds-dominate-delhi-cybercrime-crackdown-arrests-rise-72-in-2026/article71872972.ece",
-  "date": "2026-12-31",
-  "time": 1798694163,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Cybercrime",
-    "meaning": "Criminal activities carried out via computers or the internet, including financial fraud."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds",
-  "summary": "Rising inflation, crude prices, and interest rate hikes pushed Indian bond yields higher and widened credit spreads in the year 2026.",
-  "why": "Higher bond yields and borrowing costs impact corporate financing and debt market returns.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-liquidity-to-leverage-how-2026-changed-the-risk-return-equation-for-indian-bonds/articleshow/137188740.cms",
-  "date": "2026-12-31",
-  "time": 1798693986,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Repo rate",
-    "meaning": "The interest rate at which the central bank lends money to commercial banks."
-   },
-   {
-    "term": "Basis points",
-    "meaning": "Units of measure used for interest rates and other percentages, where one basis point equals 0.01%."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Scheduled Banks’ Statement of Position in India as on December 15, 2026",
-  "summary": "The Reserve Bank of India published the financial position report for scheduled banks operating in the country as of mid-December 2026.",
-  "why": "It provides official data on the health and liquidity of the Indian banking system.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291",
-  "date": "2026-12-31",
-  "time": 1798693800,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Scheduled Banks",
-    "meaning": "Banks that are included in the second schedule of the Reserve Bank of India Act and meet specific capital requirements."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Meet Chhattisgarh brothers who built ‘ ₹150+ crore’ spice brand, got ₹1 crore investment from Shark Tank’s Aman Gupta",
-  "summary": "Two brothers in Chhattisgarh built a spice brand valued at over one hundred and fifty crore rupees and secured a significant equity investment from a shark tank investor.",
-  "why": "It shows the growing valuation and funding potential of regional consumer brands in India.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/meet-chhattisgarh-brothers-who-built-rs-150-crore-spice-brand-got-rs-1-crore-investment-from-shark-tank-s-aman-gupta-11798692752580.html",
-  "date": "2026-12-31",
-  "time": 1798693593,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Equity",
-    "meaning": "The value of shares issued by a company representing ownership."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Chinakuri blast: Rescuers struggle to progress on last day of 2026 amid headwinds",
-  "summary": "Rescue personnel faced headwinds while continuing dewatering and recovery efforts at the Chinakuri mine site on the final day of 2026.",
-  "why": "It affects operational safety and continuity for state-backed coal production infrastructure.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-blast-rescuers-struggle-to-progress-on-last-day-of-2026-amid-headwinds/article71875348.ece",
-  "date": "2026-12-31",
-  "time": 1798692703,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Dewatering",
-    "meaning": "The removal of water from a flooded construction site or mine."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Stock markets rebound in early trade on buying in banks",
-  "summary": "Stock markets experienced a rebound during early trade driven by banking sector buying, though rising oil prices and foreign outflows limited overall gains.",
-  "why": "It demonstrates how domestic sector buying can counter negative global economic factors to influence market direction.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/business/markets/stock-markets-rebound-in-early-trade-on-buying-in-banks/article71875350.ece",
-  "date": "2026-12-31",
-  "time": 1798692560,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Equities",
-    "meaning": "Shares representing ownership interest in a corporation."
-   },
-   {
-    "term": "Outflows",
-    "meaning": "The movement of money or capital out of a country or specific asset class."
    }
   ],
   "check_figures": false
