@@ -1,5 +1,196 @@
 [
  {
+  "headline": "Why did Trump restart bombing Iran?",
+  "summary": "Donald Trump has restarted military strikes against Iran due to unfulfilled goals. This comes as his term nears its end.",
+  "why": "Geopolitical conflict in the Middle East can disrupt global oil supplies and impact international markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/why-did-trump-restart-bombing-iran/article71882915.ece",
+  "date": "2027-01-02",
+  "time": 1798876654,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "lame-duck",
+    "meaning": "An official whose term is coming to an end and whose power is therefore diminished."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Embassy Office Parks REIT gets ‘Buy’ call from Motilal Oswal: What drives the bullish outlook? Check target price",
+  "summary": "Motilal Oswal issued a buy rating for Embassy Office Parks REIT with a target price of 500 rupees. The brokerage expects steady distribution growth and strong leasing demand.",
+  "why": "Brokerage recommendations influence investor sentiment and trading activity in real estate investment trusts.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/embassy-office-parks-reit-gets-buy-call-from-motilal-oswal-what-drives-the-bullish-outlook-check-target-price-11798874086176.html",
+  "date": "2027-01-02",
+  "time": 1798876578,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "REIT",
+    "meaning": "Real Estate Investment Trust, a company that owns and operates income-producing real estate."
+   },
+   {
+    "term": "NAV",
+    "meaning": "Net Asset Value, representing the total value of an entity's assets minus its liabilities."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "West Asia strife: Several flights between Kochi and UAE cancelled",
+  "summary": "Flights between Kochi and the UAE were cancelled due to airspace restrictions. The disruptions followed fresh U.S. and Israeli attacks on Iran and retaliatory strikes.",
+  "why": "Airspace closures and flight cancellations can disrupt international trade, travel, and supply chains.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/kerala/west-asia-strife-several-flights-between-kochi-and-uae-cancelled/article71882921.ece",
+  "date": "2027-01-02",
+  "time": 1798876531,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Binance Wallet suspends crypto relay services after security incident",
+  "summary": "Binance Wallet suspended its route and blacklisted Relay Protocol contracts following a security incident. Users of Binance bridge did not suffer losses, but the timeline for service resumption remains unclear.",
+  "why": "Security breaches in crypto infrastructure highlight risks in digital asset platforms and cross-chain bridges.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/binance-wallet-suspends-crypto-relay-services-after-security-incident/articleshow/137242652.cms",
+  "date": "2027-01-02",
+  "time": 1798876418,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "blockchain",
+    "meaning": "A decentralized digital ledger that securely records transactions across a network of computers."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Telangana’s urban transformation gathers pace with CURE Act",
+  "summary": "Telangana advanced its urban development in 2026 through the CURE Act and various infrastructure projects. Developments included governance restructuring, metro expansion, and utility upgrades.",
+  "why": "Urban infrastructure investments stimulate economic activity and regional development.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/telanganas-urban-transformation-gathers-pace-with-cure-act/article71881012.ece",
+  "date": "2027-01-02",
+  "time": 1798875750,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "₹6,500-crore push to turn Warangal into ‘Sponge City’",
+  "summary": "Warangal is undertaking a 6,500-crore rupee project to transform into a sponge city. The initiative focuses on water conservation, tank rejuvenation, and drainage improvements.",
+  "why": "Large-scale municipal infrastructure spending impacts construction sectors and public finances.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/6500-crore-push-to-turn-warangal-into-sponge-city/article71880216.ece",
+  "date": "2027-01-02",
+  "time": 1798875617,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "climate-resilient",
+    "meaning": "Designed to withstand and recover quickly from climate-related hazards and extreme weather."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "PM expresses concern over renewed West Asia attacks, to chair Cabinet committee meeting",
+  "summary": "Prime Minister Narendra Modi expressed concern over renewed attacks in West Asia and will chair a Cabinet committee meeting. He stated that the safety of Indian citizens and seafarers is a top priority.",
+  "why": "Government responses to international conflicts can affect national security policies and diaspora welfare.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/modi-review-meet-west-war-updates/article71882889.ece",
+  "date": "2027-01-02",
+  "time": 1798875582,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Quick Heal, eMudhra, Ivalue shares surge up to 83% in December; Is it time to bet on cybersecurity stocks?Expert decodes",
+  "summary": "Cybersecurity stocks experienced strong gains in December driven by higher spending and rising threats. Analysts note that while the sector has potential, valuations may have run ahead of fundamentals.",
+  "why": "Sector-specific rallies highlight shifting investor preferences toward technology and security themes.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/quick-heal-emudhra-ivalue-shares-surge-up-to-83-in-december-is-it-time-to-bet-on-cybersecurity-stocks-expert-decodes-11798872757338.html",
+  "date": "2027-01-02",
+  "time": 1798875464,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "fundamentals",
+    "meaning": "The underlying financial and economic conditions that determine a company's true value."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "PC Jeweller raises ₹468 crore via QIP to fund expansion plan",
+  "summary": "PC Jeweller raised 468 crore rupees by allotting shares to qualified institutional buyers. The capital will be used to fund the company's expansion plans.",
+  "why": "Capital raising through QIP alters share capital and provides funds for business growth.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/pc-jeweller-raises-468-crore-via-qip-to-fund-expansion-plan/article71882890.ece",
+  "date": "2027-01-02",
+  "time": 1798875399,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "Fund raise",
+   "company": "PC Jeweller",
+   "detail": "₹468 crore raised at ₹12.74 per share"
+  },
+  "terms": [
+   {
+    "term": "QIP",
+    "meaning": "Qualified Institutional Placement, a method for listed companies to raise capital from domestic institutional buyers without a public issue."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Indian national killed in Dubai after missile debris fall on building",
   "summary": "An Indian national died in Dubai after missile debris fell on a building. The Indian diplomatic missions in the UAE are monitoring the event.",
   "why": "Geopolitical incidents abroad involving citizens can impact regional security and bilateral relations.",
@@ -14,6 +205,28 @@
   "sector": "None",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Beyond the Nifty: 10 numbers that tell India's stock market story",
+  "summary": "India's stock market surpassed 500 lakh crore rupees in market capitalisation in 2026. Growth was accompanied by higher investor registrations and increased IPO activity.",
+  "why": "Reaching high market capitalisation milestones reflects the broader expansion and deepening of India's capital markets.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Economic Times",
+  "official": false,
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-nifty-10-numbers-that-tell-indias-stock-market-story/slideshow/137242451.cms",
+  "date": "2027-01-02",
+  "time": 1798874272,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "market capitalisation",
+    "meaning": "The total dollar market value of a company's or market's outstanding shares of stock."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -12939,254 +13152,6 @@
    {
     "term": "Record date",
     "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a dividend."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India bonds buckle on last day of worst year in four",
-  "summary": "Indian government bonds declined on the final trading day of a difficult year following hawkish Federal Reserve minutes that raised expectations of US rate hikes. The benchmark bond yield rose as traders remained split on future rate increases and liquidity conditions.",
-  "why": "Rising bond yields increase borrowing costs for the government and influence broader interest rates in the economy.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
-  "date": "2026-12-31",
-  "time": 1798695878,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Basis point",
-    "meaning": "A unit that is equal to 1/100th of 1%, used in financial contexts to denote the percentage change in a financial instrument."
-   },
-   {
-    "term": "Hawkish",
-    "meaning": "A stance by central bankers favoring high interest rates to keep inflation in check."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
-  "summary": "Analysts have released their top stock picks from the fast-moving consumer goods sector for the upcoming year. A sustained recovery in these stocks depends on improved volume growth and steady earnings.",
-  "why": "FMCG sector trends serve as an indicator of consumer demand and discretionary spending habits in the domestic market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms",
-  "date": "2026-12-31",
-  "time": 1798695828,
-  "weight": 2,
-  "sector": "FMCG & Retail",
-  "action": null,
-  "terms": [
-   {
-    "term": "Volume growth",
-    "meaning": "An increase in the actual quantity of goods or services sold by a company, independent of price changes."
-   },
-   {
-    "term": "Margin",
-    "meaning": "The difference between the selling price of a product or service and its cost of production, expressed as a percentage."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on January 01, 2027",
-  "summary": "The Reserve Bank of India has announced an underwriting auction to sell government securities worth 36,000 crore rupees.",
-  "why": "It affects government borrowing and banking system liquidity.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64292",
-  "date": "2026-12-31",
-  "time": 1798695600,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Underwriting Auction",
-    "meaning": "A process where financial institutions guarantee the sale of government securities by agreeing to buy any unsold portion."
-   },
-   {
-    "term": "Government Securities",
-    "meaning": "Tradable instruments issued by the government to borrow money from the market."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "RBI likely tapped $5 bn of FX swaps to ease cash crunch and hedging costs, bankers say",
-  "summary": "The central bank reportedly used foreign exchange swaps to manage a cash shortage and reduce hedging costs for banks.",
-  "why": "Central bank intervention in currency markets helps ease banking liquidity and stabilize borrowing costs.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/forex/rbi-likely-tapped-5-bn-of-fx-swaps-to-ease-cash-crunch-and-hedging-costs-bankers-say/article71875403.ece",
-  "date": "2026-12-31",
-  "time": 1798695265,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "FX swaps",
-    "meaning": "An agreement to exchange currencies between two parties for a specific period."
-   },
-   {
-    "term": "Hedging costs",
-    "meaning": "The expense of protecting investments against unfavorable price movements."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Copper surges over 9% on Trump tariffs, wiping out annual losses",
-  "summary": "Global copper prices surged after new trade tariffs were announced on refined copper imports.",
-  "why": "Trade tariffs directly affect global commodity prices and industrial production costs.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/commodities/copper-surges-over-9-on-trump-tariffs-wiping-out-annual-losses/article71875406.ece",
-  "date": "2026-12-31",
-  "time": 1798695098,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Tariff",
-    "meaning": "A tax imposed by a government on imported goods."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Last dividend stock record date of 2026: IRCON, RVNL - Check amount, payout timeline",
-  "summary": "IRCON International and RVNL have set the record date for interim dividend payouts.",
-  "why": "Corporate dividend distributions provide cash returns to equity shareholders.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/last-dividend-stock-record-date-of-2026-ircon-rvnl-check-amount-payout-timeline-railway-psu-dividend-11798692838003.html",
-  "date": "2026-12-31",
-  "time": 1798694966,
-  "weight": 2,
-  "sector": "Infrastructure & Realty",
-  "action": {
-   "type": "Dividend",
-   "company": "IRCON International",
-   "detail": "IRCON: ₹2 per share, RVNL: ₹1 per share, payout within 30 days of declaration."
-  },
-  "terms": [
-   {
-    "term": "Interim dividend",
-    "meaning": "A dividend payment distributed before a company's annual financial statements are completed."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "MCX copper rate today: Prices up 7% per kg after Donald Trump's fresh tariff announcement - What investors should know",
-  "summary": "Copper futures on the domestic commodity exchange increased significantly following international tariff announcements.",
-  "why": "Domestic commodity prices track global trade developments and impact local manufacturing input costs.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/commodities/mcx-copper-rate-today-prices-up-7-per-kg-after-donald-trumps-fresh-tariff-announcement-what-investors-should-know-11798694208934.html",
-  "date": "2026-12-31",
-  "time": 1798694886,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Futures",
-    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "LIC gets ₹506 crore GST demand notice: What is tax dispute about?",
-  "summary": "State-owned insurer LIC received a goods and services tax demand notice from Maharashtra authorities.",
-  "why": "Large tax disputes can create contingent liabilities for major financial corporations.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/lic-gets-506-crore-gst-demand-notice-what-is-the-tax-dispute-about-11798692802949.html",
-  "date": "2026-12-31",
-  "time": 1798694767,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Input tax credit",
-    "meaning": "A mechanism allowing businesses to reduce the tax they pay on output by claiming credit for tax paid on inputs."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks",
-  "summary": "Auto manufacturers are set to release their monthly wholesale numbers, with analysts projecting modest growth across various vehicle segments.",
-  "why": "Monthly auto dispatch data acts as a primary indicator of manufacturing output and consumer demand.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/will-auto-stocks-accelerate-in-2027-after-a-muted-2026-here-are-jefferies-top-picks/slideshow/137189048.cms",
-  "date": "2026-12-31",
-  "time": 1798694504,
-  "weight": 2,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "Wholesale numbers",
-    "meaning": "The count of vehicles dispatched by manufacturers to dealerships rather than sold directly to end consumers."
-   },
-   {
-    "term": "OEM",
-    "meaning": "Original Equipment Manufacturer, a company that produces parts or products that are marketed by another organization."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Hindalco shares rise 5% amid rally in Sensex, Nifty | Experts remain bullish; check target, stop-loss, returns",
-  "summary": "Hindalco Industries share prices increased by five percent during a broader market rally, reaching an intraday high on the final day of December.",
-  "why": "It reflects positive momentum for major metal stocks amid broader market movements.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/hindalco-shares-rise-5-amid-rally-in-sensex-nifty-experts-remain-bullish-check-target-stop-loss-returns-11798689734682.html",
-  "date": "2026-12-31",
-  "time": 1798694288,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Stop-loss",
-    "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit an investor's loss."
-   },
-   {
-    "term": "Intraday",
-    "meaning": "Trading activity that occurs during a single regular trading session."
    }
   ],
   "check_figures": false

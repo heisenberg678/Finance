@@ -1,22 +1,18 @@
 {
  "date": "2027-01-02",
- "time": 1798864323,
+ "time": 1798876933,
  "themes": [
   {
-   "title": "Markets and Corporate Financial Updates",
-   "text": "Renewed conflict involving Iran has created expectations of a rocky start for financial markets in 2027, with Indian benchmark indices falling slightly as rising oil prices affected sentiment. Meanwhile, SpiceJet delayed its June quarterly results to January 30, 2027, due to changing its auditors while facing financial difficulties. In contrast, companies like Cupid project that their revenue and profit after tax for financial year 2027 might exceed previous targets."
+   "title": "Indian Stock Market Growth and Corporate Updates",
+   "text": "India's stock market surpassed 500 lakh crore rupees in market capitalisation in 2026, accompanied by higher investor registrations and increased IPO activity. Mainboard initial public offerings hit a record high by raising nearly two lakh crore rupees, while companies like the National Stock Exchange scheduled board meetings for third-quarter results."
   },
   {
-   "title": "Major Investments and Business Expansions",
-   "text": "The Adani Group announced a major five-pronged expansion strategy involving huge investments in nuclear power and artificial intelligence data centres, alongside using a recent mining law tweak to merge its cement subsidiaries to reduce expenses. Additionally, founders Amar and Raghav Pawar plan to expand their profitable Mumbai fashion brand Powerlook to reach one thousand crore rupees in revenue and launch an IPO."
+   "title": "Geopolitical Conflicts and Energy Market Pressures",
+   "text": "Military strikes on Iran by the United States and Israel caused crude oil prices to rise sharply amid fears of supply disruptions. These geopolitical tensions also led to flight disruptions across the Middle East and affected global financial markets."
   },
   {
-   "title": "Geopolitical Conflicts and Global Market Impacts",
-   "text": "U.S. and Israeli airstrikes against Iran have killed a former Iranian nuclear negotiator and targeted its nuclear capabilities, sparking widespread regional explosions and disrupting regional flights, prompting Air India warnings. These geopolitical tensions, alongside a US airstrike in Cuba, caused Bitcoin prices to fall under $50,000 as investors assessed rising risks for digital assets."
-  },
-  {
-   "title": "Sector Regulations and Government Policies",
-   "text": "The Karnataka government has limited cab surge pricing to twenty percent and updated minimum fares across vehicle categories in Bengaluru and nearby areas. Ahead of the national budget, investors are closely watching five defence stocks, while the railway ministry announced the planned introduction of 24 Amrit Bharat train services over the next year to improve regional connectivity."
+   "title": "Business Expansions and Corporate Earnings",
+   "text": "Various companies announced major financial developments, such as ACC and Ambuja Cements completing their amalgamation and PC Jeweller raising 468 crore rupees via QIP to fund expansion plans. Meanwhile, companies like SpiceJet delayed their quarterly financial results due to auditor changes and ongoing financial difficulties."
   }
  ]
 }
