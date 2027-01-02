@@ -1,5 +1,49 @@
 [
  {
+  "headline": "Indian Railways to add 24 Amrit Bharat trains, boost ticket booking capacity six-fold",
+  "summary": "The government plans to introduce more trains and significantly expand ticket booking capacity. Officials also highlighted ongoing developments in semiconductor production and electronics manufacturing.",
+  "why": "It shows government efforts to improve transport infrastructure and boost high-tech manufacturing.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/indian-railways-to-add-24-amrit-bharat-trains-boost-ticket-booking-capacity-six-fold/article71882502.ece",
+  "date": "2027-01-02",
+  "time": 1798851977,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "semiconductor",
+    "meaning": "A material used in computer chips that is essential for electronics."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
+  "summary": "An airline aircraft slid off a runway in Florida due to landing gear issues, leading to hospitalizations. Passengers and crew safely evacuated the plane using emergency slides.",
+  "why": "Aviation accidents impact airline safety ratings and can temporarily disrupt operations.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/five-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/article71882500.ece",
+  "date": "2027-01-02",
+  "time": 1798850743,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "landing gear",
+    "meaning": "The wheels and structural parts of an aircraft used for taking off and landing."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Of a law tweak and Adani’s cement mega merger",
   "summary": "The Adani Group used a recent amendment in mining regulations to successfully merge its cement subsidiaries. This consolidation aims to reduce expenses and improve its market position against competitors.",
   "why": "It reshapes the competitive landscape of the Indian cement industry and affects major market players.",
@@ -2173,6 +2217,32 @@
    {
     "term": "envoy",
     "meaning": "A diplomatic representative sent by one country to represent it in another place or international body."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Swedish firms bullish on India; CBAM seen as long-term competitive advantage",
+  "summary": "Trade between Sweden and India has grown substantially over recent years. Swedish companies view certain environmental trade rules as a long-term competitive benefit.",
+  "why": "Growing international trade volumes indicate strengthening economic ties and investment opportunities.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/swedish-firms-bullish-on-india-cbam-seen-as-long-term-competitive-advantage/article71876406.ece",
+  "date": "2027-01-01",
+  "time": 1798808974,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "bilateral trade",
+    "meaning": "Commercial exchange of goods and services between two countries."
+   },
+   {
+    "term": "CBAM",
+    "meaning": "A carbon border adjustment mechanism places a fee on imported goods based on their greenhouse gas emissions."
    }
   ],
   "check_figures": false
@@ -13128,76 +13198,6 @@
   "sector": "Banking & Finance",
   "action": null,
   "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "EAM Jaishankar reviews India's 2026 diplomatic achievements, calls it \"Year of Europe\" citing India-EU FTA",
-  "summary": "India's External Affairs Minister highlighted major diplomatic milestones, emphasizing European partnerships and the bilateral Free Trade Agreement.",
-  "why": "International trade pacts directly expand export opportunities and alter business landscapes for domestic corporations.",
-  "category": "India",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/eam-jaishankar-reviews-indias-2026-diplomatic-achievements-calls-it-year-of-europe-citing-india-eu-fta/article71875076.ece",
-  "date": "2026-12-31",
-  "time": 1798681782,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Free Trade Agreement",
-    "meaning": "A treaty between countries to reduce or eliminate tariffs and trade barriers."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?",
-  "summary": "Minutes from the U.S. Federal Reserve show that policymakers are considering more interest rate increases next year due to persistent inflation and robust economic growth.",
-  "why": "U.S. monetary policy decisions heavily influence global capital flows and Indian market liquidity.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/us-federal-reserve-december-meeting-minutes-takeaways-why-policymakers-believe-more-rate-hikes-may-be-needed-in-2027-11798678198017.html",
-  "date": "2026-12-31",
-  "time": 1798681771,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "inflation",
-    "meaning": "The general increase in prices and fall in the purchasing value of money over time."
-   },
-   {
-    "term": "meeting minutes",
-    "meaning": "The official detailed record of a central bank's policy meeting discussions and decisions."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Trump mulling new attacks on Iran: reports",
-  "summary": "Reports indicate that the United States government is considering new military actions against Iran. This comes as American officials are unhappy with Iranian attacks in a key shipping strait and stalled negotiations.",
-  "why": "Escalating geopolitical tensions in the Middle East can significantly disrupt global oil supplies and impact financial markets.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/trump-mulling-new-attacks-on-iran-reports/article71875075.ece",
-  "date": "2026-12-31",
-  "time": 1798681098,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Strait of Hormuz",
-    "meaning": "A crucial narrow waterway for global oil shipments connecting the Persian Gulf with the Gulf of Oman."
-   }
-  ],
   "check_figures": false
  }
 ]
