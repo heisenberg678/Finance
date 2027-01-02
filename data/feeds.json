@@ -1,5 +1,100 @@
 [
  {
+  "headline": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
+  "summary": "A military official stated that recent strikes on Iran aim to hit its nuclear capabilities and create long-term changes. This decision came after the U.S. president agreed that diplomatic efforts with Iran had failed.",
+  "why": "Geopolitical conflicts in oil-producing regions can significantly impact global energy prices and market stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/eisenkot-says-iran-strikes-target-nuclear-capacity-seek-long-term-change/article71882530.ece",
+  "date": "2027-01-02",
+  "time": 1798854831,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "diplomacy",
+    "meaning": "The practice of conducting negotiations between countries to maintain peaceful relations."
+   },
+   {
+    "term": "nuclear capacity",
+    "meaning": "The ability of a country to develop or produce nuclear technology and weapons."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Cupid says FY27 revenue could exceed ₹880 crore guidance, PAT to beat ₹275 crore target",
+  "summary": "Cupid announced that its revenue and profit after tax for the financial year 2027 might exceed previous targets. Despite this positive projection, its stock price dropped significantly after entering the derivatives market.",
+  "why": "High-flying stocks entering the derivatives market often experience increased volatility and short-selling pressure.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/cupid-says-fy27-revenue-could-exceed-880-crore-guidance-pat-to-beat-275-crore-target-11798851944549.html",
+  "date": "2027-01-02",
+  "time": 1798853863,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "derivatives market",
+    "meaning": "A financial market for trading instruments whose value is derived from underlying assets like stocks."
+   },
+   {
+    "term": "PAT",
+    "meaning": "Profit after tax, which represents a company's net income after all expenses and taxes have been deducted."
+   }
+  ],
+  "check_figures": true
+ },
+ {
+  "headline": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+  "summary": "Recent military attacks by the U.S. and Israel have created uncertainty regarding the future leadership of Iran's new supreme leader.",
+  "why": "Political instability in leadership positions can lead to broader international tensions affecting global trade and markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/article71882518.ece",
+  "date": "2027-01-02",
+  "time": 1798853614,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Five defence stocks to watch ahead of Budget 2027",
+  "summary": "Investors are watching five defence stocks closely ahead of the upcoming national budget. Previous budget announcements caused a drop in these stocks due to lower spending increases and higher taxes on trading.",
+  "why": "Government budget allocations heavily influence the performance and valuation of defense sector stocks.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html",
+  "date": "2027-01-02",
+  "time": 1798853403,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "procurement",
+    "meaning": "The process of getting goods and services, often used by governments to buy military equipment."
+   },
+   {
+    "term": "futures and options",
+    "meaning": "Financial contracts that allow investors to buy or sell an asset at a predetermined future date and price."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "U.S. allies, including Saudi Arabia, urged restraint before renewed strikes on Iran",
   "summary": "Foreign leaders spoke with the American president to advise against escalating the military conflict in West Asia.",
   "why": "Geopolitical tensions in oil-rich regions can disrupt global trade and energy supplies.",
@@ -798,6 +893,32 @@
    }
   ],
   "check_figures": true
+ },
+ {
+  "headline": "Pawan Hans plans fixed wing foray next fiscal; eyes ₹2,500-crore turnover in five years",
+  "summary": "Pawan Hans received board approval to enter the fixed-wing aircraft business next fiscal year and aims to achieve a specific turnover target within five years. However, global manufacturers are requesting firm orders to support the domestic passenger aircraft vision.",
+  "why": "Expansion plans by state-backed aviation firms into new segments can create growth opportunities within the transport sector.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/pawan-hans-plans-fixed-wing-foray-next-fiscal-eyes-2500-crore-turnover-in-five-years/article71876787.ece",
+  "date": "2027-01-01",
+  "time": 1798820618,
+  "weight": 2,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "in-principle approval",
+    "meaning": "A preliminary agreement or consent given before final details are completed."
+   },
+   {
+    "term": "original equipment manufacturers",
+    "meaning": "Companies that produce parts and equipment that may be marketed by another manufacturer."
+   }
+  ],
+  "check_figures": false
  },
  {
   "headline": "Mumbai-Ahmedabad bullet train project first stretch to be opened for public in 2027 second half",
@@ -13093,114 +13214,6 @@
    {
     "term": "bull run",
     "meaning": "A financial market condition where prices are rising or are expected to rise."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Last day of 2026 to begin on a cautious opening note for Indian stocks",
-  "summary": "Indian equities are expected to begin the final trading day of the year cautiously, with analysts warning of ongoing volatility in mid-cap and small-cap stocks.",
-  "why": "It guides retail and institutional investors on risk levels in smaller company stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/last-day-of-2026-to-begin-on-a-cautious-opening-note-for-indian-stocks/article71875113.ece",
-  "date": "2026-12-31",
-  "time": 1798683358,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "valuation",
-    "meaning": "The process of determining the current worth of a company or asset."
-   },
-   {
-    "term": "volatility",
-    "meaning": "The frequency and magnitude of price movements in a market or security."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Russia-Ukraine New Year ceasefire begins after deadly strikes",
-  "summary": "A ceasefire between Russia and Ukraine has started following severe attacks, and new peace talks mediated by the United States are being discussed.",
-  "why": "Geopolitical peace talks can greatly influence global supply chains, energy costs, and investor sentiment.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/article71875093.ece",
-  "date": "2026-12-31",
-  "time": 1798683174,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "ceasefire",
-    "meaning": "A temporary suspension of fighting by agreement between warring parties."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Explosion heard in Saudi capital after aerial threat alert",
-  "summary": "An explosion was heard in the capital of Saudi Arabia after Houthi rebels warned residents to evacuate near a targeted tower.",
-  "why": "Attacks in major oil-producing regions can disrupt global energy markets and spike petroleum prices.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/explosion-heard-in-saudi-capital-after-aerial-threat-alert/article71875114.ece",
-  "date": "2026-12-31",
-  "time": 1798683066,
-  "weight": 2,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Buzzing stocks: Zydus Life, Bajaj Steel, IndoStar, Uravi Defence, HEG Advanced, Tejas Networks, Gallantt Ispat",
-  "summary": "A group of companies including Zydus Life and Tejas Networks are experiencing stock gains driven by new business orders and partnerships.",
-  "why": "Corporate announcements about orders and expansions signal fundamental growth for specific sectors.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/buzzing-stocks-zydus-life-bajaj-steel-indostar-uravi-defence-heg-advanced-tejas-networks-gallantt-ispat/article71875107.ece",
-  "date": "2026-12-31",
-  "time": 1798683049,
-  "weight": 1,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "Market set to snap 10-year winning streak in 2026",
-  "summary": "The Indian stock market's multi-year winning streak may end as profit-taking, oil price increases, and high interest rates weigh on the Nifty index.",
-  "why": "An end to a long market winning streak signals changing macroeconomic conditions that affect investor portfolios.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/nifty-50-winning-streak-risk-rbi-rate-hike-crude-oil-block-deals-2026-11798442415521.html",
-  "date": "2026-12-31",
-  "time": 1798682404,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "profit booking",
-    "meaning": "Selling an asset that has increased in value to lock in the gains made."
-   },
-   {
-    "term": "Nifty",
-    "meaning": "A major stock market index in India representing the weighted average of 50 large companies."
    }
   ],
   "check_figures": false
