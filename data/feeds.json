@@ -1,5 +1,31 @@
 [
  {
+  "headline": "Of a law tweak and Adani’s cement mega merger",
+  "summary": "The Adani Group used a recent amendment in mining regulations to successfully merge its cement subsidiaries. This consolidation aims to reduce expenses and improve its market position against competitors.",
+  "why": "It reshapes the competitive landscape of the Indian cement industry and affects major market players.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/adani-ambuja-acc-cement-holcim-consolidation-ultratech-11798801644229.html",
+  "date": "2027-01-02",
+  "time": 1798848601,
+  "weight": 3,
+  "sector": "Infrastructure & Realty",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Adani Group",
+   "detail": "Merged Ambuja and ACC using a 2021 law tweak."
+  },
+  "terms": [
+   {
+    "term": "Consolidation",
+    "meaning": "Combining multiple smaller units or companies into a single larger organization."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "U.S.-Israel strikes on Iran LIVE updates: Iranian state media reports explosions in Tehran and other cities",
   "summary": "State media in Iran reported explosions in Tehran and other cities following attacks by the U.S. and Israel. The targets and overall scale of the strikes remain unclear.",
   "why": "Geopolitical conflicts in the Middle East can trigger sharp volatility in global crude oil prices and financial markets.",
@@ -2645,6 +2671,32 @@
   "sector": "None",
   "action": null,
   "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "AI advances spur faster shift to quantum-safe encryption; India to drop P-256 from Jan 1",
+  "summary": "Developments in artificial intelligence are accelerating the transition to more secure data encryption methods. Consequently, India has issued an order to prohibit specific digital signature keys starting early next year.",
+  "why": "It impacts cybersecurity standards and digital compliance protocols for businesses and institutions in India.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/business/Industry/ai-advances-spur-faster-shift-to-quantum-safe-encryption-india-to-drop-p-256-from-jan-1/article71876401.ece",
+  "date": "2027-01-01",
+  "time": 1798801685,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "Encryption",
+    "meaning": "The process of converting data into a secure code to prevent unauthorized access."
+   },
+   {
+    "term": "Digital signature",
+    "meaning": "An electronic, encrypted form of authentication for digital documents and messages."
+   }
+  ],
   "check_figures": false
  },
  {
@@ -13158,54 +13210,6 @@
    {
     "term": "debt",
     "meaning": "Money that a company has borrowed and must repay in the future, usually with interest."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Reliance and Adani led wealth creation in 2026. Who will top the charts in 2027?",
-  "summary": "Reliance and Adani generated the most market value in 2026 among India's top 10 business groups, while half of the conglomerates saw declines. Future market performance will depend heavily on business execution, profitability, and earnings growth.",
-  "why": "It highlights how major corporate groups drive overall stock market wealth and what financial factors dictate their valuation trends.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/reliance-and-adani-led-wealth-creation-in-2026-who-will-top-the-charts-in-2027-11797416534241.html",
-  "date": "2026-12-31",
-  "time": 1798680603,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "conglomerates",
-    "meaning": "Large corporations made up of several different and independent businesses operating across various industries."
-   },
-   {
-    "term": "listing",
-    "meaning": "The process of making a company's shares available for trading on a public stock exchange."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Sensex today | Stock Market Live Updates: Stock to buy today: Gabriel India (₹1,530) – BUY",
-  "summary": "A financial publication recommends purchasing shares of Gabriel India as the short-term market trend appears positive.",
-  "why": "It provides specific stock recommendations for retail investors looking at short-term gains.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-31-december-2026/article71872574.ece",
-  "date": "2026-12-31",
-  "time": 1798679199,
-  "weight": 1,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "bullish",
-    "meaning": "A market condition where prices are expected to rise."
    }
   ],
   "check_figures": false
