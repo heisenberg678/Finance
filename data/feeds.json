@@ -1,5 +1,97 @@
 [
  {
+  "headline": "Iran says ex-nuclear negotiator Saeed Jalili killed in U.S.-Israel strikes",
+  "summary": "A former Iranian nuclear negotiator was reported killed in U.S. and Israeli airstrikes.",
+  "why": "Escalating geopolitical conflicts in the Middle East can trigger volatility in global crude oil prices and financial markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes/article71882589.ece",
+  "date": "2027-01-02",
+  "time": 1798861991,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "airstrikes",
+    "meaning": "Attacks carried out by military aircraft dropping bombs on targets."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Rural employment guarantee raised from 125 to 175 days amid drought in Kodagu district of Karnataka",
+  "summary": "The guaranteed number of rural employment days has been increased due to drought conditions in a Karnataka district.",
+  "why": "Increased rural employment schemes raise government fiscal expenditure aimed at supporting distressed rural populations.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/karnataka/rural-employment-guarantee-raised-from-125-to-175-days-amid-drought-in-kodagu-district-of-karnataka/article71881142.ece",
+  "date": "2027-01-02",
+  "time": 1798861761,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "gram panchayat",
+    "meaning": "A local village-level governing body in India."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Beyond MSP and subsidies: Making Indian agriculture genuinely profitable",
+  "summary": "An article discusses shifting government financial support in agriculture from short-term relief to long-term infrastructure improvements.",
+  "why": "Policy changes in agricultural spending impact rural incomes, inflation, and the broader Indian economy.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-msp-and-subsidies-making-indian-agriculture-genuinely-profitable/article71880305.ece",
+  "date": "2027-01-02",
+  "time": 1798860882,
+  "weight": 2,
+  "sector": "Agriculture",
+  "action": null,
+  "terms": [
+   {
+    "term": "subsidies",
+    "meaning": "Financial aid given by the government to help an industry keep prices low."
+   },
+   {
+    "term": "FPOs",
+    "meaning": "Farmer Producer Organizations formed to help farmers get better market access."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Will Trump’s bunker buster bombs punch through Iran’s Pickaxe Mountain?",
+  "summary": "A military analysis discusses the technical challenges the U.S. faces in attacking underground Iranian installations due to geology and resource constraints.",
+  "why": "Supply constraints in critical materials and military escalations can disrupt global supply chains and commodity markets.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/sci-tech/science/trump-bunker-buster-bombs-punch-through-iran-pickaxe-mountain-centrifuges/article71256189.ece",
+  "date": "2027-01-02",
+  "time": 1798860046,
+  "weight": 3,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "critical minerals",
+    "meaning": "Natural resources essential for modern technologies and military equipment that face supply risks."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "US strikes on Iran disrupts flights, Air India warns of delays and cancellations",
   "summary": "Air India warned passengers about flight delays and cancellations because US strikes on Iran disrupted regional flights.",
   "why": "Geopolitical conflicts can disrupt airline operations and impact operational costs.",
@@ -13105,98 +13197,6 @@
    {
     "term": "Brent",
     "meaning": "A major trading classification of sweet light crude oil that serves as a benchmark price for purchases worldwide."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Xi Jinping tells Vladimir Putin will ‘maintain close exchanges’ in 2027: state media",
-  "summary": "Chinese leader Xi Jinping informed Vladimir Putin that both nations will keep maintaining close communication in the year 2027.",
-  "why": "Diplomatic ties between major global powers influence geopolitical stability and international trade.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/xi-jinping-tells-vladimir-putin-will-maintain-close-exchanges-in-2027-state-media/article71875178.ece",
-  "date": "2026-12-31",
-  "time": 1798686266,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Enabler",
-    "meaning": "A party that makes something, such as an action or policy, possible."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Zoho data breach: Customer names, emails, phone numbers and subscription details may be exposed",
-  "summary": "Zoho verified that a cyber attack compromised two employee accounts and potentially exposed client contact and subscription information.",
-  "why": "Cybersecurity incidents can hurt customer trust and operational stability for technology firms.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/zoho-data-breach-customer-names-emails-phone-numbers-and-subscription-details-may-be-exposed-11798685752851.html",
-  "date": "2026-12-31",
-  "time": 1798686083,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Data breach",
-    "meaning": "A security incident where sensitive information is accessed or stolen without authorization."
-   },
-   {
-    "term": "Social engineering",
-    "meaning": "Manipulating individuals into giving up confidential information through deception."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "The sectors that stood out in a turbulent year for the Nifty",
-  "summary": "The Nifty Pharma index recorded the highest sectoral gain during the year while several other sectors saw mixed movements.",
-  "why": "Sector performance trends guide investors on where capital is flowing within the equities market.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/the-sectors-that-stood-out-in-a-turbulent-year-for-the-nifty-11798189531786.html",
-  "date": "2026-12-31",
-  "time": 1798686011,
-  "weight": 2,
-  "sector": "Pharma & Health",
-  "action": null,
-  "terms": [
-   {
-    "term": "Sectoral indices",
-    "meaning": "Indexes that track the performance of specific industry groups within the stock market."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US to impose 15% tariff on imports of refined copper from January 1, 2027",
-  "summary": "The United States announced a 15 percent import tax on refined copper starting January 1, 2027, which will later increase.",
-  "why": "Import duties affect global metal prices and trade flows for mining companies.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-to-impose-15-tariff-on-imports-of-refined-copper-from-january-1-2027/articleshow/137186571.cms",
-  "date": "2026-12-31",
-  "time": 1798685872,
-  "weight": 3,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Tariff",
-    "meaning": "A tax imposed by a government on imported goods and services."
    }
   ],
   "check_figures": false
