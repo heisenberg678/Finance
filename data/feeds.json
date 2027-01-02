@@ -1,5 +1,91 @@
 [
  {
+  "headline": "Nepal records highest-ever foreign tourist arrivals in 2026, Indians top list",
+  "summary": "Nepal experienced a record number of foreign visitors in the year 2026, with travelers from India making up the largest share.",
+  "why": "It highlights strong regional tourism trends and economic ties between India and its neighbor.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/nepal-records-highest-ever-foreign-tourist-arrivals-in-2026-indians-top-list/article71882776.ece",
+  "date": "2027-01-02",
+  "time": 1798871148,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Telangana IAS transfers Jan 2027 | Major reshuffle; RV Karnan is new MD of Hyderabad Water Board",
+  "summary": "The state government of Telangana executed a major bureaucratic reshuffle involving multiple senior administrative officers.",
+  "why": "Administrative changes at senior levels can impact regional policy implementation and governance.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-ias-transfers-jan-2027-major-reshuffle-rv-karnan-is-new-md-of-hyderabad-water-board/article71882750.ece",
+  "date": "2027-01-02",
+  "time": 1798870470,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "IPO Outlook 2027: 141 IPOs raised ₹1.98 lakh cr in 2026, will India's record run continue? PhonePe, Razorpay in focus",
+  "summary": "Mainboard initial public offerings in the country hit a record high in 2026 by raising nearly two lakh crore rupees, while a similar pipeline of offerings awaits approval for the following year.",
+  "why": "It shows robust capital market activity and strong investor interest in new equity issuances.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/ipo-outlook-2027-141-ipos-raised-rs-1-98-lakh-cr-in-2026-will-indias-record-run-continue-phonepe-razorpay-in-focus-11798866602005.html",
+  "date": "2027-01-02",
+  "time": 1798870268,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "IPO",
+   "company": "PhonePe",
+   "detail": "141 IPOs raised 1,97,887 crore rupees in 2026"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "An initial public offering is when a private company sells shares to the public for the first time."
+   },
+   {
+    "term": "mainboard",
+    "meaning": "The primary platform of a stock exchange where large companies list their shares."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Arunachal Pradesh: ED attaches nearly ₹37-crore assets in fisheries department fund scam",
+  "summary": "Federal investigative authorities seized assets worth nearly thirty-seven crore rupees related to an alleged financial fraud in a state fisheries department.",
+  "why": "It demonstrates ongoing regulatory enforcement against financial crimes and corruption involving public funds.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-pradesh-ed-attaches-nearly-37-crore-assets-in-fisheries-department-fund-scam/article71882727.ece",
+  "date": "2027-01-02",
+  "time": 1798869847,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "assets",
+    "meaning": "Valuable resources or property owned by a person or organization."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
   "summary": "A series of severe avalanches in Jammu and Kashmir and Ladakh has left 72 people dead and 10 missing. Emergency services are struggling with heavy snow and communication failures to rescue isolated villagers.",
   "why": "Natural disasters of this scale impact regional economic stability and require significant government disaster relief spending.",
@@ -13129,98 +13215,6 @@
    {
     "term": "Smallcap",
     "meaning": "Companies with a relatively small market capitalization compared to giant or mid-sized firms."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%",
-  "summary": "Hindustan Copper shares and futures surged following the announcement of US import tariffs on refined copper. The policy change prompted a sharp increase in domestic copper futures.",
-  "why": "International trade tariffs can cause sudden price swings in commodity futures and related domestic stocks.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/hindustan-copper-share-price-jumps-nearly-10-after-trump-imposes-tariffs-on-copper-imports-mcx-copper-futures-surge-9-11798690139074.html",
-  "date": "2026-12-31",
-  "time": 1798690957,
-  "weight": 3,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Futures",
-    "meaning": "Financial contracts obligating the buyer to purchase an asset at a predetermined future date and price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Trump signs legislation to ban Chinese cars through at least 2042",
-  "summary": "The U.S. enacted a law to prohibit Chinese vehicles until at least 2042 due to data collection and national security concerns.",
-  "why": "It restricts market access for Chinese automakers in the United States, impacting global supply chains.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece",
-  "date": "2026-12-31",
-  "time": 1798690581,
-  "weight": 3,
-  "sector": "Auto",
-  "action": null,
-  "terms": [
-   {
-    "term": "legislation",
-    "meaning": "A law or a set of laws made by a government."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Patanjali Foods among 4 stocks close crossing below VWAP. Do you own any?",
-  "summary": "Several Nifty500 stocks closed significantly below their volume-weighted average price, indicating selling pressure. Patanjali Foods recorded the largest gap among the mentioned companies.",
-  "why": "Technical indicators like VWAP help traders gauge intraday market momentum and institutional selling pressure.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-4-stocks-close-crossing-below-vwap-do-you-own-any/slideshow/137187873.cms",
-  "date": "2026-12-31",
-  "time": 1798690532,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "VWAP",
-    "meaning": "Volume Weighted Average Price is the average price a security has traded at throughout the day, based on both volume and price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "End of a streak: decoding 2026’s markets in 5 charts",
-  "summary": "Market winning streaks ended in 2026 due to war, oil issues, and foreign outflows, despite record IPO fundraising.",
-  "why": "It highlights shifting macroeconomic conditions and market performance trends that influence investor sentiment.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/end-of-a-streak-decoding-2026-markets-in-5-charts-11798684523313.html",
-  "date": "2026-12-31",
-  "time": 1798690467,
-  "weight": 3,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "outflows",
-    "meaning": "Money moving out of a country's financial markets."
-   },
-   {
-    "term": "IPO",
-    "meaning": "An initial public offering is when a private company sells shares to the public for the first time."
    }
   ],
   "check_figures": false
