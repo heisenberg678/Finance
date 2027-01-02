@@ -1,5 +1,57 @@
 [
  {
+  "headline": "Bitcoin’s 2027 comeback: What could revive crypto markets after a bruising year | Experts flag 3 triggers to watch for",
+  "summary": "Market experts believe that crypto markets could recover by the year 2027 based on shifting interest rates, Bitcoin price levels, and better network security. Real-world adoption of blockchain technology is also expected to support this potential resurgence.",
+  "why": "It outlines the future catalysts that could drive capital back into digital asset markets.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/cryptocurrency/bitcoins-2027-comeback-what-could-revive-crypto-markets-after-a-bruising-year-experts-flag-3-triggers-to-watch-for-11798860746958.html",
+  "date": "2027-01-02",
+  "time": 1798863643,
+  "weight": 2,
+  "sector": "IT & Technology",
+  "action": null,
+  "terms": [
+   {
+    "term": "blockchain",
+    "meaning": "A digital ledger that securely records transactions across a network of computers."
+   },
+   {
+    "term": "crypto markets",
+    "meaning": "Platforms where digital currencies like Bitcoin are bought and sold."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Urban Co, Eternal shares: Top 2 stocks to buy on Mon; check expected returns, stop loss, target price by Chandan Taparia",
+  "summary": "Indian benchmark indices fell slightly as rising oil prices driven by geopolitical tensions affected sentiment. An analyst has suggested buying specific shares with distinct targets and stop losses.",
+  "why": "It highlights how global crude oil price spikes directly impact domestic market indices and stock recommendations.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/urban-co-eternal-shares-top-2-stocks-to-buy-on-mon-check-expected-returns-stop-loss-target-price-by-chandan-taparia-11798860709607.html",
+  "date": "2027-01-02",
+  "time": 1798862426,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "stop loss",
+    "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit losses."
+   },
+   {
+    "term": "target price",
+    "meaning": "The projected price level of a stock stated by an analyst or researcher."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Iran says ex-nuclear negotiator Saeed Jalili killed in U.S.-Israel strikes",
   "summary": "A former Iranian nuclear negotiator was reported killed in U.S. and Israeli airstrikes.",
   "why": "Escalating geopolitical conflicts in the Middle East can trigger volatility in global crude oil prices and financial markets.",
@@ -13149,54 +13201,6 @@
    {
     "term": "Stop loss",
     "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit losses."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Negative Breakout: These 4 stocks closed below their 200-DMAs",
-  "summary": "Four Nifty 200 stocks closed below their 200-day moving averages, indicating potential long-term weakness.",
-  "why": "Technical indicators like the 200-DMA help investors gauge long-term stock trends.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-4-stocks-closed-below-their-200-dmas/slideshow/137186909.cms",
-  "date": "2026-12-31",
-  "time": 1798686705,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Moving Average",
-    "meaning": "An indicator that helps smooth out price data by creating a constantly updated average price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
-  "summary": "The Indian rupee is expected to face pressure due to hawkish signals from the US Federal Reserve and rising oil prices.",
-  "why": "A weaker rupee increases the cost of imported goods and crude oil, impacting domestic inflation and macroeconomic stability.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
-  "date": "2026-12-31",
-  "time": 1798686608,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "hawkish",
-    "meaning": "A monetary policy stance focused on raising interest rates to control inflation."
-   },
-   {
-    "term": "Brent",
-    "meaning": "A major trading classification of sweet light crude oil that serves as a benchmark price for purchases worldwide."
    }
   ],
   "check_figures": false
