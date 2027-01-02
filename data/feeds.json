@@ -1,5 +1,70 @@
 [
  {
+  "headline": "US strikes on Iran disrupts flights, Air India warns of delays and cancellations",
+  "summary": "Air India warned passengers about flight delays and cancellations because US strikes on Iran disrupted regional flights.",
+  "why": "Geopolitical conflicts can disrupt airline operations and impact operational costs.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/us-strikes-on-iran-disrupts-flights-air-india-warns-of-delays-and-cancellations/article71882567.ece",
+  "date": "2027-01-02",
+  "time": 1798860045,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "BYD logs weakest sales growth in 6 years as China EV price war intensifies, overseas expansion slows",
+  "summary": "BYD reported its weakest sales growth in six years with 4.6 million global vehicles sold as domestic price competition increased and overseas expansion slowed.",
+  "why": "It reflects slowing growth and intense competition in the global electric vehicle market.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/news/byd-logs-weakest-sales-growth-in-6-years-as-china-ev-price-war-intensifies-overseas-expansion-slows-11798858131955.html",
+  "date": "2027-01-02",
+  "time": 1798859866,
+  "weight": 2,
+  "sector": "Auto",
+  "action": null,
+  "terms": [
+   {
+    "term": "EV price war",
+    "meaning": "A situation where rival electric vehicle makers aggressively cut prices to gain market share."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Mumbai brothers eye ₹1,000 crore revenue, IPO by expanding their fashion business that has stayed profitable every year",
+  "summary": "Founders Amar and Raghav Pawar plan to expand their profitable Mumbai fashion brand Powerlook to reach one thousand crore rupees in revenue and launch an IPO.",
+  "why": "Growing companies planning public listings offer potential investment opportunities in the retail sector.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/mumbai-brothers-eye-1-000-crore-revenue-ipo-by-expanding-their-fashion-business-that-has-stayed-profitable-every-year-11798859103169.html",
+  "date": "2027-01-02",
+  "time": 1798859357,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "IPO",
+   "company": "Powerlook",
+   "detail": "₹1,000 crore revenue"
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "An initial public offering is when a private company sells shares to the public for the first time."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Bitcoin Stalls Below $50,000 as Geopolitical Tensions Escalate",
   "summary": "Bitcoin prices fell under $50,000 following a US airstrike in Cuba, which increased geopolitical risks for digital assets.",
   "why": "It shows how international conflicts and security events can negatively impact cryptocurrency prices and investor confidence.",
@@ -13132,84 +13197,6 @@
    {
     "term": "Tariff",
     "meaning": "A tax imposed by a government on imported goods and services."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
-  "summary": "Gold prices decreased because higher energy costs pushed bond yields up ahead of upcoming US inflation data.",
-  "why": "It shows how energy prices and bond yields directly impact precious metal valuations globally.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/gold-slips-as-energy-prices-lift-yields-before-us-inflation-data-11798685187408.html",
-  "date": "2026-12-31",
-  "time": 1798685186,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "bond yields",
-    "meaning": "The return an investor expects to receive on a bond investment."
-   },
-   {
-    "term": "inflation",
-    "meaning": "The general increase in prices and fall in the purchasing value of money over time."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off?",
-  "summary": "Major US technology stocks declined during a Wall Street sell-off, though Microsoft bucked the trend with a small gain.",
-  "why": "Movements in major US tech stocks often influence global technology sector sentiment.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-apple-to-meta-how-magnificent-seven-stocks-reacted-to-wall-streets-latest-selloff-11798683364943.html",
-  "date": "2026-12-31",
-  "time": 1798685179,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "sell-off",
-    "meaning": "Rapid selling of securities resulting in a drop in their prices."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Patanjali Foods shares: ₹7,459 crore market cap wiped out as stock crashes 23% in one day | Buyback board meeting date",
-  "summary": "Patanjali Foods shares dropped sharply by 23 percent in a single day after the company put its buyback plan on hold.",
-  "why": "Sudden cancellation or suspension of corporate buybacks can severely dent investor confidence and erode stock value.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-rs-7-459-crore-market-cap-wiped-out-as-stock-crashes-23-in-one-day-buyback-board-meeting-date-11798683970420.html",
-  "date": "2026-12-31",
-  "time": 1798684650,
-  "weight": 3,
-  "sector": "FMCG & Retail",
-  "action": {
-   "type": "Buyback",
-   "company": "Patanjali Foods",
-   "detail": "Market cap wiped out by Rs 7,459 crore"
-  },
-  "terms": [
-   {
-    "term": "market cap",
-    "meaning": "The total dollar value of a company's shares of stock."
-   },
-   {
-    "term": "buyback",
-    "meaning": "When a company buys its own shares from the marketplace to reduce the number of shares available."
    }
   ],
   "check_figures": false
