@@ -1,5 +1,27 @@
 [
  {
+  "headline": "Indonesian President Prabowo to visit Ambani’s Jamnagar refinery for fuel talks",
+  "summary": "The Indonesian President is scheduled to visit a major refinery in Jamnagar owned by Reliance for discussions regarding fuel supply.",
+  "why": "This potential supply deal can expand the company's reach in the Asian energy market.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/indonesian-president-prabowo-to-visit-ambanis-jamnagar-refinery-for-fuel-talks/article71882939.ece",
+  "date": "2027-01-02",
+  "time": 1798877296,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "refinery",
+    "meaning": "An industrial plant where crude oil is processed and transformed into useful petroleum products."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Why did Trump restart bombing Iran?",
   "summary": "Donald Trump has restarted military strikes against Iran due to unfulfilled goals. This comes as his term nears its end.",
   "why": "Geopolitical conflict in the Middle East can disrupt global oil supplies and impact international markets.",
@@ -13126,32 +13148,6 @@
    {
     "term": "Cyber incident",
     "meaning": "An unauthorized event or attack on computer systems and digital networks."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IRCTC dividend alert: Last day to buy railway stock for ₹6 cash reward! Check record date, yield, history, returns",
-  "summary": "Investors have a final chance to buy shares of IRCTC to qualify for a cash dividend reward.",
-  "why": "Dividend announcements influence short-term stock price movements and provide income to investors.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/irctc-dividend-alert-last-day-to-buy-railway-stock-for-6-cash-reward-check-record-date-yield-history-returns-11798694476406.html",
-  "date": "2026-12-31",
-  "time": 1798696024,
-  "weight": 2,
-  "sector": "Telecom & Media",
-  "action": {
-   "type": "Dividend",
-   "company": "IRCTC",
-   "detail": "Cash reward of ₹6 per share"
-  },
-  "terms": [
-   {
-    "term": "Record date",
-    "meaning": "The cutoff date used by a company to determine which shareholders are eligible to receive a dividend."
    }
   ],
   "check_figures": false
