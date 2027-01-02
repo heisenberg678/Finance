@@ -1,5 +1,151 @@
 [
  {
+  "headline": "Gas leak suspected at underground coal mine in Telangana’s Mancherial, workers evacuated",
+  "summary": "A suspected gas leak at an underground coal mine in Telangana forced the evacuation of workers. Mining operations will resume only after safety clearances are given.",
+  "why": "Disruptions in mining operations can impact regional coal supply and industrial production.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/telangana/gas-leak-suspected-at-underground-coal-mine-in-telanganas-mancherial-workers-evacuated/article71883093.ece",
+  "date": "2027-01-02",
+  "time": 1798886717,
+  "weight": 2,
+  "sector": "Metals & Mining",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "El Nino, freight activity push India’s diesel consumption to record 8.93 mt in December",
+  "summary": "India's diesel consumption reached a record high in December due to increased freight activity, mining, and other industrial operations.",
+  "why": "Record diesel consumption indicates robust economic and industrial activity in the country.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/commodities/el-nino-freight-activity-push-indias-diesel-consumption-to-record-893-mt-in-december/article71883188.ece",
+  "date": "2027-01-02",
+  "time": 1798886437,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "El Nino",
+    "meaning": "A climate pattern that describes the unusual warming of surface waters in the eastern tropical Pacific Ocean."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Good performance on health indicators makes Andhra Pradesh eligible for Central funds",
+  "summary": "Andhra Pradesh qualified for Central funds due to its performance on health indicators, with a portion of the allocation already released.",
+  "why": "Central fund allocations impact state-level capital expenditure and healthcare infrastructure development.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/good-performance-on-health-indicators-makes-andhra-pradesh-eligible-for-central-funds/article71882934.ece",
+  "date": "2027-01-02",
+  "time": 1798886175,
+  "weight": 2,
+  "sector": "Pharma & Health",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Owaisi urges restraint on all sides following US-Israel attacks on Iran",
+  "summary": "A political leader urged restraint following international attacks and mourned the death of an Indian national in Dubai.",
+  "why": "Geopolitical conflicts in key regions can affect international trade, security, and expatriate remittances.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/owaisi-urges-restraint-on-all-sides-following-us-israel-attacks-on-iran/article71883149.ece",
+  "date": "2027-01-02",
+  "time": 1798886000,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Do you know Tata Group owns a stake in Zara through Trent? Check shareholding pattern",
+  "summary": "Tata Group holds a stake in Zara through its retail company Trent Ltd via a joint venture. This partnership operates multiple Zara stores across India.",
+  "why": "Understanding corporate shareholding patterns helps investors evaluate the portfolio strength of listed retail companies.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/companies/do-you-know-tata-group-owns-a-stake-in-zara-through-trent-check-shareholding-pattern-11798884872592.html",
+  "date": "2027-01-02",
+  "time": 1798885424,
+  "weight": 2,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Kashmir avalanches: Could 72 lives have been saved? | The Hindu Editorial",
+  "summary": "Severe avalanches across Jammu and Kashmir and Ladakh caused numerous fatalities and communications disruptions. An editorial discussed how extreme weather and inadequate early warnings worsened the impact.",
+  "why": "Natural disasters disrupt local economic activity and require significant public expenditure for rescue and rebuilding.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/videos/kashmir-avalanches-could-72-lives-have-been-saved-the-hindu-editorial/article71883194.ece",
+  "date": "2027-01-02",
+  "time": 1798885395,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Major fire breaks out at garment market in Kolkata",
+  "summary": "A major fire broke out at a garment market in Kolkata, though officials reported no injuries or loss of life.",
+  "why": "Accidents in commercial markets cause short-term disruptions to local trade and business operations.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/west-bengal/major-fire-breaks-out-at-garment-market-in-kolkata/article71883180.ece",
+  "date": "2027-01-02",
+  "time": 1798885359,
+  "weight": 1,
+  "sector": "FMCG & Retail",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Railways Amendment Act 2026 aimed at privatisation of railways: CITU",
+  "summary": "A labor union criticized a new railway amendment legislation, claiming it allows the central government to establish private railway companies without parliamentary approval.",
+  "why": "Policy changes regarding public infrastructure privatization can affect capital investment and service delivery.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/cities/Visakhapatnam/railways-amendment-act-2026-aimed-at-privatisation-of-railways-citu/article71882910.ece",
+  "date": "2027-01-02",
+  "time": 1798885345,
+  "weight": 3,
+  "sector": "Infrastructure & Realty",
+  "action": null,
+  "terms": [
+   {
+    "term": "Privatisation",
+    "meaning": "The transfer of a business, industry, or service from public to private ownership or control."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Best 3 stocks to buy: Sumeet Bagadia recommends Nestle, Axis Bank, Coal India shares | Targets, stoploss, market outlook",
   "summary": "An analyst has recommended buying shares of Nestle, Axis Bank, and Coal India while noting a subdued market bias.",
   "why": "It gives investors specific stock recommendations for potential trading opportunities.",
@@ -12944,182 +13090,6 @@
    {
     "term": "Bioenergy",
     "meaning": "Renewable energy derived from biological materials and organic waste."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "U.S. intelligence has not found Cuba developing missiles cited by Trump: report",
-  "summary": "U.S. intelligence has not found evidence of Cuba developing missiles cited by Trump. Meanwhile, Democrats have promised to examine the reasons behind military actions against Latin American neighbors.",
-  "why": "Geopolitical tensions and legislative investigations in major economies can affect global market stability.",
-  "category": "World News",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece",
-  "date": "2026-12-31",
-  "time": 1798700037,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Intelligence",
-    "meaning": "Information gathered by government agencies regarding foreign nations and security threats."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Serving CEC on delimitation panel has been norm since Independence, say government sources",
-  "summary": "Government sources stated that a serving Chief Election Commissioner sitting on the delimitation panel has been a norm since Independence. Retired Supreme Court judge Satish Chandra Sharma will chair the panel with the CEC as an ex-officio member.",
-  "why": "Composition of constitutional panels affects institutional governance and public policy oversight.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece",
-  "date": "2026-12-31",
-  "time": 1798700003,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Ex-officio",
-    "meaning": "Holding a position automatically by virtue of holding another office."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Why Hindustan Copper, Polycab India, KEI Industries shares are rising today? Explained",
-  "summary": "Shares of Hindustan Copper, Polycab India, and KEI Industries saw notable gains on the NSE on Thursday. Hindustan Copper rose 8.48%, Polycab India gained 7.96%, and KEI Industries advanced 6.47%.",
-  "why": "Sharp price movements in prominent industrial and metal stocks highlight sectoral investor interest.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/why-hindustan-copper-polycab-india-kei-industries-shares-are-rising-today-explained-11798697554300.html",
-  "date": "2026-12-31",
-  "time": 1798699885,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "NSE",
-    "meaning": "National Stock Exchange, one of India's leading stock exchanges."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "New Infosys Gratuity Policy from Jan 1, 2027: How employees benefits will change? All details here",
-  "summary": "The IT company is changing how employee gratuity is calculated starting in 2027.",
-  "why": "It alters employee compensation structures and potential long-term liabilities for the company.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/news/new-infosys-gratuity-policy-from-jan-1-2027-how-employees-benefits-will-change-all-details-here-11798697106186.html",
-  "date": "2026-12-31",
-  "time": 1798699403,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Gratuity",
-    "meaning": "A lump sum amount paid by an employer to an employee as a token of appreciation for services rendered upon retirement or resignation."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Tamil Nadu drought relief package: Farmers to get 12-month moratorium on agricultural loan repayment",
-  "summary": "Tamil Nadu announced a drought relief package offering a repayment moratorium on agricultural loans for farmers.",
-  "why": "It provides financial relief to distressed farmers and impacts rural credit recovery rates.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-drought-relief-package-farmers-to-get-12-month-moratorium-on-agricultural-loan-repayment/article71875420.ece",
-  "date": "2026-12-31",
-  "time": 1798699222,
-  "weight": 2,
-  "sector": "Agriculture",
-  "action": null,
-  "terms": [
-   {
-    "term": "Moratorium",
-    "meaning": "A temporary authorization to delay the payment of debts or obligations."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Investors warm to India’s robotics startups, but hurdles remain",
-  "summary": "Funding for Indian robotics startups increased significantly as investors backed automation technologies.",
-  "why": "It highlights growing investor interest in deep-tech and industrial automation sectors.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/start-ups/indian-robotics-startups-venture-capital-funding-11798685428189.html",
-  "date": "2026-12-31",
-  "time": 1798699204,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Automation",
-    "meaning": "The use of largely automatic equipment in a system of manufacturing or other production process."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "India proposes local sourcing rules for battery storage equipment, allows cell imports",
-  "summary": "India released draft rules proposing local sourcing requirements for battery storage equipment while permitting cell imports.",
-  "why": "It impacts domestic manufacturing and clean energy supply chains.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/india-proposes-local-sourcing-rules-for-battery-storage-equipment-allows-cell-imports/article71875410.ece",
-  "date": "2026-12-31",
-  "time": 1798699067,
-  "weight": 3,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Local sourcing",
-    "meaning": "The practice of obtaining materials or services from domestic suppliers within the country."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Stock Market 2026 Review: STT hike, CAS, change in weekly expiries - What changed for investors?",
-  "summary": "The Indian stock market underwent several regulatory alterations during the year.",
-  "why": "Regulatory changes directly impact trading costs and market liquidity for retail and institutional investors.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/stock-market-2026-review-stt-hike-cas-change-in-weekly-expiries-what-changed-for-investors-11798697387395.html",
-  "date": "2026-12-31",
-  "time": 1798698728,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Derivatives",
-    "meaning": "Financial contracts whose value depends on an underlying asset, index, or security."
    }
   ],
   "check_figures": false
