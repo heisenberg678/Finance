@@ -1,5 +1,65 @@
 [
  {
+  "headline": "Prime Ministers of Ireland, Armenia among global leaders expected at Vibrant Gujarat Summit 2027",
+  "summary": "Global leaders, including the prime ministers of Ireland and Armenia, are scheduled to attend the Vibrant Gujarat Summit 2027, which Prime Minister Narendra Modi is expected to inaugurate.",
+  "why": "High-level global business summits can attract international investments and boost economic growth.",
+  "category": "India",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/prime-ministers-of-ireland-armenia-among-global-leaders-expected-at-vibrant-gujarat-summit-2027/article71882651.ece",
+  "date": "2027-01-02",
+  "time": 1798865781,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "2027 Market Outlook: SAHI’s Gaurav Arora on top investment themes, hidden opportunities and sectors to watch on D-Street",
+  "summary": "An expert predicts that the stock market will improve in 2027 following initial volatility, driven by better corporate earnings, cheaper valuations, and potential foreign capital inflows.",
+  "why": "Market outlooks help investors identify promising sectors and plan their investment strategies for the future.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/2027-market-outlook-sahi-s-gaurav-arora-on-top-investment-themes-hidden-opportunities-and-sectors-to-watch-on-dstreet-11798862702447.html",
+  "date": "2027-01-02",
+  "time": 1798865308,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Valuations",
+    "meaning": "An estimate of how much a company or market is worth based on its financial performance."
+   },
+   {
+    "term": "Earnings",
+    "meaning": "The total profit that a company makes over a specific period."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Six killed, 20 hurt in latest violence in Bangladesh after ex-premier Hasina’s failed bid to end exile",
+  "summary": "Clashes between security forces and protesters supporting the former prime minister in Bangladesh resulted in multiple deaths and injuries.",
+  "why": "Geopolitical instability in neighboring countries can sometimes impact regional trade and economic relations.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premier-hasinas-failed-bid-to-end-exile/article71882629.ece",
+  "date": "2027-01-02",
+  "time": 1798864338,
+  "weight": 1,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "Bitcoin’s 2027 comeback: What could revive crypto markets after a bruising year | Experts flag 3 triggers to watch for",
   "summary": "Market experts believe that crypto markets could recover by the year 2027 based on shifting interest rates, Bitcoin price levels, and better network security. Real-world adoption of blockchain technology is also expected to support this potential resurgence.",
   "why": "It outlines the future catalysts that could drive capital back into digital asset markets.",
@@ -13132,75 +13192,6 @@
    {
     "term": "ex-dividend",
     "meaning": "A status indicating that a stock no longer comes with the right to the most recently declared dividend."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US markets today: Anthropic, Nvidia, AMD shares under pressure? What's dragging AI stocks lower as Nasdaq slides",
-  "summary": "Major US artificial intelligence and technology stocks, including Nvidia, AMD, and Broadcom, experienced price declines.",
-  "why": "Trends in global technology stocks often influence investor sentiment in domestic IT and broader equity markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-amd-broadcom-shares-under-pressure-whats-dragging-ai-stocks-lower-as-nasdaq-slides-11798685044686.html",
-  "date": "2026-12-31",
-  "time": 1798687473,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [],
-  "check_figures": false
- },
- {
-  "headline": "India’s inflation rises to 6.17% in November, stays above RBI’s comfort zone",
-  "summary": "Consumer price inflation in the country increased to 6.17 percent in November and remained higher than the central bank's preferred limit.",
-  "why": "Higher inflation creates pressure on the central bank to keep interest rates elevated.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/indias-inflation-rises-to-617-in-november-stays-above-rbis-comfort-zone/article71875197.ece",
-  "date": "2026-12-31",
-  "time": 1798686930,
-  "weight": 3,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Inflation",
-    "meaning": "The rate at which the general price level of goods and services rises over time."
-   },
-   {
-    "term": "Monetary policy",
-    "meaning": "Actions taken by a central bank to manage interest rates and money supply in an economy."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Stock to buy today for intraday: Religare Broking picks Meesho; check target price, stop loss",
-  "summary": "Religare Broking has suggested buying shares of Meesho for short-term trading with a specific target price and stop loss.",
-  "why": "It offers trade ideas for short-term stock market participants.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/stock-to-buy-today-for-intraday-religare-broking-picks-meesho-check-target-price-stop-loss-11798686200767.html",
-  "date": "2026-12-31",
-  "time": 1798686710,
-  "weight": 1,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Intraday trading",
-    "meaning": "Buying and selling stocks within the same trading day before the market closes."
-   },
-   {
-    "term": "Stop loss",
-    "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit losses."
    }
   ],
   "check_figures": false
