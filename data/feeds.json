@@ -1,5 +1,96 @@
 [
  {
+  "headline": "Pakistan says troops kill 30 militants as violence flares in northwest",
+  "summary": "Pakistan reported that its troops killed thirty militants in the northwest region. The authorities claimed these fighters belonged to the Pakistani Taliban and accused India of supporting them.",
+  "why": "Geopolitical tensions between neighboring nuclear-armed nations can impact investor sentiment and regional stability.",
+  "category": "World News",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/international/pakistan-military-says-it-killed-pakistani-taliban-militants/article71883030.ece",
+  "date": "2027-01-02",
+  "time": 1798881436,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Air India, AI Express, Akasa Air cancel 107 flights amid West Asia turmoil",
+  "summary": "Airlines like Air India, AI Express, and Akasa Air canceled over one hundred flights due to conflicts in West Asia. Many other flights were diverted, causing significant travel disruptions.",
+  "why": "Flight cancellations and disruptions due to geopolitical conflicts can increase operational costs for airlines and impact travel-related sectors.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-ai-express-akasa-air-cancel-107-flights-amid-west-asia-turmoil/article71883025.ece",
+  "date": "2027-01-02",
+  "time": 1798881268,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Turmoil",
+    "meaning": "A state of great disturbance, confusion, or uncertainty."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "UAE partially closes airspace after Iran conflict flares up",
+  "summary": "The UAE partially closed its airspace following rising conflicts involving Iran. This forced flights heading to Dubai, a major global travel hub, to circle or divert to other locations.",
+  "why": "Airspace closures disrupt international trade, tourism, and logistics, potentially affecting global economic activity.",
+  "category": "Global Markets",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/news/world/uae-partially-closes-airspace-after-iran-conflict-flares-up/article71883024.ece",
+  "date": "2027-01-02",
+  "time": 1798881236,
+  "weight": 2,
+  "sector": "Telecom & Media",
+  "action": null,
+  "terms": [
+   {
+    "term": "Airspace",
+    "meaning": "The portion of the atmosphere above a particular country that the country controls."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Zepto's pre-IPO fundraising begins: Quick commerce startup raises ₹444 cr from 10 investors - Who are they? Full List",
+  "summary": "Quick commerce company Zepto raised about 444 crore rupees from ten investors in its initial funding round before going public. This investment will decrease the size of the fresh issue in its upcoming public offering.",
+  "why": "Large pre-IPO fundraises signal investor confidence in startup valuations and alter the capital structure before public listing.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/ipo/zeptos-pre-ipo-fundraising-begins-quick-commerce-startup-raises-rs-444-cr-from-10-investors-who-are-they-full-list-11798878688909.html",
+  "date": "2027-01-02",
+  "time": 1798881180,
+  "weight": 3,
+  "sector": "FMCG & Retail",
+  "action": {
+   "type": "Fund raise",
+   "company": "Zepto",
+   "detail": "₹444.36 crore raised from 10 investors in the first tranche, reducing the fresh issue of the IPO to ₹7,565.64 crore."
+  },
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "Initial Public Offering, when a private company sells shares to the public for the first time."
+   },
+   {
+    "term": "Tranche",
+    "meaning": "A portion of something, usually money, released in stages."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "U.S.-Israeli strikes rekindle Iran war: What we know so far",
   "summary": "Military strikes by the United States and Israel hit targets in Iran, causing casualties and triggering retaliatory drone attacks.",
   "why": "Geopolitical conflicts in the Middle East can disrupt global oil supplies and cause volatility in financial markets.",
@@ -13048,106 +13139,6 @@
    {
     "term": "Self-reliance",
     "meaning": "An economic policy or state of being where a nation produces all essential goods domestically without foreign assistance."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Cupid share price crashes another 20% after F&O debut. Should you buy multibagger stock after 51% fall or avoid?",
-  "summary": "Cupid share prices hit a lower circuit following a sharp drop after its derivatives market debut, erasing a significant portion of its market value over two sessions.",
-  "why": "Extreme price volatility in popular retail stocks impacts investor wealth and trading participation.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/cupid-share-price-stock-crashes-another-20-after-f-o-debut-should-you-buy-the-multibagger-after-51-fall-or-avoid-11798694977769.html",
-  "date": "2026-12-31",
-  "time": 1798696563,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Lower circuit",
-    "meaning": "A regulatory limit set by stock exchanges on how much a stock's price can fall in a single trading session."
-   },
-   {
-    "term": "Multibagger",
-    "meaning": "A stock that multiplies its initial investment several times over."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 31, 2026",
-  "summary": "The Reserve Bank of India conducted an overnight variable rate repo auction where banks bid for funds. The total amount offered and allotted was 42,060 crore rupees at a cut-off rate of 6.02 percent.",
-  "why": "It reflects short-term liquidity conditions and monetary management by the central bank in the banking system.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "RBI",
-  "official": true,
-  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293",
-  "date": "2026-12-31",
-  "time": 1798696500,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Variable Rate Repo",
-    "meaning": "An auction method used by the central bank to inject liquidity into the banking system at varying interest rates determined by market bids."
-   },
-   {
-    "term": "Cut off Rate",
-    "meaning": "The minimum interest rate accepted by the central bank in a liquidity auction."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Meta stock outlook: What should investors watch next?",
-  "summary": "Meta shares fell after its AI chief apologized for controversial remarks about human intelligence and artificial intelligence. This incident creates uncertainty around the company's AI strategy and messaging.",
-  "why": "Shifts in major tech stock valuations can trigger broader technology sector movements globally.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Economic Times",
-  "official": false,
-  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
-  "date": "2026-12-31",
-  "time": 1798696358,
-  "weight": 3,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "AI strategy",
-    "meaning": "A company's long-term plan for developing and deploying artificial intelligence technologies."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "US Markets Today: Dow Jones, Nasdaq Futures trade mixed after FOMC meeting minutes; will Fed hike interest in Jan?",
-  "summary": "US stock futures traded mixed as market participants evaluated recent Federal Reserve meeting minutes to gauge the likelihood of an upcoming interest rate hike.",
-  "why": "Global equity market movements and US monetary policy expectations heavily influence foreign institutional flows into Indian markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-dow-jones-nasdaq-futures-trade-mixed-after-fomc-meeting-minutes-will-fed-hike-interest-in-jan-11798695354411.html",
-  "date": "2026-12-31",
-  "time": 1798696194,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "FOMC meeting minutes",
-    "meaning": "A detailed record of the Federal Open Market Committee's policy meeting providing insights into future monetary policy direction."
-   },
-   {
-    "term": "Stock futures",
-    "meaning": "Financial contracts obligating the buyer to purchase shares or an index at a predetermined future date and price."
    }
   ],
   "check_figures": false
