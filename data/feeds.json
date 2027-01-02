@@ -1,5 +1,138 @@
 [
  {
+  "headline": "Best 3 stocks to buy: Sumeet Bagadia recommends Nestle, Axis Bank, Coal India shares | Targets, stoploss, market outlook",
+  "summary": "An analyst has recommended buying shares of Nestle, Axis Bank, and Coal India while noting a subdued market bias.",
+  "why": "It gives investors specific stock recommendations for potential trading opportunities.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-sumeet-bagadia-recommends-nestle-axis-bank-coal-india-shares-targets-stoploss-market-outlook-11798883351211.html",
+  "date": "2027-01-02",
+  "time": 1798884785,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [
+   {
+    "term": "stoploss",
+    "meaning": "An order placed to sell a security when it reaches a certain price to limit an investor's loss."
+   },
+   {
+    "term": "target",
+    "meaning": "The projected future price of a stock as estimated by analysts."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Vikram Misri appointed as Additional National Security Advisor for two years",
+  "summary": "Vikram Misri has been appointed as the Additional National Security Advisor on a two-year contract.",
+  "why": "Changes in top national security personnel can influence government policy and defense strategies.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/vikram-misri-appointed-additional-national-security-advisor-for-two-years/article71883151.ece",
+  "date": "2027-01-02",
+  "time": 1798884725,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Derivatives trading volumes likely to remain resilient despite VIX normalisation as activity sustains: Nuvama",
+  "summary": "A report indicates that derivatives trading volumes are expected to stay strong despite changes in market volatility.",
+  "why": "It highlights continued high activity in financial derivatives markets.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "BusinessLine",
+  "official": false,
+  "url": "https://www.thehindubusinessline.com/markets/derivatives-trading-volumes-likely-to-remain-resilient-despite-vix-normalisation-as-activity-sustains-nuvama/article71883116.ece",
+  "date": "2027-01-02",
+  "time": 1798883927,
+  "weight": 2,
+  "sector": "Banking & Finance",
+  "action": null,
+  "terms": [
+   {
+    "term": "Derivatives",
+    "meaning": "Financial contracts whose value depends on an underlying asset."
+   },
+   {
+    "term": "VIX",
+    "meaning": "An index that measures expected stock market volatility."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Meghalaya mine blast: Prime accused held, total arrests now six",
+  "summary": "The prime accused in an unauthorized Meghalaya mine blast has been arrested, bringing total arrests to six following an explosion that killed 13 people.",
+  "why": "It highlights regulatory enforcement and safety issues in the mining sector.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-mine-blast-prime-accused-held-total-arrests-now-6/article71883074.ece",
+  "date": "2027-01-02",
+  "time": 1798883656,
+  "weight": 2,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
+  "headline": "Stock split, bonus next week: Sheetal Cool Products, Stylam Industries shares in focus; check record date",
+  "summary": "Sheetal Cool Products and Stylam Industries are approaching their record dates for stock splits and bonus issues next week.",
+  "why": "Corporate actions like splits and bonuses affect share prices and liquidity for investors.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/stock-split-bonus-next-week-sheetal-cool-products-stylam-industries-shares-in-focus-check-record-date-11798883124507.html",
+  "date": "2027-01-02",
+  "time": 1798883604,
+  "weight": 2,
+  "sector": "None",
+  "action": {
+   "type": "Split",
+   "company": "Sheetal Cool Products",
+   "detail": ""
+  },
+  "terms": [
+   {
+    "term": "Stock split",
+    "meaning": "Dividing existing shares into multiple new shares to increase liquidity."
+   },
+   {
+    "term": "Bonus issue",
+    "meaning": "Additional free shares given to existing shareholders."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "BJP's assets rise to ₹13,587 crore in 2025-26, 16 times higher than Congress's ₹272 crore",
+  "summary": "The BJP reported assets of 13,587 crore rupees for 2025-26, which is significantly higher than Congress, with large voluntary contributions from companies.",
+  "why": "It provides transparency on political party finances and corporate funding of political entities.",
+  "category": "India",
+  "page": null,
+  "paper": "The Hindu",
+  "official": false,
+  "url": "https://www.thehindu.com/news/national/bjps-assets-rise-to-13587-crore-in-2025-26-16-times-higher-than-congresss-272-crore/article71883098.ece",
+  "date": "2027-01-02",
+  "time": 1798883408,
+  "weight": 2,
+  "sector": "None",
+  "action": null,
+  "terms": [],
+  "check_figures": false
+ },
+ {
   "headline": "US-Iran war, Dubai strike impact on Indian OMC Stocks: Indian Oil, BPCL, HPCL in focus on Monday; crude hits $90/barrel",
   "summary": "State-owned oil companies in India are facing stock pressure as crude prices rise due to geopolitical tensions involving the US and Iran.",
   "why": "Rising crude prices can hurt the profitability of Indian oil marketing companies and impact their stock prices.",
@@ -12987,154 +13120,6 @@
    {
     "term": "Derivatives",
     "meaning": "Financial contracts whose value depends on an underlying asset, index, or security."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Startup employees find new ways to sell Esops. Secondary funds take the load off",
-  "summary": "Startup employees and early investors are utilizing secondary funds and platforms to cash out before an IPO.",
-  "why": "It provides liquidity options for private company equity holders prior to public listings.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/companies/start-ups/startup-employees-esop-liquidity-secondary-funds-india-11798685283664.html",
-  "date": "2026-12-31",
-  "time": 1798698336,
-  "weight": 2,
-  "sector": "IT & Technology",
-  "action": null,
-  "terms": [
-   {
-    "term": "Secondary market",
-    "meaning": "A market where investors buy and sell securities from other investors rather than from the issuing company."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "From cautious to bullish: Global brokerages raise India bets as 2026 progresses",
-  "summary": "Major global brokerages grew more optimistic about Indian markets over the course of the year.",
-  "why": "Positive shifts from international brokerages can influence foreign institutional inflows.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/from-cautious-to-bullish-global-brokerages-raise-india-bets-as-2026-progresses/article71875452.ece",
-  "date": "2026-12-31",
-  "time": 1798698114,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Brokerage",
-    "meaning": "A firm that charges a fee or commission for executing buy and sell orders submitted by an investor."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "YES Bank shares drop over 8% as investors book profits after SMBC deal",
-  "summary": "Shares of YES Bank fell over eight percent as investors booked profits following a deal with SMBC. This caused the company's market valuation to decline.",
-  "why": "It highlights stock price volatility and profit-taking by investors following corporate developments.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-shares-drop-over-8-as-investors-book-profits-after-smbc-deal/article71875513.ece",
-  "date": "2026-12-31",
-  "time": 1798697231,
-  "weight": 2,
-  "sector": "Banking & Finance",
-  "action": null,
-  "terms": [
-   {
-    "term": "Profit booking",
-    "meaning": "Selling an asset after it has increased in price to lock in the gains."
-   },
-   {
-    "term": "Market valuation",
-    "meaning": "The total dollar or rupee value of a company based on its current share price and total shares outstanding."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock to buy? Target, stop-loss",
-  "summary": "Financial experts compare several major steel stocks, including SAIL, Vedanta, JSW Steel, Tata Steel, and Jindal Steel, to determine the best investment option. Analysts suggest SAIL shares currently offer the most attractive valuations compared to its peers.",
-  "why": "It provides stock selection insights for investors looking to invest in the metals sector.",
-  "category": "Stock Market",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/stock-market-news/sail-vs-vedanta-iron-steel-vs-jsw-steel-vs-tata-steel-vs-jindal-steel-best-steel-stock-to-buy-target-stoploss-11798688900344.html",
-  "date": "2026-12-31",
-  "time": 1798697204,
-  "weight": 2,
-  "sector": "Metals & Mining",
-  "action": null,
-  "terms": [
-   {
-    "term": "Valuation",
-    "meaning": "The process of determining the current worth of a company or its stock."
-   },
-   {
-    "term": "Stop-loss",
-    "meaning": "An order placed with a broker to sell a security when it reaches a certain price to limit an investor's loss."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Bitcoin jumps above $51,000, liquidates bearish bets: What will determine its next move?",
-  "summary": "Bitcoin rose past a key price level, which liquidated bearish bets and triggered significant short-seller losses in the cryptocurrency market.",
-  "why": "High volatility in digital assets impacts speculative trading sentiment across global alternative markets.",
-  "category": "Global Markets",
-  "page": null,
-  "paper": "Mint",
-  "official": false,
-  "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-jumps-above-51-000-liquidates-bearish-bets-what-will-determine-its-next-move-11798694953121.html",
-  "date": "2026-12-31",
-  "time": 1798696978,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Liquidation",
-    "meaning": "The forced closing of a leveraged trading position by a broker when a trader lacks the margin to cover losses."
-   },
-   {
-    "term": "Short-seller",
-    "meaning": "An investor who sells borrowed assets in anticipation of a price decline to buy them back later at a lower price."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "IBC@10: NCLT capacity crunch slows insolvency closures; reforms to gather pace in 2027",
-  "summary": "Insolvency resolution processes continue to face delays due to prolonged litigation and capacity constraints at the NCLT. Reforms are expected to gather pace to address these bottlenecks.",
-  "why": "Delays in insolvency resolutions impact the recovery of bad loans and capital recycling in the banking system.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "BusinessLine",
-  "official": false,
-  "url": "https://www.thehindubusinessline.com/economy/ibc10-nclt-capacity-crunch-slows-insolvency-closures-reforms-to-gather-pace-in-2027/article71875409.ece",
-  "date": "2026-12-31",
-  "time": 1798696928,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Insolvency",
-    "meaning": "A state where a company or individual is unable to pay debts as they fall due."
-   },
-   {
-    "term": "Litigation",
-    "meaning": "The process of taking legal action in a court."
    }
   ],
   "check_figures": false
