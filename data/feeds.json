@@ -1,5 +1,61 @@
 [
  {
+  "headline": "US-Iran war, Dubai strikes rattle oil markets: Will higher crude prices hurt OMC stocks? What do experts say?",
+  "summary": "Rising crude oil prices due to US-Iran tensions may negatively impact the profit margins of state-run oil marketing companies.",
+  "why": "Higher oil prices increase import costs and reduce profitability for fuel retailers, affecting their stock prices.",
+  "category": "Stock Market",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/usiran-war-dubai-strikes-rattle-oil-markets-will-higher-crude-prices-hurt-omc-stocks-what-do-experts-say-11798883432338.html",
+  "date": "2027-01-02",
+  "time": 1798888173,
+  "weight": 3,
+  "sector": "Energy & Oil",
+  "action": null,
+  "terms": [
+   {
+    "term": "OMC",
+    "meaning": "Oil marketing companies that refine crude oil and sell petroleum products."
+   },
+   {
+    "term": "Crude prices",
+    "meaning": "The market price of unrefined petroleum before it is processed into fuels."
+   }
+  ],
+  "check_figures": false
+ },
+ {
+  "headline": "Merger news: Yes Bank important meeting on this date; SMBC merger, capital infusion on agenda - Info for shareholders",
+  "summary": "Yes Bank announced an upcoming extraordinary general meeting for shareholders to vote on a potential merger with SMBC and a capital infusion.",
+  "why": "Major structural changes and capital raising directly affect shareholder value and the future stability of the bank.",
+  "category": "Indian Finance",
+  "page": null,
+  "paper": "Mint",
+  "official": false,
+  "url": "https://www.livemint.com/market/stock-market-news/merger-news-yes-bank-important-meeting-on-this-date-smbc-merger-capital-infusion-on-agenda-info-for-shareholders-11798887858430.html",
+  "date": "2027-01-02",
+  "time": 1798888074,
+  "weight": 3,
+  "sector": "Banking & Finance",
+  "action": {
+   "type": "Merger or acquisition",
+   "company": "Yes Bank",
+   "detail": "Meeting date is January 23, 2027, with remote voting from January 20 to 22, 2027."
+  },
+  "terms": [
+   {
+    "term": "Extraordinary general meeting",
+    "meaning": "A special meeting of shareholders held to discuss urgent or important corporate matters outside the annual schedule."
+   },
+   {
+    "term": "Capital infusion",
+    "meaning": "The injection of fresh funds into a company to improve its financial health or support growth."
+   }
+  ],
+  "check_figures": false
+ },
+ {
   "headline": "Gas leak suspected at underground coal mine in Telangana’s Mancherial, workers evacuated",
   "summary": "A suspected gas leak at an underground coal mine in Telangana forced the evacuation of workers. Mining operations will resume only after safety clearances are given.",
   "why": "Disruptions in mining operations can impact regional coal supply and industrial production.",
@@ -13046,50 +13102,6 @@
    {
     "term": "Rate-hike expectations",
     "meaning": "Anticipation by investors that the central bank will raise interest rates."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "HC directs U.P. government to implement reservation order for MBBS admissions in 4 medical colleges",
-  "summary": "The High Court directed the Uttar Pradesh government to implement a reservation order for MBBS admissions across four medical colleges. The order incorporates state reservation acts and EWS quotas.",
-  "why": "Court rulings on educational reservations impact academic admissions and social policy implementation.",
-  "category": "India",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/national/uttar-pradesh/hc-directs-up-government-to-implement-reservation-order-for-mbbs-admissions-in-4-medical-colleges/article71875562.ece",
-  "date": "2026-12-31",
-  "time": 1798700414,
-  "weight": 2,
-  "sector": "None",
-  "action": null,
-  "terms": [
-   {
-    "term": "Seat matrix",
-    "meaning": "A detailed table showing the distribution of available educational seats across different reservation categories."
-   }
-  ],
-  "check_figures": false
- },
- {
-  "headline": "Karnataka bioenergy board proposes co-ordinated development with Andhra Pradesh",
-  "summary": "The Karnataka bioenergy board proposed co-ordinated development with Andhra Pradesh during a meeting between board officials and Andhra Pradesh's Deputy Chief Minister.",
-  "why": "Inter-state cooperation in renewable energy can drive regional infrastructure and green investments.",
-  "category": "Indian Finance",
-  "page": null,
-  "paper": "The Hindu",
-  "official": false,
-  "url": "https://www.thehindu.com/news/cities/Mangalore/karnataka-bioenergy-board-proposes-co-ordinated-development-with-andhra-pradesh/article71875520.ece",
-  "date": "2026-12-31",
-  "time": 1798700323,
-  "weight": 1,
-  "sector": "Energy & Oil",
-  "action": null,
-  "terms": [
-   {
-    "term": "Bioenergy",
-    "meaning": "Renewable energy derived from biological materials and organic waste."
    }
   ],
   "check_figures": false

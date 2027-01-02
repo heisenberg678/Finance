@@ -1,18 +1,22 @@
 {
  "date": "2027-01-02",
- "time": 1798876933,
+ "time": 1798888906,
  "themes": [
   {
-   "title": "Indian Stock Market Growth and Corporate Updates",
-   "text": "India's stock market surpassed 500 lakh crore rupees in market capitalisation in 2026, accompanied by higher investor registrations and increased IPO activity. Mainboard initial public offerings hit a record high by raising nearly two lakh crore rupees, while companies like the National Stock Exchange scheduled board meetings for third-quarter results."
+   "title": "Geopolitical Tensions and Oil Markets",
+   "text": "Military strikes by the US and Israel against Iran have pushed crude oil prices up to $90 per barrel, threatening the profit margins of Indian state-run oil marketing companies. The conflict has also caused major flight cancellations and disruptions across West Asian airspace, forcing airlines like Air India to divert or delay international flights."
   },
   {
-   "title": "Geopolitical Conflicts and Energy Market Pressures",
-   "text": "Military strikes on Iran by the United States and Israel caused crude oil prices to rise sharply amid fears of supply disruptions. These geopolitical tensions also led to flight disruptions across the Middle East and affected global financial markets."
+   "title": "Indian Stock Market and Corporate Fundraising",
+   "text": "India's stock market surpassed 500 lakh crore rupees in market capitalisation in 2026, supported by strong IPO activity where 141 mainboard offerings raised nearly two lakh crore rupees. Companies like Zepto, PC Jeweller, and various midcap firms continue to attract substantial funding through pre-IPO rounds, QIPs, and new equity issuances."
   },
   {
-   "title": "Business Expansions and Corporate Earnings",
-   "text": "Various companies announced major financial developments, such as ACC and Ambuja Cements completing their amalgamation and PC Jeweller raising 468 crore rupees via QIP to fund expansion plans. Meanwhile, companies like SpiceJet delayed their quarterly financial results due to auditor changes and ongoing financial difficulties."
+   "title": "Corporate M&A and Regulatory Updates",
+   "text": "Yes Bank announced an extraordinary general meeting for shareholders to vote on a potential merger with SMBC and a capital infusion, while the ACC-Ambuja Cements amalgamation became officially effective. Additionally, the RBI governor stated that a five-year window is sufficient for upper-layer NBFCs to complete their mandatory stock market listings."
+  },
+  {
+   "title": "Energy Consumption and Infrastructure Investments",
+   "text": "India's diesel consumption reached a record high in December driven by increased freight activity, mining, and industrial operations. Meanwhile, major conglomerates like Adani are committing massive investments toward nuclear energy and AI infrastructure, while Warangal undertakes a large project to transform into a sponge city."
   }
  ]
 }
